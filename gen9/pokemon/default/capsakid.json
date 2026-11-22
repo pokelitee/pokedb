@@ -144,6 +144,7 @@
                 "name": "headbutt",
                 "level_learned_at": 24,
                 "version_groups": [
+                    "legends-za",
                     "scarlet-violet"
                 ]
             },
@@ -151,6 +152,7 @@
                 "name": "leer",
                 "level_learned_at": 1,
                 "version_groups": [
+                    "legends-za",
                     "scarlet-violet"
                 ]
             },
@@ -158,13 +160,22 @@
                 "name": "bite",
                 "level_learned_at": 4,
                 "version_groups": [
+                    "legends-za",
                     "scarlet-violet"
+                ]
+            },
+            {
+                "name": "leech-seed",
+                "level_learned_at": 16,
+                "version_groups": [
+                    "legends-za"
                 ]
             },
             {
                 "name": "growth",
                 "level_learned_at": 10,
                 "version_groups": [
+                    "legends-za",
                     "scarlet-violet"
                 ]
             },
@@ -172,6 +183,7 @@
                 "name": "razor-leaf",
                 "level_learned_at": 13,
                 "version_groups": [
+                    "legends-za",
                     "scarlet-violet"
                 ]
             },
@@ -179,7 +191,22 @@
                 "name": "solar-beam",
                 "level_learned_at": 48,
                 "version_groups": [
+                    "legends-za",
                     "scarlet-violet"
+                ]
+            },
+            {
+                "name": "super-fang",
+                "level_learned_at": 35,
+                "version_groups": [
+                    "legends-za"
+                ]
+            },
+            {
+                "name": "rollout",
+                "level_learned_at": 8,
+                "version_groups": [
+                    "legends-za"
                 ]
             },
             {
@@ -193,6 +220,7 @@
                 "name": "crunch",
                 "level_learned_at": 38,
                 "version_groups": [
+                    "legends-za",
                     "scarlet-violet"
                 ]
             },
@@ -200,13 +228,22 @@
                 "name": "bullet-seed",
                 "level_learned_at": 21,
                 "version_groups": [
+                    "legends-za",
                     "scarlet-violet"
+                ]
+            },
+            {
+                "name": "magical-leaf",
+                "level_learned_at": 32,
+                "version_groups": [
+                    "legends-za"
                 ]
             },
             {
                 "name": "seed-bomb",
                 "level_learned_at": 44,
                 "version_groups": [
+                    "legends-za",
                     "scarlet-violet"
                 ]
             },
@@ -214,6 +251,7 @@
                 "name": "zen-headbutt",
                 "level_learned_at": 28,
                 "version_groups": [
+                    "legends-za",
                     "scarlet-violet"
                 ]
             },
@@ -221,11 +259,19 @@
                 "name": "leafage",
                 "level_learned_at": 1,
                 "version_groups": [
+                    "legends-za",
                     "scarlet-violet"
                 ]
             }
         ],
         "machine": [
+            {
+                "name": "headbutt",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-za"
+                ]
+            },
             {
                 "name": "take-down",
                 "level_learned_at": 0,
@@ -237,6 +283,7 @@
                 "name": "solar-beam",
                 "level_learned_at": 0,
                 "version_groups": [
+                    "legends-za",
                     "scarlet-violet"
                 ]
             },
@@ -258,6 +305,7 @@
                 "name": "substitute",
                 "level_learned_at": 0,
                 "version_groups": [
+                    "legends-za",
                     "scarlet-violet"
                 ]
             },
@@ -272,6 +320,7 @@
                 "name": "protect",
                 "level_learned_at": 0,
                 "version_groups": [
+                    "legends-za",
                     "scarlet-violet"
                 ]
             },
@@ -286,6 +335,7 @@
                 "name": "giga-drain",
                 "level_learned_at": 0,
                 "version_groups": [
+                    "legends-za",
                     "scarlet-violet"
                 ]
             },
@@ -293,6 +343,7 @@
                 "name": "endure",
                 "level_learned_at": 0,
                 "version_groups": [
+                    "legends-za",
                     "scarlet-violet"
                 ]
             },
@@ -314,6 +365,7 @@
                 "name": "crunch",
                 "level_learned_at": 0,
                 "version_groups": [
+                    "legends-za",
                     "scarlet-violet"
                 ]
             },
@@ -321,6 +373,7 @@
                 "name": "facade",
                 "level_learned_at": 0,
                 "version_groups": [
+                    "legends-za",
                     "scarlet-violet"
                 ]
             },
@@ -342,6 +395,7 @@
                 "name": "bullet-seed",
                 "level_learned_at": 0,
                 "version_groups": [
+                    "legends-za",
                     "scarlet-violet"
                 ]
             },
@@ -356,6 +410,7 @@
                 "name": "seed-bomb",
                 "level_learned_at": 0,
                 "version_groups": [
+                    "legends-za",
                     "scarlet-violet"
                 ]
             },
@@ -363,6 +418,7 @@
                 "name": "energy-ball",
                 "level_learned_at": 0,
                 "version_groups": [
+                    "legends-za",
                     "scarlet-violet"
                 ]
             },
@@ -370,6 +426,7 @@
                 "name": "zen-headbutt",
                 "level_learned_at": 0,
                 "version_groups": [
+                    "legends-za",
                     "scarlet-violet"
                 ]
             },
@@ -419,6 +476,7 @@
                 "name": "trailblaze",
                 "level_learned_at": 0,
                 "version_groups": [
+                    "legends-za",
                     "scarlet-violet"
                 ]
             }

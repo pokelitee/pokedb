@@ -63,7 +63,8 @@
         "champions": "Prevents the user’s HP from lowering below 1 this turn."
     },
     "flavor_text": {
-        "scarlet-violet": "The user endures any attack with at least 1 HP. This move's chance of failing rises if used in succession."
+        "scarlet-violet": "The user endures any attack with at least 1 HP. This move’s chance of failing rises if used in succession.",
+        "legends-za": "The user takes a ready stance to endure any attack. While in this stance, the user will be able to take a hit and be left with at least 1 HP without fail."
     },
     "stat_changes": [],
     "machine": {

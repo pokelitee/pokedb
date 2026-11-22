@@ -63,7 +63,8 @@
         "champions": "Ignores and destroys protection effects."
     },
     "flavor_text": {
-        "scarlet-violet": "Using its many arms, the user unleashes a barrage of attacks that ignore the effects of moves like Protect and Detect. This also lowers the user's Defense stat."
+        "scarlet-violet": "Using its many arms, the user unleashes a barrage of attacks that ignore the effects of moves like Protect and Detect. This also lowers the user’s Defense stat.",
+        "legends-za": "The user attacks with a barrage from multiple arms. This attack ignores moves such as Protect or Detect, but it also lowers the user’s Defense stat for a short time."
     },
     "stat_changes": [
         {

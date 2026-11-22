@@ -130,6 +130,106 @@
     "base_experience": 196,
     "held_items": {},
     "moves": {
+        "level-up": [
+            {
+                "name": "take-down",
+                "level_learned_at": 40,
+                "version_groups": [
+                    "legends-za"
+                ]
+            },
+            {
+                "name": "double-edge",
+                "level_learned_at": 54,
+                "version_groups": [
+                    "legends-za"
+                ]
+            },
+            {
+                "name": "leer",
+                "level_learned_at": 1,
+                "version_groups": [
+                    "legends-za"
+                ]
+            },
+            {
+                "name": "bite",
+                "level_learned_at": 16,
+                "version_groups": [
+                    "legends-za"
+                ]
+            },
+            {
+                "name": "agility",
+                "level_learned_at": 36,
+                "version_groups": [
+                    "legends-za"
+                ]
+            },
+            {
+                "name": "screech",
+                "level_learned_at": 24,
+                "version_groups": [
+                    "legends-za"
+                ]
+            },
+            {
+                "name": "focus-energy",
+                "level_learned_at": 8,
+                "version_groups": [
+                    "legends-za"
+                ]
+            },
+            {
+                "name": "slash",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-za"
+                ]
+            },
+            {
+                "name": "crunch",
+                "level_learned_at": 32,
+                "version_groups": [
+                    "legends-za"
+                ]
+            },
+            {
+                "name": "bounce",
+                "level_learned_at": 51,
+                "version_groups": [
+                    "legends-za"
+                ]
+            },
+            {
+                "name": "night-slash",
+                "level_learned_at": 1,
+                "version_groups": [
+                    "legends-za"
+                ]
+            },
+            {
+                "name": "aqua-jet",
+                "level_learned_at": 1,
+                "version_groups": [
+                    "legends-za"
+                ]
+            },
+            {
+                "name": "liquidation",
+                "level_learned_at": 44,
+                "version_groups": [
+                    "legends-za"
+                ]
+            },
+            {
+                "name": "flip-turn",
+                "level_learned_at": 20,
+                "version_groups": [
+                    "legends-za"
+                ]
+            }
+        ],
         "train": [
             {
                 "name": "thrash",
@@ -528,6 +628,253 @@
                 "level_learned_at": 0,
                 "version_groups": [
                     "champions"
+                ]
+            }
+        ],
+        "machine": [
+            {
+                "name": "double-edge",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-za"
+                ]
+            },
+            {
+                "name": "hydro-pump",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-za"
+                ]
+            },
+            {
+                "name": "surf",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-za"
+                ]
+            },
+            {
+                "name": "ice-beam",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-za"
+                ]
+            },
+            {
+                "name": "blizzard",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-za"
+                ]
+            },
+            {
+                "name": "hyper-beam",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-za"
+                ]
+            },
+            {
+                "name": "earthquake",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-za"
+                ]
+            },
+            {
+                "name": "agility",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-za"
+                ]
+            },
+            {
+                "name": "waterfall",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-za"
+                ]
+            },
+            {
+                "name": "swift",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-za"
+                ]
+            },
+            {
+                "name": "skull-bash",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-za"
+                ]
+            },
+            {
+                "name": "substitute",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-za"
+                ]
+            },
+            {
+                "name": "protect",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-za"
+                ]
+            },
+            {
+                "name": "icy-wind",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-za"
+                ]
+            },
+            {
+                "name": "endure",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-za"
+                ]
+            },
+            {
+                "name": "swagger",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-za"
+                ]
+            },
+            {
+                "name": "crunch",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-za"
+                ]
+            },
+            {
+                "name": "ancient-power",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-za"
+                ]
+            },
+            {
+                "name": "whirlpool",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-za"
+                ]
+            },
+            {
+                "name": "facade",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-za"
+                ]
+            },
+            {
+                "name": "taunt",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-za"
+                ]
+            },
+            {
+                "name": "poison-fang",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-za"
+                ]
+            },
+            {
+                "name": "rock-tomb",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-za"
+                ]
+            },
+            {
+                "name": "close-combat",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-za"
+                ]
+            },
+            {
+                "name": "poison-jab",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-za"
+                ]
+            },
+            {
+                "name": "dark-pulse",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-za"
+                ]
+            },
+            {
+                "name": "night-slash",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-za"
+                ]
+            },
+            {
+                "name": "giga-impact",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-za"
+                ]
+            },
+            {
+                "name": "ice-fang",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-za"
+                ]
+            },
+            {
+                "name": "zen-headbutt",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-za"
+                ]
+            },
+            {
+                "name": "scald",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-za"
+                ]
+            },
+            {
+                "name": "psychic-fangs",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-za"
+                ]
+            },
+            {
+                "name": "liquidation",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-za"
+                ]
+            },
+            {
+                "name": "scale-shot",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-za"
+                ]
+            },
+            {
+                "name": "flip-turn",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-za"
                 ]
             }
         ]

@@ -1216,50 +1216,6 @@
                     "champions"
                 ]
             }
-        ],
-        "egg": [
-            {
-                "name": "wing-attack",
-                "level_learned_at": 0,
-                "version_groups": [
-                    "scarlet-violet"
-                ]
-            },
-            {
-                "name": "double-edge",
-                "level_learned_at": 0,
-                "version_groups": [
-                    "scarlet-violet"
-                ]
-            },
-            {
-                "name": "counter",
-                "level_learned_at": 0,
-                "version_groups": [
-                    "scarlet-violet"
-                ]
-            },
-            {
-                "name": "feint",
-                "level_learned_at": 0,
-                "version_groups": [
-                    "scarlet-violet"
-                ]
-            },
-            {
-                "name": "night-slash",
-                "level_learned_at": 0,
-                "version_groups": [
-                    "scarlet-violet"
-                ]
-            },
-            {
-                "name": "cross-poison",
-                "level_learned_at": 0,
-                "version_groups": [
-                    "scarlet-violet"
-                ]
-            }
         ]
     },
     "base_happiness": 70,
@@ -1294,7 +1250,7 @@
                 "availability": "available",
                 "evolution_details": [
                     {
-                        "introduced_in_version_group": "diamond-pearl",
+                        "introduced_in_version_group": "legends-arceus",
                         "version_groups": [
                             "scarlet-violet",
                             "the-teal-mask",
@@ -1305,10 +1261,10 @@
                         ],
                         "base_form": null,
                         "evolved_form": null,
-                        "item": null,
-                        "trigger": "level-up",
+                        "item": "razor-fang",
+                        "trigger": "use-item",
                         "gender": null,
-                        "held_item": "razor-fang",
+                        "held_item": null,
                         "known_move": null,
                         "known_move_type": null,
                         "location": null,

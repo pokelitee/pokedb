@@ -133,7 +133,208 @@
     },
     "base_experience": 68,
     "held_items": {},
-    "moves": {},
+    "moves": {
+        "machine": [
+            {
+                "name": "swords-dance",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-za"
+                ]
+            },
+            {
+                "name": "flamethrower",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-za"
+                ]
+            },
+            {
+                "name": "surf",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-za"
+                ]
+            },
+            {
+                "name": "thunderbolt",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-za"
+                ]
+            },
+            {
+                "name": "psychic",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-za"
+                ]
+            },
+            {
+                "name": "light-screen",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-za"
+                ]
+            },
+            {
+                "name": "self-destruct",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-za"
+                ]
+            },
+            {
+                "name": "substitute",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-za"
+                ]
+            },
+            {
+                "name": "protect",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-za"
+                ]
+            },
+            {
+                "name": "endure",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-za"
+                ]
+            },
+            {
+                "name": "safeguard",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-za"
+                ]
+            },
+            {
+                "name": "facade",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-za"
+                ]
+            },
+            {
+                "name": "calm-mind",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-za"
+                ]
+            },
+            {
+                "name": "energy-ball",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-za"
+                ]
+            },
+            {
+                "name": "play-rough",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-za"
+                ]
+            },
+            {
+                "name": "dazzling-gleam",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-za"
+                ]
+            }
+        ],
+        "level-up": [
+            {
+                "name": "tackle",
+                "level_learned_at": 1,
+                "version_groups": [
+                    "legends-za"
+                ]
+            },
+            {
+                "name": "string-shot",
+                "level_learned_at": 21,
+                "version_groups": [
+                    "legends-za"
+                ]
+            },
+            {
+                "name": "amnesia",
+                "level_learned_at": 18,
+                "version_groups": [
+                    "legends-za"
+                ]
+            },
+            {
+                "name": "charm",
+                "level_learned_at": 1,
+                "version_groups": [
+                    "legends-za"
+                ]
+            },
+            {
+                "name": "wish",
+                "level_learned_at": 32,
+                "version_groups": [
+                    "legends-za"
+                ]
+            },
+            {
+                "name": "fake-tears",
+                "level_learned_at": 15,
+                "version_groups": [
+                    "legends-za"
+                ]
+            },
+            {
+                "name": "energy-ball",
+                "level_learned_at": 27,
+                "version_groups": [
+                    "legends-za"
+                ]
+            },
+            {
+                "name": "cotton-guard",
+                "level_learned_at": 24,
+                "version_groups": [
+                    "legends-za"
+                ]
+            },
+            {
+                "name": "sticky-web",
+                "level_learned_at": 40,
+                "version_groups": [
+                    "legends-za"
+                ]
+            },
+            {
+                "name": "draining-kiss",
+                "level_learned_at": 12,
+                "version_groups": [
+                    "legends-za"
+                ]
+            },
+            {
+                "name": "play-rough",
+                "level_learned_at": 36,
+                "version_groups": [
+                    "legends-za"
+                ]
+            },
+            {
+                "name": "fairy-wind",
+                "level_learned_at": 6,
+                "version_groups": [
+                    "legends-za"
+                ]
+            }
+        ]
+    },
     "base_happiness": 70,
     "capture_rate": 200,
     "hatch_counter": 20,

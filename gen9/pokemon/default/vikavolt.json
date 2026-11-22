@@ -130,7 +130,7 @@
     "base_experience": 225,
     "held_items": {},
     "moves": {
-        "egg": [
+        "reminder": [
             {
                 "name": "vice-grip",
                 "level_learned_at": 0,
@@ -140,13 +140,6 @@
             },
             {
                 "name": "dig",
-                "level_learned_at": 0,
-                "version_groups": [
-                    "scarlet-violet"
-                ]
-            },
-            {
-                "name": "harden",
                 "level_learned_at": 0,
                 "version_groups": [
                     "scarlet-violet"
@@ -168,13 +161,6 @@
             },
             {
                 "name": "x-scissor",
-                "level_learned_at": 0,
-                "version_groups": [
-                    "scarlet-violet"
-                ]
-            },
-            {
-                "name": "discharge",
                 "level_learned_at": 0,
                 "version_groups": [
                     "scarlet-violet"

@@ -144,6 +144,7 @@
                 "name": "tackle",
                 "level_learned_at": 1,
                 "version_groups": [
+                    "legends-za",
                     "scarlet-violet"
                 ]
             },
@@ -155,9 +156,17 @@
                 ]
             },
             {
+                "name": "stun-spore",
+                "level_learned_at": 7,
+                "version_groups": [
+                    "legends-za"
+                ]
+            },
+            {
                 "name": "string-shot",
                 "level_learned_at": 1,
                 "version_groups": [
+                    "legends-za",
                     "scarlet-violet"
                 ]
             },
@@ -186,6 +195,27 @@
             }
         ],
         "machine": [
+            {
+                "name": "protect",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-za"
+                ]
+            },
+            {
+                "name": "endure",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-za"
+                ]
+            },
+            {
+                "name": "facade",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-za"
+                ]
+            },
             {
                 "name": "bug-bite",
                 "level_learned_at": 0,

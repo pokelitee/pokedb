@@ -63,14 +63,15 @@
         "champions": "Power doubles if user is burned, paralyzed, or poisoned."
     },
     "flavor_text": {
-        "scarlet-violet": "This move's power is doubled if the user is poisoned, burned, or paralyzed."
+        "scarlet-violet": "This move’s power is doubled if the user is poisoned, burned, or paralyzed.",
+        "legends-za": "The user attacks with a power that is doubled if the user is poisoned, paralyzed, burned, or drowsy."
     },
     "stat_changes": [],
     "machine": {
         "scarlet-violet": "tm25",
         "the-teal-mask": null,
         "the-indigo-disk": null,
-        "legends-za": null,
+        "legends-za": "tm109",
         "mega-dimension": "tm109",
         "champions": null
     },

@@ -63,7 +63,8 @@
         "champions": "Prevents the target from fleeing and inflicts damage for 2-5 turns."
     },
     "flavor_text": {
-        "scarlet-violet": "The target is infested and attacked for four to five turns. The target can't flee during this time."
+        "scarlet-violet": "The target is infested and attacked for four to five turns. The target can’t flee during this time.",
+        "legends-za": "The user infests targets so that they take continual damage for a while. Targets cannot be switched out of battle during this time."
     },
     "stat_changes": [],
     "machine": {

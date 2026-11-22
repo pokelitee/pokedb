@@ -63,7 +63,8 @@
         "champions": "User will recover half its max HP at the end of the next turn."
     },
     "flavor_text": {
-        "scarlet-violet": "One turn after this move is used, the user's or its replacement's HP is restored by up to half the user's max HP."
+        "scarlet-violet": "One turn after this move is used, the user’s or its replacement’s HP is restored by up to half the user’s max HP.",
+        "legends-za": "A short time after this move is used, HP will be restored either to the user or to the Pokémon that was switched into battle in the user’s place."
     },
     "stat_changes": [],
     "machine": {

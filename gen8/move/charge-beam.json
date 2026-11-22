@@ -57,6 +57,7 @@
     },
     "flavor_text": {
         "sword-shield": "The user attacks the target with an electric charge. The user may use any remaining electricity to raise its Sp. Atk stat.",
+        "brilliant-diamond-shining-pearl": "The user attacks the target with an electric charge. The user may use any remaining electricity to raise its Sp. Atk stat.",
         "legends-arceus": "The user attacks the target with an electric charge. The leftover electricity may also raise the user’s offensive stats."
     },
     "stat_changes": [
@@ -69,7 +70,7 @@
         "sword-shield": null,
         "the-isle-of-armor": null,
         "the-crown-tundra": null,
-        "brilliant-diamond-shining-pearl": null,
+        "brilliant-diamond-shining-pearl": "tm57",
         "legends-arceus": null
     },
     "metadata": {

@@ -57,6 +57,7 @@
     },
     "flavor_text": {
         "sword-shield": "The user intensifies the sun for five turns, powering up Fire-type moves. It lowers the power of Water-type moves.",
+        "brilliant-diamond-shining-pearl": "The user intensifies the sun for five turns, powering up Fire-type moves. It lowers the power of Water-type moves.",
         "legends-arceus": "The user intensifies the sun for five turns, powering up Fire-type moves. It lowers the power of Water-type moves."
     },
     "stat_changes": [],
@@ -64,7 +65,7 @@
         "sword-shield": "tm34",
         "the-isle-of-armor": null,
         "the-crown-tundra": null,
-        "brilliant-diamond-shining-pearl": null,
+        "brilliant-diamond-shining-pearl": "tm11",
         "legends-arceus": null
     },
     "metadata": {

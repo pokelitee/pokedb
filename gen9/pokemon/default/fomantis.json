@@ -427,6 +427,13 @@
         ],
         "egg": [
             {
+                "name": "superpower",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "scarlet-violet"
+                ]
+            },
+            {
                 "name": "worry-seed",
                 "level_learned_at": 0,
                 "version_groups": [

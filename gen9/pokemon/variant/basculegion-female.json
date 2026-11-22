@@ -347,6 +347,13 @@
                 ]
             },
             {
+                "name": "swift",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "scarlet-violet"
+                ]
+            },
+            {
                 "name": "rest",
                 "level_learned_at": 0,
                 "version_groups": [
@@ -390,6 +397,13 @@
             },
             {
                 "name": "outrage",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "scarlet-violet"
+                ]
+            },
+            {
+                "name": "endure",
                 "level_learned_at": 0,
                 "version_groups": [
                     "scarlet-violet"
@@ -488,6 +502,13 @@
             },
             {
                 "name": "ice-fang",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "scarlet-violet"
+                ]
+            },
+            {
+                "name": "zen-headbutt",
                 "level_learned_at": 0,
                 "version_groups": [
                     "scarlet-violet"
@@ -899,22 +920,6 @@
                 "level_learned_at": 0,
                 "version_groups": [
                     "champions"
-                ]
-            }
-        ],
-        "egg": [
-            {
-                "name": "endeavor",
-                "level_learned_at": 0,
-                "version_groups": [
-                    "scarlet-violet"
-                ]
-            },
-            {
-                "name": "last-respects",
-                "level_learned_at": 0,
-                "version_groups": [
-                    "scarlet-violet"
                 ]
             }
         ]

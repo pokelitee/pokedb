@@ -63,7 +63,8 @@
         "champions": "Ghosts pay half their max HP to hurt the target every turn. Others decrease Speed but raise Attack and Defense."
     },
     "flavor_text": {
-        "scarlet-violet": "A move that has different effects depending on whether the user is a Ghost type or not."
+        "scarlet-violet": "A move that has different effects depending on whether the user is a Ghost type or not.",
+        "legends-za": "The user boosts its Attack and Defense stats in exchange for lowering its movement speed for a short time. When Ghost types use this move, the effect is different."
     },
     "stat_changes": [],
     "machine": {

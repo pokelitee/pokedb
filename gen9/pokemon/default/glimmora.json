@@ -140,6 +140,7 @@
                 "name": "hyper-beam",
                 "level_learned_at": 0,
                 "version_groups": [
+                    "legends-za",
                     "scarlet-violet"
                 ]
             },
@@ -147,6 +148,7 @@
                 "name": "solar-beam",
                 "level_learned_at": 0,
                 "version_groups": [
+                    "legends-za",
                     "scarlet-violet"
                 ]
             },
@@ -154,6 +156,7 @@
                 "name": "toxic",
                 "level_learned_at": 0,
                 "version_groups": [
+                    "legends-za",
                     "scarlet-violet"
                 ]
             },
@@ -168,6 +171,7 @@
                 "name": "light-screen",
                 "level_learned_at": 0,
                 "version_groups": [
+                    "legends-za",
                     "scarlet-violet"
                 ]
             },
@@ -175,7 +179,15 @@
                 "name": "reflect",
                 "level_learned_at": 0,
                 "version_groups": [
+                    "legends-za",
                     "scarlet-violet"
+                ]
+            },
+            {
+                "name": "self-destruct",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-za"
                 ]
             },
             {
@@ -189,6 +201,7 @@
                 "name": "rock-slide",
                 "level_learned_at": 0,
                 "version_groups": [
+                    "legends-za",
                     "scarlet-violet"
                 ]
             },
@@ -196,6 +209,7 @@
                 "name": "substitute",
                 "level_learned_at": 0,
                 "version_groups": [
+                    "legends-za",
                     "scarlet-violet"
                 ]
             },
@@ -203,6 +217,7 @@
                 "name": "protect",
                 "level_learned_at": 0,
                 "version_groups": [
+                    "legends-za",
                     "scarlet-violet"
                 ]
             },
@@ -210,6 +225,7 @@
                 "name": "sludge-bomb",
                 "level_learned_at": 0,
                 "version_groups": [
+                    "legends-za",
                     "scarlet-violet"
                 ]
             },
@@ -217,6 +233,7 @@
                 "name": "spikes",
                 "level_learned_at": 0,
                 "version_groups": [
+                    "legends-za",
                     "scarlet-violet"
                 ]
             },
@@ -231,6 +248,7 @@
                 "name": "endure",
                 "level_learned_at": 0,
                 "version_groups": [
+                    "legends-za",
                     "scarlet-violet"
                 ]
             },
@@ -256,9 +274,17 @@
                 ]
             },
             {
+                "name": "ancient-power",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-za"
+                ]
+            },
+            {
                 "name": "facade",
                 "level_learned_at": 0,
                 "version_groups": [
+                    "legends-za",
                     "scarlet-violet"
                 ]
             },
@@ -266,6 +292,7 @@
                 "name": "rock-tomb",
                 "level_learned_at": 0,
                 "version_groups": [
+                    "legends-za",
                     "scarlet-violet"
                 ]
             },
@@ -280,6 +307,7 @@
                 "name": "iron-defense",
                 "level_learned_at": 0,
                 "version_groups": [
+                    "legends-za",
                     "scarlet-violet"
                 ]
             },
@@ -287,6 +315,7 @@
                 "name": "mud-shot",
                 "level_learned_at": 0,
                 "version_groups": [
+                    "legends-za",
                     "scarlet-violet"
                 ]
             },
@@ -301,6 +330,7 @@
                 "name": "toxic-spikes",
                 "level_learned_at": 0,
                 "version_groups": [
+                    "legends-za",
                     "scarlet-violet"
                 ]
             },
@@ -308,6 +338,7 @@
                 "name": "power-gem",
                 "level_learned_at": 0,
                 "version_groups": [
+                    "legends-za",
                     "scarlet-violet"
                 ]
             },
@@ -315,6 +346,7 @@
                 "name": "energy-ball",
                 "level_learned_at": 0,
                 "version_groups": [
+                    "legends-za",
                     "scarlet-violet"
                 ]
             },
@@ -322,6 +354,7 @@
                 "name": "earth-power",
                 "level_learned_at": 0,
                 "version_groups": [
+                    "legends-za",
                     "scarlet-violet"
                 ]
             },
@@ -329,6 +362,7 @@
                 "name": "giga-impact",
                 "level_learned_at": 0,
                 "version_groups": [
+                    "legends-za",
                     "scarlet-violet"
                 ]
             },
@@ -336,6 +370,7 @@
                 "name": "flash-cannon",
                 "level_learned_at": 0,
                 "version_groups": [
+                    "legends-za",
                     "scarlet-violet"
                 ]
             },
@@ -343,13 +378,22 @@
                 "name": "gunk-shot",
                 "level_learned_at": 0,
                 "version_groups": [
+                    "legends-za",
                     "scarlet-violet"
+                ]
+            },
+            {
+                "name": "magnet-bomb",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-za"
                 ]
             },
             {
                 "name": "stone-edge",
                 "level_learned_at": 0,
                 "version_groups": [
+                    "legends-za",
                     "scarlet-violet"
                 ]
             },
@@ -357,6 +401,7 @@
                 "name": "stealth-rock",
                 "level_learned_at": 0,
                 "version_groups": [
+                    "legends-za",
                     "scarlet-violet"
                 ]
             },
@@ -385,6 +430,7 @@
                 "name": "acid-spray",
                 "level_learned_at": 0,
                 "version_groups": [
+                    "legends-za",
                     "scarlet-violet"
                 ]
             },
@@ -392,6 +438,7 @@
                 "name": "dazzling-gleam",
                 "level_learned_at": 0,
                 "version_groups": [
+                    "legends-za",
                     "scarlet-violet"
                 ]
             },
@@ -399,6 +446,7 @@
                 "name": "meteor-beam",
                 "level_learned_at": 0,
                 "version_groups": [
+                    "legends-za",
                     "scarlet-violet"
                 ]
             },
@@ -739,6 +787,7 @@
                 "name": "rock-throw",
                 "level_learned_at": 1,
                 "version_groups": [
+                    "legends-za",
                     "scarlet-violet"
                 ]
             },
@@ -746,13 +795,22 @@
                 "name": "harden",
                 "level_learned_at": 1,
                 "version_groups": [
+                    "legends-za",
                     "scarlet-violet"
+                ]
+            },
+            {
+                "name": "confuse-ray",
+                "level_learned_at": 14,
+                "version_groups": [
+                    "legends-za"
                 ]
             },
             {
                 "name": "self-destruct",
                 "level_learned_at": 29,
                 "version_groups": [
+                    "legends-za",
                     "scarlet-violet"
                 ]
             },
@@ -764,9 +822,24 @@
                 ]
             },
             {
+                "name": "acid-armor",
+                "level_learned_at": 41,
+                "version_groups": [
+                    "legends-za"
+                ]
+            },
+            {
+                "name": "explosion",
+                "level_learned_at": 55,
+                "version_groups": [
+                    "legends-za"
+                ]
+            },
+            {
                 "name": "rock-slide",
                 "level_learned_at": 33,
                 "version_groups": [
+                    "legends-za",
                     "scarlet-violet"
                 ]
             },
@@ -781,7 +854,15 @@
                 "name": "ancient-power",
                 "level_learned_at": 11,
                 "version_groups": [
+                    "legends-za",
                     "scarlet-violet"
+                ]
+            },
+            {
+                "name": "rock-blast",
+                "level_learned_at": 25,
+                "version_groups": [
+                    "legends-za"
                 ]
             },
             {
@@ -789,6 +870,13 @@
                 "level_learned_at": 1,
                 "version_groups": [
                     "scarlet-violet"
+                ]
+            },
+            {
+                "name": "toxic-spikes",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-za"
                 ]
             },
             {
@@ -806,9 +894,17 @@
                 ]
             },
             {
+                "name": "power-gem",
+                "level_learned_at": 37,
+                "version_groups": [
+                    "legends-za"
+                ]
+            },
+            {
                 "name": "stealth-rock",
                 "level_learned_at": 18,
                 "version_groups": [
+                    "legends-za",
                     "scarlet-violet"
                 ]
             },
@@ -834,9 +930,17 @@
                 ]
             },
             {
+                "name": "sludge-wave",
+                "level_learned_at": 46,
+                "version_groups": [
+                    "legends-za"
+                ]
+            },
+            {
                 "name": "acid-spray",
                 "level_learned_at": 7,
                 "version_groups": [
+                    "legends-za",
                     "scarlet-violet"
                 ]
             },
@@ -844,13 +948,22 @@
                 "name": "spiky-shield",
                 "level_learned_at": 1,
                 "version_groups": [
+                    "legends-za",
                     "scarlet-violet"
+                ]
+            },
+            {
+                "name": "meteor-beam",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-za"
                 ]
             },
             {
                 "name": "mortal-spin",
                 "level_learned_at": 0,
                 "version_groups": [
+                    "legends-za",
                     "scarlet-violet"
                 ]
             }

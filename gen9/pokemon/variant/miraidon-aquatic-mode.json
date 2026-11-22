@@ -303,6 +303,13 @@
                 ]
             },
             {
+                "name": "metal-sound",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "scarlet-violet"
+                ]
+            },
+            {
                 "name": "dragon-claw",
                 "level_learned_at": 0,
                 "version_groups": [
@@ -444,6 +451,20 @@
             },
             {
                 "name": "tera-blast",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "scarlet-violet"
+                ]
+            },
+            {
+                "name": "dragon-cheer",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "scarlet-violet"
+                ]
+            },
+            {
+                "name": "supercell-slam",
                 "level_learned_at": 0,
                 "version_groups": [
                     "scarlet-violet"

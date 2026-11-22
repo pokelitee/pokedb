@@ -518,36 +518,6 @@
                     "scarlet-violet"
                 ]
             }
-        ],
-        "egg": [
-            {
-                "name": "whirlwind",
-                "level_learned_at": 0,
-                "version_groups": [
-                    "scarlet-violet"
-                ]
-            },
-            {
-                "name": "sky-attack",
-                "level_learned_at": 0,
-                "version_groups": [
-                    "scarlet-violet"
-                ]
-            },
-            {
-                "name": "flail",
-                "level_learned_at": 0,
-                "version_groups": [
-                    "scarlet-violet"
-                ]
-            },
-            {
-                "name": "assurance",
-                "level_learned_at": 0,
-                "version_groups": [
-                    "scarlet-violet"
-                ]
-            }
         ]
     },
     "base_happiness": 70,

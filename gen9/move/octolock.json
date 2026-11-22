@@ -62,7 +62,9 @@
         "mega-dimension": "Prevents the target from switching out. At the end of each turn, the targets Defense and Special Defense are lowered by 1 stage.",
         "champions": "Prevents the target from switching out. At the end of each turn, the targets Defense and Special Defense are lowered by 1 stage."
     },
-    "flavor_text": {},
+    "flavor_text": {
+        "legends-za": "The user locks targets in and prevents them from fleeing. This move also continually lowers the targets’ Defense and Sp. Def stats for a while."
+    },
     "stat_changes": [],
     "machine": {
         "scarlet-violet": null,

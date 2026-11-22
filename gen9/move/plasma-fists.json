@@ -62,7 +62,9 @@
         "mega-dimension": "After inflicting damage, causes all Normal-type moves to become Electric-type for the remainder of the turn.",
         "champions": "After inflicting damage, causes all Normal-type moves to become Electric-type for the remainder of the turn."
     },
-    "flavor_text": {},
+    "flavor_text": {
+        "legends-za": "The user attacks with electrically charged fists. This move has a heightened chance of landing a critical hit and may also make targets flinch."
+    },
     "stat_changes": [],
     "machine": {
         "scarlet-violet": null,

@@ -125,6 +125,318 @@
     "base_experience": null,
     "held_items": {},
     "moves": {
+        "level-up": [
+            {
+                "name": "tackle",
+                "level_learned_at": 1,
+                "version_groups": [
+                    "legends-za"
+                ]
+            },
+            {
+                "name": "tail-whip",
+                "level_learned_at": 5,
+                "version_groups": [
+                    "legends-za"
+                ]
+            },
+            {
+                "name": "water-gun",
+                "level_learned_at": 1,
+                "version_groups": [
+                    "legends-za"
+                ]
+            },
+            {
+                "name": "hydro-pump",
+                "level_learned_at": 46,
+                "version_groups": [
+                    "legends-za"
+                ]
+            },
+            {
+                "name": "bubble-beam",
+                "level_learned_at": 15,
+                "version_groups": [
+                    "legends-za"
+                ]
+            },
+            {
+                "name": "toxic",
+                "level_learned_at": 25,
+                "version_groups": [
+                    "legends-za"
+                ]
+            },
+            {
+                "name": "double-team",
+                "level_learned_at": 22,
+                "version_groups": [
+                    "legends-za"
+                ]
+            },
+            {
+                "name": "smokescreen",
+                "level_learned_at": 1,
+                "version_groups": [
+                    "legends-za"
+                ]
+            },
+            {
+                "name": "sludge-bomb",
+                "level_learned_at": 40,
+                "version_groups": [
+                    "legends-za"
+                ]
+            },
+            {
+                "name": "mud-shot",
+                "level_learned_at": 10,
+                "version_groups": [
+                    "legends-za"
+                ]
+            },
+            {
+                "name": "water-pulse",
+                "level_learned_at": 30,
+                "version_groups": [
+                    "legends-za"
+                ]
+            },
+            {
+                "name": "poison-jab",
+                "level_learned_at": 32,
+                "version_groups": [
+                    "legends-za"
+                ]
+            },
+            {
+                "name": "dragon-pulse",
+                "level_learned_at": 36,
+                "version_groups": [
+                    "legends-za"
+                ]
+            },
+            {
+                "name": "sludge-wave",
+                "level_learned_at": 52,
+                "version_groups": [
+                    "legends-za"
+                ]
+            }
+        ],
+        "machine": [
+            {
+                "name": "hydro-pump",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-za"
+                ]
+            },
+            {
+                "name": "surf",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-za"
+                ]
+            },
+            {
+                "name": "hyper-beam",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-za"
+                ]
+            },
+            {
+                "name": "thunderbolt",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-za"
+                ]
+            },
+            {
+                "name": "toxic",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-za"
+                ]
+            },
+            {
+                "name": "double-team",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-za"
+                ]
+            },
+            {
+                "name": "waterfall",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-za"
+                ]
+            },
+            {
+                "name": "substitute",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-za"
+                ]
+            },
+            {
+                "name": "protect",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-za"
+                ]
+            },
+            {
+                "name": "sludge-bomb",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-za"
+                ]
+            },
+            {
+                "name": "outrage",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-za"
+                ]
+            },
+            {
+                "name": "endure",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-za"
+                ]
+            },
+            {
+                "name": "shadow-ball",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-za"
+                ]
+            },
+            {
+                "name": "facade",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-za"
+                ]
+            },
+            {
+                "name": "muddy-water",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-za"
+                ]
+            },
+            {
+                "name": "mud-shot",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-za"
+                ]
+            },
+            {
+                "name": "water-pulse",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-za"
+                ]
+            },
+            {
+                "name": "toxic-spikes",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-za"
+                ]
+            },
+            {
+                "name": "poison-jab",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-za"
+                ]
+            },
+            {
+                "name": "dragon-pulse",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-za"
+                ]
+            },
+            {
+                "name": "focus-blast",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-za"
+                ]
+            },
+            {
+                "name": "draco-meteor",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-za"
+                ]
+            },
+            {
+                "name": "gunk-shot",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-za"
+                ]
+            },
+            {
+                "name": "acid-spray",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-za"
+                ]
+            },
+            {
+                "name": "scald",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-za"
+                ]
+            },
+            {
+                "name": "play-rough",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-za"
+                ]
+            },
+            {
+                "name": "liquidation",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-za"
+                ]
+            },
+            {
+                "name": "scale-shot",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-za"
+                ]
+            },
+            {
+                "name": "flip-turn",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-za"
+                ]
+            },
+            {
+                "name": "chilling-water",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-za"
+                ]
+            }
+        ],
         "train": [
             {
                 "name": "hydro-pump",

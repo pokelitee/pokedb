@@ -118,7 +118,390 @@
     },
     "base_experience": null,
     "held_items": {},
-    "moves": {},
+    "moves": {
+        "machine": [
+            {
+                "name": "body-slam",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-za"
+                ]
+            },
+            {
+                "name": "flamethrower",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-za"
+                ]
+            },
+            {
+                "name": "hyper-beam",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-za"
+                ]
+            },
+            {
+                "name": "solar-beam",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-za"
+                ]
+            },
+            {
+                "name": "fire-spin",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-za"
+                ]
+            },
+            {
+                "name": "earthquake",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-za"
+                ]
+            },
+            {
+                "name": "dig",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-za"
+                ]
+            },
+            {
+                "name": "fire-blast",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-za"
+                ]
+            },
+            {
+                "name": "rock-slide",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-za"
+                ]
+            },
+            {
+                "name": "substitute",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-za"
+                ]
+            },
+            {
+                "name": "protect",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-za"
+                ]
+            },
+            {
+                "name": "endure",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-za"
+                ]
+            },
+            {
+                "name": "crunch",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-za"
+                ]
+            },
+            {
+                "name": "ancient-power",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-za"
+                ]
+            },
+            {
+                "name": "heat-wave",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-za"
+                ]
+            },
+            {
+                "name": "will-o-wisp",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-za"
+                ]
+            },
+            {
+                "name": "facade",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-za"
+                ]
+            },
+            {
+                "name": "taunt",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-za"
+                ]
+            },
+            {
+                "name": "overheat",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-za"
+                ]
+            },
+            {
+                "name": "rock-tomb",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-za"
+                ]
+            },
+            {
+                "name": "iron-defense",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-za"
+                ]
+            },
+            {
+                "name": "flare-blitz",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-za"
+                ]
+            },
+            {
+                "name": "dark-pulse",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-za"
+                ]
+            },
+            {
+                "name": "dragon-pulse",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-za"
+                ]
+            },
+            {
+                "name": "power-gem",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-za"
+                ]
+            },
+            {
+                "name": "earth-power",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-za"
+                ]
+            },
+            {
+                "name": "giga-impact",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-za"
+                ]
+            },
+            {
+                "name": "fire-fang",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-za"
+                ]
+            },
+            {
+                "name": "flash-cannon",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-za"
+                ]
+            },
+            {
+                "name": "iron-head",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-za"
+                ]
+            },
+            {
+                "name": "stone-edge",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-za"
+                ]
+            },
+            {
+                "name": "stealth-rock",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-za"
+                ]
+            },
+            {
+                "name": "flame-charge",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-za"
+                ]
+            },
+            {
+                "name": "bulldoze",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-za"
+                ]
+            },
+            {
+                "name": "first-impression",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-za"
+                ]
+            },
+            {
+                "name": "steel-beam",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-za"
+                ]
+            },
+            {
+                "name": "scorching-sands",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-za"
+                ]
+            }
+        ],
+        "level-up": [
+            {
+                "name": "take-down",
+                "level_learned_at": 24,
+                "version_groups": [
+                    "legends-za"
+                ]
+            },
+            {
+                "name": "leer",
+                "level_learned_at": 1,
+                "version_groups": [
+                    "legends-za"
+                ]
+            },
+            {
+                "name": "fire-spin",
+                "level_learned_at": 1,
+                "version_groups": [
+                    "legends-za"
+                ]
+            },
+            {
+                "name": "metal-claw",
+                "level_learned_at": 6,
+                "version_groups": [
+                    "legends-za"
+                ]
+            },
+            {
+                "name": "crunch",
+                "level_learned_at": 36,
+                "version_groups": [
+                    "legends-za"
+                ]
+            },
+            {
+                "name": "heat-wave",
+                "level_learned_at": 64,
+                "version_groups": [
+                    "legends-za"
+                ]
+            },
+            {
+                "name": "metal-sound",
+                "level_learned_at": 48,
+                "version_groups": [
+                    "legends-za"
+                ]
+            },
+            {
+                "name": "rock-blast",
+                "level_learned_at": 12,
+                "version_groups": [
+                    "legends-za"
+                ]
+            },
+            {
+                "name": "earth-power",
+                "level_learned_at": 54,
+                "version_groups": [
+                    "legends-za"
+                ]
+            },
+            {
+                "name": "fire-fang",
+                "level_learned_at": 18,
+                "version_groups": [
+                    "legends-za"
+                ]
+            },
+            {
+                "name": "lava-plume",
+                "level_learned_at": 42,
+                "version_groups": [
+                    "legends-za"
+                ]
+            },
+            {
+                "name": "iron-head",
+                "level_learned_at": 30,
+                "version_groups": [
+                    "legends-za"
+                ]
+            },
+            {
+                "name": "stone-edge",
+                "level_learned_at": 66,
+                "version_groups": [
+                    "legends-za"
+                ]
+            },
+            {
+                "name": "magma-storm",
+                "level_learned_at": 72,
+                "version_groups": [
+                    "legends-za"
+                ]
+            },
+            {
+                "name": "heavy-slam",
+                "level_learned_at": 50,
+                "version_groups": [
+                    "legends-za"
+                ]
+            },
+            {
+                "name": "heat-crash",
+                "level_learned_at": 1,
+                "version_groups": [
+                    "legends-za"
+                ]
+            },
+            {
+                "name": "lunge",
+                "level_learned_at": 59,
+                "version_groups": [
+                    "legends-za"
+                ]
+            }
+        ]
+    },
     "base_happiness": 100,
     "capture_rate": 3,
     "hatch_counter": 10,

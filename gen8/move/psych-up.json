@@ -57,6 +57,7 @@
     },
     "flavor_text": {
         "sword-shield": "The user hypnotizes itself into copying any stat change made by the target.",
+        "brilliant-diamond-shining-pearl": "The user hypnotizes itself into copying any stat change made by the target.",
         "legends-arceus": "The user hypnotizes itself into copying any stat change made by the target."
     },
     "stat_changes": [],
@@ -64,7 +65,7 @@
         "sword-shield": null,
         "the-isle-of-armor": null,
         "the-crown-tundra": null,
-        "brilliant-diamond-shining-pearl": null,
+        "brilliant-diamond-shining-pearl": "tm77",
         "legends-arceus": null
     },
     "metadata": {

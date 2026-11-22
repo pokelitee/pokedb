@@ -657,7 +657,7 @@
                 ]
             }
         ],
-        "egg": [
+        "reminder": [
             {
                 "name": "whirlwind",
                 "level_learned_at": 0,
@@ -667,13 +667,6 @@
             },
             {
                 "name": "tackle",
-                "level_learned_at": 0,
-                "version_groups": [
-                    "scarlet-violet"
-                ]
-            },
-            {
-                "name": "take-down",
                 "level_learned_at": 0,
                 "version_groups": [
                     "scarlet-violet"
@@ -694,13 +687,6 @@
                 ]
             },
             {
-                "name": "leech-seed",
-                "level_learned_at": 0,
-                "version_groups": [
-                    "scarlet-violet"
-                ]
-            },
-            {
                 "name": "growth",
                 "level_learned_at": 0,
                 "version_groups": [
@@ -709,13 +695,6 @@
             },
             {
                 "name": "razor-leaf",
-                "level_learned_at": 0,
-                "version_groups": [
-                    "scarlet-violet"
-                ]
-            },
-            {
-                "name": "quick-attack",
                 "level_learned_at": 0,
                 "version_groups": [
                     "scarlet-violet"
@@ -792,28 +771,7 @@
                 ]
             },
             {
-                "name": "worry-seed",
-                "level_learned_at": 0,
-                "version_groups": [
-                    "scarlet-violet"
-                ]
-            },
-            {
                 "name": "sucker-punch",
-                "level_learned_at": 0,
-                "version_groups": [
-                    "scarlet-violet"
-                ]
-            },
-            {
-                "name": "night-slash",
-                "level_learned_at": 0,
-                "version_groups": [
-                    "scarlet-violet"
-                ]
-            },
-            {
-                "name": "defog",
                 "level_learned_at": 0,
                 "version_groups": [
                     "scarlet-violet"

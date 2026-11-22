@@ -139,6 +139,318 @@
     "base_experience": 166,
     "held_items": {},
     "moves": {
+        "level-up": [
+            {
+                "name": "headbutt",
+                "level_learned_at": 1,
+                "version_groups": [
+                    "legends-za"
+                ]
+            },
+            {
+                "name": "take-down",
+                "level_learned_at": 20,
+                "version_groups": [
+                    "legends-za"
+                ]
+            },
+            {
+                "name": "toxic",
+                "level_learned_at": 30,
+                "version_groups": [
+                    "legends-za"
+                ]
+            },
+            {
+                "name": "smokescreen",
+                "level_learned_at": 1,
+                "version_groups": [
+                    "legends-za"
+                ]
+            },
+            {
+                "name": "self-destruct",
+                "level_learned_at": 34,
+                "version_groups": [
+                    "legends-za"
+                ]
+            },
+            {
+                "name": "amnesia",
+                "level_learned_at": 9,
+                "version_groups": [
+                    "legends-za"
+                ]
+            },
+            {
+                "name": "explosion",
+                "level_learned_at": 53,
+                "version_groups": [
+                    "legends-za"
+                ]
+            },
+            {
+                "name": "sludge-bomb",
+                "level_learned_at": 27,
+                "version_groups": [
+                    "legends-za"
+                ]
+            },
+            {
+                "name": "rollout",
+                "level_learned_at": 12,
+                "version_groups": [
+                    "legends-za"
+                ]
+            },
+            {
+                "name": "metal-claw",
+                "level_learned_at": 1,
+                "version_groups": [
+                    "legends-za"
+                ]
+            },
+            {
+                "name": "toxic-spikes",
+                "level_learned_at": 15,
+                "version_groups": [
+                    "legends-za"
+                ]
+            },
+            {
+                "name": "poison-jab",
+                "level_learned_at": 24,
+                "version_groups": [
+                    "legends-za"
+                ]
+            },
+            {
+                "name": "gunk-shot",
+                "level_learned_at": 44,
+                "version_groups": [
+                    "legends-za"
+                ]
+            },
+            {
+                "name": "sludge-wave",
+                "level_learned_at": 39,
+                "version_groups": [
+                    "legends-za"
+                ]
+            },
+            {
+                "name": "brutal-swing",
+                "level_learned_at": 18,
+                "version_groups": [
+                    "legends-za"
+                ]
+            }
+        ],
+        "machine": [
+            {
+                "name": "headbutt",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-za"
+                ]
+            },
+            {
+                "name": "body-slam",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-za"
+                ]
+            },
+            {
+                "name": "hyper-beam",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-za"
+                ]
+            },
+            {
+                "name": "solar-beam",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-za"
+                ]
+            },
+            {
+                "name": "thunderbolt",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-za"
+                ]
+            },
+            {
+                "name": "toxic",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-za"
+                ]
+            },
+            {
+                "name": "psychic",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-za"
+                ]
+            },
+            {
+                "name": "self-destruct",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-za"
+                ]
+            },
+            {
+                "name": "substitute",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-za"
+                ]
+            },
+            {
+                "name": "protect",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-za"
+                ]
+            },
+            {
+                "name": "sludge-bomb",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-za"
+                ]
+            },
+            {
+                "name": "spikes",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-za"
+                ]
+            },
+            {
+                "name": "giga-drain",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-za"
+                ]
+            },
+            {
+                "name": "endure",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-za"
+                ]
+            },
+            {
+                "name": "ancient-power",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-za"
+                ]
+            },
+            {
+                "name": "facade",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-za"
+                ]
+            },
+            {
+                "name": "bullet-seed",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-za"
+                ]
+            },
+            {
+                "name": "mud-shot",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-za"
+                ]
+            },
+            {
+                "name": "heal-block",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-za"
+                ]
+            },
+            {
+                "name": "toxic-spikes",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-za"
+                ]
+            },
+            {
+                "name": "poison-jab",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-za"
+                ]
+            },
+            {
+                "name": "dark-pulse",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-za"
+                ]
+            },
+            {
+                "name": "seed-bomb",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-za"
+                ]
+            },
+            {
+                "name": "drain-punch",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-za"
+                ]
+            },
+            {
+                "name": "focus-blast",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-za"
+                ]
+            },
+            {
+                "name": "giga-impact",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-za"
+                ]
+            },
+            {
+                "name": "gunk-shot",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-za"
+                ]
+            },
+            {
+                "name": "magnet-bomb",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-za"
+                ]
+            },
+            {
+                "name": "acid-spray",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-za"
+                ]
+            }
+        ],
         "train": [
             {
                 "name": "body-slam",

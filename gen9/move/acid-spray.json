@@ -63,7 +63,8 @@
         "champions": "Lowers the target’s Special Defense by two stages."
     },
     "flavor_text": {
-        "scarlet-violet": "The user attacks by spitting fluid that works to melt the target. This also harshly lowers the target's Sp. Def stat."
+        "scarlet-violet": "The user attacks by spitting fluid that works to melt the target. This also harshly lowers the target’s Sp. Def stat.",
+        "legends-za": "The user attacks by spitting caustic fluid at targets. This also lowers their Sp. Def stats for a while."
     },
     "stat_changes": [
         {
@@ -75,7 +76,7 @@
         "scarlet-violet": "tm13",
         "the-teal-mask": null,
         "the-indigo-disk": "tm13",
-        "legends-za": null,
+        "legends-za": "tm112",
         "mega-dimension": "tm112",
         "champions": null
     },

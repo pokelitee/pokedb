@@ -63,7 +63,8 @@
         "champions": "Puts the target to sleep."
     },
     "flavor_text": {
-        "scarlet-violet": "Opposing Pokémon are dragged into a world of total darkness that puts them to sleep."
+        "scarlet-violet": "Opposing Pokémon are dragged into a world of total darkness that puts them to sleep.",
+        "legends-za": "The user inflicts drowsiness through total darkness. This deals extra damage to already drowsy targets. The user’s HP will be restored by a portion of the damage dealt."
     },
     "stat_changes": [],
     "machine": {

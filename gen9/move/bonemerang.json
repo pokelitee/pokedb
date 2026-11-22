@@ -62,7 +62,9 @@
         "mega-dimension": "Hits twice in one turn.",
         "champions": "Hits twice in one turn."
     },
-    "flavor_text": {},
+    "flavor_text": {
+        "legends-za": "The user attacks by throwing the bone it holds two times, one after the other."
+    },
     "stat_changes": [],
     "machine": {
         "scarlet-violet": null,

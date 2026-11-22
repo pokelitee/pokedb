@@ -57,6 +57,7 @@
     },
     "flavor_text": {
         "sword-shield": "Large boulders are hurled at opposing Pokémon to inflict damage. This may also make the opposing Pokémon flinch.",
+        "brilliant-diamond-shining-pearl": "Large boulders are hurled at opposing Pokémon to inflict damage. This may also make the opposing Pokémon flinch.",
         "legends-arceus": "Large boulders are hurled at the target to inflict damage."
     },
     "stat_changes": [],
@@ -64,7 +65,7 @@
         "sword-shield": "tm22",
         "the-isle-of-armor": null,
         "the-crown-tundra": null,
-        "brilliant-diamond-shining-pearl": null,
+        "brilliant-diamond-shining-pearl": "tm80",
         "legends-arceus": null
     },
     "metadata": {

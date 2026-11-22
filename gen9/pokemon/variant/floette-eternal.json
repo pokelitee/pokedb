@@ -138,6 +138,262 @@
     "base_experience": 243,
     "held_items": {},
     "moves": {
+        "level-up": [
+            {
+                "name": "vine-whip",
+                "level_learned_at": 1,
+                "version_groups": [
+                    "legends-za"
+                ]
+            },
+            {
+                "name": "tackle",
+                "level_learned_at": 1,
+                "version_groups": [
+                    "legends-za"
+                ]
+            },
+            {
+                "name": "razor-leaf",
+                "level_learned_at": 15,
+                "version_groups": [
+                    "legends-za"
+                ]
+            },
+            {
+                "name": "solar-beam",
+                "level_learned_at": 54,
+                "version_groups": [
+                    "legends-za"
+                ]
+            },
+            {
+                "name": "charm",
+                "level_learned_at": 26,
+                "version_groups": [
+                    "legends-za"
+                ]
+            },
+            {
+                "name": "safeguard",
+                "level_learned_at": 10,
+                "version_groups": [
+                    "legends-za"
+                ]
+            },
+            {
+                "name": "synthesis",
+                "level_learned_at": 33,
+                "version_groups": [
+                    "legends-za"
+                ]
+            },
+            {
+                "name": "wish",
+                "level_learned_at": 20,
+                "version_groups": [
+                    "legends-za"
+                ]
+            },
+            {
+                "name": "magical-leaf",
+                "level_learned_at": 22,
+                "version_groups": [
+                    "legends-za"
+                ]
+            },
+            {
+                "name": "energy-ball",
+                "level_learned_at": 40,
+                "version_groups": [
+                    "legends-za"
+                ]
+            },
+            {
+                "name": "draining-kiss",
+                "level_learned_at": 18,
+                "version_groups": [
+                    "legends-za"
+                ]
+            },
+            {
+                "name": "fairy-wind",
+                "level_learned_at": 1,
+                "version_groups": [
+                    "legends-za"
+                ]
+            },
+            {
+                "name": "light-of-ruin",
+                "level_learned_at": 50,
+                "version_groups": [
+                    "legends-za"
+                ]
+            }
+        ],
+        "machine": [
+            {
+                "name": "hyper-beam",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-za"
+                ]
+            },
+            {
+                "name": "solar-beam",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-za"
+                ]
+            },
+            {
+                "name": "petal-dance",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-za"
+                ]
+            },
+            {
+                "name": "psychic",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-za"
+                ]
+            },
+            {
+                "name": "double-team",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-za"
+                ]
+            },
+            {
+                "name": "light-screen",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-za"
+                ]
+            },
+            {
+                "name": "metronome",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-za"
+                ]
+            },
+            {
+                "name": "swift",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-za"
+                ]
+            },
+            {
+                "name": "substitute",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-za"
+                ]
+            },
+            {
+                "name": "protect",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-za"
+                ]
+            },
+            {
+                "name": "giga-drain",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-za"
+                ]
+            },
+            {
+                "name": "endure",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-za"
+                ]
+            },
+            {
+                "name": "safeguard",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-za"
+                ]
+            },
+            {
+                "name": "facade",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-za"
+                ]
+            },
+            {
+                "name": "silver-wind",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-za"
+                ]
+            },
+            {
+                "name": "calm-mind",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-za"
+                ]
+            },
+            {
+                "name": "seed-bomb",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-za"
+                ]
+            },
+            {
+                "name": "energy-ball",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-za"
+                ]
+            },
+            {
+                "name": "ominous-wind",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-za"
+                ]
+            },
+            {
+                "name": "dazzling-gleam",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-za"
+                ]
+            },
+            {
+                "name": "solar-blade",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-za"
+                ]
+            },
+            {
+                "name": "trailblaze",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-za"
+                ]
+            },
+            {
+                "name": "chilling-water",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-za"
+                ]
+            }
+        ],
         "train": [
             {
                 "name": "hyper-beam",
@@ -424,6 +680,15 @@
                 "level_learned_at": 0,
                 "version_groups": [
                     "champions"
+                ]
+            }
+        ],
+        "reminder": [
+            {
+                "name": "moonblast",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-za"
                 ]
             }
         ]

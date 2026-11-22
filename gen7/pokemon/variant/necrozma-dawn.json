@@ -626,6 +626,15 @@
                     "ultra-sun-ultra-moon"
                 ]
             }
+        ],
+        "form-change": [
+            {
+                "name": "moongeist-beam",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "ultra-sun-ultra-moon"
+                ]
+            }
         ]
     },
     "base_happiness": 0,

@@ -57,6 +57,7 @@
     },
     "flavor_text": {
         "sword-shield": "A restrained attack that prevents the target from fainting. The target is left with at least 1 HP.",
+        "brilliant-diamond-shining-pearl": "A restrained attack that prevents the target from fainting. The target is left with at least 1 HP.",
         "legends-arceus": "A restrained attack that prevents the target from fainting. The target is left with at least 1 HP."
     },
     "stat_changes": [],
@@ -64,7 +65,7 @@
         "sword-shield": "tm94",
         "the-isle-of-armor": null,
         "the-crown-tundra": null,
-        "brilliant-diamond-shining-pearl": null,
+        "brilliant-diamond-shining-pearl": "tm54",
         "legends-arceus": null
     },
     "metadata": {

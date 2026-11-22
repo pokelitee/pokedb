@@ -139,7 +139,259 @@
     },
     "base_experience": 77,
     "held_items": {},
-    "moves": {},
+    "moves": {
+        "level-up": [
+            {
+                "name": "tackle",
+                "level_learned_at": 1,
+                "version_groups": [
+                    "legends-za"
+                ]
+            },
+            {
+                "name": "double-edge",
+                "level_learned_at": 56,
+                "version_groups": [
+                    "legends-za"
+                ]
+            },
+            {
+                "name": "rock-throw",
+                "level_learned_at": 1,
+                "version_groups": [
+                    "legends-za"
+                ]
+            },
+            {
+                "name": "dig",
+                "level_learned_at": 44,
+                "version_groups": [
+                    "legends-za"
+                ]
+            },
+            {
+                "name": "screech",
+                "level_learned_at": 24,
+                "version_groups": [
+                    "legends-za"
+                ]
+            },
+            {
+                "name": "harden",
+                "level_learned_at": 1,
+                "version_groups": [
+                    "legends-za"
+                ]
+            },
+            {
+                "name": "rock-slide",
+                "level_learned_at": 20,
+                "version_groups": [
+                    "legends-za"
+                ]
+            },
+            {
+                "name": "curse",
+                "level_learned_at": 16,
+                "version_groups": [
+                    "legends-za"
+                ]
+            },
+            {
+                "name": "dragon-breath",
+                "level_learned_at": 12,
+                "version_groups": [
+                    "legends-za"
+                ]
+            },
+            {
+                "name": "iron-tail",
+                "level_learned_at": 48,
+                "version_groups": [
+                    "legends-za"
+                ]
+            },
+            {
+                "name": "sand-tomb",
+                "level_learned_at": 28,
+                "version_groups": [
+                    "legends-za"
+                ]
+            },
+            {
+                "name": "stone-edge",
+                "level_learned_at": 52,
+                "version_groups": [
+                    "legends-za"
+                ]
+            },
+            {
+                "name": "stealth-rock",
+                "level_learned_at": 32,
+                "version_groups": [
+                    "legends-za"
+                ]
+            },
+            {
+                "name": "head-smash",
+                "level_learned_at": 62,
+                "version_groups": [
+                    "legends-za"
+                ]
+            },
+            {
+                "name": "breaking-swipe",
+                "level_learned_at": 22,
+                "version_groups": [
+                    "legends-za"
+                ]
+            }
+        ],
+        "machine": [
+            {
+                "name": "double-edge",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-za"
+                ]
+            },
+            {
+                "name": "earthquake",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-za"
+                ]
+            },
+            {
+                "name": "dig",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-za"
+                ]
+            },
+            {
+                "name": "self-destruct",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-za"
+                ]
+            },
+            {
+                "name": "rock-slide",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-za"
+                ]
+            },
+            {
+                "name": "substitute",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-za"
+                ]
+            },
+            {
+                "name": "curse",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-za"
+                ]
+            },
+            {
+                "name": "protect",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-za"
+                ]
+            },
+            {
+                "name": "endure",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-za"
+                ]
+            },
+            {
+                "name": "iron-tail",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-za"
+                ]
+            },
+            {
+                "name": "facade",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-za"
+                ]
+            },
+            {
+                "name": "taunt",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-za"
+                ]
+            },
+            {
+                "name": "rock-tomb",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-za"
+                ]
+            },
+            {
+                "name": "dragon-pulse",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-za"
+                ]
+            },
+            {
+                "name": "iron-head",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-za"
+                ]
+            },
+            {
+                "name": "stone-edge",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-za"
+                ]
+            },
+            {
+                "name": "stealth-rock",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-za"
+                ]
+            },
+            {
+                "name": "meteor-beam",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-za"
+                ]
+            },
+            {
+                "name": "scorching-sands",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-za"
+                ]
+            }
+        ],
+        "reminder": [
+            {
+                "name": "rock-blast",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-za"
+                ]
+            }
+        ]
+    },
     "base_happiness": 70,
     "capture_rate": 45,
     "hatch_counter": 25,
@@ -172,7 +424,7 @@
                 "availability": "available",
                 "evolution_details": [
                     {
-                        "introduced_in_version_group": "gold-silver",
+                        "introduced_in_version_group": "legends-arceus",
                         "version_groups": [
                             "scarlet-violet",
                             "the-teal-mask",
@@ -183,10 +435,10 @@
                         ],
                         "base_form": null,
                         "evolved_form": null,
-                        "item": null,
-                        "trigger": "trade",
+                        "item": "metal-coat",
+                        "trigger": "use-item",
                         "gender": null,
-                        "held_item": "metal-coat",
+                        "held_item": null,
                         "known_move": null,
                         "known_move_type": null,
                         "location": null,

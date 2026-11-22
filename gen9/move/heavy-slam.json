@@ -63,7 +63,8 @@
         "champions": "Power is higher when the user weighs more than the target, up to a maximum of 120."
     },
     "flavor_text": {
-        "scarlet-violet": "The user slams into the target with its heavy body. The more the user outweighs the target, the greater the move's power."
+        "scarlet-violet": "The user slams into the target with its heavy body. The more the user outweighs the target, the greater the move’s power.",
+        "legends-za": "The user attacks by slamming its heavy body into targets. The more the user outweighs the target, the greater this move’s power."
     },
     "stat_changes": [],
     "machine": {

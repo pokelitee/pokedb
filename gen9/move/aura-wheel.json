@@ -63,7 +63,8 @@
         "champions": "Raises the user's Speed by 1 stage. In Full Belly Mode, this move is Electric type. In Hangry Mode, this move is Dark type."
     },
     "flavor_text": {
-        "scarlet-violet": "Morpeko attacks and boosts its Speed stat with the energy stored in its cheeks. This move's type changes depending on the user's form."
+        "scarlet-violet": "Morpeko attacks and boosts its Speed stat with the energy stored in its cheeks. This move’s type changes depending on the user’s form.",
+        "legends-za": "The user attacks with energy from its cheeks, increasing its movement speed and boosting its Attack stat for a short time. This move’s type changes based on Morpeko’s form."
     },
     "stat_changes": [
         {

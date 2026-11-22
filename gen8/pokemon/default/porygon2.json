@@ -99,6 +99,7 @@
                 "level_learned_at": 1,
                 "version_groups": [
                     "brilliant-diamond-shining-pearl",
+                    "legends-arceus",
                     "sword-shield"
                 ]
             },
@@ -119,11 +120,39 @@
                 ]
             },
             {
+                "name": "hyper-beam",
+                "level_learned_at": 47,
+                "version_groups": [
+                    "legends-arceus"
+                ]
+            },
+            {
                 "name": "thunder-shock",
                 "level_learned_at": 15,
                 "version_groups": [
                     "brilliant-diamond-shining-pearl",
                     "sword-shield"
+                ]
+            },
+            {
+                "name": "thunder-shock",
+                "level_learned_at": 5,
+                "version_groups": [
+                    "legends-arceus"
+                ]
+            },
+            {
+                "name": "thunderbolt",
+                "level_learned_at": 29,
+                "version_groups": [
+                    "legends-arceus"
+                ]
+            },
+            {
+                "name": "thunder-wave",
+                "level_learned_at": 9,
+                "version_groups": [
+                    "legends-arceus"
                 ]
             },
             {
@@ -140,6 +169,13 @@
                 "version_groups": [
                     "brilliant-diamond-shining-pearl",
                     "sword-shield"
+                ]
+            },
+            {
+                "name": "recover",
+                "level_learned_at": 37,
+                "version_groups": [
+                    "legends-arceus"
                 ]
             },
             {
@@ -167,6 +203,13 @@
                 ]
             },
             {
+                "name": "tri-attack",
+                "level_learned_at": 21,
+                "version_groups": [
+                    "legends-arceus"
+                ]
+            },
+            {
                 "name": "conversion-2",
                 "level_learned_at": 25,
                 "version_groups": [
@@ -188,6 +231,13 @@
                 "version_groups": [
                     "brilliant-diamond-shining-pearl",
                     "sword-shield"
+                ]
+            },
+            {
+                "name": "spark",
+                "level_learned_at": 15,
+                "version_groups": [
+                    "legends-arceus"
                 ]
             },
             {
@@ -574,6 +624,106 @@
                     "sword-shield"
                 ]
             }
+        ],
+        "tutor": [
+            {
+                "name": "ice-beam",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-arceus"
+                ]
+            },
+            {
+                "name": "hyper-beam",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-arceus"
+                ]
+            },
+            {
+                "name": "thunderbolt",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-arceus"
+                ]
+            },
+            {
+                "name": "psychic",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-arceus"
+                ]
+            },
+            {
+                "name": "swift",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-arceus"
+                ]
+            },
+            {
+                "name": "rest",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-arceus"
+                ]
+            },
+            {
+                "name": "tri-attack",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-arceus"
+                ]
+            },
+            {
+                "name": "icy-wind",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-arceus"
+                ]
+            },
+            {
+                "name": "iron-tail",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-arceus"
+                ]
+            },
+            {
+                "name": "shadow-ball",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-arceus"
+                ]
+            },
+            {
+                "name": "aerial-ace",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-arceus"
+                ]
+            },
+            {
+                "name": "giga-impact",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-arceus"
+                ]
+            },
+            {
+                "name": "zen-headbutt",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-arceus"
+                ]
+            },
+            {
+                "name": "charge-beam",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-arceus"
+                ]
+            }
         ]
     },
     "base_happiness": 70,
@@ -617,8 +767,7 @@
                             "sword-shield",
                             "the-isle-of-armor",
                             "the-crown-tundra",
-                            "brilliant-diamond-shining-pearl",
-                            "legends-arceus"
+                            "brilliant-diamond-shining-pearl"
                         ],
                         "base_form": null,
                         "evolved_form": null,
@@ -626,6 +775,39 @@
                         "trigger": "trade",
                         "gender": null,
                         "held_item": "up-grade",
+                        "known_move": null,
+                        "known_move_type": null,
+                        "location": null,
+                        "min_level": null,
+                        "min_happiness": null,
+                        "min_beauty": null,
+                        "min_affection": null,
+                        "min_damage_taken": null,
+                        "min_move_count": null,
+                        "min_steps": null,
+                        "near_special_rock": false,
+                        "needs_multiplayer": false,
+                        "needs_overworld_rain": false,
+                        "party_species": null,
+                        "party_type": null,
+                        "relative_physical_stats": null,
+                        "region": null,
+                        "time_of_day": null,
+                        "trade_species": null,
+                        "turn_upside_down": false,
+                        "used_move": null
+                    },
+                    {
+                        "introduced_in_version_group": "legends-arceus",
+                        "version_groups": [
+                            "legends-arceus"
+                        ],
+                        "base_form": null,
+                        "evolved_form": null,
+                        "item": "up-grade",
+                        "trigger": "use-item",
+                        "gender": null,
+                        "held_item": null,
                         "known_move": null,
                         "known_move_type": null,
                         "location": null,
@@ -660,8 +842,7 @@
                                     "sword-shield",
                                     "the-isle-of-armor",
                                     "the-crown-tundra",
-                                    "brilliant-diamond-shining-pearl",
-                                    "legends-arceus"
+                                    "brilliant-diamond-shining-pearl"
                                 ],
                                 "base_form": null,
                                 "evolved_form": null,
@@ -669,6 +850,39 @@
                                 "trigger": "trade",
                                 "gender": null,
                                 "held_item": "dubious-disc",
+                                "known_move": null,
+                                "known_move_type": null,
+                                "location": null,
+                                "min_level": null,
+                                "min_happiness": null,
+                                "min_beauty": null,
+                                "min_affection": null,
+                                "min_damage_taken": null,
+                                "min_move_count": null,
+                                "min_steps": null,
+                                "near_special_rock": false,
+                                "needs_multiplayer": false,
+                                "needs_overworld_rain": false,
+                                "party_species": null,
+                                "party_type": null,
+                                "relative_physical_stats": null,
+                                "region": null,
+                                "time_of_day": null,
+                                "trade_species": null,
+                                "turn_upside_down": false,
+                                "used_move": null
+                            },
+                            {
+                                "introduced_in_version_group": "legends-arceus",
+                                "version_groups": [
+                                    "legends-arceus"
+                                ],
+                                "base_form": null,
+                                "evolved_form": null,
+                                "item": "dubious-disc",
+                                "trigger": "use-item",
+                                "gender": null,
+                                "held_item": null,
                                 "known_move": null,
                                 "known_move_type": null,
                                 "location": null,

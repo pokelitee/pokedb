@@ -62,7 +62,9 @@
         "mega-dimension": "Prevents the target from leaving battle.",
         "champions": "Prevents the target from leaving battle."
     },
-    "flavor_text": {},
+    "flavor_text": {
+        "legends-za": "The user attacks by unleashing a wave that crawls along the ground. Any Pokémon hit by the wave cannot be switched out of battle."
+    },
     "stat_changes": [],
     "machine": {
         "scarlet-violet": null,

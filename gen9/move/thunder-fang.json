@@ -63,7 +63,8 @@
         "champions": "Has a chance to paralyze the target and a chance to make the target flinch."
     },
     "flavor_text": {
-        "scarlet-violet": "The user bites with electrified fangs. This may also make the target flinch or leave it with paralysis."
+        "scarlet-violet": "The user bites with electrified fangs. This may also make the target flinch or leave it with paralysis.",
+        "legends-za": "The user attacks by biting targets with electrified fangs. This may also make targets flinch or leave them paralyzed."
     },
     "stat_changes": [],
     "machine": {

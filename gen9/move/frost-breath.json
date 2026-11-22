@@ -63,14 +63,15 @@
         "champions": "Always scores a critical hit."
     },
     "flavor_text": {
-        "scarlet-violet": "The user attacks by blowing its cold breath on the target. This move always lands a critical hit."
+        "scarlet-violet": "The user attacks by blowing its cold breath on the target. This move always lands a critical hit.",
+        "legends-za": "The user attacks by blowing its cold breath on targets. This move always lands a critical hit."
     },
     "stat_changes": [],
     "machine": {
         "scarlet-violet": null,
         "the-teal-mask": null,
         "the-indigo-disk": null,
-        "legends-za": null,
+        "legends-za": "tm138",
         "mega-dimension": "tm138",
         "champions": null
     },

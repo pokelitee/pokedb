@@ -63,14 +63,15 @@
         "champions": "Has a chance to burn the target."
     },
     "flavor_text": {
-        "scarlet-violet": "The user attacks by shooting boiling hot water at the target. This may also leave the target with a burn."
+        "scarlet-violet": "The user attacks by shooting boiling hot water at the target. This may also leave the target with a burn.",
+        "legends-za": "The user attacks by shooting boiling hot water at targets. This may also leave targets with a burn."
     },
     "stat_changes": [],
     "machine": {
         "scarlet-violet": "tm188",
         "the-teal-mask": "tm188",
         "the-indigo-disk": "tm188",
-        "legends-za": null,
+        "legends-za": "tm148",
         "mega-dimension": "tm148",
         "champions": null
     },

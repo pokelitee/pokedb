@@ -57,6 +57,7 @@
     },
     "flavor_text": {
         "sword-shield": "The user tenses its muscles to bulk up its body, raising both its Attack and Defense stats.",
+        "brilliant-diamond-shining-pearl": "The user tenses its muscles to bulk up its body, raising both its Attack and Defense stats.",
         "legends-arceus": "The user tenses its muscles to bulk up its body, raising its offensive and defensive stats."
     },
     "stat_changes": [
@@ -73,7 +74,7 @@
         "sword-shield": "tr48",
         "the-isle-of-armor": null,
         "the-crown-tundra": null,
-        "brilliant-diamond-shining-pearl": null,
+        "brilliant-diamond-shining-pearl": "tm08",
         "legends-arceus": null
     },
     "metadata": {

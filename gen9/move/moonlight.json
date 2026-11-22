@@ -63,7 +63,8 @@
         "champions": "Heals the user by half its max HP. Affected by weather."
     },
     "flavor_text": {
-        "scarlet-violet": "The user restores its own HP. The amount of HP regained varies with the weather."
+        "scarlet-violet": "The user restores its own HP. The amount of HP regained varies with the weather.",
+        "legends-za": "The user restores some HP by bathing in the soothing light of the moon."
     },
     "stat_changes": [],
     "machine": {

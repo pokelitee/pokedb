@@ -57,14 +57,15 @@
     },
     "flavor_text": {
         "sword-shield": "The user snares the target with grass and trips it. The heavier the target, the greater the move’s power.",
-        "legends-arceus": "The user snares the target with grass and trips it. The heavier the target, the greater the move's power."
+        "brilliant-diamond-shining-pearl": "The user snares the target with grass and trips it. The heavier the target, the greater the move’s power.",
+        "legends-arceus": "The user snares the target with grass and trips it. The heavier the target, the greater the move’s power."
     },
     "stat_changes": [],
     "machine": {
         "sword-shield": "tr77",
         "the-isle-of-armor": null,
         "the-crown-tundra": null,
-        "brilliant-diamond-shining-pearl": null,
+        "brilliant-diamond-shining-pearl": "tm86",
         "legends-arceus": null
     },
     "metadata": {

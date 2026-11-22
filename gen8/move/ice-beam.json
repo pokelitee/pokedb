@@ -57,6 +57,7 @@
     },
     "flavor_text": {
         "sword-shield": "The target is struck with an icy-cold beam of energy. This may also leave the target frozen.",
+        "brilliant-diamond-shining-pearl": "The target is struck with an icy-cold beam of energy. This may also leave the target frozen.",
         "legends-arceus": "The target is struck with an icy-cold beam of energy. This may also leave the target with frostbite."
     },
     "stat_changes": [],
@@ -64,7 +65,7 @@
         "sword-shield": "tr05",
         "the-isle-of-armor": null,
         "the-crown-tundra": null,
-        "brilliant-diamond-shining-pearl": null,
+        "brilliant-diamond-shining-pearl": "tm13",
         "legends-arceus": null
     },
     "metadata": {

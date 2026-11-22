@@ -62,7 +62,9 @@
         "mega-dimension": "Has a chance to raise all of the user’s stats by one stage.",
         "champions": "Has a chance to raise all of the user’s stats by one stage."
     },
-    "flavor_text": {},
+    "flavor_text": {
+        "legends-za": "The user attacks targets by scattering powdery scales on the wind. This may also boost all the user’s stats at once."
+    },
     "stat_changes": [
         {
             "change": 1,
@@ -89,7 +91,7 @@
         "scarlet-violet": null,
         "the-teal-mask": null,
         "the-indigo-disk": null,
-        "legends-za": null,
+        "legends-za": "tm117",
         "mega-dimension": "tm117",
         "champions": null
     },

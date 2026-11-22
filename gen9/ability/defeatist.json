@@ -20,5 +20,7 @@
         "mega-dimension": "Halves Attack and Special Attack at 50% max HP or less.",
         "champions": "Halves Attack and Special Attack at 50% max HP or less."
     },
-    "flavor_text": {}
+    "flavor_text": {
+        "scarlet-violet": "Halves the Pokémon’s Attack and Sp. Atk stats when its HP drops to half or less."
+    }
 }

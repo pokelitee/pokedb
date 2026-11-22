@@ -63,7 +63,8 @@
         "champions": "Has a chance to make the target flinch."
     },
     "flavor_text": {
-        "scarlet-violet": "The user charges at the target and may make it flinch."
+        "scarlet-violet": "The user charges at the target and may make it flinch.",
+        "legends-za": "The user attacks by charging at targets with incredible momentum. This may also make targets flinch."
     },
     "stat_changes": [],
     "machine": {

@@ -63,14 +63,15 @@
         "champions": "Destroys Reflect and Light Screen."
     },
     "flavor_text": {
-        "scarlet-violet": "The user attacks by biting the target with its psychic capabilities. This move can also break barriers, such as Light Screen and Reflect."
+        "scarlet-violet": "The user attacks by biting the target with its psychic capabilities. This move can also break barriers, such as Light Screen and Reflect.",
+        "legends-za": "The user attacks by biting targets using psychic power. This move can also break barriers such as Light Screen and Reflect."
     },
     "stat_changes": [],
     "machine": {
         "scarlet-violet": "tm63",
         "the-teal-mask": null,
         "the-indigo-disk": "tm63",
-        "legends-za": null,
+        "legends-za": "tm124",
         "mega-dimension": "tm124",
         "champions": null
     },

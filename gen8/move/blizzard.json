@@ -57,6 +57,7 @@
     },
     "flavor_text": {
         "sword-shield": "A howling blizzard is summoned to strike opposing Pokémon. This may also leave the opposing Pokémon frozen.",
+        "brilliant-diamond-shining-pearl": "A howling blizzard is summoned to strike opposing Pokémon. This may also leave the opposing Pokémon frozen.",
         "legends-arceus": "A howling blizzard is summoned to strike the target. This may also leave the target with frostbite."
     },
     "stat_changes": [],
@@ -64,7 +65,7 @@
         "sword-shield": "tr06",
         "the-isle-of-armor": null,
         "the-crown-tundra": null,
-        "brilliant-diamond-shining-pearl": null,
+        "brilliant-diamond-shining-pearl": "tm14",
         "legends-arceus": null
     },
     "metadata": {

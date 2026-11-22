@@ -40,7 +40,7 @@
         }
     ],
     "height": 4,
-    "weight": 97,
+    "weight": 44,
     "cries": {
         "latest": "https://raw.githubusercontent.com/PokeAPI/cries/main/cries/pokemon/latest/1011.ogg"
     },
@@ -466,35 +466,7 @@
                 ]
             }
         ],
-        "egg": [
-            {
-                "name": "defense-curl",
-                "level_learned_at": 0,
-                "version_groups": [
-                    "scarlet-violet"
-                ]
-            },
-            {
-                "name": "rollout",
-                "level_learned_at": 0,
-                "version_groups": [
-                    "scarlet-violet"
-                ]
-            },
-            {
-                "name": "recycle",
-                "level_learned_at": 0,
-                "version_groups": [
-                    "scarlet-violet"
-                ]
-            },
-            {
-                "name": "sucker-punch",
-                "level_learned_at": 0,
-                "version_groups": [
-                    "scarlet-violet"
-                ]
-            },
+        "reminder": [
             {
                 "name": "infestation",
                 "level_learned_at": 0,

@@ -140,7 +140,7 @@
     "base_experience": 230,
     "held_items": {},
     "moves": {
-        "egg": [
+        "reminder": [
             {
                 "name": "pound",
                 "level_learned_at": 0,
@@ -150,13 +150,6 @@
             },
             {
                 "name": "double-edge",
-                "level_learned_at": 0,
-                "version_groups": [
-                    "scarlet-violet"
-                ]
-            },
-            {
-                "name": "mist",
                 "level_learned_at": 0,
                 "version_groups": [
                     "scarlet-violet"
@@ -177,13 +170,6 @@
                 ]
             },
             {
-                "name": "splash",
-                "level_learned_at": 0,
-                "version_groups": [
-                    "scarlet-violet"
-                ]
-            },
-            {
                 "name": "belly-drum",
                 "level_learned_at": 0,
                 "version_groups": [
@@ -198,28 +184,7 @@
                 ]
             },
             {
-                "name": "endeavor",
-                "level_learned_at": 0,
-                "version_groups": [
-                    "scarlet-violet"
-                ]
-            },
-            {
-                "name": "muddy-water",
-                "level_learned_at": 0,
-                "version_groups": [
-                    "scarlet-violet"
-                ]
-            },
-            {
                 "name": "mud-shot",
-                "level_learned_at": 0,
-                "version_groups": [
-                    "scarlet-violet"
-                ]
-            },
-            {
-                "name": "water-pulse",
                 "level_learned_at": 0,
                 "version_groups": [
                     "scarlet-violet"

@@ -63,14 +63,15 @@
         "champions": "Drains half the damage inflicted to heal the user."
     },
     "flavor_text": {
-        "scarlet-violet": "The user attacks with an energy-draining punch. The user's HP is restored by up to half the damage taken by the target."
+        "scarlet-violet": "The user attacks with an energy-draining punch. The user’s HP is restored by up to half the damage taken by the target.",
+        "legends-za": "The user attacks with an energy-draining punch. The user’s HP will be restored by a portion of the damage dealt."
     },
     "stat_changes": [],
     "machine": {
         "scarlet-violet": "tm73",
         "the-teal-mask": null,
         "the-indigo-disk": null,
-        "legends-za": null,
+        "legends-za": "tm131",
         "mega-dimension": "tm131",
         "champions": null
     },

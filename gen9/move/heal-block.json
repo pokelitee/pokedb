@@ -62,7 +62,9 @@
         "mega-dimension": "Prevents target from restoring its HP for five turns.",
         "champions": "Prevents target from restoring its HP for five turns."
     },
-    "flavor_text": {},
+    "flavor_text": {
+        "legends-za": "The user prevents targets from recovering HP through moves or items for a while."
+    },
     "stat_changes": [],
     "machine": {
         "scarlet-violet": null,

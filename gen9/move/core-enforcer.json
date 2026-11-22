@@ -62,7 +62,9 @@
         "mega-dimension": "Nullifies the target’s ability if it moves earlier.",
         "champions": "Nullifies the target’s ability if it moves earlier."
     },
-    "flavor_text": {},
+    "flavor_text": {
+        "legends-za": "The user attacks by firing off a powerful beam that scorches across the battlefield as if carving out the letter Z."
+    },
     "stat_changes": [],
     "machine": {
         "scarlet-violet": null,

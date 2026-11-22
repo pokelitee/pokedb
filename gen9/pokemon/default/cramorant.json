@@ -528,14 +528,16 @@
                 ]
             },
             {
-                "name": "belch",
+                "name": "aqua-cutter",
                 "level_learned_at": 0,
                 "version_groups": [
                     "scarlet-violet"
                 ]
-            },
+            }
+        ],
+        "reminder": [
             {
-                "name": "aqua-cutter",
+                "name": "belch",
                 "level_learned_at": 0,
                 "version_groups": [
                     "scarlet-violet"

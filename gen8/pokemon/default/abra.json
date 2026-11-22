@@ -623,6 +623,113 @@
                 ]
             }
         ],
+        "tutor": [
+            {
+                "name": "fire-punch",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-arceus"
+                ]
+            },
+            {
+                "name": "ice-punch",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-arceus"
+                ]
+            },
+            {
+                "name": "thunder-punch",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-arceus"
+                ]
+            },
+            {
+                "name": "psychic",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-arceus"
+                ]
+            },
+            {
+                "name": "swift",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-arceus"
+                ]
+            },
+            {
+                "name": "rest",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-arceus"
+                ]
+            },
+            {
+                "name": "tri-attack",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-arceus"
+                ]
+            },
+            {
+                "name": "iron-tail",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-arceus"
+                ]
+            },
+            {
+                "name": "shadow-ball",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-arceus"
+                ]
+            },
+            {
+                "name": "calm-mind",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-arceus"
+                ]
+            },
+            {
+                "name": "drain-punch",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-arceus"
+                ]
+            },
+            {
+                "name": "energy-ball",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-arceus"
+                ]
+            },
+            {
+                "name": "zen-headbutt",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-arceus"
+                ]
+            },
+            {
+                "name": "charge-beam",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-arceus"
+                ]
+            },
+            {
+                "name": "dazzling-gleam",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-arceus"
+                ]
+            }
+        ],
         "level-up": [
             {
                 "name": "teleport",
@@ -719,13 +826,45 @@
                                     "sword-shield",
                                     "the-isle-of-armor",
                                     "the-crown-tundra",
-                                    "brilliant-diamond-shining-pearl",
-                                    "legends-arceus"
+                                    "brilliant-diamond-shining-pearl"
                                 ],
                                 "base_form": null,
                                 "evolved_form": null,
                                 "item": null,
                                 "trigger": "trade",
+                                "gender": null,
+                                "held_item": null,
+                                "known_move": null,
+                                "known_move_type": null,
+                                "location": null,
+                                "min_level": null,
+                                "min_happiness": null,
+                                "min_beauty": null,
+                                "min_affection": null,
+                                "min_damage_taken": null,
+                                "min_move_count": null,
+                                "min_steps": null,
+                                "near_special_rock": false,
+                                "needs_multiplayer": false,
+                                "needs_overworld_rain": false,
+                                "party_species": null,
+                                "party_type": null,
+                                "relative_physical_stats": null,
+                                "region": null,
+                                "time_of_day": null,
+                                "trade_species": null,
+                                "turn_upside_down": false,
+                                "used_move": null
+                            },
+                            {
+                                "introduced_in_version_group": "legends-arceus",
+                                "version_groups": [
+                                    "legends-arceus"
+                                ],
+                                "base_form": null,
+                                "evolved_form": null,
+                                "item": "linking-cord",
+                                "trigger": "use-item",
                                 "gender": null,
                                 "held_item": null,
                                 "known_move": null,

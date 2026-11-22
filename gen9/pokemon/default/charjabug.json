@@ -462,22 +462,6 @@
                     "scarlet-violet"
                 ]
             }
-        ],
-        "egg": [
-            {
-                "name": "harden",
-                "level_learned_at": 0,
-                "version_groups": [
-                    "scarlet-violet"
-                ]
-            },
-            {
-                "name": "discharge",
-                "level_learned_at": 0,
-                "version_groups": [
-                    "scarlet-violet"
-                ]
-            }
         ]
     },
     "base_happiness": 70,

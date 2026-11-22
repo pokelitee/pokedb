@@ -365,6 +365,13 @@
                 ]
             },
             {
+                "name": "double-edge",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "scarlet-violet"
+                ]
+            },
+            {
                 "name": "psybeam",
                 "level_learned_at": 0,
                 "version_groups": [
@@ -421,6 +428,13 @@
                 ]
             },
             {
+                "name": "haze",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "scarlet-violet"
+                ]
+            },
+            {
                 "name": "reflect",
                 "level_learned_at": 0,
                 "version_groups": [
@@ -450,6 +464,13 @@
             },
             {
                 "name": "substitute",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "scarlet-violet"
+                ]
+            },
+            {
+                "name": "curse",
                 "level_learned_at": 0,
                 "version_groups": [
                     "scarlet-violet"
@@ -491,6 +512,13 @@
                 ]
             },
             {
+                "name": "pain-split",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "scarlet-violet"
+                ]
+            },
+            {
                 "name": "baton-pass",
                 "level_learned_at": 0,
                 "version_groups": [
@@ -519,7 +547,21 @@
                 ]
             },
             {
+                "name": "psych-up",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "scarlet-violet"
+                ]
+            },
+            {
                 "name": "shadow-ball",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "scarlet-violet"
+                ]
+            },
+            {
+                "name": "future-sight",
                 "level_learned_at": 0,
                 "version_groups": [
                     "scarlet-violet"
@@ -597,6 +639,13 @@
             },
             {
                 "name": "calm-mind",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "scarlet-violet"
+                ]
+            },
+            {
+                "name": "gravity",
                 "level_learned_at": 0,
                 "version_groups": [
                     "scarlet-violet"
@@ -729,6 +778,13 @@
                 ]
             },
             {
+                "name": "solar-blade",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "scarlet-violet"
+                ]
+            },
+            {
                 "name": "pollen-puff",
                 "level_learned_at": 0,
                 "version_groups": [
@@ -744,6 +800,20 @@
             },
             {
                 "name": "stomping-tantrum",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "scarlet-violet"
+                ]
+            },
+            {
+                "name": "expanding-force",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "scarlet-violet"
+                ]
+            },
+            {
+                "name": "lash-out",
                 "level_learned_at": 0,
                 "version_groups": [
                     "scarlet-violet"

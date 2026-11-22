@@ -636,7 +636,7 @@
                         "availability": "available",
                         "evolution_details": [
                             {
-                                "introduced_in_version_group": "sun-moon",
+                                "introduced_in_version_group": "legends-arceus",
                                 "version_groups": [
                                     "scarlet-violet",
                                     "the-teal-mask",
@@ -647,8 +647,8 @@
                                 ],
                                 "base_form": null,
                                 "evolved_form": null,
-                                "item": null,
-                                "trigger": "trade",
+                                "item": "linking-cord",
+                                "trigger": "use-item",
                                 "gender": null,
                                 "held_item": null,
                                 "known_move": null,

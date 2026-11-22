@@ -57,6 +57,7 @@
     },
     "flavor_text": {
         "sword-shield": "The user flies up into the sky and then strikes its target on the next turn.",
+        "brilliant-diamond-shining-pearl": "The user flies up into the sky and then strikes its target on the next turn. It’s also one of the Pokétch’s hidden moves.",
         "legends-arceus": "The user flies up into the sky and then strikes its target on the next turn."
     },
     "stat_changes": [],
@@ -64,7 +65,7 @@
         "sword-shield": "tm06",
         "the-isle-of-armor": null,
         "the-crown-tundra": null,
-        "brilliant-diamond-shining-pearl": "hm02",
+        "brilliant-diamond-shining-pearl": "tm94",
         "legends-arceus": null
     },
     "metadata": {

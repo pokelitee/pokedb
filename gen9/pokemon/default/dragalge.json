@@ -145,6 +145,7 @@
                 "name": "tackle",
                 "level_learned_at": 1,
                 "version_groups": [
+                    "legends-za",
                     "scarlet-violet"
                 ]
             },
@@ -153,6 +154,13 @@
                 "level_learned_at": 15,
                 "version_groups": [
                     "scarlet-violet"
+                ]
+            },
+            {
+                "name": "tail-whip",
+                "level_learned_at": 5,
+                "version_groups": [
+                    "legends-za"
                 ]
             },
             {
@@ -166,6 +174,7 @@
                 "name": "water-gun",
                 "level_learned_at": 1,
                 "version_groups": [
+                    "legends-za",
                     "scarlet-violet"
                 ]
             },
@@ -177,10 +186,31 @@
                 ]
             },
             {
+                "name": "hydro-pump",
+                "level_learned_at": 46,
+                "version_groups": [
+                    "legends-za"
+                ]
+            },
+            {
+                "name": "bubble-beam",
+                "level_learned_at": 15,
+                "version_groups": [
+                    "legends-za"
+                ]
+            },
+            {
                 "name": "toxic",
                 "level_learned_at": 35,
                 "version_groups": [
                     "scarlet-violet"
+                ]
+            },
+            {
+                "name": "toxic",
+                "level_learned_at": 25,
+                "version_groups": [
+                    "legends-za"
                 ]
             },
             {
@@ -191,9 +221,17 @@
                 ]
             },
             {
+                "name": "double-team",
+                "level_learned_at": 22,
+                "version_groups": [
+                    "legends-za"
+                ]
+            },
+            {
                 "name": "smokescreen",
                 "level_learned_at": 1,
                 "version_groups": [
+                    "legends-za",
                     "scarlet-violet"
                 ]
             },
@@ -205,10 +243,24 @@
                 ]
             },
             {
+                "name": "sludge-bomb",
+                "level_learned_at": 40,
+                "version_groups": [
+                    "legends-za"
+                ]
+            },
+            {
                 "name": "outrage",
                 "level_learned_at": 66,
                 "version_groups": [
                     "scarlet-violet"
+                ]
+            },
+            {
+                "name": "mud-shot",
+                "level_learned_at": 10,
+                "version_groups": [
+                    "legends-za"
                 ]
             },
             {
@@ -222,7 +274,15 @@
                 "name": "water-pulse",
                 "level_learned_at": 30,
                 "version_groups": [
+                    "legends-za",
                     "scarlet-violet"
+                ]
+            },
+            {
+                "name": "poison-jab",
+                "level_learned_at": 32,
+                "version_groups": [
+                    "legends-za"
                 ]
             },
             {
@@ -238,6 +298,20 @@
                 "version_groups": [
                     "scarlet-violet"
                 ]
+            },
+            {
+                "name": "dragon-pulse",
+                "level_learned_at": 36,
+                "version_groups": [
+                    "legends-za"
+                ]
+            },
+            {
+                "name": "sludge-wave",
+                "level_learned_at": 52,
+                "version_groups": [
+                    "legends-za"
+                ]
             }
         ],
         "machine": [
@@ -252,6 +326,7 @@
                 "name": "hydro-pump",
                 "level_learned_at": 0,
                 "version_groups": [
+                    "legends-za",
                     "scarlet-violet"
                 ]
             },
@@ -259,6 +334,7 @@
                 "name": "surf",
                 "level_learned_at": 0,
                 "version_groups": [
+                    "legends-za",
                     "scarlet-violet"
                 ]
             },
@@ -266,6 +342,7 @@
                 "name": "hyper-beam",
                 "level_learned_at": 0,
                 "version_groups": [
+                    "legends-za",
                     "scarlet-violet"
                 ]
             },
@@ -273,6 +350,7 @@
                 "name": "thunderbolt",
                 "level_learned_at": 0,
                 "version_groups": [
+                    "legends-za",
                     "scarlet-violet"
                 ]
             },
@@ -287,7 +365,15 @@
                 "name": "toxic",
                 "level_learned_at": 0,
                 "version_groups": [
+                    "legends-za",
                     "scarlet-violet"
+                ]
+            },
+            {
+                "name": "double-team",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-za"
                 ]
             },
             {
@@ -301,6 +387,7 @@
                 "name": "waterfall",
                 "level_learned_at": 0,
                 "version_groups": [
+                    "legends-za",
                     "scarlet-violet"
                 ]
             },
@@ -315,6 +402,7 @@
                 "name": "substitute",
                 "level_learned_at": 0,
                 "version_groups": [
+                    "legends-za",
                     "scarlet-violet"
                 ]
             },
@@ -336,6 +424,7 @@
                 "name": "protect",
                 "level_learned_at": 0,
                 "version_groups": [
+                    "legends-za",
                     "scarlet-violet"
                 ]
             },
@@ -350,6 +439,7 @@
                 "name": "sludge-bomb",
                 "level_learned_at": 0,
                 "version_groups": [
+                    "legends-za",
                     "scarlet-violet"
                 ]
             },
@@ -371,6 +461,7 @@
                 "name": "outrage",
                 "level_learned_at": 0,
                 "version_groups": [
+                    "legends-za",
                     "scarlet-violet"
                 ]
             },
@@ -378,6 +469,7 @@
                 "name": "endure",
                 "level_learned_at": 0,
                 "version_groups": [
+                    "legends-za",
                     "scarlet-violet"
                 ]
             },
@@ -399,6 +491,7 @@
                 "name": "shadow-ball",
                 "level_learned_at": 0,
                 "version_groups": [
+                    "legends-za",
                     "scarlet-violet"
                 ]
             },
@@ -413,6 +506,7 @@
                 "name": "facade",
                 "level_learned_at": 0,
                 "version_groups": [
+                    "legends-za",
                     "scarlet-violet"
                 ]
             },
@@ -420,6 +514,7 @@
                 "name": "muddy-water",
                 "level_learned_at": 0,
                 "version_groups": [
+                    "legends-za",
                     "scarlet-violet"
                 ]
             },
@@ -427,6 +522,7 @@
                 "name": "mud-shot",
                 "level_learned_at": 0,
                 "version_groups": [
+                    "legends-za",
                     "scarlet-violet"
                 ]
             },
@@ -441,6 +537,7 @@
                 "name": "water-pulse",
                 "level_learned_at": 0,
                 "version_groups": [
+                    "legends-za",
                     "scarlet-violet"
                 ]
             },
@@ -448,13 +545,22 @@
                 "name": "toxic-spikes",
                 "level_learned_at": 0,
                 "version_groups": [
+                    "legends-za",
                     "scarlet-violet"
+                ]
+            },
+            {
+                "name": "poison-jab",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-za"
                 ]
             },
             {
                 "name": "dragon-pulse",
                 "level_learned_at": 0,
                 "version_groups": [
+                    "legends-za",
                     "scarlet-violet"
                 ]
             },
@@ -462,6 +568,7 @@
                 "name": "focus-blast",
                 "level_learned_at": 0,
                 "version_groups": [
+                    "legends-za",
                     "scarlet-violet"
                 ]
             },
@@ -476,6 +583,7 @@
                 "name": "draco-meteor",
                 "level_learned_at": 0,
                 "version_groups": [
+                    "legends-za",
                     "scarlet-violet"
                 ]
             },
@@ -483,6 +591,7 @@
                 "name": "gunk-shot",
                 "level_learned_at": 0,
                 "version_groups": [
+                    "legends-za",
                     "scarlet-violet"
                 ]
             },
@@ -504,6 +613,7 @@
                 "name": "acid-spray",
                 "level_learned_at": 0,
                 "version_groups": [
+                    "legends-za",
                     "scarlet-violet"
                 ]
             },
@@ -511,6 +621,7 @@
                 "name": "scald",
                 "level_learned_at": 0,
                 "version_groups": [
+                    "legends-za",
                     "scarlet-violet"
                 ]
             },
@@ -518,6 +629,7 @@
                 "name": "play-rough",
                 "level_learned_at": 0,
                 "version_groups": [
+                    "legends-za",
                     "scarlet-violet"
                 ]
             },
@@ -525,6 +637,7 @@
                 "name": "liquidation",
                 "level_learned_at": 0,
                 "version_groups": [
+                    "legends-za",
                     "scarlet-violet"
                 ]
             },
@@ -532,6 +645,7 @@
                 "name": "scale-shot",
                 "level_learned_at": 0,
                 "version_groups": [
+                    "legends-za",
                     "scarlet-violet"
                 ]
             },
@@ -539,6 +653,7 @@
                 "name": "flip-turn",
                 "level_learned_at": 0,
                 "version_groups": [
+                    "legends-za",
                     "scarlet-violet"
                 ]
             },
@@ -560,6 +675,7 @@
                 "name": "chilling-water",
                 "level_learned_at": 0,
                 "version_groups": [
+                    "legends-za",
                     "scarlet-violet"
                 ]
             }

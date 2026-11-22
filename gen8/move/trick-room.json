@@ -57,6 +57,7 @@
     },
     "flavor_text": {
         "sword-shield": "The user creates a bizarre area in which slower Pokémon get to move first for five turns.",
+        "brilliant-diamond-shining-pearl": "The user creates a bizarre area in which slower Pokémon get to move first for five turns.",
         "legends-arceus": "The user creates a bizarre area in which slower Pokémon get to move first for five turns."
     },
     "stat_changes": [],
@@ -64,7 +65,7 @@
         "sword-shield": "tm70",
         "the-isle-of-armor": null,
         "the-crown-tundra": null,
-        "brilliant-diamond-shining-pearl": null,
+        "brilliant-diamond-shining-pearl": "tm92",
         "legends-arceus": null
     },
     "metadata": {

@@ -149,6 +149,13 @@
                 ]
             },
             {
+                "name": "double-edge",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "scarlet-violet"
+                ]
+            },
+            {
                 "name": "roar",
                 "level_learned_at": 0,
                 "version_groups": [
@@ -541,7 +548,21 @@
                 ]
             },
             {
+                "name": "breaking-swipe",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "scarlet-violet"
+                ]
+            },
+            {
                 "name": "scale-shot",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "scarlet-violet"
+                ]
+            },
+            {
+                "name": "meteor-beam",
                 "level_learned_at": 0,
                 "version_groups": [
                     "scarlet-violet"
@@ -556,6 +577,20 @@
             },
             {
                 "name": "tera-blast",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "scarlet-violet"
+                ]
+            },
+            {
+                "name": "dragon-cheer",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "scarlet-violet"
+                ]
+            },
+            {
+                "name": "temper-flare",
                 "level_learned_at": 0,
                 "version_groups": [
                     "scarlet-violet"

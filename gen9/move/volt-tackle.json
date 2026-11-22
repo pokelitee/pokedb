@@ -62,7 +62,9 @@
         "mega-dimension": "User takes 1/3 the damage inflicted in recoil. Has a chance to paralyze the target.",
         "champions": "User takes 1/3 the damage inflicted in recoil. Has a chance to paralyze the target."
     },
-    "flavor_text": {},
+    "flavor_text": {
+        "legends-za": "The user attacks by charging forward while cloaked in electricity. This may leave targets paralyzed. The user will also take some damage."
+    },
     "stat_changes": [],
     "machine": {
         "scarlet-violet": null,

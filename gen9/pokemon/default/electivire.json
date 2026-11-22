@@ -627,50 +627,6 @@
                     "scarlet-violet"
                 ]
             }
-        ],
-        "egg": [
-            {
-                "name": "dynamic-punch",
-                "level_learned_at": 0,
-                "version_groups": [
-                    "scarlet-violet"
-                ]
-            },
-            {
-                "name": "cross-chop",
-                "level_learned_at": 0,
-                "version_groups": [
-                    "scarlet-violet"
-                ]
-            },
-            {
-                "name": "focus-punch",
-                "level_learned_at": 0,
-                "version_groups": [
-                    "scarlet-violet"
-                ]
-            },
-            {
-                "name": "follow-me",
-                "level_learned_at": 0,
-                "version_groups": [
-                    "scarlet-violet"
-                ]
-            },
-            {
-                "name": "hammer-arm",
-                "level_learned_at": 0,
-                "version_groups": [
-                    "scarlet-violet"
-                ]
-            },
-            {
-                "name": "feint",
-                "level_learned_at": 0,
-                "version_groups": [
-                    "scarlet-violet"
-                ]
-            }
         ]
     },
     "base_happiness": 70,
@@ -749,7 +705,7 @@
                         "availability": "available",
                         "evolution_details": [
                             {
-                                "introduced_in_version_group": "diamond-pearl",
+                                "introduced_in_version_group": "legends-arceus",
                                 "version_groups": [
                                     "scarlet-violet",
                                     "the-teal-mask",
@@ -760,10 +716,10 @@
                                 ],
                                 "base_form": null,
                                 "evolved_form": null,
-                                "item": null,
-                                "trigger": "trade",
+                                "item": "electirizer",
+                                "trigger": "use-item",
                                 "gender": null,
-                                "held_item": "electirizer",
+                                "held_item": null,
                                 "known_move": null,
                                 "known_move_type": null,
                                 "location": null,

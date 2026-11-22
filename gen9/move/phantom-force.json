@@ -63,7 +63,8 @@
         "champions": "User vanishes, dodging all attacks, and hits next turn. Hits through Protect and Detect."
     },
     "flavor_text": {
-        "scarlet-violet": "The user vanishes somewhere, then strikes the target on the next turn. This move hits even if the target protects itself."
+        "scarlet-violet": "The user vanishes somewhere, then strikes the target on the next turn. This move hits even if the target protects itself.",
+        "legends-za": "The user attacks by disappearing into the shadows for a short time, then surfacing to strike targets. This attack can hit targets using moves such as Protect or Detect."
     },
     "stat_changes": [],
     "machine": {

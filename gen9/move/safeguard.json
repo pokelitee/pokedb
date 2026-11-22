@@ -63,7 +63,8 @@
         "champions": "Protects the user’s field from major status ailments and confusion for five turns."
     },
     "flavor_text": {
-        "scarlet-violet": "The user creates a protective field that prevents status conditions for five turns."
+        "scarlet-violet": "The user creates a protective field that prevents status conditions for five turns.",
+        "legends-za": "The user creates a peculiar field that prevents status conditions for a while. This effect continues even if the user is switched out."
     },
     "stat_changes": [],
     "machine": {

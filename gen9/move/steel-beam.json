@@ -63,14 +63,15 @@
         "champions": "Inflicts damage, and the user takes damage equal to half of its max HP, rounded up."
     },
     "flavor_text": {
-        "scarlet-violet": "The user fires a beam of steel that it collected from its entire body. This also damages the user."
+        "scarlet-violet": "The user fires a beam of steel that it collected from its entire body. This also damages the user.",
+        "legends-za": "The user attacks by firing off a fierce beam of steel that has been collected from its entire body. The user will also take some damage."
     },
     "stat_changes": [],
     "machine": {
         "scarlet-violet": "tm170",
         "the-teal-mask": "tm170",
         "the-indigo-disk": null,
-        "legends-za": null,
+        "legends-za": "tm157",
         "mega-dimension": "tm157",
         "champions": null
     },

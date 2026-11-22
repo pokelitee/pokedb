@@ -57,14 +57,15 @@
     },
     "flavor_text": {
         "sword-shield": "The user lands and rests its body. This move restores the user’s HP by up to half of its max HP.",
-        "legends-arceus": "The user lands and rests its body. This move restores the user's HP."
+        "brilliant-diamond-shining-pearl": "The user lands and rests its body. This move restores the user’s HP by up to half of its max HP.",
+        "legends-arceus": "The user lands and rests its body. This move restores the user’s HP."
     },
     "stat_changes": [],
     "machine": {
         "sword-shield": null,
         "the-isle-of-armor": null,
         "the-crown-tundra": null,
-        "brilliant-diamond-shining-pearl": null,
+        "brilliant-diamond-shining-pearl": "tm51",
         "legends-arceus": null
     },
     "metadata": {

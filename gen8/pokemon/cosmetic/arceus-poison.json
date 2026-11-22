@@ -83,12 +83,822 @@
     "base_experience": 324,
     "held_items": {},
     "moves": {
+        "machine": [
+            {
+                "name": "swords-dance",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "brilliant-diamond-shining-pearl"
+                ]
+            },
+            {
+                "name": "cut",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "brilliant-diamond-shining-pearl"
+                ]
+            },
+            {
+                "name": "fly",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "brilliant-diamond-shining-pearl"
+                ]
+            },
+            {
+                "name": "roar",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "brilliant-diamond-shining-pearl"
+                ]
+            },
+            {
+                "name": "flamethrower",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "brilliant-diamond-shining-pearl"
+                ]
+            },
+            {
+                "name": "surf",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "brilliant-diamond-shining-pearl"
+                ]
+            },
+            {
+                "name": "ice-beam",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "brilliant-diamond-shining-pearl"
+                ]
+            },
+            {
+                "name": "blizzard",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "brilliant-diamond-shining-pearl"
+                ]
+            },
+            {
+                "name": "hyper-beam",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "brilliant-diamond-shining-pearl"
+                ]
+            },
+            {
+                "name": "strength",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "brilliant-diamond-shining-pearl"
+                ]
+            },
+            {
+                "name": "solar-beam",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "brilliant-diamond-shining-pearl"
+                ]
+            },
+            {
+                "name": "thunderbolt",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "brilliant-diamond-shining-pearl"
+                ]
+            },
+            {
+                "name": "thunder-wave",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "brilliant-diamond-shining-pearl"
+                ]
+            },
+            {
+                "name": "thunder",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "brilliant-diamond-shining-pearl"
+                ]
+            },
+            {
+                "name": "earthquake",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "brilliant-diamond-shining-pearl"
+                ]
+            },
+            {
+                "name": "psychic",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "brilliant-diamond-shining-pearl"
+                ]
+            },
+            {
+                "name": "double-team",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "brilliant-diamond-shining-pearl"
+                ]
+            },
+            {
+                "name": "light-screen",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "brilliant-diamond-shining-pearl"
+                ]
+            },
+            {
+                "name": "reflect",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "brilliant-diamond-shining-pearl"
+                ]
+            },
+            {
+                "name": "fire-blast",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "brilliant-diamond-shining-pearl"
+                ]
+            },
+            {
+                "name": "waterfall",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "brilliant-diamond-shining-pearl"
+                ]
+            },
+            {
+                "name": "dream-eater",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "brilliant-diamond-shining-pearl"
+                ]
+            },
+            {
+                "name": "flash",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "brilliant-diamond-shining-pearl"
+                ]
+            },
+            {
+                "name": "rest",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "brilliant-diamond-shining-pearl"
+                ]
+            },
+            {
+                "name": "rock-slide",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "brilliant-diamond-shining-pearl"
+                ]
+            },
+            {
+                "name": "substitute",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "brilliant-diamond-shining-pearl"
+                ]
+            },
+            {
+                "name": "protect",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "brilliant-diamond-shining-pearl"
+                ]
+            },
+            {
+                "name": "sludge-bomb",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "brilliant-diamond-shining-pearl"
+                ]
+            },
+            {
+                "name": "sandstorm",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "brilliant-diamond-shining-pearl"
+                ]
+            },
+            {
+                "name": "giga-drain",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "brilliant-diamond-shining-pearl"
+                ]
+            },
+            {
+                "name": "endure",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "brilliant-diamond-shining-pearl"
+                ]
+            },
+            {
+                "name": "swagger",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "brilliant-diamond-shining-pearl"
+                ]
+            },
+            {
+                "name": "sleep-talk",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "brilliant-diamond-shining-pearl"
+                ]
+            },
+            {
+                "name": "safeguard",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "brilliant-diamond-shining-pearl"
+                ]
+            },
+            {
+                "name": "iron-tail",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "brilliant-diamond-shining-pearl"
+                ]
+            },
+            {
+                "name": "rain-dance",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "brilliant-diamond-shining-pearl"
+                ]
+            },
+            {
+                "name": "sunny-day",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "brilliant-diamond-shining-pearl"
+                ]
+            },
+            {
+                "name": "psych-up",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "brilliant-diamond-shining-pearl"
+                ]
+            },
+            {
+                "name": "shadow-ball",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "brilliant-diamond-shining-pearl"
+                ]
+            },
+            {
+                "name": "rock-smash",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "brilliant-diamond-shining-pearl"
+                ]
+            },
+            {
+                "name": "hail",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "brilliant-diamond-shining-pearl"
+                ]
+            },
+            {
+                "name": "will-o-wisp",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "brilliant-diamond-shining-pearl"
+                ]
+            },
+            {
+                "name": "facade",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "brilliant-diamond-shining-pearl"
+                ]
+            },
+            {
+                "name": "recycle",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "brilliant-diamond-shining-pearl"
+                ]
+            },
+            {
+                "name": "brick-break",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "brilliant-diamond-shining-pearl"
+                ]
+            },
+            {
+                "name": "overheat",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "brilliant-diamond-shining-pearl"
+                ]
+            },
+            {
+                "name": "rock-tomb",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "brilliant-diamond-shining-pearl"
+                ]
+            },
+            {
+                "name": "bullet-seed",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "brilliant-diamond-shining-pearl"
+                ]
+            },
+            {
+                "name": "aerial-ace",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "brilliant-diamond-shining-pearl"
+                ]
+            },
+            {
+                "name": "dragon-claw",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "brilliant-diamond-shining-pearl"
+                ]
+            },
+            {
+                "name": "calm-mind",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "brilliant-diamond-shining-pearl"
+                ]
+            },
+            {
+                "name": "shock-wave",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "brilliant-diamond-shining-pearl"
+                ]
+            },
+            {
+                "name": "water-pulse",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "brilliant-diamond-shining-pearl"
+                ]
+            },
+            {
+                "name": "brine",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "brilliant-diamond-shining-pearl"
+                ]
+            },
+            {
+                "name": "payback",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "brilliant-diamond-shining-pearl"
+                ]
+            },
+            {
+                "name": "poison-jab",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "brilliant-diamond-shining-pearl"
+                ]
+            },
+            {
+                "name": "dark-pulse",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "brilliant-diamond-shining-pearl"
+                ]
+            },
+            {
+                "name": "x-scissor",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "brilliant-diamond-shining-pearl"
+                ]
+            },
+            {
+                "name": "dragon-pulse",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "brilliant-diamond-shining-pearl"
+                ]
+            },
+            {
+                "name": "focus-blast",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "brilliant-diamond-shining-pearl"
+                ]
+            },
+            {
+                "name": "energy-ball",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "brilliant-diamond-shining-pearl"
+                ]
+            },
+            {
+                "name": "giga-impact",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "brilliant-diamond-shining-pearl"
+                ]
+            },
+            {
+                "name": "avalanche",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "brilliant-diamond-shining-pearl"
+                ]
+            },
+            {
+                "name": "shadow-claw",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "brilliant-diamond-shining-pearl"
+                ]
+            },
+            {
+                "name": "flash-cannon",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "brilliant-diamond-shining-pearl"
+                ]
+            },
+            {
+                "name": "rock-climb",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "brilliant-diamond-shining-pearl"
+                ]
+            },
+            {
+                "name": "defog",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "brilliant-diamond-shining-pearl"
+                ]
+            },
+            {
+                "name": "trick-room",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "brilliant-diamond-shining-pearl"
+                ]
+            },
+            {
+                "name": "stone-edge",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "brilliant-diamond-shining-pearl"
+                ]
+            },
+            {
+                "name": "stealth-rock",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "brilliant-diamond-shining-pearl"
+                ]
+            },
+            {
+                "name": "grass-knot",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "brilliant-diamond-shining-pearl"
+                ]
+            },
+            {
+                "name": "charge-beam",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "brilliant-diamond-shining-pearl"
+                ]
+            },
+            {
+                "name": "bulldoze",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "brilliant-diamond-shining-pearl"
+                ]
+            },
+            {
+                "name": "work-up",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "brilliant-diamond-shining-pearl"
+                ]
+            },
+            {
+                "name": "snarl",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "brilliant-diamond-shining-pearl"
+                ]
+            }
+        ],
+        "tutor": [
+            {
+                "name": "flamethrower",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-arceus"
+                ]
+            },
+            {
+                "name": "ice-beam",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-arceus"
+                ]
+            },
+            {
+                "name": "hyper-beam",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-arceus"
+                ]
+            },
+            {
+                "name": "thunderbolt",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-arceus"
+                ]
+            },
+            {
+                "name": "psychic",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-arceus"
+                ]
+            },
+            {
+                "name": "swift",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-arceus"
+                ]
+            },
+            {
+                "name": "rest",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-arceus"
+                ]
+            },
+            {
+                "name": "rock-slide",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-arceus"
+                ]
+            },
+            {
+                "name": "sludge-bomb",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-arceus"
+                ]
+            },
+            {
+                "name": "icy-wind",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-arceus"
+                ]
+            },
+            {
+                "name": "outrage",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-arceus"
+                ]
+            },
+            {
+                "name": "iron-tail",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-arceus"
+                ]
+            },
+            {
+                "name": "shadow-ball",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-arceus"
+                ]
+            },
+            {
+                "name": "rock-smash",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-arceus"
+                ]
+            },
+            {
+                "name": "aerial-ace",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-arceus"
+                ]
+            },
+            {
+                "name": "calm-mind",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-arceus"
+                ]
+            },
+            {
+                "name": "water-pulse",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-arceus"
+                ]
+            },
+            {
+                "name": "poison-jab",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-arceus"
+                ]
+            },
+            {
+                "name": "dark-pulse",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-arceus"
+                ]
+            },
+            {
+                "name": "aqua-tail",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-arceus"
+                ]
+            },
+            {
+                "name": "x-scissor",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-arceus"
+                ]
+            },
+            {
+                "name": "energy-ball",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-arceus"
+                ]
+            },
+            {
+                "name": "earth-power",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-arceus"
+                ]
+            },
+            {
+                "name": "giga-impact",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-arceus"
+                ]
+            },
+            {
+                "name": "shadow-claw",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-arceus"
+                ]
+            },
+            {
+                "name": "zen-headbutt",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-arceus"
+                ]
+            },
+            {
+                "name": "flash-cannon",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-arceus"
+                ]
+            },
+            {
+                "name": "draco-meteor",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "brilliant-diamond-shining-pearl",
+                    "legends-arceus"
+                ]
+            },
+            {
+                "name": "iron-head",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-arceus"
+                ]
+            },
+            {
+                "name": "stone-edge",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-arceus"
+                ]
+            },
+            {
+                "name": "stealth-rock",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-arceus"
+                ]
+            },
+            {
+                "name": "charge-beam",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-arceus"
+                ]
+            },
+            {
+                "name": "ominous-wind",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-arceus"
+                ]
+            },
+            {
+                "name": "bulldoze",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-arceus"
+                ]
+            },
+            {
+                "name": "snarl",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-arceus"
+                ]
+            },
+            {
+                "name": "mystical-fire",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-arceus"
+                ]
+            },
+            {
+                "name": "dazzling-gleam",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-arceus"
+                ]
+            },
+            {
+                "name": "steel-beam",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-arceus"
+                ]
+            }
+        ],
         "level-up": [
+            {
+                "name": "hyper-beam",
+                "level_learned_at": 80,
+                "version_groups": [
+                    "brilliant-diamond-shining-pearl"
+                ]
+            },
             {
                 "name": "hyper-beam",
                 "level_learned_at": 57,
                 "version_groups": [
                     "legends-arceus"
+                ]
+            },
+            {
+                "name": "seismic-toss",
+                "level_learned_at": 1,
+                "version_groups": [
+                    "brilliant-diamond-shining-pearl"
                 ]
             },
             {
@@ -107,9 +917,30 @@
             },
             {
                 "name": "recover",
+                "level_learned_at": 70,
+                "version_groups": [
+                    "brilliant-diamond-shining-pearl"
+                ]
+            },
+            {
+                "name": "recover",
                 "level_learned_at": 27,
                 "version_groups": [
                     "legends-arceus"
+                ]
+            },
+            {
+                "name": "perish-song",
+                "level_learned_at": 90,
+                "version_groups": [
+                    "brilliant-diamond-shining-pearl"
+                ]
+            },
+            {
+                "name": "extreme-speed",
+                "level_learned_at": 40,
+                "version_groups": [
+                    "brilliant-diamond-shining-pearl"
                 ]
             },
             {
@@ -117,6 +948,27 @@
                 "level_learned_at": 12,
                 "version_groups": [
                     "legends-arceus"
+                ]
+            },
+            {
+                "name": "future-sight",
+                "level_learned_at": 60,
+                "version_groups": [
+                    "brilliant-diamond-shining-pearl"
+                ]
+            },
+            {
+                "name": "hyper-voice",
+                "level_learned_at": 30,
+                "version_groups": [
+                    "brilliant-diamond-shining-pearl"
+                ]
+            },
+            {
+                "name": "cosmic-power",
+                "level_learned_at": 1,
+                "version_groups": [
+                    "brilliant-diamond-shining-pearl"
                 ]
             },
             {
@@ -131,6 +983,34 @@
                 "level_learned_at": 19,
                 "version_groups": [
                     "legends-arceus"
+                ]
+            },
+            {
+                "name": "gravity",
+                "level_learned_at": 10,
+                "version_groups": [
+                    "brilliant-diamond-shining-pearl"
+                ]
+            },
+            {
+                "name": "healing-wish",
+                "level_learned_at": 50,
+                "version_groups": [
+                    "brilliant-diamond-shining-pearl"
+                ]
+            },
+            {
+                "name": "earth-power",
+                "level_learned_at": 20,
+                "version_groups": [
+                    "brilliant-diamond-shining-pearl"
+                ]
+            },
+            {
+                "name": "judgment",
+                "level_learned_at": 100,
+                "version_groups": [
+                    "brilliant-diamond-shining-pearl"
                 ]
             },
             {

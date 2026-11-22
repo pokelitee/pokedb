@@ -63,7 +63,8 @@
         "champions": "Puts the target to sleep."
     },
     "flavor_text": {
-        "scarlet-violet": "The user scatters bursts of spores that induce sleep."
+        "scarlet-violet": "The user scatters bursts of spores that induce sleep.",
+        "legends-za": "The user scatters bursts of sleep-inducing spores around itself to make targets drowsy."
     },
     "stat_changes": [],
     "machine": {

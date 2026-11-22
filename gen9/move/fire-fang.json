@@ -63,7 +63,8 @@
         "champions": "Has a chance to burn the target and a chance to make the target flinch."
     },
     "flavor_text": {
-        "scarlet-violet": "The user bites with flame-cloaked fangs. This may also make the target flinch or leave it with a burn."
+        "scarlet-violet": "The user bites with flame-cloaked fangs. This may also make the target flinch or leave it with a burn.",
+        "legends-za": "The user attacks by biting targets with flame-cloaked fangs. This may also make targets flinch or leave them with a burn."
     },
     "stat_changes": [],
     "machine": {

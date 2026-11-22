@@ -63,7 +63,8 @@
         "champions": "User takes 1/3 the damage inflicted in recoil. Has a chance to burn the target."
     },
     "flavor_text": {
-        "scarlet-violet": "The user cloaks itself in fire and charges the target to inflict damage. This also damages the user quite a lot and may leave the target with a burn."
+        "scarlet-violet": "The user cloaks itself in fire and charges the target to inflict damage. This also damages the user quite a lot and may leave the target with a burn.",
+        "legends-za": "The user attacks by charging forward while cloaked in flames. This may leave targets with a burn. The user will also take some damage."
     },
     "stat_changes": [],
     "machine": {

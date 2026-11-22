@@ -93,20 +93,51 @@
                 "name": "thunder-shock",
                 "level_learned_at": 5,
                 "version_groups": [
+                    "brilliant-diamond-shining-pearl",
                     "sword-shield"
+                ]
+            },
+            {
+                "name": "thunder-shock",
+                "level_learned_at": 1,
+                "version_groups": [
+                    "legends-arceus"
+                ]
+            },
+            {
+                "name": "thunderbolt",
+                "level_learned_at": 34,
+                "version_groups": [
+                    "legends-arceus"
                 ]
             },
             {
                 "name": "thunder-wave",
                 "level_learned_at": 25,
                 "version_groups": [
+                    "brilliant-diamond-shining-pearl",
                     "sword-shield"
+                ]
+            },
+            {
+                "name": "thunder-wave",
+                "level_learned_at": 18,
+                "version_groups": [
+                    "legends-arceus"
+                ]
+            },
+            {
+                "name": "thunder",
+                "level_learned_at": 43,
+                "version_groups": [
+                    "legends-arceus"
                 ]
             },
             {
                 "name": "double-team",
                 "level_learned_at": 1,
                 "version_groups": [
+                    "brilliant-diamond-shining-pearl",
                     "sword-shield"
                 ]
             },
@@ -114,6 +145,7 @@
                 "name": "confuse-ray",
                 "level_learned_at": 10,
                 "version_groups": [
+                    "brilliant-diamond-shining-pearl",
                     "sword-shield"
                 ]
             },
@@ -121,13 +153,22 @@
                 "name": "substitute",
                 "level_learned_at": 40,
                 "version_groups": [
+                    "brilliant-diamond-shining-pearl",
                     "sword-shield"
+                ]
+            },
+            {
+                "name": "shadow-ball",
+                "level_learned_at": 25,
+                "version_groups": [
+                    "legends-arceus"
                 ]
             },
             {
                 "name": "uproar",
                 "level_learned_at": 55,
                 "version_groups": [
+                    "brilliant-diamond-shining-pearl",
                     "sword-shield"
                 ]
             },
@@ -135,6 +176,7 @@
                 "name": "charge",
                 "level_learned_at": 15,
                 "version_groups": [
+                    "brilliant-diamond-shining-pearl",
                     "sword-shield"
                 ]
             },
@@ -142,6 +184,7 @@
                 "name": "trick",
                 "level_learned_at": 45,
                 "version_groups": [
+                    "brilliant-diamond-shining-pearl",
                     "sword-shield"
                 ]
             },
@@ -149,6 +192,7 @@
                 "name": "astonish",
                 "level_learned_at": 1,
                 "version_groups": [
+                    "brilliant-diamond-shining-pearl",
                     "sword-shield"
                 ]
             },
@@ -156,6 +200,7 @@
                 "name": "shock-wave",
                 "level_learned_at": 30,
                 "version_groups": [
+                    "brilliant-diamond-shining-pearl",
                     "sword-shield"
                 ]
             },
@@ -163,13 +208,22 @@
                 "name": "discharge",
                 "level_learned_at": 50,
                 "version_groups": [
+                    "brilliant-diamond-shining-pearl",
                     "sword-shield"
+                ]
+            },
+            {
+                "name": "charge-beam",
+                "level_learned_at": 6,
+                "version_groups": [
+                    "legends-arceus"
                 ]
             },
             {
                 "name": "electro-ball",
                 "level_learned_at": 20,
                 "version_groups": [
+                    "brilliant-diamond-shining-pearl",
                     "sword-shield"
                 ]
             },
@@ -177,7 +231,15 @@
                 "name": "hex",
                 "level_learned_at": 35,
                 "version_groups": [
+                    "brilliant-diamond-shining-pearl",
                     "sword-shield"
+                ]
+            },
+            {
+                "name": "hex",
+                "level_learned_at": 11,
+                "version_groups": [
+                    "legends-arceus"
                 ]
             }
         ],
@@ -186,6 +248,7 @@
                 "name": "thunderbolt",
                 "level_learned_at": 0,
                 "version_groups": [
+                    "brilliant-diamond-shining-pearl",
                     "sword-shield"
                 ]
             },
@@ -193,6 +256,7 @@
                 "name": "thunder-wave",
                 "level_learned_at": 0,
                 "version_groups": [
+                    "brilliant-diamond-shining-pearl",
                     "sword-shield"
                 ]
             },
@@ -200,13 +264,22 @@
                 "name": "thunder",
                 "level_learned_at": 0,
                 "version_groups": [
+                    "brilliant-diamond-shining-pearl",
                     "sword-shield"
+                ]
+            },
+            {
+                "name": "double-team",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "brilliant-diamond-shining-pearl"
                 ]
             },
             {
                 "name": "light-screen",
                 "level_learned_at": 0,
                 "version_groups": [
+                    "brilliant-diamond-shining-pearl",
                     "sword-shield"
                 ]
             },
@@ -214,6 +287,7 @@
                 "name": "reflect",
                 "level_learned_at": 0,
                 "version_groups": [
+                    "brilliant-diamond-shining-pearl",
                     "sword-shield"
                 ]
             },
@@ -225,9 +299,24 @@
                 ]
             },
             {
+                "name": "dream-eater",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "brilliant-diamond-shining-pearl"
+                ]
+            },
+            {
+                "name": "flash",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "brilliant-diamond-shining-pearl"
+                ]
+            },
+            {
                 "name": "rest",
                 "level_learned_at": 0,
                 "version_groups": [
+                    "brilliant-diamond-shining-pearl",
                     "sword-shield"
                 ]
             },
@@ -235,6 +324,7 @@
                 "name": "substitute",
                 "level_learned_at": 0,
                 "version_groups": [
+                    "brilliant-diamond-shining-pearl",
                     "sword-shield"
                 ]
             },
@@ -242,6 +332,7 @@
                 "name": "thief",
                 "level_learned_at": 0,
                 "version_groups": [
+                    "brilliant-diamond-shining-pearl",
                     "sword-shield"
                 ]
             },
@@ -256,6 +347,7 @@
                 "name": "protect",
                 "level_learned_at": 0,
                 "version_groups": [
+                    "brilliant-diamond-shining-pearl",
                     "sword-shield"
                 ]
             },
@@ -263,13 +355,22 @@
                 "name": "endure",
                 "level_learned_at": 0,
                 "version_groups": [
+                    "brilliant-diamond-shining-pearl",
                     "sword-shield"
+                ]
+            },
+            {
+                "name": "swagger",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "brilliant-diamond-shining-pearl"
                 ]
             },
             {
                 "name": "sleep-talk",
                 "level_learned_at": 0,
                 "version_groups": [
+                    "brilliant-diamond-shining-pearl",
                     "sword-shield"
                 ]
             },
@@ -277,6 +378,7 @@
                 "name": "rain-dance",
                 "level_learned_at": 0,
                 "version_groups": [
+                    "brilliant-diamond-shining-pearl",
                     "sword-shield"
                 ]
             },
@@ -284,13 +386,22 @@
                 "name": "sunny-day",
                 "level_learned_at": 0,
                 "version_groups": [
+                    "brilliant-diamond-shining-pearl",
                     "sword-shield"
+                ]
+            },
+            {
+                "name": "psych-up",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "brilliant-diamond-shining-pearl"
                 ]
             },
             {
                 "name": "shadow-ball",
                 "level_learned_at": 0,
                 "version_groups": [
+                    "brilliant-diamond-shining-pearl",
                     "sword-shield"
                 ]
             },
@@ -305,6 +416,7 @@
                 "name": "will-o-wisp",
                 "level_learned_at": 0,
                 "version_groups": [
+                    "brilliant-diamond-shining-pearl",
                     "sword-shield"
                 ]
             },
@@ -312,6 +424,7 @@
                 "name": "facade",
                 "level_learned_at": 0,
                 "version_groups": [
+                    "brilliant-diamond-shining-pearl",
                     "sword-shield"
                 ]
             },
@@ -337,9 +450,17 @@
                 ]
             },
             {
+                "name": "shock-wave",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "brilliant-diamond-shining-pearl"
+                ]
+            },
+            {
                 "name": "dark-pulse",
                 "level_learned_at": 0,
                 "version_groups": [
+                    "brilliant-diamond-shining-pearl",
                     "sword-shield"
                 ]
             },
@@ -347,7 +468,15 @@
                 "name": "nasty-plot",
                 "level_learned_at": 0,
                 "version_groups": [
+                    "brilliant-diamond-shining-pearl",
                     "sword-shield"
+                ]
+            },
+            {
+                "name": "charge-beam",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "brilliant-diamond-shining-pearl"
                 ]
             },
             {
@@ -396,6 +525,7 @@
                 "name": "volt-switch",
                 "level_learned_at": 0,
                 "version_groups": [
+                    "brilliant-diamond-shining-pearl",
                     "sword-shield"
                 ]
             },
@@ -421,16 +551,56 @@
                 ]
             }
         ],
-        "form-change": [
+        "tutor": [
             {
-                "name": "air-slash",
+                "name": "thunderbolt",
                 "level_learned_at": 0,
                 "version_groups": [
-                    "sword-shield"
+                    "legends-arceus"
                 ]
-            }
-        ],
-        "tutor": [
+            },
+            {
+                "name": "swift",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-arceus"
+                ]
+            },
+            {
+                "name": "rest",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-arceus"
+                ]
+            },
+            {
+                "name": "shadow-ball",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-arceus"
+                ]
+            },
+            {
+                "name": "dark-pulse",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-arceus"
+                ]
+            },
+            {
+                "name": "charge-beam",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-arceus"
+                ]
+            },
+            {
+                "name": "ominous-wind",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-arceus"
+                ]
+            },
             {
                 "name": "rising-voltage",
                 "level_learned_at": 0,
@@ -442,6 +612,17 @@
                 "name": "poltergeist",
                 "level_learned_at": 0,
                 "version_groups": [
+                    "sword-shield"
+                ]
+            }
+        ],
+        "form-change": [
+            {
+                "name": "air-slash",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "brilliant-diamond-shining-pearl",
+                    "legends-arceus",
                     "sword-shield"
                 ]
             }

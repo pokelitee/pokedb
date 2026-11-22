@@ -63,7 +63,8 @@
         "champions": "Lowers the target’s Defense by two stages."
     },
     "flavor_text": {
-        "scarlet-violet": "An earsplitting screech harshly lowers the target's Defense stat."
+        "scarlet-violet": "An earsplitting screech harshly lowers the target’s Defense stat.",
+        "legends-za": "The user emits a horrible screech that makes targets reflexively want to cover their ears. This lowers their Defense stats for a while."
     },
     "stat_changes": [
         {

@@ -63,7 +63,8 @@
         "champions": "Reduces damage from physical attacks by half."
     },
     "flavor_text": {
-        "scarlet-violet": "A wondrous wall of light is put up to reduce damage from physical moves for five turns."
+        "scarlet-violet": "A wondrous wall of light is put up to reduce damage from physical moves for five turns.",
+        "legends-za": "The user constructs a wondrous wall of light that will reduce damage taken from physical moves for a while. This effect continues even if the user is switched out."
     },
     "stat_changes": [],
     "machine": {

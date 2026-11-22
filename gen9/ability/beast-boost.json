@@ -20,5 +20,7 @@
         "mega-dimension": "Raises this Pokémon's highest stat by one stage when it faints another Pokémon.",
         "champions": "Raises this Pokémon's highest stat by one stage when it faints another Pokémon."
     },
-    "flavor_text": {}
+    "flavor_text": {
+        "scarlet-violet": "Boosts the Pokémon’s most proficient stat every time it knocks out a target."
+    }
 }

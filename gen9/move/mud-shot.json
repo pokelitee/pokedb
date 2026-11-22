@@ -63,7 +63,8 @@
         "champions": "Has a chance to lower the target’s Speed by one stage."
     },
     "flavor_text": {
-        "scarlet-violet": "The user attacks by hurling a blob of mud at the target. This also lowers the target's Speed stat."
+        "scarlet-violet": "The user attacks by hurling a blob of mud at the target. This also lowers the target’s Speed stat.",
+        "legends-za": "The user attacks by hurling a blob of mud at targets. This also makes targets move more slowly for a short time."
     },
     "stat_changes": [
         {

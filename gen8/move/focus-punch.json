@@ -57,6 +57,7 @@
     },
     "flavor_text": {
         "sword-shield": "The user focuses its mind before launching a punch. This move fails if the user is hit before it is used.",
+        "brilliant-diamond-shining-pearl": "The user focuses its mind before launching a punch. This move fails if the user is hit before it is used.",
         "legends-arceus": "The user focuses its mind before launching a punch. This move fails if the user is hit before it is used."
     },
     "stat_changes": [],
@@ -64,7 +65,7 @@
         "sword-shield": null,
         "the-isle-of-armor": null,
         "the-crown-tundra": null,
-        "brilliant-diamond-shining-pearl": null,
+        "brilliant-diamond-shining-pearl": "tm01",
         "legends-arceus": null
     },
     "metadata": {

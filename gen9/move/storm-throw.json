@@ -62,13 +62,15 @@
         "mega-dimension": "Always scores a critical hit.",
         "champions": "Always scores a critical hit."
     },
-    "flavor_text": {},
+    "flavor_text": {
+        "legends-za": "The user attacks by striking targets with a powerful blow. This move always lands a critical hit."
+    },
     "stat_changes": [],
     "machine": {
         "scarlet-violet": null,
         "the-teal-mask": null,
         "the-indigo-disk": null,
-        "legends-za": null,
+        "legends-za": "tm137",
         "mega-dimension": "tm137",
         "champions": null
     },

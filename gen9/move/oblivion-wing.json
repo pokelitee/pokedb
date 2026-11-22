@@ -62,7 +62,9 @@
         "mega-dimension": "Drains 75% of the damage inflicted to heal the user.",
         "champions": "Drains 75% of the damage inflicted to heal the user."
     },
-    "flavor_text": {},
+    "flavor_text": {
+        "legends-za": "The user unleashes a wave of destruction to absorb HP from targets and restore the user’s own HP."
+    },
     "stat_changes": [],
     "machine": {
         "scarlet-violet": null,

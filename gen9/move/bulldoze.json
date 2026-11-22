@@ -63,7 +63,8 @@
         "champions": "Has a chance to lower the target’s Speed by one stage."
     },
     "flavor_text": {
-        "scarlet-violet": "The user strikes everything around it by stomping down on the ground. This lowers the Speed stats of those hit."
+        "scarlet-violet": "The user strikes everything around it by stomping down on the ground. This lowers the Speed stats of those hit.",
+        "legends-za": "The user attacks targets by stomping on the ground. This also makes targets move more slowly for a short time."
     },
     "stat_changes": [
         {

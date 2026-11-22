@@ -57,6 +57,7 @@
     },
     "flavor_text": {
         "sword-shield": "The user endures any attack with at least 1 HP. Its chance of failing rises if it is used in succession.",
+        "brilliant-diamond-shining-pearl": "The user endures any attack with at least 1 HP. Its chance of failing rises if it is used in succession.",
         "legends-arceus": "The user endures any attack with at least 1 HP. Its chance of failing rises if it is used in succession."
     },
     "stat_changes": [],
@@ -64,7 +65,7 @@
         "sword-shield": "tr26",
         "the-isle-of-armor": null,
         "the-crown-tundra": null,
-        "brilliant-diamond-shining-pearl": null,
+        "brilliant-diamond-shining-pearl": "tm58",
         "legends-arceus": null
     },
     "metadata": {

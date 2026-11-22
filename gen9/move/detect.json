@@ -63,7 +63,8 @@
         "champions": "Prevents any moves from hitting the user this turn."
     },
     "flavor_text": {
-        "scarlet-violet": "This move enables the user to protect itself from all attacks. Its chance of failing rises if it is used in succession."
+        "scarlet-violet": "This move enables the user to protect itself from all attacks. Its chance of failing rises if it is used in succession.",
+        "legends-za": "The user takes on a protective stance that prevents incoming attacks from landing."
     },
     "stat_changes": [],
     "machine": {

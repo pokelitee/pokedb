@@ -63,7 +63,8 @@
         "champions": "Has a chance to lower the target’s accuracy by one stage."
     },
     "flavor_text": {
-        "scarlet-violet": "The user attacks by shooting muddy water at opposing Pokémon. This may also lower their accuracy."
+        "scarlet-violet": "The user attacks by shooting muddy water at opposing Pokémon. This may also lower their accuracy.",
+        "legends-za": "The user attacks by shooting muddy water at targets. This also makes targets move more slowly for a short time."
     },
     "stat_changes": [
         {
@@ -75,7 +76,7 @@
         "scarlet-violet": "tm209",
         "the-teal-mask": null,
         "the-indigo-disk": "tm209",
-        "legends-za": null,
+        "legends-za": "tm140",
         "mega-dimension": "tm140",
         "champions": null
     },

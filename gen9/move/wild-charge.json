@@ -63,7 +63,8 @@
         "champions": "User receives 1/4 the damage it inflicts in recoil."
     },
     "flavor_text": {
-        "scarlet-violet": "The user shrouds itself in electricity and smashes into its target. This also damages the user a little."
+        "scarlet-violet": "The user shrouds itself in electricity and smashes into the target. This also damages the user a little.",
+        "legends-za": "The user attacks by charging forward while cloaked in electricity. The user will also take some damage."
     },
     "stat_changes": [],
     "machine": {

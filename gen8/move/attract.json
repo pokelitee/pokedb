@@ -57,6 +57,7 @@
     },
     "flavor_text": {
         "sword-shield": "If it is the opposite gender of the user, the target becomes infatuated and less likely to attack.",
+        "brilliant-diamond-shining-pearl": "If it is the opposite gender of the user, the target becomes infatuated and less likely to attack.",
         "legends-arceus": "If it is the opposite gender of the user, the target becomes infatuated and less likely to attack."
     },
     "stat_changes": [],
@@ -64,7 +65,7 @@
         "sword-shield": "tm31",
         "the-isle-of-armor": null,
         "the-crown-tundra": null,
-        "brilliant-diamond-shining-pearl": null,
+        "brilliant-diamond-shining-pearl": "tm45",
         "legends-arceus": null
     },
     "metadata": {

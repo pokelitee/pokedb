@@ -647,64 +647,6 @@
                     "scarlet-violet"
                 ]
             }
-        ],
-        "egg": [
-            {
-                "name": "counter",
-                "level_learned_at": 0,
-                "version_groups": [
-                    "scarlet-violet"
-                ]
-            },
-            {
-                "name": "screech",
-                "level_learned_at": 0,
-                "version_groups": [
-                    "scarlet-violet"
-                ]
-            },
-            {
-                "name": "curse",
-                "level_learned_at": 0,
-                "version_groups": [
-                    "scarlet-violet"
-                ]
-            },
-            {
-                "name": "flail",
-                "level_learned_at": 0,
-                "version_groups": [
-                    "scarlet-violet"
-                ]
-            },
-            {
-                "name": "zap-cannon",
-                "level_learned_at": 0,
-                "version_groups": [
-                    "scarlet-violet"
-                ]
-            },
-            {
-                "name": "endure",
-                "level_learned_at": 0,
-                "version_groups": [
-                    "scarlet-violet"
-                ]
-            },
-            {
-                "name": "block",
-                "level_learned_at": 0,
-                "version_groups": [
-                    "scarlet-violet"
-                ]
-            },
-            {
-                "name": "wide-guard",
-                "level_learned_at": 0,
-                "version_groups": [
-                    "scarlet-violet"
-                ]
-            }
         ]
     },
     "base_happiness": 70,
@@ -783,7 +725,7 @@
                         "availability": "available",
                         "evolution_details": [
                             {
-                                "introduced_in_version_group": "sun-moon",
+                                "introduced_in_version_group": "legends-arceus",
                                 "version_groups": [
                                     "scarlet-violet",
                                     "the-teal-mask",
@@ -794,8 +736,8 @@
                                 ],
                                 "base_form": null,
                                 "evolved_form": null,
-                                "item": null,
-                                "trigger": "trade",
+                                "item": "linking-cord",
+                                "trigger": "use-item",
                                 "gender": null,
                                 "held_item": null,
                                 "known_move": null,

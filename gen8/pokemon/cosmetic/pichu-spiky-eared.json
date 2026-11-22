@@ -475,6 +475,78 @@
                 ]
             }
         ],
+        "tutor": [
+            {
+                "name": "thunder-punch",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-arceus"
+                ]
+            },
+            {
+                "name": "thunderbolt",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-arceus"
+                ]
+            },
+            {
+                "name": "swift",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-arceus"
+                ]
+            },
+            {
+                "name": "rest",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-arceus"
+                ]
+            },
+            {
+                "name": "iron-tail",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-arceus"
+                ]
+            },
+            {
+                "name": "volt-tackle",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-arceus"
+                ]
+            },
+            {
+                "name": "charge-beam",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-arceus"
+                ]
+            },
+            {
+                "name": "wild-charge",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-arceus"
+                ]
+            },
+            {
+                "name": "play-rough",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-arceus"
+                ]
+            },
+            {
+                "name": "baby-doll-eyes",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-arceus"
+                ]
+            }
+        ],
         "level-up": [
             {
                 "name": "tail-whip",
@@ -577,6 +649,16 @@
             {
                 "name": "nuzzle",
                 "level_learned_at": 12,
+                "version_groups": [
+                    "brilliant-diamond-shining-pearl",
+                    "sword-shield"
+                ]
+            }
+        ],
+        "light-ball-egg": [
+            {
+                "name": "volt-tackle",
+                "level_learned_at": 0,
                 "version_groups": [
                     "brilliant-diamond-shining-pearl",
                     "sword-shield"

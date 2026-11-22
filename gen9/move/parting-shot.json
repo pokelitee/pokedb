@@ -63,7 +63,8 @@
         "champions": "Lowers all targets’ Attack and Special Attack by one stage. Makes the user switch out."
     },
     "flavor_text": {
-        "scarlet-violet": "With a parting threat, the user lowers the target's Attack and Sp. Atk stats. Then it switches places with a party Pokémon in waiting."
+        "scarlet-violet": "With a parting threat, the user lowers the target’s Attack and Sp. Atk stats. Then it switches places with a party Pokémon in waiting.",
+        "legends-za": "The user intimidates targets with a parting threat before rushing back to its Trainer. This lowers targets’ Attack and Sp. Atk stats for a short time."
     },
     "stat_changes": [
         {

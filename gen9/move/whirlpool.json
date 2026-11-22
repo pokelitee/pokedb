@@ -63,7 +63,8 @@
         "champions": "Prevents the target from leaving battle and inflicts 1/16 its max HP in damage for 2-5 turns."
     },
     "flavor_text": {
-        "scarlet-violet": "The user traps the target inside a violent, swirling whirlpool that inflicts damage for four to five turns."
+        "scarlet-violet": "The user traps the target inside a violent, swirling whirlpool that inflicts damage for four to five turns.",
+        "legends-za": "The user summons a violent, swirling whirlpool to surround targets. Opponents within the whirlpool will take continual damage."
     },
     "stat_changes": [],
     "machine": {

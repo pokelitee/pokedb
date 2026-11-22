@@ -88,7 +88,215 @@
     },
     "base_experience": 306,
     "held_items": {},
-    "moves": {},
+    "moves": {
+        "tutor": [
+            {
+                "name": "flamethrower",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-arceus"
+                ]
+            },
+            {
+                "name": "ice-beam",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-arceus"
+                ]
+            },
+            {
+                "name": "hyper-beam",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-arceus"
+                ]
+            },
+            {
+                "name": "thunderbolt",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-arceus"
+                ]
+            },
+            {
+                "name": "swift",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-arceus"
+                ]
+            },
+            {
+                "name": "rest",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-arceus"
+                ]
+            },
+            {
+                "name": "rock-slide",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-arceus"
+                ]
+            },
+            {
+                "name": "outrage",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-arceus"
+                ]
+            },
+            {
+                "name": "rock-smash",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-arceus"
+                ]
+            },
+            {
+                "name": "aerial-ace",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-arceus"
+                ]
+            },
+            {
+                "name": "bulk-up",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-arceus"
+                ]
+            },
+            {
+                "name": "water-pulse",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-arceus"
+                ]
+            },
+            {
+                "name": "aqua-tail",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-arceus"
+                ]
+            },
+            {
+                "name": "earth-power",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-arceus"
+                ]
+            },
+            {
+                "name": "giga-impact",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-arceus"
+                ]
+            },
+            {
+                "name": "shadow-claw",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-arceus"
+                ]
+            },
+            {
+                "name": "draco-meteor",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-arceus"
+                ]
+            },
+            {
+                "name": "stone-edge",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-arceus"
+                ]
+            },
+            {
+                "name": "bulldoze",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-arceus"
+                ]
+            }
+        ],
+        "level-up": [
+            {
+                "name": "hydro-pump",
+                "level_learned_at": 55,
+                "version_groups": [
+                    "legends-arceus"
+                ]
+            },
+            {
+                "name": "slash",
+                "level_learned_at": 12,
+                "version_groups": [
+                    "legends-arceus"
+                ]
+            },
+            {
+                "name": "twister",
+                "level_learned_at": 1,
+                "version_groups": [
+                    "legends-arceus"
+                ]
+            },
+            {
+                "name": "ancient-power",
+                "level_learned_at": 6,
+                "version_groups": [
+                    "legends-arceus"
+                ]
+            },
+            {
+                "name": "dragon-claw",
+                "level_learned_at": 19,
+                "version_groups": [
+                    "legends-arceus"
+                ]
+            },
+            {
+                "name": "aqua-tail",
+                "level_learned_at": 47,
+                "version_groups": [
+                    "legends-arceus"
+                ]
+            },
+            {
+                "name": "dragon-pulse",
+                "level_learned_at": 36,
+                "version_groups": [
+                    "legends-arceus"
+                ]
+            },
+            {
+                "name": "power-gem",
+                "level_learned_at": 27,
+                "version_groups": [
+                    "legends-arceus"
+                ]
+            },
+            {
+                "name": "earth-power",
+                "level_learned_at": 42,
+                "version_groups": [
+                    "legends-arceus"
+                ]
+            },
+            {
+                "name": "spacial-rend",
+                "level_learned_at": 60,
+                "version_groups": [
+                    "legends-arceus"
+                ]
+            }
+        ]
+    },
     "base_happiness": 0,
     "capture_rate": 3,
     "hatch_counter": 120,

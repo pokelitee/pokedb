@@ -63,7 +63,8 @@
         "champions": "Has a chance to raise the user’s Defense by one stage."
     },
     "flavor_text": {
-        "scarlet-violet": "The target is hit with wings of steel. This may also boost the user's Defense stat."
+        "scarlet-violet": "The target is hit with wings of steel. This may also boost the user’s Defense stat.",
+        "legends-za": "The user attacks by bashing targets with hard wings. This may also boost the user’s Defense stat."
     },
     "stat_changes": [
         {

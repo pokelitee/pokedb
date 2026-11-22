@@ -57,6 +57,7 @@
     },
     "flavor_text": {
         "sword-shield": "The user polishes its body to reduce drag. This sharply raises the Speed stat.",
+        "brilliant-diamond-shining-pearl": "The user polishes its body to reduce drag. This sharply raises the Speed stat.",
         "legends-arceus": "The user polishes its body to reduce drag. This sharply raises the Speed stat."
     },
     "stat_changes": [
@@ -69,7 +70,7 @@
         "sword-shield": null,
         "the-isle-of-armor": null,
         "the-crown-tundra": null,
-        "brilliant-diamond-shining-pearl": null,
+        "brilliant-diamond-shining-pearl": "tm69",
         "legends-arceus": null
     },
     "metadata": {

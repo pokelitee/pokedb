@@ -63,7 +63,8 @@
         "champions": "Has a chance to lower the target’s Attack by one stage."
     },
     "flavor_text": {
-        "scarlet-violet": "The user attacks by playing rough with the target. This may also lower the target's Attack stat."
+        "scarlet-violet": "The user attacks by playing rough with the target. This may also lower the target’s Attack stat.",
+        "legends-za": "The user attacks by playing rough. This may also lower targets’ Attack stats."
     },
     "stat_changes": [
         {

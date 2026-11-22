@@ -57,6 +57,7 @@
     },
     "flavor_text": {
         "sword-shield": "The user attacks with a swift chop. It can also break barriers, such as Light Screen and Reflect.",
+        "brilliant-diamond-shining-pearl": "The user attacks with a swift chop. It can also break barriers, such as Light Screen and Reflect.",
         "legends-arceus": "The user attacks with a swift chop. It can also break barriers, such as Light Screen and Reflect."
     },
     "stat_changes": [],
@@ -64,7 +65,7 @@
         "sword-shield": "tm43",
         "the-isle-of-armor": null,
         "the-crown-tundra": null,
-        "brilliant-diamond-shining-pearl": null,
+        "brilliant-diamond-shining-pearl": "tm31",
         "legends-arceus": null
     },
     "metadata": {

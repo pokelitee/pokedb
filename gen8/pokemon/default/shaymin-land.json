@@ -83,6 +83,162 @@
     "base_experience": 270,
     "held_items": {},
     "moves": {
+        "machine": [
+            {
+                "name": "swords-dance",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "brilliant-diamond-shining-pearl"
+                ]
+            },
+            {
+                "name": "hyper-beam",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "brilliant-diamond-shining-pearl"
+                ]
+            },
+            {
+                "name": "solar-beam",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "brilliant-diamond-shining-pearl"
+                ]
+            },
+            {
+                "name": "psychic",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "brilliant-diamond-shining-pearl"
+                ]
+            },
+            {
+                "name": "double-team",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "brilliant-diamond-shining-pearl"
+                ]
+            },
+            {
+                "name": "flash",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "brilliant-diamond-shining-pearl"
+                ]
+            },
+            {
+                "name": "rest",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "brilliant-diamond-shining-pearl"
+                ]
+            },
+            {
+                "name": "substitute",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "brilliant-diamond-shining-pearl"
+                ]
+            },
+            {
+                "name": "protect",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "brilliant-diamond-shining-pearl"
+                ]
+            },
+            {
+                "name": "giga-drain",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "brilliant-diamond-shining-pearl"
+                ]
+            },
+            {
+                "name": "endure",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "brilliant-diamond-shining-pearl"
+                ]
+            },
+            {
+                "name": "swagger",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "brilliant-diamond-shining-pearl"
+                ]
+            },
+            {
+                "name": "sleep-talk",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "brilliant-diamond-shining-pearl"
+                ]
+            },
+            {
+                "name": "safeguard",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "brilliant-diamond-shining-pearl"
+                ]
+            },
+            {
+                "name": "sunny-day",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "brilliant-diamond-shining-pearl"
+                ]
+            },
+            {
+                "name": "psych-up",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "brilliant-diamond-shining-pearl"
+                ]
+            },
+            {
+                "name": "facade",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "brilliant-diamond-shining-pearl"
+                ]
+            },
+            {
+                "name": "bullet-seed",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "brilliant-diamond-shining-pearl"
+                ]
+            },
+            {
+                "name": "energy-ball",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "brilliant-diamond-shining-pearl"
+                ]
+            },
+            {
+                "name": "giga-impact",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "brilliant-diamond-shining-pearl"
+                ]
+            },
+            {
+                "name": "grass-knot",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "brilliant-diamond-shining-pearl"
+                ]
+            },
+            {
+                "name": "dazzling-gleam",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "brilliant-diamond-shining-pearl"
+                ]
+            }
+        ],
         "tutor": [
             {
                 "name": "hyper-beam",
@@ -185,6 +341,20 @@
         ],
         "level-up": [
             {
+                "name": "leech-seed",
+                "level_learned_at": 19,
+                "version_groups": [
+                    "brilliant-diamond-shining-pearl"
+                ]
+            },
+            {
+                "name": "growth",
+                "level_learned_at": 1,
+                "version_groups": [
+                    "brilliant-diamond-shining-pearl"
+                ]
+            },
+            {
                 "name": "sleep-powder",
                 "level_learned_at": 12,
                 "version_groups": [
@@ -206,10 +376,73 @@
                 ]
             },
             {
+                "name": "sweet-kiss",
+                "level_learned_at": 82,
+                "version_groups": [
+                    "brilliant-diamond-shining-pearl"
+                ]
+            },
+            {
+                "name": "sweet-scent",
+                "level_learned_at": 37,
+                "version_groups": [
+                    "brilliant-diamond-shining-pearl"
+                ]
+            },
+            {
+                "name": "synthesis",
+                "level_learned_at": 28,
+                "version_groups": [
+                    "brilliant-diamond-shining-pearl"
+                ]
+            },
+            {
+                "name": "aromatherapy",
+                "level_learned_at": 64,
+                "version_groups": [
+                    "brilliant-diamond-shining-pearl"
+                ]
+            },
+            {
+                "name": "magical-leaf",
+                "level_learned_at": 10,
+                "version_groups": [
+                    "brilliant-diamond-shining-pearl"
+                ]
+            },
+            {
+                "name": "healing-wish",
+                "level_learned_at": 46,
+                "version_groups": [
+                    "brilliant-diamond-shining-pearl"
+                ]
+            },
+            {
+                "name": "healing-wish",
+                "level_learned_at": 91,
+                "version_groups": [
+                    "brilliant-diamond-shining-pearl"
+                ]
+            },
+            {
+                "name": "worry-seed",
+                "level_learned_at": 55,
+                "version_groups": [
+                    "brilliant-diamond-shining-pearl"
+                ]
+            },
+            {
                 "name": "air-slash",
                 "level_learned_at": 19,
                 "version_groups": [
                     "legends-arceus"
+                ]
+            },
+            {
+                "name": "energy-ball",
+                "level_learned_at": 73,
+                "version_groups": [
+                    "brilliant-diamond-shining-pearl"
                 ]
             },
             {
@@ -224,6 +457,13 @@
                 "level_learned_at": 46,
                 "version_groups": [
                     "legends-arceus"
+                ]
+            },
+            {
+                "name": "seed-flare",
+                "level_learned_at": 100,
+                "version_groups": [
+                    "brilliant-diamond-shining-pearl"
                 ]
             },
             {

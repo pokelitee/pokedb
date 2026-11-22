@@ -228,13 +228,6 @@
                 ]
             },
             {
-                "name": "reversal",
-                "level_learned_at": 0,
-                "version_groups": [
-                    "scarlet-violet"
-                ]
-            },
-            {
                 "name": "spite",
                 "level_learned_at": 0,
                 "version_groups": [
@@ -243,13 +236,6 @@
             },
             {
                 "name": "protect",
-                "level_learned_at": 0,
-                "version_groups": [
-                    "scarlet-violet"
-                ]
-            },
-            {
-                "name": "scary-face",
                 "level_learned_at": 0,
                 "version_groups": [
                     "scarlet-violet"
@@ -319,28 +305,7 @@
                 ]
             },
             {
-                "name": "focus-punch",
-                "level_learned_at": 0,
-                "version_groups": [
-                    "scarlet-violet"
-                ]
-            },
-            {
-                "name": "taunt",
-                "level_learned_at": 0,
-                "version_groups": [
-                    "scarlet-violet"
-                ]
-            },
-            {
                 "name": "helping-hand",
-                "level_learned_at": 0,
-                "version_groups": [
-                    "scarlet-violet"
-                ]
-            },
-            {
-                "name": "brick-break",
                 "level_learned_at": 0,
                 "version_groups": [
                     "scarlet-violet"
@@ -375,13 +340,6 @@
                 ]
             },
             {
-                "name": "rock-tomb",
-                "level_learned_at": 0,
-                "version_groups": [
-                    "scarlet-violet"
-                ]
-            },
-            {
                 "name": "bullet-seed",
                 "level_learned_at": 0,
                 "version_groups": [
@@ -397,13 +355,6 @@
             },
             {
                 "name": "frenzy-plant",
-                "level_learned_at": 0,
-                "version_groups": [
-                    "scarlet-violet"
-                ]
-            },
-            {
-                "name": "bulk-up",
                 "level_learned_at": 0,
                 "version_groups": [
                     "scarlet-violet"
@@ -431,20 +382,6 @@
                 ]
             },
             {
-                "name": "close-combat",
-                "level_learned_at": 0,
-                "version_groups": [
-                    "scarlet-violet"
-                ]
-            },
-            {
-                "name": "aura-sphere",
-                "level_learned_at": 0,
-                "version_groups": [
-                    "scarlet-violet"
-                ]
-            },
-            {
                 "name": "seed-bomb",
                 "level_learned_at": 0,
                 "version_groups": [
@@ -453,13 +390,6 @@
             },
             {
                 "name": "air-slash",
-                "level_learned_at": 0,
-                "version_groups": [
-                    "scarlet-violet"
-                ]
-            },
-            {
-                "name": "focus-blast",
                 "level_learned_at": 0,
                 "version_groups": [
                     "scarlet-violet"
@@ -599,13 +529,6 @@
                 ]
             },
             {
-                "name": "coaching",
-                "level_learned_at": 0,
-                "version_groups": [
-                    "scarlet-violet"
-                ]
-            },
-            {
                 "name": "dual-wingbeat",
                 "level_learned_at": 0,
                 "version_groups": [
@@ -621,13 +544,6 @@
             },
             {
                 "name": "trailblaze",
-                "level_learned_at": 0,
-                "version_groups": [
-                    "scarlet-violet"
-                ]
-            },
-            {
-                "name": "upper-hand",
                 "level_learned_at": 0,
                 "version_groups": [
                     "scarlet-violet"
@@ -1228,43 +1144,6 @@
             {
                 "name": "leafage",
                 "level_learned_at": 1,
-                "version_groups": [
-                    "scarlet-violet"
-                ]
-            }
-        ],
-        "egg": [
-            {
-                "name": "double-team",
-                "level_learned_at": 0,
-                "version_groups": [
-                    "scarlet-violet"
-                ]
-            },
-            {
-                "name": "confuse-ray",
-                "level_learned_at": 0,
-                "version_groups": [
-                    "scarlet-violet"
-                ]
-            },
-            {
-                "name": "knock-off",
-                "level_learned_at": 0,
-                "version_groups": [
-                    "scarlet-violet"
-                ]
-            },
-            {
-                "name": "roost",
-                "level_learned_at": 0,
-                "version_groups": [
-                    "scarlet-violet"
-                ]
-            },
-            {
-                "name": "defog",
-                "level_learned_at": 0,
                 "version_groups": [
                     "scarlet-violet"
                 ]

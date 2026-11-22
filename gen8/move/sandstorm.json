@@ -57,6 +57,7 @@
     },
     "flavor_text": {
         "sword-shield": "A five-turn sandstorm is summoned to hurt all combatants except Rock, Ground, and Steel types. It raises the Sp. Def stat of Rock types.",
+        "brilliant-diamond-shining-pearl": "A five-turn sandstorm is summoned to hurt all combatants except Rock, Ground, and Steel types. It raises the Sp. Def stat of Rock types.",
         "legends-arceus": "A five-turn sandstorm is summoned to hurt all combatants except Rock, Ground, and Steel types. It raises the Sp. Def stat of Rock types."
     },
     "stat_changes": [],
@@ -64,7 +65,7 @@
         "sword-shield": "tm32",
         "the-isle-of-armor": null,
         "the-crown-tundra": null,
-        "brilliant-diamond-shining-pearl": null,
+        "brilliant-diamond-shining-pearl": "tm37",
         "legends-arceus": null
     },
     "metadata": {

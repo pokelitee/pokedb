@@ -57,6 +57,7 @@
     },
     "flavor_text": {
         "sword-shield": "The user summons a heavy rain that falls for five turns, powering up Water-type moves. It lowers the power of Fire-type moves.",
+        "brilliant-diamond-shining-pearl": "The user summons a heavy rain that falls for five turns, powering up Water-type moves. It lowers the power of Fire-type moves.",
         "legends-arceus": "The user summons a heavy rain that falls for five turns, powering up Water-type moves. It lowers the power of Fire-type moves."
     },
     "stat_changes": [],
@@ -64,7 +65,7 @@
         "sword-shield": "tm33",
         "the-isle-of-armor": null,
         "the-crown-tundra": null,
-        "brilliant-diamond-shining-pearl": null,
+        "brilliant-diamond-shining-pearl": "tm18",
         "legends-arceus": null
     },
     "metadata": {

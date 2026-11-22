@@ -140,14 +140,14 @@
             },
             {
                 "name": "leer",
-                "level_learned_at": 0,
+                "level_learned_at": 1,
                 "version_groups": [
                     "scarlet-violet"
                 ]
             },
             {
                 "name": "quick-attack",
-                "level_learned_at": 0,
+                "level_learned_at": 1,
                 "version_groups": [
                     "scarlet-violet"
                 ]
@@ -161,7 +161,7 @@
             },
             {
                 "name": "helping-hand",
-                "level_learned_at": 0,
+                "level_learned_at": 1,
                 "version_groups": [
                     "scarlet-violet"
                 ]
@@ -224,7 +224,7 @@
             },
             {
                 "name": "work-up",
-                "level_learned_at": 0,
+                "level_learned_at": 1,
                 "version_groups": [
                     "scarlet-violet"
                 ]
@@ -568,7 +568,7 @@
                 ]
             }
         ],
-        "tutor": [
+        "reminder": [
             {
                 "name": "quash",
                 "level_learned_at": 0,

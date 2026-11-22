@@ -57,6 +57,7 @@
     },
     "flavor_text": {
         "sword-shield": "The user attacks the target at full power. The attack’s recoil harshly lowers the user’s Sp. Atk stat.",
+        "brilliant-diamond-shining-pearl": "The user attacks the target at full power. The attack’s recoil harshly lowers the user’s Sp. Atk stat.",
         "legends-arceus": "The user attacks the target at full power. The recoil from this move lowers the user’s offensive stats."
     },
     "stat_changes": [
@@ -69,7 +70,7 @@
         "sword-shield": "tr43",
         "the-isle-of-armor": null,
         "the-crown-tundra": null,
-        "brilliant-diamond-shining-pearl": null,
+        "brilliant-diamond-shining-pearl": "tm50",
         "legends-arceus": null
     },
     "metadata": {

@@ -57,14 +57,15 @@
     },
     "flavor_text": {
         "sword-shield": "A nutrient-draining attack. The user’s HP is restored by half the damage taken by the target.",
-        "legends-arceus": "A nutrient-draining attack. The user's HP is restored by half the damage taken by the target."
+        "brilliant-diamond-shining-pearl": "A nutrient-draining attack. The user’s HP is restored by half the damage taken by the target.",
+        "legends-arceus": "A nutrient-draining attack. The user’s HP is restored by half the damage taken by the target."
     },
     "stat_changes": [],
     "machine": {
         "sword-shield": "tm28",
         "the-isle-of-armor": null,
         "the-crown-tundra": null,
-        "brilliant-diamond-shining-pearl": null,
+        "brilliant-diamond-shining-pearl": "tm19",
         "legends-arceus": null
     },
     "metadata": {

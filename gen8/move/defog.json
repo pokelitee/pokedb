@@ -57,7 +57,8 @@
     },
     "flavor_text": {
         "sword-shield": "A strong wind blows away the target’s barriers such as Reflect or Light Screen. This also lowers the target’s evasiveness.",
-        "legends-arceus": "A strong wind blows away the target's barriers such as Reflect or Light Screen. This also lowers the target's evasiveness."
+        "brilliant-diamond-shining-pearl": "A strong wind blows away the target’s barriers, such as Reflect or Light Screen, and lowers their evasiveness. It’s also one of the Pokétch’s hidden moves.",
+        "legends-arceus": "A strong wind blows away the target’s barriers such as Reflect or Light Screen. This also lowers the target’s evasiveness."
     },
     "stat_changes": [
         {
@@ -69,7 +70,7 @@
         "sword-shield": null,
         "the-isle-of-armor": null,
         "the-crown-tundra": null,
-        "brilliant-diamond-shining-pearl": "hm05",
+        "brilliant-diamond-shining-pearl": "tm97",
         "legends-arceus": null
     },
     "metadata": {

@@ -62,7 +62,9 @@
         "mega-dimension": "Hits twice in one turn.",
         "champions": "Hits twice in one turn."
     },
-    "flavor_text": {},
+    "flavor_text": {
+        "legends-za": "The user attacks by spinning itself around the hex nut in its chest, striking targets twice with its arms, one after another. This may also make targets flinch."
+    },
     "stat_changes": [],
     "machine": {
         "scarlet-violet": null,

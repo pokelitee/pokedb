@@ -57,14 +57,15 @@
     },
     "flavor_text": {
         "sword-shield": "The user stores power, then attacks. If the user moves after the target, this attack’s power will be doubled.",
-        "legends-arceus": "The user stores power, then attacks. If the user moves after the target, this attack's power will be doubled."
+        "brilliant-diamond-shining-pearl": "The user stores power, then attacks. If the user moves after the target, this attack’s power will be doubled.",
+        "legends-arceus": "The user stores power, then attacks. If the user moves after the target, this attack’s power will be doubled."
     },
     "stat_changes": [],
     "machine": {
         "sword-shield": "tm57",
         "the-isle-of-armor": null,
         "the-crown-tundra": null,
-        "brilliant-diamond-shining-pearl": null,
+        "brilliant-diamond-shining-pearl": "tm66",
         "legends-arceus": null
     },
     "metadata": {

@@ -621,6 +621,15 @@
                     "scarlet-violet"
                 ]
             }
+        ],
+        "reminder": [
+            {
+                "name": "growth",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "scarlet-violet"
+                ]
+            }
         ]
     },
     "base_happiness": 70,

@@ -63,14 +63,15 @@
         "champions": "Hits three times, increasing power by 100% with each successful hit."
     },
     "flavor_text": {
-        "scarlet-violet": "A consecutive three-kick attack that becomes more powerful with each successful hit."
+        "scarlet-violet": "A consecutive three-kick attack that becomes more powerful with each successful hit.",
+        "legends-za": "The user attacks with three kicks, one after the other. The range of these attacks grow wider each time the user jumps up to unleash a kick."
     },
     "stat_changes": [],
     "machine": {
         "scarlet-violet": "tm212",
         "the-teal-mask": null,
         "the-indigo-disk": "tm212",
-        "legends-za": null,
+        "legends-za": "tm144",
         "mega-dimension": "tm144",
         "champions": null
     },

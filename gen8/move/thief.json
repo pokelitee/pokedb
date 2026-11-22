@@ -57,14 +57,15 @@
     },
     "flavor_text": {
         "sword-shield": "The user attacks and steals the target’s held item simultaneously. The user can’t steal anything if it already holds an item.",
-        "legends-arceus": "The user attacks and steals the target's held item simultaneously. The user can't steal anything if it already holds an item."
+        "brilliant-diamond-shining-pearl": "The user attacks and steals the target’s held item simultaneously. The user can’t steal anything if it already holds an item.",
+        "legends-arceus": "The user attacks and steals the target’s held item simultaneously. The user can’t steal anything if it already holds an item."
     },
     "stat_changes": [],
     "machine": {
         "sword-shield": "tm23",
         "the-isle-of-armor": null,
         "the-crown-tundra": null,
-        "brilliant-diamond-shining-pearl": null,
+        "brilliant-diamond-shining-pearl": "tm46",
         "legends-arceus": null
     },
     "metadata": {

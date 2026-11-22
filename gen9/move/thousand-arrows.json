@@ -62,7 +62,9 @@
         "mega-dimension": "Grounds the target, and hits even Flying-type or levitating Pokémon.",
         "champions": "Grounds the target, and hits even Flying-type or levitating Pokémon."
     },
-    "flavor_text": {},
+    "flavor_text": {
+        "legends-za": "The user attacks by generating countless arrows from its internal energy and raining them down upon targets. Even Flying-type Pokémon will be hit by this move."
+    },
     "stat_changes": [],
     "machine": {
         "scarlet-violet": null,

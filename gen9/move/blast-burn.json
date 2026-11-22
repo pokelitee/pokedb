@@ -63,14 +63,15 @@
         "champions": "User foregoes its next turn to recharge."
     },
     "flavor_text": {
-        "scarlet-violet": "The target is razed by a fiery explosion. The user can't move on the next turn."
+        "scarlet-violet": "The target is razed by a fiery explosion. The user can’t move on the next turn.",
+        "legends-za": "The user attacks by razing targets with a fiery explosion. The recoil will leave the user unable to move for a short time."
     },
     "stat_changes": [],
     "machine": {
         "scarlet-violet": "tm153",
         "the-teal-mask": null,
         "the-indigo-disk": "tm153",
-        "legends-za": null,
+        "legends-za": "tm158",
         "mega-dimension": "tm158",
         "champions": null
     },

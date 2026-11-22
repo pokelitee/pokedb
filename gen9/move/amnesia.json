@@ -63,7 +63,8 @@
         "champions": "Raises the user’s Special Defense by two stages."
     },
     "flavor_text": {
-        "scarlet-violet": "The user temporarily empties its mind to forget its concerns. This sharply boosts the user's Sp. Def stat."
+        "scarlet-violet": "The user temporarily empties its mind to forget its concerns. This sharply boosts the user’s Sp. Def stat.",
+        "legends-za": "The user boosts its Sp. Def stat for a while by temporarily emptying its mind to forget all concerns."
     },
     "stat_changes": [
         {

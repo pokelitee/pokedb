@@ -11,7 +11,23 @@
             "variant"
         ],
         "resource_provenance": {
+            "pokemon": {
+                "version": "2.0.0",
+                "commit": "209329c4fab81432104d2c293442d5fd7a819a06",
+                "dependencies": {
+                    "requests": "2.34.2",
+                    "tqdm": "4.70.1"
+                }
+            },
             "cosmetic": {
+                "version": "2.0.0",
+                "commit": "209329c4fab81432104d2c293442d5fd7a819a06",
+                "dependencies": {
+                    "requests": "2.34.2",
+                    "tqdm": "4.70.1"
+                }
+            },
+            "transformation": {
                 "version": "2.0.0",
                 "commit": "209329c4fab81432104d2c293442d5fd7a819a06",
                 "dependencies": {
@@ -27,7 +43,7 @@
                     "tqdm": "4.70.1"
                 }
             },
-            "ability": {
+            "move": {
                 "version": "2.0.0",
                 "commit": "209329c4fab81432104d2c293442d5fd7a819a06",
                 "dependencies": {
@@ -35,7 +51,7 @@
                     "tqdm": "4.70.1"
                 }
             },
-            "move": {
+            "ability": {
                 "version": "2.0.0",
                 "commit": "209329c4fab81432104d2c293442d5fd7a819a06",
                 "dependencies": {
@@ -50,25 +66,9 @@
                     "requests": "2.34.2",
                     "tqdm": "4.70.1"
                 }
-            },
-            "pokemon": {
-                "version": "2.0.0",
-                "commit": "209329c4fab81432104d2c293442d5fd7a819a06",
-                "dependencies": {
-                    "requests": "2.34.2",
-                    "tqdm": "4.70.1"
-                }
-            },
-            "transformation": {
-                "version": "2.0.0",
-                "commit": "209329c4fab81432104d2c293442d5fd7a819a06",
-                "dependencies": {
-                    "requests": "2.34.2",
-                    "tqdm": "4.70.1"
-                }
             }
         },
-        "content_sha256": "e5added0942f94bb2c2da59b5597977439791ec4a0fddf466f4899e8b40a48fb",
+        "content_sha256": "974eadc04577ded766d50603f2950855ef1a36ac6404f1b614707b827d62376a",
         "source": "pokeapi",
         "api_base_url": "https://pokeapi.co/api/v2/",
         "is_historical": true,
@@ -86,7 +86,7 @@
             "ultra-moon",
             "ultra-sun"
         ],
-        "created_at": "2026-10-18T04:10:02.845503+00:00",
+        "created_at": "2026-11-22T06:17:51.256990+00:00",
         "counts": {
             "ability": 293,
             "move": 760,

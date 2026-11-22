@@ -63,7 +63,8 @@
         "champions": "Heals the user for ½ its max HP, or ⅔ during a sandstorm."
     },
     "flavor_text": {
-        "scarlet-violet": "The user restores its own HP by up to half its max HP. It regains more HP in a sandstorm."
+        "scarlet-violet": "The user restores its own HP by up to half its max HP. It regains more HP in a sandstorm.",
+        "legends-za": "The user restores some HP by kicking up a cloud of sand from its surroundings, then absorbing the sand into itself."
     },
     "stat_changes": [],
     "machine": {

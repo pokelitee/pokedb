@@ -63,14 +63,15 @@
         "champions": "Inflicts regular damage with no additional effect."
     },
     "flavor_text": {
-        "scarlet-violet": "The user attacks by slamming a barrage of hard-shelled seeds down on the target from above."
+        "scarlet-violet": "The user attacks by slamming a barrage of hard-shelled seeds down on the target from above.",
+        "legends-za": "The user attacks by slamming a barrage of large, hard- shelled seeds down on targets from above."
     },
     "stat_changes": [],
     "machine": {
         "scarlet-violet": "tm71",
         "the-teal-mask": null,
         "the-indigo-disk": null,
-        "legends-za": null,
+        "legends-za": "tm128",
         "mega-dimension": "tm128",
         "champions": null
     },

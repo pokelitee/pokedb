@@ -63,7 +63,8 @@
         "champions": "Has a chance to raise all of the user’s stats by one stage."
     },
     "flavor_text": {
-        "scarlet-violet": "The user attacks with a prehistoric power. This may also boost all the user's stats at once."
+        "scarlet-violet": "The user attacks with a prehistoric power. This may also boost all the user’s stats at once.",
+        "legends-za": "The user attacks with a prehistoric power. This may also boost all the user’s stats at once."
     },
     "stat_changes": [
         {
@@ -91,7 +92,7 @@
         "scarlet-violet": null,
         "the-teal-mask": null,
         "the-indigo-disk": null,
-        "legends-za": null,
+        "legends-za": "tm120",
         "mega-dimension": "tm120",
         "champions": null
     },

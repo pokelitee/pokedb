@@ -62,7 +62,9 @@
         "mega-dimension": "User foregoes its next turn to recharge.",
         "champions": "User foregoes its next turn to recharge."
     },
-    "flavor_text": {},
+    "flavor_text": {
+        "legends-za": "The user attacks wildly with its thick leek. However, this also makes the user stagger, leaving it unable to move for a short time."
+    },
     "stat_changes": [],
     "machine": {
         "scarlet-violet": null,

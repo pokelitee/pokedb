@@ -63,7 +63,8 @@
         "champions": "Lowers the target’s Speed by one stage."
     },
     "flavor_text": {
-        "scarlet-violet": "The user captures opposing Pokémon in an electric net to inflict damage. This also lowers their Speed stats."
+        "scarlet-violet": "The user captures opposing Pokémon in an electric net to inflict damage. This also lowers their Speed stats.",
+        "legends-za": "The user attacks by catching targets in an electrified net. This also makes targets move more slowly for a short time."
     },
     "stat_changes": [
         {

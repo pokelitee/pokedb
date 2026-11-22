@@ -57,6 +57,7 @@
     },
     "flavor_text": {
         "sword-shield": "The power of this attack move is doubled if the user has been hurt by the target in the same turn.",
+        "brilliant-diamond-shining-pearl": "The power of this attack move is doubled if the user has been hurt by the target in the same turn.",
         "legends-arceus": "The power of this attack move is doubled if the user has been hurt by the target in the same turn."
     },
     "stat_changes": [],
@@ -64,7 +65,7 @@
         "sword-shield": "tm64",
         "the-isle-of-armor": null,
         "the-crown-tundra": null,
-        "brilliant-diamond-shining-pearl": null,
+        "brilliant-diamond-shining-pearl": "tm72",
         "legends-arceus": null
     },
     "metadata": {

@@ -63,14 +63,15 @@
         "champions": "Never misses."
     },
     "flavor_text": {
-        "scarlet-violet": "The user throws a punch from the shadows. This attack never misses."
+        "scarlet-violet": "The user throws a punch from the shadows. This attack never misses.",
+        "legends-za": "The user attacks by hiding in shadows and then throwing out a quick punch."
     },
     "stat_changes": [],
     "machine": {
         "scarlet-violet": null,
         "the-teal-mask": null,
         "the-indigo-disk": null,
-        "legends-za": null,
+        "legends-za": "tm118",
         "mega-dimension": "tm118",
         "champions": null
     },

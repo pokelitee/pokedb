@@ -57,6 +57,7 @@
     },
     "flavor_text": {
         "sword-shield": "The target is attacked with an intense blast of all-consuming fire. This may also leave the target with a burn.",
+        "brilliant-diamond-shining-pearl": "The target is attacked with an intense blast of all-consuming fire. This may also leave the target with a burn.",
         "legends-arceus": "The target is attacked with an intense blast of all-consuming fire. This may also leave the target with a burn."
     },
     "stat_changes": [],
@@ -64,7 +65,7 @@
         "sword-shield": "tr15",
         "the-isle-of-armor": null,
         "the-crown-tundra": null,
-        "brilliant-diamond-shining-pearl": null,
+        "brilliant-diamond-shining-pearl": "tm38",
         "legends-arceus": null
     },
     "metadata": {

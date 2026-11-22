@@ -57,6 +57,7 @@
     },
     "flavor_text": {
         "sword-shield": "The target is scared off, and a different Pokémon is dragged out. In the wild, this ends a battle against a single Pokémon.",
+        "brilliant-diamond-shining-pearl": "The target is scared off, and a different Pokémon is dragged out. In the wild, this ends a battle against a single Pokémon.",
         "legends-arceus": "The target is scared off, and a different Pokémon is dragged out. In the wild, this ends a battle against a single Pokémon."
     },
     "stat_changes": [],
@@ -64,7 +65,7 @@
         "sword-shield": null,
         "the-isle-of-armor": null,
         "the-crown-tundra": null,
-        "brilliant-diamond-shining-pearl": null,
+        "brilliant-diamond-shining-pearl": "tm05",
         "legends-arceus": null
     },
     "metadata": {

@@ -63,14 +63,15 @@
         "champions": "Can only be used as the first move after the user enters battle."
     },
     "flavor_text": {
-        "scarlet-violet": "Although this move has great power, it works only on the first turn each time the user enters battle."
+        "scarlet-violet": "Although this move has great power, it works only on the first turn each time the user enters battle.",
+        "legends-za": "The user attacks with tremendous power, but this move only succeeds if it is used first thing upon the user entering a battle."
     },
     "stat_changes": [],
     "machine": {
         "scarlet-violet": null,
         "the-teal-mask": null,
         "the-indigo-disk": null,
-        "legends-za": null,
+        "legends-za": "tm142",
         "mega-dimension": "tm142",
         "champions": null
     },

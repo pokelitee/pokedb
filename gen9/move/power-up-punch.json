@@ -62,7 +62,9 @@
         "mega-dimension": "Raises the user’s Attack by one stage after inflicting damage.",
         "champions": "Raises the user’s Attack by one stage after inflicting damage."
     },
-    "flavor_text": {},
+    "flavor_text": {
+        "legends-za": "The user attacks targets with a punch that will make its own fist tougher. This boosts the user’s Attack stat for a short time."
+    },
     "stat_changes": [
         {
             "change": 1,

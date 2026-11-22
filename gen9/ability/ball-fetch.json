@@ -20,5 +20,7 @@
         "mega-dimension": "If the Pokémon is not holding an item, it will fetch the Poké Ball from the first failed throw of the battle.",
         "champions": "If the Pokémon is not holding an item, it will fetch the Poké Ball from the first failed throw of the battle."
     },
-    "flavor_text": {}
+    "flavor_text": {
+        "scarlet-violet": "If the Pokémon is not holding an item, it will fetch the Poké Ball from the first failed throw of the battle."
+    }
 }

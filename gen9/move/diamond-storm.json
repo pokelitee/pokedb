@@ -63,7 +63,8 @@
         "champions": "Has a chance to raise the user’s Defense by two stages for each target hit."
     },
     "flavor_text": {
-        "scarlet-violet": "The user whips up a storm of diamonds to damage opposing Pokémon. This may also sharply boost the user's Defense stat."
+        "scarlet-violet": "The user whips up a storm of diamonds to damage opposing Pokémon. This may also sharply boost the user’s Defense stat.",
+        "legends-za": "The user attacks by engulfing targets in a storm of diamonds. This may also boost the user’s Defense stat."
     },
     "stat_changes": [
         {

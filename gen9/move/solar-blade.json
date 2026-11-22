@@ -63,14 +63,15 @@
         "champions": "Requires a turn to charge before attacking."
     },
     "flavor_text": {
-        "scarlet-violet": "The user gathers light on the first turn, then fills a blade with the light's energy and attacks on the next turn."
+        "scarlet-violet": "The user gathers light on the first turn, then fills a blade with the light’s energy and attacks on the next turn.",
+        "legends-za": "The user attacks by gathering a great deal of light, then funneling it into a huge blade to swing at its targets. This move takes some time to carry out."
     },
     "stat_changes": [],
     "machine": {
         "scarlet-violet": "tm190",
         "the-teal-mask": "tm190",
         "the-indigo-disk": "tm190",
-        "legends-za": null,
+        "legends-za": "tm152",
         "mega-dimension": "tm152",
         "champions": null
     },

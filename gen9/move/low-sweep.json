@@ -63,7 +63,8 @@
         "champions": "Lowers the target’s Speed by one stage."
     },
     "flavor_text": {
-        "scarlet-violet": "The user makes a swift attack on the target's legs, which lowers the target's Speed stat."
+        "scarlet-violet": "The user makes a swift attack on the target’s legs, which lowers the target’s Speed stat.",
+        "legends-za": "The user attacks targets with a swift move aimed at their legs. This also makes targets move more slowly for a short time."
     },
     "stat_changes": [
         {
@@ -75,7 +76,7 @@
         "scarlet-violet": "tm39",
         "the-teal-mask": null,
         "the-indigo-disk": "tm39",
-        "legends-za": null,
+        "legends-za": "tm113",
         "mega-dimension": "tm113",
         "champions": null
     },

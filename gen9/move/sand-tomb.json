@@ -63,7 +63,8 @@
         "champions": "Prevents the target from fleeing and inflicts damage for 2-5 turns."
     },
     "flavor_text": {
-        "scarlet-violet": "The user traps the target inside a harshly raging sandstorm that inflicts damage for four to five turns."
+        "scarlet-violet": "The user traps the target inside a harshly raging sandstorm that inflicts damage for four to five turns.",
+        "legends-za": "The user summons a raging sandstorm to surround targets. Opponents within the sandstorm will take continual damage."
     },
     "stat_changes": [],
     "machine": {

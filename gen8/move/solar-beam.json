@@ -57,6 +57,7 @@
     },
     "flavor_text": {
         "sword-shield": "In this two-turn attack, the user gathers light, then blasts a bundled beam on the next turn.",
+        "brilliant-diamond-shining-pearl": "In this two-turn attack, the user gathers light, then blasts a bundled beam on the next turn.",
         "legends-arceus": "In this two-turn attack, the user gathers light, then blasts a bundled beam on the next turn."
     },
     "stat_changes": [],
@@ -64,7 +65,7 @@
         "sword-shield": "tm11",
         "the-isle-of-armor": null,
         "the-crown-tundra": null,
-        "brilliant-diamond-shining-pearl": null,
+        "brilliant-diamond-shining-pearl": "tm22",
         "legends-arceus": null
     },
     "metadata": {

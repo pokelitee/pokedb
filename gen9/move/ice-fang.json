@@ -63,7 +63,8 @@
         "champions": "Has a chance to freeze the target and a chance to make the target flinch."
     },
     "flavor_text": {
-        "scarlet-violet": "The user bites with cold-infused fangs. This may also make the target flinch or leave it frozen."
+        "scarlet-violet": "The user bites with cold-infused fangs. This may also make the target flinch or leave it frozen.",
+        "legends-za": "The user attacks by biting targets with cold-infused fangs. This may also make targets flinch or leave them frozen."
     },
     "stat_changes": [],
     "machine": {

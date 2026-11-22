@@ -57,6 +57,7 @@
     },
     "flavor_text": {
         "sword-shield": "The user recycles a held item that has been used in battle so it can be used again.",
+        "brilliant-diamond-shining-pearl": "The user recycles a held item that has been used in battle so it can be used again.",
         "legends-arceus": "The user recycles a held item that has been used in battle so it can be used again."
     },
     "stat_changes": [],
@@ -64,7 +65,7 @@
         "sword-shield": null,
         "the-isle-of-armor": null,
         "the-crown-tundra": null,
-        "brilliant-diamond-shining-pearl": null,
+        "brilliant-diamond-shining-pearl": "tm67",
         "legends-arceus": null
     },
     "metadata": {

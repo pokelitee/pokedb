@@ -143,6 +143,7 @@
                 "name": "tackle",
                 "level_learned_at": 15,
                 "version_groups": [
+                    "legends-za",
                     "scarlet-violet"
                 ]
             },
@@ -150,6 +151,7 @@
                 "name": "splash",
                 "level_learned_at": 1,
                 "version_groups": [
+                    "legends-za",
                     "scarlet-violet"
                 ]
             },
@@ -158,6 +160,22 @@
                 "level_learned_at": 25,
                 "version_groups": [
                     "scarlet-violet"
+                ]
+            }
+        ],
+        "machine": [
+            {
+                "name": "hydro-pump",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-za"
+                ]
+            },
+            {
+                "name": "facade",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-za"
                 ]
             }
         ]

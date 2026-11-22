@@ -57,6 +57,7 @@
     },
     "flavor_text": {
         "sword-shield": "The user goes to sleep for two turns. This fully restores the user’s HP and heals any status conditions.",
+        "brilliant-diamond-shining-pearl": "The user goes to sleep for two turns. This fully restores the user’s HP and heals any status conditions.",
         "legends-arceus": "The user restores its own HP but also becomes drowsy."
     },
     "stat_changes": [],
@@ -64,7 +65,7 @@
         "sword-shield": "tm21",
         "the-isle-of-armor": null,
         "the-crown-tundra": null,
-        "brilliant-diamond-shining-pearl": null,
+        "brilliant-diamond-shining-pearl": "tm44",
         "legends-arceus": null
     },
     "metadata": {

@@ -57,6 +57,7 @@
     },
     "flavor_text": {
         "sword-shield": "While it is asleep, the user randomly uses one of the moves it knows.",
+        "brilliant-diamond-shining-pearl": "While it is asleep, the user randomly uses one of the moves it knows.",
         "legends-arceus": "While it is asleep, the user randomly uses one of the moves it knows."
     },
     "stat_changes": [],
@@ -64,7 +65,7 @@
         "sword-shield": "tr27",
         "the-isle-of-armor": null,
         "the-crown-tundra": null,
-        "brilliant-diamond-shining-pearl": null,
+        "brilliant-diamond-shining-pearl": "tm82",
         "legends-arceus": null
     },
     "metadata": {

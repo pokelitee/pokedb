@@ -57,6 +57,7 @@
     },
     "flavor_text": {
         "sword-shield": "The user burrows into the ground, then attacks on the next turn.",
+        "brilliant-diamond-shining-pearl": "The user burrows into the ground, then attacks on the next turn. It can also be used to exit dungeons.",
         "legends-arceus": "The user burrows into the ground, then attacks on the next turn."
     },
     "stat_changes": [],
@@ -64,7 +65,7 @@
         "sword-shield": "tm15",
         "the-isle-of-armor": null,
         "the-crown-tundra": null,
-        "brilliant-diamond-shining-pearl": null,
+        "brilliant-diamond-shining-pearl": "tm28",
         "legends-arceus": null
     },
     "metadata": {

@@ -20,5 +20,7 @@
         "mega-dimension": "Changes Darmanitan's form after each turn depending on its HP: Zen Mode below 50% max HP, and Standard Mode otherwise.",
         "champions": "Changes Darmanitan's form after each turn depending on its HP: Zen Mode below 50% max HP, and Standard Mode otherwise."
     },
-    "flavor_text": {}
+    "flavor_text": {
+        "scarlet-violet": "Changes the Pokémon’s shape when its HP drops to half or less."
+    }
 }

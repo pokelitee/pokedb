@@ -62,7 +62,9 @@
         "mega-dimension": "Adds Ghost to the target’s types.",
         "champions": "Adds Ghost to the target’s types."
     },
-    "flavor_text": {},
+    "flavor_text": {
+        "legends-za": "The user invites targets to go trick-or-treating. This adds the Ghost type to targets."
+    },
     "stat_changes": [],
     "machine": {
         "scarlet-violet": null,

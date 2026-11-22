@@ -57,6 +57,7 @@
     },
     "flavor_text": {
         "sword-shield": "The user charges at the target using every bit of its power. The user can’t move on the next turn.",
+        "brilliant-diamond-shining-pearl": "The user charges at the target using every bit of its power. The user can’t move on the next turn.",
         "legends-arceus": "The user charges at the target using every bit of its power."
     },
     "stat_changes": [],
@@ -64,7 +65,7 @@
         "sword-shield": "tm09",
         "the-isle-of-armor": null,
         "the-crown-tundra": null,
-        "brilliant-diamond-shining-pearl": null,
+        "brilliant-diamond-shining-pearl": "tm68",
         "legends-arceus": null
     },
     "metadata": {

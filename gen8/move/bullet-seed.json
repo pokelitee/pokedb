@@ -57,6 +57,7 @@
     },
     "flavor_text": {
         "sword-shield": "The user forcefully shoots seeds at the target two to five times in a row.",
+        "brilliant-diamond-shining-pearl": "The user forcefully shoots seeds at the target two to five times in a row.",
         "legends-arceus": "The user forcefully shoots seeds at the target two to five times in a row."
     },
     "stat_changes": [],
@@ -64,7 +65,7 @@
         "sword-shield": "tm50",
         "the-isle-of-armor": null,
         "the-crown-tundra": null,
-        "brilliant-diamond-shining-pearl": null,
+        "brilliant-diamond-shining-pearl": "tm09",
         "legends-arceus": null
     },
     "metadata": {

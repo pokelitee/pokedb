@@ -62,7 +62,9 @@
         "mega-dimension": "Blocks damaging attacks and lowers attacking Pokémon’s Attack by two stages on contact. Switches Aegislash to Shield Forme.",
         "champions": "Blocks damaging attacks and lowers attacking Pokémon’s Attack by two stages on contact. Switches Aegislash to Shield Forme."
     },
-    "flavor_text": {},
+    "flavor_text": {
+        "legends-za": "The user takes on a defensive stance and shields itself from incoming attacks. The shield lowers the Attack stats of attackers that make direct contact."
+    },
     "stat_changes": [],
     "machine": {
         "scarlet-violet": null,

@@ -63,7 +63,8 @@
         "champions": "Inflicts regular damage. Raises the user’s Speed by one stage."
     },
     "flavor_text": {
-        "scarlet-violet": "Cloaking itself in flame, the user attacks the target. Then, building up momentum, the user boosts its Speed stat."
+        "scarlet-violet": "Cloaking itself in flame, the user attacks the target. Then, building up momentum, the user boosts its Speed stat.",
+        "legends-za": "The user attacks after cloaking itself in flame. This also increases the user’s movement speed for a short time."
     },
     "stat_changes": [
         {
@@ -75,7 +76,7 @@
         "scarlet-violet": "tm38",
         "the-teal-mask": null,
         "the-indigo-disk": null,
-        "legends-za": null,
+        "legends-za": "tm114",
         "mega-dimension": "tm114",
         "champions": null
     },

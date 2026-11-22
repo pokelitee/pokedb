@@ -131,6 +131,29 @@
                 ]
             }
         ],
+        "tutor": [
+            {
+                "name": "swift",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-arceus"
+                ]
+            },
+            {
+                "name": "ominous-wind",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-arceus"
+                ]
+            },
+            {
+                "name": "dual-wingbeat",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "sword-shield"
+                ]
+            }
+        ],
         "machine": [
             {
                 "name": "snore",
@@ -144,15 +167,6 @@
                 "level_learned_at": 0,
                 "version_groups": [
                     "brilliant-diamond-shining-pearl",
-                    "sword-shield"
-                ]
-            }
-        ],
-        "tutor": [
-            {
-                "name": "dual-wingbeat",
-                "level_learned_at": 0,
-                "version_groups": [
                     "sword-shield"
                 ]
             }

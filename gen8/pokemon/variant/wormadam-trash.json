@@ -300,13 +300,6 @@
                 ]
             },
             {
-                "name": "earthquake",
-                "level_learned_at": 0,
-                "version_groups": [
-                    "brilliant-diamond-shining-pearl"
-                ]
-            },
-            {
                 "name": "dig",
                 "level_learned_at": 0,
                 "version_groups": [
@@ -364,13 +357,6 @@
             },
             {
                 "name": "protect",
-                "level_learned_at": 0,
-                "version_groups": [
-                    "brilliant-diamond-shining-pearl"
-                ]
-            },
-            {
-                "name": "sandstorm",
                 "level_learned_at": 0,
                 "version_groups": [
                     "brilliant-diamond-shining-pearl"
@@ -461,7 +447,7 @@
                 ]
             },
             {
-                "name": "rock-tomb",
+                "name": "gyro-ball",
                 "level_learned_at": 0,
                 "version_groups": [
                     "brilliant-diamond-shining-pearl"
@@ -482,14 +468,14 @@
                 ]
             },
             {
-                "name": "stealth-rock",
+                "name": "flash-cannon",
                 "level_learned_at": 0,
                 "version_groups": [
                     "brilliant-diamond-shining-pearl"
                 ]
             },
             {
-                "name": "bulldoze",
+                "name": "stealth-rock",
                 "level_learned_at": 0,
                 "version_groups": [
                     "brilliant-diamond-shining-pearl"

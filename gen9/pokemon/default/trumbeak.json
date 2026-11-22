@@ -473,30 +473,9 @@
                 ]
             }
         ],
-        "egg": [
-            {
-                "name": "sky-attack",
-                "level_learned_at": 0,
-                "version_groups": [
-                    "scarlet-violet"
-                ]
-            },
-            {
-                "name": "gunk-shot",
-                "level_learned_at": 0,
-                "version_groups": [
-                    "scarlet-violet"
-                ]
-            },
+        "reminder": [
             {
                 "name": "echoed-voice",
-                "level_learned_at": 0,
-                "version_groups": [
-                    "scarlet-violet"
-                ]
-            },
-            {
-                "name": "boomburst",
                 "level_learned_at": 0,
                 "version_groups": [
                     "scarlet-violet"

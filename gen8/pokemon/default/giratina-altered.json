@@ -527,6 +527,192 @@
                 ]
             }
         ],
+        "tutor": [
+            {
+                "name": "hyper-beam",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-arceus"
+                ]
+            },
+            {
+                "name": "thunderbolt",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-arceus"
+                ]
+            },
+            {
+                "name": "psychic",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-arceus"
+                ]
+            },
+            {
+                "name": "swift",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-arceus"
+                ]
+            },
+            {
+                "name": "rest",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-arceus"
+                ]
+            },
+            {
+                "name": "icy-wind",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-arceus"
+                ]
+            },
+            {
+                "name": "outrage",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-arceus"
+                ]
+            },
+            {
+                "name": "iron-tail",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-arceus"
+                ]
+            },
+            {
+                "name": "shadow-ball",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-arceus"
+                ]
+            },
+            {
+                "name": "rock-smash",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-arceus"
+                ]
+            },
+            {
+                "name": "aerial-ace",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-arceus"
+                ]
+            },
+            {
+                "name": "calm-mind",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-arceus"
+                ]
+            },
+            {
+                "name": "dark-pulse",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-arceus"
+                ]
+            },
+            {
+                "name": "aqua-tail",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-arceus"
+                ]
+            },
+            {
+                "name": "energy-ball",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-arceus"
+                ]
+            },
+            {
+                "name": "earth-power",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-arceus"
+                ]
+            },
+            {
+                "name": "giga-impact",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-arceus"
+                ]
+            },
+            {
+                "name": "shadow-claw",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-arceus"
+                ]
+            },
+            {
+                "name": "draco-meteor",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "brilliant-diamond-shining-pearl",
+                    "legends-arceus",
+                    "sword-shield"
+                ]
+            },
+            {
+                "name": "iron-head",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-arceus"
+                ]
+            },
+            {
+                "name": "stone-edge",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-arceus"
+                ]
+            },
+            {
+                "name": "charge-beam",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-arceus"
+                ]
+            },
+            {
+                "name": "ominous-wind",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-arceus"
+                ]
+            },
+            {
+                "name": "bulldoze",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-arceus"
+                ]
+            },
+            {
+                "name": "poltergeist",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "sword-shield"
+                ]
+            },
+            {
+                "name": "dual-wingbeat",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "sword-shield"
+                ]
+            }
+        ],
         "level-up": [
             {
                 "name": "slash",
@@ -583,6 +769,20 @@
                 ]
             },
             {
+                "name": "ancient-power",
+                "level_learned_at": 6,
+                "version_groups": [
+                    "legends-arceus"
+                ]
+            },
+            {
+                "name": "shadow-ball",
+                "level_learned_at": 30,
+                "version_groups": [
+                    "legends-arceus"
+                ]
+            },
+            {
                 "name": "dragon-claw",
                 "level_learned_at": 63,
                 "version_groups": [
@@ -594,6 +794,13 @@
                 "level_learned_at": 70,
                 "version_groups": [
                     "brilliant-diamond-shining-pearl"
+                ]
+            },
+            {
+                "name": "dragon-claw",
+                "level_learned_at": 36,
+                "version_groups": [
+                    "legends-arceus"
                 ]
             },
             {
@@ -611,6 +818,20 @@
                 ]
             },
             {
+                "name": "aura-sphere",
+                "level_learned_at": 27,
+                "version_groups": [
+                    "legends-arceus"
+                ]
+            },
+            {
+                "name": "dragon-pulse",
+                "level_learned_at": 42,
+                "version_groups": [
+                    "legends-arceus"
+                ]
+            },
+            {
                 "name": "earth-power",
                 "level_learned_at": 70,
                 "version_groups": [
@@ -625,6 +846,13 @@
                 ]
             },
             {
+                "name": "earth-power",
+                "level_learned_at": 55,
+                "version_groups": [
+                    "legends-arceus"
+                ]
+            },
+            {
                 "name": "shadow-claw",
                 "level_learned_at": 42,
                 "version_groups": [
@@ -633,10 +861,18 @@
                 ]
             },
             {
+                "name": "shadow-claw",
+                "level_learned_at": 19,
+                "version_groups": [
+                    "legends-arceus"
+                ]
+            },
+            {
                 "name": "shadow-sneak",
                 "level_learned_at": 1,
                 "version_groups": [
                     "brilliant-diamond-shining-pearl",
+                    "legends-arceus",
                     "sword-shield"
                 ]
             },
@@ -663,35 +899,25 @@
                 ]
             },
             {
+                "name": "shadow-force",
+                "level_learned_at": 60,
+                "version_groups": [
+                    "legends-arceus"
+                ]
+            },
+            {
                 "name": "hex",
                 "level_learned_at": 21,
                 "version_groups": [
                     "brilliant-diamond-shining-pearl",
                     "sword-shield"
                 ]
-            }
-        ],
-        "tutor": [
-            {
-                "name": "draco-meteor",
-                "level_learned_at": 0,
-                "version_groups": [
-                    "brilliant-diamond-shining-pearl",
-                    "sword-shield"
-                ]
             },
             {
-                "name": "poltergeist",
-                "level_learned_at": 0,
+                "name": "hex",
+                "level_learned_at": 12,
                 "version_groups": [
-                    "sword-shield"
-                ]
-            },
-            {
-                "name": "dual-wingbeat",
-                "level_learned_at": 0,
-                "version_groups": [
-                    "sword-shield"
+                    "legends-arceus"
                 ]
             }
         ]

@@ -63,7 +63,8 @@
         "champions": "Inflicts damage equal to half the target’s HP."
     },
     "flavor_text": {
-        "scarlet-violet": "The user chomps hard on the target with its sharp front fangs. This cuts the target's HP in half."
+        "scarlet-violet": "The user chomps hard on the target with its sharp front fangs. This cuts the target’s HP in half.",
+        "legends-za": "The user attacks by chomping down on targets with its sharp incisors or front fangs. The damage dealt by this move depends on targets’ HP."
     },
     "stat_changes": [],
     "machine": {

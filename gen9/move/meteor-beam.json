@@ -63,14 +63,15 @@
         "champions": "Requires a turn to charge before attacking. Raises the users Special Attack by 1 stage after the first turn."
     },
     "flavor_text": {
-        "scarlet-violet": "The user gathers energy from space and boosts its Sp. Atk stat on the first turn, then attacks on the next turn."
+        "scarlet-violet": "The user gathers energy from space and boosts its Sp. Atk stat on the first turn, then attacks on the next turn.",
+        "legends-za": "The user attacks with energy gathered from space. This boosts the user’s Sp. Atk stat for a while. This move takes some time to carry out."
     },
     "stat_changes": [],
     "machine": {
         "scarlet-violet": "tm220",
         "the-teal-mask": null,
         "the-indigo-disk": "tm220",
-        "legends-za": null,
+        "legends-za": "tm156",
         "mega-dimension": "tm156",
         "champions": null
     },

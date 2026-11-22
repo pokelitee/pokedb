@@ -377,6 +377,13 @@
                 ]
             },
             {
+                "name": "dragon-tail",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "scarlet-violet"
+                ]
+            },
+            {
                 "name": "hurricane",
                 "level_learned_at": 0,
                 "version_groups": [
@@ -436,7 +443,7 @@
         "level-up": [
             {
                 "name": "leer",
-                "level_learned_at": 0,
+                "level_learned_at": 1,
                 "version_groups": [
                     "scarlet-violet"
                 ]
@@ -450,7 +457,7 @@
             },
             {
                 "name": "roar",
-                "level_learned_at": 0,
+                "level_learned_at": 1,
                 "version_groups": [
                     "scarlet-violet"
                 ]
@@ -485,7 +492,7 @@
             },
             {
                 "name": "twister",
-                "level_learned_at": 0,
+                "level_learned_at": 1,
                 "version_groups": [
                     "scarlet-violet"
                 ]
@@ -513,7 +520,7 @@
             },
             {
                 "name": "aqua-jet",
-                "level_learned_at": 0,
+                "level_learned_at": 1,
                 "version_groups": [
                     "scarlet-violet"
                 ]
@@ -540,7 +547,7 @@
                 ]
             }
         ],
-        "tutor": [
+        "reminder": [
             {
                 "name": "sunny-day",
                 "level_learned_at": 0,

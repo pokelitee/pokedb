@@ -216,13 +216,6 @@
                 ]
             },
             {
-                "name": "metronome",
-                "level_learned_at": 0,
-                "version_groups": [
-                    "scarlet-violet"
-                ]
-            },
-            {
                 "name": "swift",
                 "level_learned_at": 0,
                 "version_groups": [
@@ -273,13 +266,6 @@
             },
             {
                 "name": "endure",
-                "level_learned_at": 0,
-                "version_groups": [
-                    "scarlet-violet"
-                ]
-            },
-            {
-                "name": "charm",
                 "level_learned_at": 0,
                 "version_groups": [
                     "scarlet-violet"
@@ -370,28 +356,7 @@
                 ]
             },
             {
-                "name": "fake-tears",
-                "level_learned_at": 0,
-                "version_groups": [
-                    "scarlet-violet"
-                ]
-            },
-            {
                 "name": "rock-tomb",
-                "level_learned_at": 0,
-                "version_groups": [
-                    "scarlet-violet"
-                ]
-            },
-            {
-                "name": "aerial-ace",
-                "level_learned_at": 0,
-                "version_groups": [
-                    "scarlet-violet"
-                ]
-            },
-            {
-                "name": "bulk-up",
                 "level_learned_at": 0,
                 "version_groups": [
                     "scarlet-violet"
@@ -412,13 +377,6 @@
                 ]
             },
             {
-                "name": "close-combat",
-                "level_learned_at": 0,
-                "version_groups": [
-                    "scarlet-violet"
-                ]
-            },
-            {
                 "name": "fling",
                 "level_learned_at": 0,
                 "version_groups": [
@@ -427,13 +385,6 @@
             },
             {
                 "name": "seed-bomb",
-                "level_learned_at": 0,
-                "version_groups": [
-                    "scarlet-violet"
-                ]
-            },
-            {
-                "name": "drain-punch",
                 "level_learned_at": 0,
                 "version_groups": [
                     "scarlet-violet"
@@ -518,13 +469,6 @@
             },
             {
                 "name": "snarl",
-                "level_learned_at": 0,
-                "version_groups": [
-                    "scarlet-violet"
-                ]
-            },
-            {
-                "name": "play-rough",
                 "level_learned_at": 0,
                 "version_groups": [
                     "scarlet-violet"
@@ -687,7 +631,7 @@
                 ]
             }
         ],
-        "egg": [
+        "reminder": [
             {
                 "name": "moonlight",
                 "level_learned_at": 0,

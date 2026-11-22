@@ -56,14 +56,15 @@
         "legends-arceus": "Changes the weather to a hailstorm for five turns."
     },
     "flavor_text": {
-        "sword-shield": "The user summons a hailstorm lasting five turns. It damages all Pokémon except Ice types."
+        "sword-shield": "The user summons a hailstorm lasting five turns. It damages all Pokémon except Ice types.",
+        "brilliant-diamond-shining-pearl": "The user summons a hailstorm lasting five turns. It damages all Pokémon except Ice types."
     },
     "stat_changes": [],
     "machine": {
         "sword-shield": "tm35",
         "the-isle-of-armor": null,
         "the-crown-tundra": null,
-        "brilliant-diamond-shining-pearl": null,
+        "brilliant-diamond-shining-pearl": "tm07",
         "legends-arceus": null
     },
     "metadata": {

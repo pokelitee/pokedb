@@ -63,14 +63,15 @@
         "champions": "Boosts the user’s Speed and lowers their Defense by one stage after inflicting damage two to five times in a row."
     },
     "flavor_text": {
-        "scarlet-violet": "The user attacks by shooting scales two to five times in a row. This move boosts the user's Speed stat but lowers its Defense stat."
+        "scarlet-violet": "The user attacks by shooting scales two to five times in a row. This move boosts the user’s Speed stat but lowers its Defense stat.",
+        "legends-za": "The user attacks by shooting out five volleys of scales, one after the other. This increases the user’s movement speed but also lowers its Defense stat for a short time."
     },
     "stat_changes": [],
     "machine": {
         "scarlet-violet": "tm200",
         "the-teal-mask": "tm200",
         "the-indigo-disk": "tm200",
-        "legends-za": null,
+        "legends-za": "tm143",
         "mega-dimension": "tm143",
         "champions": null
     },

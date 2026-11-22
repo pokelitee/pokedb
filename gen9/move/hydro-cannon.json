@@ -63,14 +63,15 @@
         "champions": "User foregoes its next turn to recharge."
     },
     "flavor_text": {
-        "scarlet-violet": "The target is hit with a watery blast. The user can't move on the next turn."
+        "scarlet-violet": "The target is hit with a watery blast. The user can’t move on the next turn.",
+        "legends-za": "The user attacks by hitting targets with a cannon blast of water. The recoil will leave the user unable to move for a short time."
     },
     "stat_changes": [],
     "machine": {
         "scarlet-violet": "tm154",
         "the-teal-mask": null,
         "the-indigo-disk": "tm154",
-        "legends-za": null,
+        "legends-za": "tm159",
         "mega-dimension": "tm159",
         "champions": null
     },

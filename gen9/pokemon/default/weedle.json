@@ -134,7 +134,40 @@
     },
     "base_experience": 39,
     "held_items": {},
-    "moves": {},
+    "moves": {
+        "level-up": [
+            {
+                "name": "poison-sting",
+                "level_learned_at": 1,
+                "version_groups": [
+                    "legends-za"
+                ]
+            },
+            {
+                "name": "string-shot",
+                "level_learned_at": 1,
+                "version_groups": [
+                    "legends-za"
+                ]
+            }
+        ],
+        "machine": [
+            {
+                "name": "facade",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-za"
+                ]
+            },
+            {
+                "name": "electroweb",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-za"
+                ]
+            }
+        ]
+    },
     "base_happiness": 70,
     "capture_rate": 255,
     "hatch_counter": 15,

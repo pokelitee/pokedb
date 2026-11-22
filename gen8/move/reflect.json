@@ -57,6 +57,7 @@
     },
     "flavor_text": {
         "sword-shield": "A wondrous wall of light is put up to reduce damage from physical attacks for five turns.",
+        "brilliant-diamond-shining-pearl": "A wondrous wall of light is put up to reduce damage from physical attacks for five turns.",
         "legends-arceus": "A wondrous wall of light is put up to reduce damage from physical attacks for five turns."
     },
     "stat_changes": [],
@@ -64,7 +65,7 @@
         "sword-shield": "tm18",
         "the-isle-of-armor": null,
         "the-crown-tundra": null,
-        "brilliant-diamond-shining-pearl": null,
+        "brilliant-diamond-shining-pearl": "tm33",
         "legends-arceus": null
     },
     "metadata": {

@@ -250,6 +250,13 @@
                 ]
             },
             {
+                "name": "reversal",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "scarlet-violet"
+                ]
+            },
+            {
                 "name": "spite",
                 "level_learned_at": 0,
                 "version_groups": [
@@ -1226,7 +1233,7 @@
                 "availability": "available",
                 "evolution_details": [
                     {
-                        "introduced_in_version_group": "diamond-pearl",
+                        "introduced_in_version_group": "legends-arceus",
                         "version_groups": [
                             "scarlet-violet",
                             "the-teal-mask",
@@ -1237,10 +1244,10 @@
                         ],
                         "base_form": null,
                         "evolved_form": null,
-                        "item": null,
-                        "trigger": "level-up",
+                        "item": "razor-claw",
+                        "trigger": "use-item",
                         "gender": null,
-                        "held_item": "razor-claw",
+                        "held_item": null,
                         "known_move": null,
                         "known_move_type": null,
                         "location": null,
@@ -1271,7 +1278,7 @@
                 "availability": "available",
                 "evolution_details": [
                     {
-                        "introduced_in_version_group": "legends-arceus",
+                        "introduced_in_version_group": "scarlet-violet",
                         "version_groups": [
                             "scarlet-violet",
                             "the-teal-mask",

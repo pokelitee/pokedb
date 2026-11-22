@@ -57,6 +57,7 @@
     },
     "flavor_text": {
         "sword-shield": "The target is taunted into a rage that allows it to use only attack moves for three turns.",
+        "brilliant-diamond-shining-pearl": "The target is taunted into a rage that allows it to use only attack moves for three turns.",
         "legends-arceus": "The target is taunted into a rage that allows it to use only attack moves for three turns."
     },
     "stat_changes": [],
@@ -64,7 +65,7 @@
         "sword-shield": "tr37",
         "the-isle-of-armor": null,
         "the-crown-tundra": null,
-        "brilliant-diamond-shining-pearl": null,
+        "brilliant-diamond-shining-pearl": "tm12",
         "legends-arceus": null
     },
     "metadata": {

@@ -63,7 +63,8 @@
         "champions": "Target drops its held item."
     },
     "flavor_text": {
-        "scarlet-violet": "The user slaps down the target's held item, making it unusable for that battle. This move does more damage if the target has a held item."
+        "scarlet-violet": "The user slaps down the target’s held item, making it unusable for that battle. This move does more damage if the target has a held item.",
+        "legends-za": "The user attacks by slapping targets’ held items away, making the items unusable for the rest of the battle. This move does more damage to targets holding items."
     },
     "stat_changes": [],
     "machine": {

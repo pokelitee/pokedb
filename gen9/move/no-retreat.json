@@ -63,7 +63,8 @@
         "champions": "Prevents user from switching out. Raises all of the user’s stats by one stage."
     },
     "flavor_text": {
-        "scarlet-violet": "This move boosts all the user's stats but prevents the user from switching out or fleeing."
+        "scarlet-violet": "This move boosts all the user’s stats but prevents the user from switching out or fleeing.",
+        "legends-za": "The user puts everything on the line and boosts all its stats for a short time. In exchange, the user temporarily loses the ability to switch out of battle."
     },
     "stat_changes": [
         {

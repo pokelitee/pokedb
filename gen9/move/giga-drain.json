@@ -63,7 +63,8 @@
         "champions": "Drains half the damage inflicted to heal the user."
     },
     "flavor_text": {
-        "scarlet-violet": "A nutrient-draining attack. The user's HP is restored by up to half the damage taken by the target."
+        "scarlet-violet": "A nutrient-draining attack. The user’s HP is restored by up to half the damage taken by the target.",
+        "legends-za": "The user attacks by draining targets of their nutrients. The user’s HP will be restored by a portion of the damage dealt."
     },
     "stat_changes": [],
     "machine": {

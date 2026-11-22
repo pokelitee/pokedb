@@ -57,6 +57,7 @@
     },
     "flavor_text": {
         "sword-shield": "The target is slugged with a punch thrown at maximum power.",
+        "brilliant-diamond-shining-pearl": "The target is slugged with a punch thrown at maximum power. It’s also one of the Pokétch’s hidden moves.",
         "legends-arceus": "The target is slugged with a punch thrown at maximum power."
     },
     "stat_changes": [],
@@ -64,7 +65,7 @@
         "sword-shield": null,
         "the-isle-of-armor": null,
         "the-crown-tundra": null,
-        "brilliant-diamond-shining-pearl": "hm04",
+        "brilliant-diamond-shining-pearl": "tm96",
         "legends-arceus": null
     },
     "metadata": {

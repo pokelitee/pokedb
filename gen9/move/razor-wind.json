@@ -62,13 +62,15 @@
         "mega-dimension": "Requires a turn to charge before attacking.",
         "champions": "Requires a turn to charge before attacking."
     },
-    "flavor_text": {},
+    "flavor_text": {
+        "legends-za": "The user attacks with numerous blades made of wind. This move has a heightened chance of landing a critical hit, but it takes some time to carry out."
+    },
     "stat_changes": [],
     "machine": {
         "scarlet-violet": null,
         "the-teal-mask": null,
         "the-indigo-disk": null,
-        "legends-za": null,
+        "legends-za": "tm145",
         "mega-dimension": "tm145",
         "champions": null
     },

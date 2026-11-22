@@ -63,7 +63,8 @@
         "champions": "Lowers the target’s Defense by one stage."
     },
     "flavor_text": {
-        "scarlet-violet": "The user wags its tail cutely, making opposing Pokémon less wary. This lowers their Defense stats."
+        "scarlet-violet": "The user wags its tail cutely, making opposing Pokémon less wary. This lowers their Defense stats.",
+        "legends-za": "The user wags its tail cutely to make targets less wary, which lowers their Defense stats for a short time."
     },
     "stat_changes": [
         {

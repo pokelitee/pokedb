@@ -57,14 +57,15 @@
     },
     "flavor_text": {
         "sword-shield": "The user creates a substitute for itself using some of its HP. The substitute serves as the user’s decoy.",
-        "legends-arceus": "The user creates a substitute for itself using some of its HP. The substitute serves as the user's decoy."
+        "brilliant-diamond-shining-pearl": "The user creates a substitute for itself using some of its HP. The substitute serves as the user’s decoy.",
+        "legends-arceus": "The user creates a substitute for itself using some of its HP. The substitute serves as the user’s decoy."
     },
     "stat_changes": [],
     "machine": {
         "sword-shield": "tr20",
         "the-isle-of-armor": null,
         "the-crown-tundra": null,
-        "brilliant-diamond-shining-pearl": null,
+        "brilliant-diamond-shining-pearl": "tm90",
         "legends-arceus": null
     },
     "metadata": {

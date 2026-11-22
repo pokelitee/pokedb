@@ -57,6 +57,7 @@
     },
     "flavor_text": {
         "sword-shield": "The target is stabbed with a tentacle, arm, or the like steeped in poison. This may also poison the target.",
+        "brilliant-diamond-shining-pearl": "The target is stabbed with a tentacle, arm, or the like steeped in poison. This may also poison the target.",
         "legends-arceus": "The target is stabbed with a tentacle, arm, or the like steeped in poison. This may also poison the target."
     },
     "stat_changes": [],
@@ -64,7 +65,7 @@
         "sword-shield": "tr57",
         "the-isle-of-armor": null,
         "the-crown-tundra": null,
-        "brilliant-diamond-shining-pearl": null,
+        "brilliant-diamond-shining-pearl": "tm84",
         "legends-arceus": null
     },
     "metadata": {

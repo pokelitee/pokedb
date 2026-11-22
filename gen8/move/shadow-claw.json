@@ -57,6 +57,7 @@
     },
     "flavor_text": {
         "sword-shield": "The user slashes with a sharp claw made from shadows. Critical hits land more easily.",
+        "brilliant-diamond-shining-pearl": "The user slashes with a sharp claw made from shadows. Critical hits land more easily.",
         "legends-arceus": "The user slashes with a sharp claw made from shadows. This move has a heightened chance of landing a critical hit."
     },
     "stat_changes": [],
@@ -64,7 +65,7 @@
         "sword-shield": "tm65",
         "the-isle-of-armor": null,
         "the-crown-tundra": null,
-        "brilliant-diamond-shining-pearl": null,
+        "brilliant-diamond-shining-pearl": "tm65",
         "legends-arceus": null
     },
     "metadata": {

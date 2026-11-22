@@ -56,14 +56,15 @@
         "legends-arceus": "Has a chance to confuse the target."
     },
     "flavor_text": {
-        "sword-shield": "This move can’t be used. It’s recommended that this move is forgotten. Once forgotten, this move can’t be remembered."
+        "sword-shield": "This move can’t be used. It’s recommended that this move is forgotten. Once forgotten, this move can’t be remembered.",
+        "brilliant-diamond-shining-pearl": "A charging attack that may also leave the foe confused. It’s also one of the Pokétch’s hidden moves."
     },
     "stat_changes": [],
     "machine": {
         "sword-shield": null,
         "the-isle-of-armor": null,
         "the-crown-tundra": null,
-        "brilliant-diamond-shining-pearl": "hm08",
+        "brilliant-diamond-shining-pearl": "tm100",
         "legends-arceus": null
     },
     "metadata": {

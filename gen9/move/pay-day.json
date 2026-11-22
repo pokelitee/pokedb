@@ -63,14 +63,15 @@
         "champions": "Scatters money on the ground worth five times the user’s level."
     },
     "flavor_text": {
-        "scarlet-violet": "Coins are hurled at the target to inflict damage. Money is earned after the battle."
+        "scarlet-violet": "Coins are hurled at the target to inflict damage. Money is earned after the battle.",
+        "legends-za": "The user attacks by hurling coins at targets. If a target is successfully struck, you will earn money."
     },
     "stat_changes": [],
     "machine": {
         "scarlet-violet": null,
         "the-teal-mask": null,
         "the-indigo-disk": null,
-        "legends-za": null,
+        "legends-za": "tm116",
         "mega-dimension": "tm116",
         "champions": null
     },

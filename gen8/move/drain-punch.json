@@ -57,6 +57,7 @@
     },
     "flavor_text": {
         "sword-shield": "An energy-draining punch. The user’s HP is restored by half the damage taken by the target.",
+        "brilliant-diamond-shining-pearl": "An energy-draining punch. The user’s HP is restored by half the damage taken by the target.",
         "legends-arceus": "The user attacks with an energy-draining punch that restores the user’s HP."
     },
     "stat_changes": [],
@@ -64,7 +65,7 @@
         "sword-shield": "tm63",
         "the-isle-of-armor": null,
         "the-crown-tundra": null,
-        "brilliant-diamond-shining-pearl": null,
+        "brilliant-diamond-shining-pearl": "tm60",
         "legends-arceus": null
     },
     "metadata": {

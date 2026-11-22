@@ -20,5 +20,7 @@
         "mega-dimension": "Changes type to match when hit by a damaging move.",
         "champions": "Changes type to match when hit by a damaging move."
     },
-    "flavor_text": {}
+    "flavor_text": {
+        "scarlet-violet": "The Pokémon’s type becomes the type of the move used on it."
+    }
 }

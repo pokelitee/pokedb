@@ -57,6 +57,7 @@
     },
     "flavor_text": {
         "sword-shield": "By moving rapidly, the user makes illusory copies of itself to raise its evasiveness.",
+        "brilliant-diamond-shining-pearl": "By moving rapidly, the user makes illusory copies of itself to raise its evasiveness.",
         "legends-arceus": "By moving rapidly, the user makes illusory copies of itself to raise its evasiveness."
     },
     "stat_changes": [
@@ -69,7 +70,7 @@
         "sword-shield": null,
         "the-isle-of-armor": null,
         "the-crown-tundra": null,
-        "brilliant-diamond-shining-pearl": null,
+        "brilliant-diamond-shining-pearl": "tm32",
         "legends-arceus": null
     },
     "metadata": {

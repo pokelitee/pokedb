@@ -585,6 +585,15 @@
                 ]
             }
         ],
+        "form-change": [
+            {
+                "name": "sunsteel-strike",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "sword-shield"
+                ]
+            }
+        ],
         "tutor": [
             {
                 "name": "expanding-force",

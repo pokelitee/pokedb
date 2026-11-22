@@ -63,7 +63,8 @@
         "champions": "Lowers user’s Speed by one stage."
     },
     "flavor_text": {
-        "scarlet-violet": "The user swings its strong, heavy fist at the target to inflict damage. This also lowers the user's Speed stat."
+        "scarlet-violet": "The user swings its strong, heavy fist at the target to inflict damage. This also lowers the user’s Speed stat.",
+        "legends-za": "The user attacks by swinging its strong, heavy fist at targets to inflict damage. This also lowers the user’s movement speed for a short time."
     },
     "stat_changes": [
         {

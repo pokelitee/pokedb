@@ -545,7 +545,7 @@
                 ]
             }
         ],
-        "egg": [
+        "reminder": [
             {
                 "name": "growl",
                 "level_learned_at": 0,
@@ -575,13 +575,6 @@
                 ]
             },
             {
-                "name": "counter",
-                "level_learned_at": 0,
-                "version_groups": [
-                    "scarlet-violet"
-                ]
-            },
-            {
                 "name": "absorb",
                 "level_learned_at": 0,
                 "version_groups": [
@@ -596,13 +589,6 @@
                 ]
             },
             {
-                "name": "razor-leaf",
-                "level_learned_at": 0,
-                "version_groups": [
-                    "scarlet-violet"
-                ]
-            },
-            {
                 "name": "fury-swipes",
                 "level_learned_at": 0,
                 "version_groups": [
@@ -611,20 +597,6 @@
             },
             {
                 "name": "flail",
-                "level_learned_at": 0,
-                "version_groups": [
-                    "scarlet-violet"
-                ]
-            },
-            {
-                "name": "sweet-scent",
-                "level_learned_at": 0,
-                "version_groups": [
-                    "scarlet-violet"
-                ]
-            },
-            {
-                "name": "synthesis",
                 "level_learned_at": 0,
                 "version_groups": [
                     "scarlet-violet"
@@ -646,13 +618,6 @@
             },
             {
                 "name": "astonish",
-                "level_learned_at": 0,
-                "version_groups": [
-                    "scarlet-violet"
-                ]
-            },
-            {
-                "name": "tickle",
                 "level_learned_at": 0,
                 "version_groups": [
                     "scarlet-violet"

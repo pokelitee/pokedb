@@ -63,7 +63,8 @@
         "champions": "Has a chance to lower the target’s Speed by one stage."
     },
     "flavor_text": {
-        "scarlet-violet": "The user hurls boulders at the target to inflict damage. This also lowers the target's Speed stat by cutting off its movement."
+        "scarlet-violet": "The user hurls boulders at the target to inflict damage. This also lowers the target’s Speed stat by cutting off its movement.",
+        "legends-za": "The user attacks by hurling a boulder. Boulders that hit will also make targets move more slowly. Boulders that miss will remain on the battlefield."
     },
     "stat_changes": [
         {

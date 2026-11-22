@@ -140,141 +140,19 @@
     "base_experience": 58,
     "held_items": {},
     "moves": {
-        "level-up": [
-            {
-                "name": "tackle",
-                "level_learned_at": 1,
-                "version_groups": [
-                    "scarlet-violet"
-                ]
-            },
-            {
-                "name": "wrap",
-                "level_learned_at": 6,
-                "version_groups": [
-                    "scarlet-violet"
-                ]
-            },
-            {
-                "name": "psybeam",
-                "level_learned_at": 15,
-                "version_groups": [
-                    "scarlet-violet"
-                ]
-            },
-            {
-                "name": "peck",
-                "level_learned_at": 1,
-                "version_groups": [
-                    "scarlet-violet"
-                ]
-            },
-            {
-                "name": "hypnosis",
-                "level_learned_at": 3,
-                "version_groups": [
-                    "scarlet-violet"
-                ]
-            },
-            {
-                "name": "slash",
-                "level_learned_at": 21,
-                "version_groups": [
-                    "scarlet-violet"
-                ]
-            },
-            {
-                "name": "swagger",
-                "level_learned_at": 18,
-                "version_groups": [
-                    "scarlet-violet"
-                ]
-            },
-            {
-                "name": "superpower",
-                "level_learned_at": 39,
-                "version_groups": [
-                    "scarlet-violet"
-                ]
-            },
-            {
-                "name": "pluck",
-                "level_learned_at": 12,
-                "version_groups": [
-                    "scarlet-violet"
-                ]
-            },
-            {
-                "name": "payback",
-                "level_learned_at": 9,
-                "version_groups": [
-                    "scarlet-violet"
-                ]
-            },
-            {
-                "name": "night-slash",
-                "level_learned_at": 24,
-                "version_groups": [
-                    "scarlet-violet"
-                ]
-            },
-            {
-                "name": "switcheroo",
-                "level_learned_at": 31,
-                "version_groups": [
-                    "scarlet-violet"
-                ]
-            },
-            {
-                "name": "psycho-cut",
-                "level_learned_at": 27,
-                "version_groups": [
-                    "scarlet-violet"
-                ]
-            },
-            {
-                "name": "foul-play",
-                "level_learned_at": 33,
-                "version_groups": [
-                    "scarlet-violet"
-                ]
-            },
-            {
-                "name": "topsy-turvy",
-                "level_learned_at": 36,
-                "version_groups": [
-                    "scarlet-violet"
-                ]
-            }
-        ],
-        "egg": [
-            {
-                "name": "disable",
-                "level_learned_at": 0,
-                "version_groups": [
-                    "scarlet-violet"
-                ]
-            },
-            {
-                "name": "destiny-bond",
-                "level_learned_at": 0,
-                "version_groups": [
-                    "scarlet-violet"
-                ]
-            },
-            {
-                "name": "acupressure",
-                "level_learned_at": 0,
-                "version_groups": [
-                    "scarlet-violet"
-                ]
-            }
-        ],
         "machine": [
+            {
+                "name": "headbutt",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-za"
+                ]
+            },
             {
                 "name": "flamethrower",
                 "level_learned_at": 0,
                 "version_groups": [
+                    "legends-za",
                     "scarlet-violet"
                 ]
             },
@@ -289,6 +167,7 @@
                 "name": "thunderbolt",
                 "level_learned_at": 0,
                 "version_groups": [
+                    "legends-za",
                     "scarlet-violet"
                 ]
             },
@@ -296,13 +175,22 @@
                 "name": "psychic",
                 "level_learned_at": 0,
                 "version_groups": [
+                    "legends-za",
                     "scarlet-violet"
+                ]
+            },
+            {
+                "name": "mimic",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-za"
                 ]
             },
             {
                 "name": "light-screen",
                 "level_learned_at": 0,
                 "version_groups": [
+                    "legends-za",
                     "scarlet-violet"
                 ]
             },
@@ -310,6 +198,7 @@
                 "name": "reflect",
                 "level_learned_at": 0,
                 "version_groups": [
+                    "legends-za",
                     "scarlet-violet"
                 ]
             },
@@ -331,6 +220,7 @@
                 "name": "rock-slide",
                 "level_learned_at": 0,
                 "version_groups": [
+                    "legends-za",
                     "scarlet-violet"
                 ]
             },
@@ -338,6 +228,7 @@
                 "name": "substitute",
                 "level_learned_at": 0,
                 "version_groups": [
+                    "legends-za",
                     "scarlet-violet"
                 ]
             },
@@ -359,6 +250,7 @@
                 "name": "protect",
                 "level_learned_at": 0,
                 "version_groups": [
+                    "legends-za",
                     "scarlet-violet"
                 ]
             },
@@ -366,7 +258,15 @@
                 "name": "endure",
                 "level_learned_at": 0,
                 "version_groups": [
+                    "legends-za",
                     "scarlet-violet"
+                ]
+            },
+            {
+                "name": "swagger",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-za"
                 ]
             },
             {
@@ -408,6 +308,7 @@
                 "name": "future-sight",
                 "level_learned_at": 0,
                 "version_groups": [
+                    "legends-za",
                     "scarlet-violet"
                 ]
             },
@@ -415,6 +316,7 @@
                 "name": "facade",
                 "level_learned_at": 0,
                 "version_groups": [
+                    "legends-za",
                     "scarlet-violet"
                 ]
             },
@@ -422,6 +324,7 @@
                 "name": "taunt",
                 "level_learned_at": 0,
                 "version_groups": [
+                    "legends-za",
                     "scarlet-violet"
                 ]
             },
@@ -443,6 +346,7 @@
                 "name": "knock-off",
                 "level_learned_at": 0,
                 "version_groups": [
+                    "legends-za",
                     "scarlet-violet"
                 ]
             },
@@ -471,6 +375,7 @@
                 "name": "calm-mind",
                 "level_learned_at": 0,
                 "version_groups": [
+                    "legends-za",
                     "scarlet-violet"
                 ]
             },
@@ -479,6 +384,13 @@
                 "level_learned_at": 0,
                 "version_groups": [
                     "scarlet-violet"
+                ]
+            },
+            {
+                "name": "close-combat",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-za"
                 ]
             },
             {
@@ -492,14 +404,30 @@
                 "name": "dark-pulse",
                 "level_learned_at": 0,
                 "version_groups": [
+                    "legends-za",
                     "scarlet-violet"
+                ]
+            },
+            {
+                "name": "night-slash",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-za"
                 ]
             },
             {
                 "name": "nasty-plot",
                 "level_learned_at": 0,
                 "version_groups": [
+                    "legends-za",
                     "scarlet-violet"
+                ]
+            },
+            {
+                "name": "zen-headbutt",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-za"
                 ]
             },
             {
@@ -513,6 +441,7 @@
                 "name": "psyshock",
                 "level_learned_at": 0,
                 "version_groups": [
+                    "legends-za",
                     "scarlet-violet"
                 ]
             },
@@ -541,6 +470,7 @@
                 "name": "liquidation",
                 "level_learned_at": 0,
                 "version_groups": [
+                    "legends-za",
                     "scarlet-violet"
                 ]
             },
@@ -560,6 +490,184 @@
             },
             {
                 "name": "tera-blast",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "scarlet-violet"
+                ]
+            }
+        ],
+        "level-up": [
+            {
+                "name": "tackle",
+                "level_learned_at": 1,
+                "version_groups": [
+                    "legends-za",
+                    "scarlet-violet"
+                ]
+            },
+            {
+                "name": "wrap",
+                "level_learned_at": 6,
+                "version_groups": [
+                    "scarlet-violet"
+                ]
+            },
+            {
+                "name": "psybeam",
+                "level_learned_at": 15,
+                "version_groups": [
+                    "legends-za",
+                    "scarlet-violet"
+                ]
+            },
+            {
+                "name": "peck",
+                "level_learned_at": 1,
+                "version_groups": [
+                    "legends-za",
+                    "scarlet-violet"
+                ]
+            },
+            {
+                "name": "hypnosis",
+                "level_learned_at": 3,
+                "version_groups": [
+                    "legends-za",
+                    "scarlet-violet"
+                ]
+            },
+            {
+                "name": "slash",
+                "level_learned_at": 21,
+                "version_groups": [
+                    "legends-za",
+                    "scarlet-violet"
+                ]
+            },
+            {
+                "name": "swagger",
+                "level_learned_at": 18,
+                "version_groups": [
+                    "scarlet-violet"
+                ]
+            },
+            {
+                "name": "superpower",
+                "level_learned_at": 39,
+                "version_groups": [
+                    "scarlet-violet"
+                ]
+            },
+            {
+                "name": "knock-off",
+                "level_learned_at": 14,
+                "version_groups": [
+                    "legends-za"
+                ]
+            },
+            {
+                "name": "fake-tears",
+                "level_learned_at": 6,
+                "version_groups": [
+                    "legends-za"
+                ]
+            },
+            {
+                "name": "pluck",
+                "level_learned_at": 12,
+                "version_groups": [
+                    "scarlet-violet"
+                ]
+            },
+            {
+                "name": "close-combat",
+                "level_learned_at": 54,
+                "version_groups": [
+                    "legends-za"
+                ]
+            },
+            {
+                "name": "payback",
+                "level_learned_at": 9,
+                "version_groups": [
+                    "scarlet-violet"
+                ]
+            },
+            {
+                "name": "night-slash",
+                "level_learned_at": 24,
+                "version_groups": [
+                    "legends-za",
+                    "scarlet-violet"
+                ]
+            },
+            {
+                "name": "switcheroo",
+                "level_learned_at": 31,
+                "version_groups": [
+                    "scarlet-violet"
+                ]
+            },
+            {
+                "name": "psycho-cut",
+                "level_learned_at": 27,
+                "version_groups": [
+                    "scarlet-violet"
+                ]
+            },
+            {
+                "name": "psycho-cut",
+                "level_learned_at": 33,
+                "version_groups": [
+                    "legends-za"
+                ]
+            },
+            {
+                "name": "psyshock",
+                "level_learned_at": 37,
+                "version_groups": [
+                    "legends-za"
+                ]
+            },
+            {
+                "name": "foul-play",
+                "level_learned_at": 33,
+                "version_groups": [
+                    "scarlet-violet"
+                ]
+            },
+            {
+                "name": "topsy-turvy",
+                "level_learned_at": 36,
+                "version_groups": [
+                    "scarlet-violet"
+                ]
+            },
+            {
+                "name": "topsy-turvy",
+                "level_learned_at": 42,
+                "version_groups": [
+                    "legends-za"
+                ]
+            }
+        ],
+        "egg": [
+            {
+                "name": "disable",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "scarlet-violet"
+                ]
+            },
+            {
+                "name": "destiny-bond",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "scarlet-violet"
+                ]
+            },
+            {
+                "name": "acupressure",
                 "level_learned_at": 0,
                 "version_groups": [
                     "scarlet-violet"

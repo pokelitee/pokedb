@@ -63,7 +63,8 @@
         "champions": "Has a chance to paralyze the target."
     },
     "flavor_text": {
-        "scarlet-violet": "The user attacks the target with an electrically charged tackle. This may also leave the target with paralysis."
+        "scarlet-violet": "The user attacks the target with an electrically charged tackle. This may also leave the target with paralysis.",
+        "legends-za": "The user attacks by charging into targets while cloaked in electricity. This may also leave targets paralyzed."
     },
     "stat_changes": [],
     "machine": {

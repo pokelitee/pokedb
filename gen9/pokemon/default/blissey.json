@@ -748,36 +748,6 @@
                     "scarlet-violet"
                 ]
             }
-        ],
-        "egg": [
-            {
-                "name": "seismic-toss",
-                "level_learned_at": 0,
-                "version_groups": [
-                    "scarlet-violet"
-                ]
-            },
-            {
-                "name": "heal-bell",
-                "level_learned_at": 0,
-                "version_groups": [
-                    "scarlet-violet"
-                ]
-            },
-            {
-                "name": "present",
-                "level_learned_at": 0,
-                "version_groups": [
-                    "scarlet-violet"
-                ]
-            },
-            {
-                "name": "gravity",
-                "level_learned_at": 0,
-                "version_groups": [
-                    "scarlet-violet"
-                ]
-            }
         ]
     },
     "base_happiness": 140,
@@ -813,7 +783,7 @@
                 "availability": "available",
                 "evolution_details": [
                     {
-                        "introduced_in_version_group": "diamond-pearl",
+                        "introduced_in_version_group": "legends-arceus",
                         "version_groups": [
                             "scarlet-violet",
                             "the-teal-mask",
@@ -824,10 +794,10 @@
                         ],
                         "base_form": null,
                         "evolved_form": null,
-                        "item": null,
-                        "trigger": "level-up",
+                        "item": "oval-stone",
+                        "trigger": "use-item",
                         "gender": null,
-                        "held_item": "oval-stone",
+                        "held_item": null,
                         "known_move": null,
                         "known_move_type": null,
                         "location": null,

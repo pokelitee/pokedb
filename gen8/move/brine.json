@@ -57,14 +57,15 @@
     },
     "flavor_text": {
         "sword-shield": "If the target’s HP is half or less, this attack will hit with double the power.",
-        "legends-arceus": "If the target's HP is half or less, this attack will hit with double the power."
+        "brilliant-diamond-shining-pearl": "If the target’s HP is half or less, this attack will hit with double the power.",
+        "legends-arceus": "If the target’s HP is half or less, this attack will hit with double the power."
     },
     "stat_changes": [],
     "machine": {
         "sword-shield": "tm55",
         "the-isle-of-armor": null,
         "the-crown-tundra": null,
-        "brilliant-diamond-shining-pearl": null,
+        "brilliant-diamond-shining-pearl": "tm55",
         "legends-arceus": null
     },
     "metadata": {

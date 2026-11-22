@@ -63,7 +63,8 @@
         "champions": "Lowers the target’s Attack by one stage after inflicting damage."
     },
     "flavor_text": {
-        "scarlet-violet": "The user swings its tough tail wildly and attacks opposing Pokémon. This also lowers their Attack stats."
+        "scarlet-violet": "The user swings its tough tail wildly and attacks opposing Pokémon. This also lowers their Attack stats.",
+        "legends-za": "The user attacks by wildly swinging its tough tail. This also lowers targets’ Attack stats for a short time."
     },
     "stat_changes": [
         {

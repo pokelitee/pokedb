@@ -57,6 +57,7 @@
     },
     "flavor_text": {
         "sword-shield": "The user slashes the target with huge sharp claws.",
+        "brilliant-diamond-shining-pearl": "The user slashes the target with huge sharp claws.",
         "legends-arceus": "The user slashes the target with huge, sharp claws. This move has a heightened chance of landing a critical hit."
     },
     "stat_changes": [],
@@ -64,7 +65,7 @@
         "sword-shield": "tr47",
         "the-isle-of-armor": null,
         "the-crown-tundra": null,
-        "brilliant-diamond-shining-pearl": null,
+        "brilliant-diamond-shining-pearl": "tm02",
         "legends-arceus": null
     },
     "metadata": {

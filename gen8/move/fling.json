@@ -57,14 +57,15 @@
     },
     "flavor_text": {
         "sword-shield": "The user flings its held item at the target to attack. This move’s power and effects depend on the item.",
-        "legends-arceus": "The user flings its held item at the target to attack. This move's power and effects depend on the item."
+        "brilliant-diamond-shining-pearl": "The user flings its held item at the target to attack. This move’s power and effects depend on the item.",
+        "legends-arceus": "The user flings its held item at the target to attack. This move’s power and effects depend on the item."
     },
     "stat_changes": [],
     "machine": {
         "sword-shield": "tm59",
         "the-isle-of-armor": null,
         "the-crown-tundra": null,
-        "brilliant-diamond-shining-pearl": null,
+        "brilliant-diamond-shining-pearl": "tm56",
         "legends-arceus": null
     },
     "metadata": {

@@ -63,7 +63,8 @@
         "champions": "Has a chance to lower the target’s Speed by one stage."
     },
     "flavor_text": {
-        "scarlet-violet": "The user attacks with a gust of chilled air. This also lowers opposing Pokémon's Speed stats."
+        "scarlet-violet": "The user attacks with a gust of chilled air. This also lowers opposing Pokémon’s Speed stats.",
+        "legends-za": "The user attacks with a gust of chilled air. This also makes targets move more slowly for a short time."
     },
     "stat_changes": [
         {

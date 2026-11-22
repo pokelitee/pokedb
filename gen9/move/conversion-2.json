@@ -63,7 +63,8 @@
         "champions": "Changes the user’s type to a random type either resistant or immune to the last move used against it."
     },
     "flavor_text": {
-        "scarlet-violet": "The user changes its type to make itself resistant to the type of the move the target used last."
+        "scarlet-violet": "The user changes its type to make itself resistant to the type of the move the target used last.",
+        "legends-za": "The user changes its type to make itself resistant to the type of the move its target used last."
     },
     "stat_changes": [],
     "machine": {

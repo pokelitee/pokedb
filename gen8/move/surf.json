@@ -57,6 +57,7 @@
     },
     "flavor_text": {
         "sword-shield": "The user attacks everything around it by swamping its surroundings with a giant wave.",
+        "brilliant-diamond-shining-pearl": "The user attacks everything around it by swamping its surroundings with a giant wave. It’s also one of the Pokétch’s hidden moves.",
         "legends-arceus": "The user attacks everything around it by swamping its surroundings with a giant wave."
     },
     "stat_changes": [],
@@ -64,7 +65,7 @@
         "sword-shield": "tr04",
         "the-isle-of-armor": null,
         "the-crown-tundra": null,
-        "brilliant-diamond-shining-pearl": "hm03",
+        "brilliant-diamond-shining-pearl": "tm95",
         "legends-arceus": null
     },
     "metadata": {

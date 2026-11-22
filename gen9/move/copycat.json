@@ -63,7 +63,7 @@
         "champions": "Uses the target’s last used move."
     },
     "flavor_text": {
-        "scarlet-violet": "The user mimics the move used immediately before it. The move fails if no other move has been used yet."
+        "scarlet-violet": "The user mimics the move used immediately before it. This move fails if no other move has been used yet."
     },
     "stat_changes": [],
     "machine": {

@@ -139,44 +139,181 @@
     "base_experience": 59,
     "held_items": {},
     "moves": {
-        "egg": [
+        "level-up": [
             {
-                "name": "disable",
-                "level_learned_at": 0,
+                "name": "swords-dance",
+                "level_learned_at": 34,
+                "version_groups": [
+                    "legends-za"
+                ]
+            },
+            {
+                "name": "night-shade",
+                "level_learned_at": 7,
                 "version_groups": [
                     "scarlet-violet"
+                ]
+            },
+            {
+                "name": "screech",
+                "level_learned_at": 4,
+                "version_groups": [
+                    "scarlet-violet"
+                ]
+            },
+            {
+                "name": "screech",
+                "level_learned_at": 1,
+                "version_groups": [
+                    "legends-za"
                 ]
             },
             {
                 "name": "confuse-ray",
-                "level_learned_at": 0,
+                "level_learned_at": 8,
+                "version_groups": [
+                    "legends-za"
+                ]
+            },
+            {
+                "name": "lick",
+                "level_learned_at": 1,
+                "version_groups": [
+                    "legends-za"
+                ]
+            },
+            {
+                "name": "curse",
+                "level_learned_at": 26,
+                "version_groups": [
+                    "legends-za",
+                    "scarlet-violet"
+                ]
+            },
+            {
+                "name": "spite",
+                "level_learned_at": 10,
                 "version_groups": [
                     "scarlet-violet"
                 ]
             },
             {
-                "name": "destiny-bond",
-                "level_learned_at": 0,
+                "name": "shadow-ball",
+                "level_learned_at": 30,
+                "version_groups": [
+                    "legends-za",
+                    "scarlet-violet"
+                ]
+            },
+            {
+                "name": "will-o-wisp",
+                "level_learned_at": 16,
+                "version_groups": [
+                    "legends-za",
+                    "scarlet-violet"
+                ]
+            },
+            {
+                "name": "trick",
+                "level_learned_at": 42,
                 "version_groups": [
                     "scarlet-violet"
                 ]
             },
             {
-                "name": "imprison",
-                "level_learned_at": 0,
+                "name": "role-play",
+                "level_learned_at": 34,
                 "version_groups": [
+                    "scarlet-violet"
+                ]
+            },
+            {
+                "name": "knock-off",
+                "level_learned_at": 12,
+                "version_groups": [
+                    "legends-za"
+                ]
+            },
+            {
+                "name": "astonish",
+                "level_learned_at": 1,
+                "version_groups": [
+                    "scarlet-violet"
+                ]
+            },
+            {
+                "name": "sucker-punch",
+                "level_learned_at": 38,
+                "version_groups": [
+                    "scarlet-violet"
+                ]
+            },
+            {
+                "name": "shadow-claw",
+                "level_learned_at": 23,
+                "version_groups": [
+                    "legends-za"
+                ]
+            },
+            {
+                "name": "shadow-sneak",
+                "level_learned_at": 19,
+                "version_groups": [
+                    "legends-za",
                     "scarlet-violet"
                 ]
             },
             {
                 "name": "gunk-shot",
-                "level_learned_at": 0,
+                "level_learned_at": 48,
+                "version_groups": [
+                    "legends-za"
+                ]
+            },
+            {
+                "name": "hex",
+                "level_learned_at": 22,
                 "version_groups": [
                     "scarlet-violet"
+                ]
+            },
+            {
+                "name": "phantom-force",
+                "level_learned_at": 48,
+                "version_groups": [
+                    "scarlet-violet"
+                ]
+            },
+            {
+                "name": "phantom-force",
+                "level_learned_at": 42,
+                "version_groups": [
+                    "legends-za"
                 ]
             }
         ],
         "machine": [
+            {
+                "name": "swords-dance",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-za"
+                ]
+            },
+            {
+                "name": "headbutt",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-za"
+                ]
+            },
+            {
+                "name": "body-slam",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-za"
+                ]
+            },
             {
                 "name": "psybeam",
                 "level_learned_at": 0,
@@ -188,6 +325,7 @@
                 "name": "thunderbolt",
                 "level_learned_at": 0,
                 "version_groups": [
+                    "legends-za",
                     "scarlet-violet"
                 ]
             },
@@ -195,6 +333,7 @@
                 "name": "thunder-wave",
                 "level_learned_at": 0,
                 "version_groups": [
+                    "legends-za",
                     "scarlet-violet"
                 ]
             },
@@ -202,6 +341,7 @@
                 "name": "thunder",
                 "level_learned_at": 0,
                 "version_groups": [
+                    "legends-za",
                     "scarlet-violet"
                 ]
             },
@@ -209,6 +349,7 @@
                 "name": "psychic",
                 "level_learned_at": 0,
                 "version_groups": [
+                    "legends-za",
                     "scarlet-violet"
                 ]
             },
@@ -230,7 +371,15 @@
                 "name": "metronome",
                 "level_learned_at": 0,
                 "version_groups": [
+                    "legends-za",
                     "scarlet-violet"
+                ]
+            },
+            {
+                "name": "dream-eater",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-za"
                 ]
             },
             {
@@ -244,6 +393,7 @@
                 "name": "substitute",
                 "level_learned_at": 0,
                 "version_groups": [
+                    "legends-za",
                     "scarlet-violet"
                 ]
             },
@@ -258,6 +408,7 @@
                 "name": "curse",
                 "level_learned_at": 0,
                 "version_groups": [
+                    "legends-za",
                     "scarlet-violet"
                 ]
             },
@@ -272,6 +423,7 @@
                 "name": "protect",
                 "level_learned_at": 0,
                 "version_groups": [
+                    "legends-za",
                     "scarlet-violet"
                 ]
             },
@@ -293,6 +445,7 @@
                 "name": "endure",
                 "level_learned_at": 0,
                 "version_groups": [
+                    "legends-za",
                     "scarlet-violet"
                 ]
             },
@@ -342,6 +495,7 @@
                 "name": "shadow-ball",
                 "level_learned_at": 0,
                 "version_groups": [
+                    "legends-za",
                     "scarlet-violet"
                 ]
             },
@@ -349,6 +503,7 @@
                 "name": "will-o-wisp",
                 "level_learned_at": 0,
                 "version_groups": [
+                    "legends-za",
                     "scarlet-violet"
                 ]
             },
@@ -356,6 +511,7 @@
                 "name": "facade",
                 "level_learned_at": 0,
                 "version_groups": [
+                    "legends-za",
                     "scarlet-violet"
                 ]
             },
@@ -363,6 +519,7 @@
                 "name": "taunt",
                 "level_learned_at": 0,
                 "version_groups": [
+                    "legends-za",
                     "scarlet-violet"
                 ]
             },
@@ -378,6 +535,13 @@
                 "level_learned_at": 0,
                 "version_groups": [
                     "scarlet-violet"
+                ]
+            },
+            {
+                "name": "knock-off",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-za"
                 ]
             },
             {
@@ -398,6 +562,7 @@
                 "name": "calm-mind",
                 "level_learned_at": 0,
                 "version_groups": [
+                    "legends-za",
                     "scarlet-violet"
                 ]
             },
@@ -405,6 +570,7 @@
                 "name": "dark-pulse",
                 "level_learned_at": 0,
                 "version_groups": [
+                    "legends-za",
                     "scarlet-violet"
                 ]
             },
@@ -412,7 +578,22 @@
                 "name": "nasty-plot",
                 "level_learned_at": 0,
                 "version_groups": [
+                    "legends-za",
                     "scarlet-violet"
+                ]
+            },
+            {
+                "name": "shadow-claw",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-za"
+                ]
+            },
+            {
+                "name": "zen-headbutt",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-za"
                 ]
             },
             {
@@ -426,6 +607,7 @@
                 "name": "gunk-shot",
                 "level_learned_at": 0,
                 "version_groups": [
+                    "legends-za",
                     "scarlet-violet"
                 ]
             },
@@ -433,6 +615,7 @@
                 "name": "charge-beam",
                 "level_learned_at": 0,
                 "version_groups": [
+                    "legends-za",
                     "scarlet-violet"
                 ]
             },
@@ -461,6 +644,7 @@
                 "name": "dazzling-gleam",
                 "level_learned_at": 0,
                 "version_groups": [
+                    "legends-za",
                     "scarlet-violet"
                 ]
             },
@@ -500,94 +684,38 @@
                 ]
             }
         ],
-        "level-up": [
+        "egg": [
             {
-                "name": "night-shade",
-                "level_learned_at": 7,
+                "name": "disable",
+                "level_learned_at": 0,
                 "version_groups": [
                     "scarlet-violet"
                 ]
             },
             {
-                "name": "screech",
-                "level_learned_at": 4,
+                "name": "confuse-ray",
+                "level_learned_at": 0,
                 "version_groups": [
                     "scarlet-violet"
                 ]
             },
             {
-                "name": "curse",
-                "level_learned_at": 26,
+                "name": "destiny-bond",
+                "level_learned_at": 0,
                 "version_groups": [
                     "scarlet-violet"
                 ]
             },
             {
-                "name": "spite",
-                "level_learned_at": 10,
+                "name": "imprison",
+                "level_learned_at": 0,
                 "version_groups": [
                     "scarlet-violet"
                 ]
             },
             {
-                "name": "shadow-ball",
-                "level_learned_at": 30,
-                "version_groups": [
-                    "scarlet-violet"
-                ]
-            },
-            {
-                "name": "will-o-wisp",
-                "level_learned_at": 16,
-                "version_groups": [
-                    "scarlet-violet"
-                ]
-            },
-            {
-                "name": "trick",
-                "level_learned_at": 42,
-                "version_groups": [
-                    "scarlet-violet"
-                ]
-            },
-            {
-                "name": "role-play",
-                "level_learned_at": 34,
-                "version_groups": [
-                    "scarlet-violet"
-                ]
-            },
-            {
-                "name": "astonish",
-                "level_learned_at": 1,
-                "version_groups": [
-                    "scarlet-violet"
-                ]
-            },
-            {
-                "name": "sucker-punch",
-                "level_learned_at": 38,
-                "version_groups": [
-                    "scarlet-violet"
-                ]
-            },
-            {
-                "name": "shadow-sneak",
-                "level_learned_at": 19,
-                "version_groups": [
-                    "scarlet-violet"
-                ]
-            },
-            {
-                "name": "hex",
-                "level_learned_at": 22,
-                "version_groups": [
-                    "scarlet-violet"
-                ]
-            },
-            {
-                "name": "phantom-force",
-                "level_learned_at": 48,
+                "name": "gunk-shot",
+                "level_learned_at": 0,
                 "version_groups": [
                     "scarlet-violet"
                 ]

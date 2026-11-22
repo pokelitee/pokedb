@@ -408,29 +408,6 @@
                 ]
             }
         ],
-        "egg": [
-            {
-                "name": "whirlwind",
-                "level_learned_at": 0,
-                "version_groups": [
-                    "scarlet-violet"
-                ]
-            },
-            {
-                "name": "double-edge",
-                "level_learned_at": 0,
-                "version_groups": [
-                    "scarlet-violet"
-                ]
-            },
-            {
-                "name": "feint",
-                "level_learned_at": 0,
-                "version_groups": [
-                    "scarlet-violet"
-                ]
-            }
-        ],
         "level-up": [
             {
                 "name": "tackle",
@@ -533,6 +510,15 @@
             {
                 "name": "bug-bite",
                 "level_learned_at": 30,
+                "version_groups": [
+                    "scarlet-violet"
+                ]
+            }
+        ],
+        "reminder": [
+            {
+                "name": "hypnosis",
+                "level_learned_at": 0,
                 "version_groups": [
                     "scarlet-violet"
                 ]

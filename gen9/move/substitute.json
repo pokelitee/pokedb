@@ -63,7 +63,8 @@
         "champions": "Transfers 1/4 of the user’s max HP into a doll, protecting the user from further damage or status changes until it breaks."
     },
     "flavor_text": {
-        "scarlet-violet": "The user creates a substitute for itself using some of its own HP. The substitute serves as the user's decoy."
+        "scarlet-violet": "The user creates a substitute for itself using some of its own HP. The substitute serves as the user’s decoy.",
+        "legends-za": "The user sacrifices a small amount of HP to create a substitute for itself."
     },
     "stat_changes": [],
     "machine": {

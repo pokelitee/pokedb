@@ -57,7 +57,8 @@
     },
     "flavor_text": {
         "sword-shield": "The user heightens its mental focus and unleashes its power. This may also lower the target’s Sp. Def stat.",
-        "legends-arceus": "The user heightens its mental focus and unleashes its power. This may also lower the target's Sp. Def stat."
+        "brilliant-diamond-shining-pearl": "The user heightens its mental focus and unleashes its power. This may also lower the target’s Sp. Def stat.",
+        "legends-arceus": "The user heightens its mental focus and unleashes its power. This may also lower the target’s Sp. Def stat."
     },
     "stat_changes": [
         {
@@ -69,7 +70,7 @@
         "sword-shield": "tr64",
         "the-isle-of-armor": null,
         "the-crown-tundra": null,
-        "brilliant-diamond-shining-pearl": null,
+        "brilliant-diamond-shining-pearl": "tm52",
         "legends-arceus": null
     },
     "metadata": {

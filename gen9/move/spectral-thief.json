@@ -62,7 +62,9 @@
         "mega-dimension": "Steals the target’s stat increases, then inflicts damage.",
         "champions": "Steals the target’s stat increases, then inflicts damage."
     },
-    "flavor_text": {},
+    "flavor_text": {
+        "legends-za": "The user attacks by hiding itself in a target’s shadow, stealing any stat boosts the target has, and then striking."
+    },
     "stat_changes": [],
     "machine": {
         "scarlet-violet": null,

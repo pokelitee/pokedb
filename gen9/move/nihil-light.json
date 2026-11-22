@@ -1,0 +1,92 @@
+{
+    "id": 920,
+    "name": "nihil-light",
+    "source_url": "https://pokeapi.co/api/v2/move/920/",
+    "accuracy": {
+        "scarlet-violet": 100,
+        "the-teal-mask": 100,
+        "the-indigo-disk": 100,
+        "legends-za": 100,
+        "mega-dimension": 100,
+        "champions": 100
+    },
+    "power": {
+        "scarlet-violet": 100,
+        "the-teal-mask": 100,
+        "the-indigo-disk": 100,
+        "legends-za": 100,
+        "mega-dimension": 100,
+        "champions": 100
+    },
+    "pp": {
+        "scarlet-violet": 10,
+        "the-teal-mask": 10,
+        "the-indigo-disk": 10,
+        "legends-za": 10,
+        "mega-dimension": 10,
+        "champions": 10
+    },
+    "priority": 0,
+    "damage_class": "special",
+    "type": {
+        "scarlet-violet": "dragon",
+        "the-teal-mask": "dragon",
+        "the-indigo-disk": "dragon",
+        "legends-za": "dragon",
+        "mega-dimension": "dragon",
+        "champions": "dragon"
+    },
+    "target": "all-opponents",
+    "generation": "generation-ix",
+    "effect_chance": {
+        "scarlet-violet": null,
+        "the-teal-mask": null,
+        "the-indigo-disk": null,
+        "legends-za": null,
+        "mega-dimension": null,
+        "champions": null
+    },
+    "effect": {
+        "scarlet-violet": null,
+        "the-teal-mask": null,
+        "the-indigo-disk": null,
+        "legends-za": null,
+        "mega-dimension": null,
+        "champions": null
+    },
+    "short_effect": {
+        "scarlet-violet": null,
+        "the-teal-mask": null,
+        "the-indigo-disk": null,
+        "legends-za": null,
+        "mega-dimension": null,
+        "champions": null
+    },
+    "flavor_text": {
+        "legends-za": "The user attacks by unleashing a powerful light that defies all laws of nature, striking even Fairy types and ignoring any stat changes affecting its targets."
+    },
+    "stat_changes": [],
+    "machine": {
+        "scarlet-violet": null,
+        "the-teal-mask": null,
+        "the-indigo-disk": null,
+        "legends-za": null,
+        "mega-dimension": null,
+        "champions": null
+    },
+    "metadata": {
+        "ailment": null,
+        "category": null,
+        "min_hits": null,
+        "max_hits": null,
+        "min_turns": null,
+        "max_turns": null,
+        "drain": 0,
+        "healing": 0,
+        "crit_rate": 0,
+        "ailment_chance": 0,
+        "flinch_chance": 0,
+        "stat_chance": 0
+    },
+    "unverified_historical_fields": []
+}

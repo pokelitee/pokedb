@@ -57,6 +57,7 @@
     },
     "flavor_text": {
         "sword-shield": "A frenetic dance to uplift the fighting spirit. This sharply raises the user’s Attack stat.",
+        "brilliant-diamond-shining-pearl": "A frenetic dance to uplift the fighting spirit. This sharply raises the user’s Attack stat.",
         "legends-arceus": "A frenetic dance to uplift the fighting spirit. This raises the user’s offensive stats."
     },
     "stat_changes": [
@@ -69,7 +70,7 @@
         "sword-shield": "tr00",
         "the-isle-of-armor": null,
         "the-crown-tundra": null,
-        "brilliant-diamond-shining-pearl": null,
+        "brilliant-diamond-shining-pearl": "tm75",
         "legends-arceus": null
     },
     "metadata": {

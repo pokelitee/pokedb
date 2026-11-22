@@ -63,14 +63,15 @@
         "champions": "Hits twice in one turn."
     },
     "flavor_text": {
-        "scarlet-violet": "The user slams the target with its wings to inflict damage. The target is hit twice in a row."
+        "scarlet-violet": "The user slams the target with its wings to inflict damage. The target is hit twice in a row.",
+        "legends-za": "The user attacks by slamming targets with its wings to deal two strikes, one after the other."
     },
     "stat_changes": [],
     "machine": {
         "scarlet-violet": "tm197",
         "the-teal-mask": "tm197",
         "the-indigo-disk": "tm197",
-        "legends-za": null,
+        "legends-za": "tm134",
         "mega-dimension": "tm134",
         "champions": null
     },

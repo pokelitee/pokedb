@@ -62,7 +62,9 @@
         "mega-dimension": "If the user is holding a appropriate plate or drive, the damage inflicted will match it.",
         "champions": "If the user is holding a appropriate plate or drive, the damage inflicted will match it."
     },
-    "flavor_text": {},
+    "flavor_text": {
+        "legends-za": "The user attacks by firing a beam of light at targets. This move’s type changes depending on the kind of drive held by the user."
+    },
     "stat_changes": [],
     "machine": {
         "scarlet-violet": null,

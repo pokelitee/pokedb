@@ -63,14 +63,15 @@
         "champions": "Only works on sleeping Pokémon. Drains half the damage inflicted to heal the user."
     },
     "flavor_text": {
-        "scarlet-violet": "The user eats the dreams of a sleeping target. The user's HP is restored by up to half the damage taken by the target."
+        "scarlet-violet": "The user eats the dreams of a sleeping target. The user’s HP is restored by up to half the damage taken by the target.",
+        "legends-za": "The user attacks by eating the dreams of drowsy targets. The user’s HP will be restored by a portion of the damage dealt."
     },
     "stat_changes": [],
     "machine": {
         "scarlet-violet": null,
         "the-teal-mask": null,
         "the-indigo-disk": null,
-        "legends-za": null,
+        "legends-za": "tm127",
         "mega-dimension": "tm127",
         "champions": null
     },

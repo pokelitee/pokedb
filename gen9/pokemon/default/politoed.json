@@ -926,7 +926,7 @@
                 ]
             }
         ],
-        "egg": [
+        "reminder": [
             {
                 "name": "body-slam",
                 "level_learned_at": 0,
@@ -936,13 +936,6 @@
             },
             {
                 "name": "double-edge",
-                "level_learned_at": 0,
-                "version_groups": [
-                    "scarlet-violet"
-                ]
-            },
-            {
-                "name": "mist",
                 "level_learned_at": 0,
                 "version_groups": [
                     "scarlet-violet"
@@ -970,13 +963,6 @@
                 ]
             },
             {
-                "name": "splash",
-                "level_learned_at": 0,
-                "version_groups": [
-                    "scarlet-violet"
-                ]
-            },
-            {
                 "name": "perish-song",
                 "level_learned_at": 0,
                 "version_groups": [
@@ -991,13 +977,6 @@
                 ]
             },
             {
-                "name": "endeavor",
-                "level_learned_at": 0,
-                "version_groups": [
-                    "scarlet-violet"
-                ]
-            },
-            {
                 "name": "hyper-voice",
                 "level_learned_at": 0,
                 "version_groups": [
@@ -1005,21 +984,7 @@
                 ]
             },
             {
-                "name": "muddy-water",
-                "level_learned_at": 0,
-                "version_groups": [
-                    "scarlet-violet"
-                ]
-            },
-            {
                 "name": "mud-shot",
-                "level_learned_at": 0,
-                "version_groups": [
-                    "scarlet-violet"
-                ]
-            },
-            {
-                "name": "water-pulse",
                 "level_learned_at": 0,
                 "version_groups": [
                     "scarlet-violet"

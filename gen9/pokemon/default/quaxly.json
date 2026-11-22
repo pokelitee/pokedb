@@ -264,6 +264,13 @@
                 ]
             },
             {
+                "name": "substitute",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "scarlet-violet"
+                ]
+            },
+            {
                 "name": "protect",
                 "level_learned_at": 0,
                 "version_groups": [
@@ -272,6 +279,13 @@
             },
             {
                 "name": "endure",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "scarlet-violet"
+                ]
+            },
+            {
+                "name": "sleep-talk",
                 "level_learned_at": 0,
                 "version_groups": [
                     "scarlet-violet"

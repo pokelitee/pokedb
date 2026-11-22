@@ -138,6 +138,13 @@
                 ]
             },
             {
+                "name": "body-slam",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "scarlet-violet"
+                ]
+            },
+            {
                 "name": "take-down",
                 "level_learned_at": 0,
                 "version_groups": [
@@ -202,6 +209,13 @@
             },
             {
                 "name": "scary-face",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "scarlet-violet"
+                ]
+            },
+            {
+                "name": "mud-slap",
                 "level_learned_at": 0,
                 "version_groups": [
                     "scarlet-violet"

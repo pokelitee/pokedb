@@ -63,14 +63,15 @@
         "champions": "Hits 2-5 times in one turn."
     },
     "flavor_text": {
-        "scarlet-violet": "The user attacks by launching sharp icicles at the target. This move hits two to five times in a row."
+        "scarlet-violet": "The user attacks by launching sharp icicles at the target. This move hits two to five times in a row.",
+        "legends-za": "The user attacks by launching five sharp icicles in a single volley at targets."
     },
     "stat_changes": [],
     "machine": {
         "scarlet-violet": "tm187",
         "the-teal-mask": "tm187",
         "the-indigo-disk": "tm187",
-        "legends-za": null,
+        "legends-za": "tm149",
         "mega-dimension": "tm149",
         "champions": null
     },

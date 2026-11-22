@@ -63,14 +63,15 @@
         "champions": "Hits twice in one turn."
     },
     "flavor_text": {
-        "scarlet-violet": "The user slams the target with a tail or the like. The target is hit twice in a row."
+        "scarlet-violet": "The user slams the target with a tail or the like. The target is hit twice in a row.",
+        "legends-za": "The user attacks with two strikes dealt with a tail or the like, one after the other."
     },
     "stat_changes": [],
     "machine": {
         "scarlet-violet": null,
         "the-teal-mask": null,
         "the-indigo-disk": null,
-        "legends-za": null,
+        "legends-za": "tm132",
         "mega-dimension": "tm132",
         "champions": null
     },

@@ -62,13 +62,15 @@
         "mega-dimension": "Hits 2-5 times in one turn.",
         "champions": "Hits 2-5 times in one turn."
     },
-    "flavor_text": {},
+    "flavor_text": {
+        "legends-za": "The user attacks with a flurry of five punches, one after the other."
+    },
     "stat_changes": [],
     "machine": {
         "scarlet-violet": null,
         "the-teal-mask": null,
         "the-indigo-disk": null,
-        "legends-za": null,
+        "legends-za": "tm108",
         "mega-dimension": "tm108",
         "champions": null
     },

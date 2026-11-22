@@ -1023,9 +1023,16 @@
                 ]
             }
         ],
-        "egg": [
+        "reminder": [
             {
                 "name": "sing",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "scarlet-violet"
+                ]
+            },
+            {
+                "name": "yawn",
                 "level_learned_at": 0,
                 "version_groups": [
                     "scarlet-violet"

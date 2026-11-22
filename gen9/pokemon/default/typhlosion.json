@@ -227,20 +227,6 @@
                 ]
             },
             {
-                "name": "night-shade",
-                "level_learned_at": 0,
-                "version_groups": [
-                    "scarlet-violet"
-                ]
-            },
-            {
-                "name": "confuse-ray",
-                "level_learned_at": 0,
-                "version_groups": [
-                    "scarlet-violet"
-                ]
-            },
-            {
                 "name": "fire-blast",
                 "level_learned_at": 0,
                 "version_groups": [
@@ -284,13 +270,6 @@
             },
             {
                 "name": "reversal",
-                "level_learned_at": 0,
-                "version_groups": [
-                    "scarlet-violet"
-                ]
-            },
-            {
-                "name": "spite",
                 "level_learned_at": 0,
                 "version_groups": [
                     "scarlet-violet"
@@ -409,13 +388,6 @@
                 ]
             },
             {
-                "name": "calm-mind",
-                "level_learned_at": 0,
-                "version_groups": [
-                    "scarlet-violet"
-                ]
-            },
-            {
                 "name": "gyro-ball",
                 "level_learned_at": 0,
                 "version_groups": [
@@ -486,13 +458,6 @@
                 ]
             },
             {
-                "name": "hex",
-                "level_learned_at": 0,
-                "version_groups": [
-                    "scarlet-violet"
-                ]
-            },
-            {
                 "name": "fire-pledge",
                 "level_learned_at": 0,
                 "version_groups": [
@@ -536,13 +501,6 @@
             },
             {
                 "name": "burning-jealousy",
-                "level_learned_at": 0,
-                "version_groups": [
-                    "scarlet-violet"
-                ]
-            },
-            {
-                "name": "poltergeist",
                 "level_learned_at": 0,
                 "version_groups": [
                     "scarlet-violet"
@@ -1010,50 +968,6 @@
                 "level_learned_at": 0,
                 "version_groups": [
                     "champions"
-                ]
-            }
-        ],
-        "egg": [
-            {
-                "name": "double-kick",
-                "level_learned_at": 0,
-                "version_groups": [
-                    "scarlet-violet"
-                ]
-            },
-            {
-                "name": "curse",
-                "level_learned_at": 0,
-                "version_groups": [
-                    "scarlet-violet"
-                ]
-            },
-            {
-                "name": "reversal",
-                "level_learned_at": 0,
-                "version_groups": [
-                    "scarlet-violet"
-                ]
-            },
-            {
-                "name": "extrasensory",
-                "level_learned_at": 0,
-                "version_groups": [
-                    "scarlet-violet"
-                ]
-            },
-            {
-                "name": "howl",
-                "level_learned_at": 0,
-                "version_groups": [
-                    "scarlet-violet"
-                ]
-            },
-            {
-                "name": "covet",
-                "level_learned_at": 0,
-                "version_groups": [
-                    "scarlet-violet"
                 ]
             }
         ],

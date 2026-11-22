@@ -141,6 +141,13 @@
     "moves": {
         "level-up": [
             {
+                "name": "vice-grip",
+                "level_learned_at": 1,
+                "version_groups": [
+                    "scarlet-violet"
+                ]
+            },
+            {
                 "name": "guillotine",
                 "level_learned_at": 56,
                 "version_groups": [

@@ -93,10 +93,24 @@
                 ]
             },
             {
+                "name": "tackle",
+                "level_learned_at": 1,
+                "version_groups": [
+                    "legends-arceus"
+                ]
+            },
+            {
                 "name": "leer",
                 "level_learned_at": 5,
                 "version_groups": [
                     "sword-shield"
+                ]
+            },
+            {
+                "name": "bite",
+                "level_learned_at": 7,
+                "version_groups": [
+                    "legends-arceus"
                 ]
             },
             {
@@ -142,6 +156,20 @@
                 ]
             },
             {
+                "name": "twister",
+                "level_learned_at": 11,
+                "version_groups": [
+                    "legends-arceus"
+                ]
+            },
+            {
+                "name": "crunch",
+                "level_learned_at": 41,
+                "version_groups": [
+                    "legends-arceus"
+                ]
+            },
+            {
                 "name": "imprison",
                 "level_learned_at": 30,
                 "version_groups": [
@@ -163,6 +191,13 @@
                 ]
             },
             {
+                "name": "extrasensory",
+                "level_learned_at": 31,
+                "version_groups": [
+                    "legends-arceus"
+                ]
+            },
+            {
                 "name": "sand-tomb",
                 "level_learned_at": 1,
                 "version_groups": [
@@ -174,6 +209,13 @@
                 "level_learned_at": 10,
                 "version_groups": [
                     "sword-shield"
+                ]
+            },
+            {
+                "name": "bulk-up",
+                "level_learned_at": 22,
+                "version_groups": [
+                    "legends-arceus"
                 ]
             },
             {
@@ -191,6 +233,13 @@
                 ]
             },
             {
+                "name": "earth-power",
+                "level_learned_at": 47,
+                "version_groups": [
+                    "legends-arceus"
+                ]
+            },
+            {
                 "name": "stone-edge",
                 "level_learned_at": 50,
                 "version_groups": [
@@ -202,6 +251,20 @@
                 "level_learned_at": 15,
                 "version_groups": [
                     "sword-shield"
+                ]
+            },
+            {
+                "name": "bulldoze",
+                "level_learned_at": 14,
+                "version_groups": [
+                    "legends-arceus"
+                ]
+            },
+            {
+                "name": "sandsear-storm",
+                "level_learned_at": 52,
+                "version_groups": [
+                    "legends-arceus"
                 ]
             }
         ],
@@ -512,6 +575,113 @@
                 "level_learned_at": 0,
                 "version_groups": [
                     "sword-shield"
+                ]
+            }
+        ],
+        "tutor": [
+            {
+                "name": "hyper-beam",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-arceus"
+                ]
+            },
+            {
+                "name": "psychic",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-arceus"
+                ]
+            },
+            {
+                "name": "rest",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-arceus"
+                ]
+            },
+            {
+                "name": "rock-slide",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-arceus"
+                ]
+            },
+            {
+                "name": "sludge-bomb",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-arceus"
+                ]
+            },
+            {
+                "name": "outrage",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-arceus"
+                ]
+            },
+            {
+                "name": "iron-tail",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-arceus"
+                ]
+            },
+            {
+                "name": "rock-smash",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-arceus"
+                ]
+            },
+            {
+                "name": "bulk-up",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-arceus"
+                ]
+            },
+            {
+                "name": "calm-mind",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-arceus"
+                ]
+            },
+            {
+                "name": "earth-power",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-arceus"
+                ]
+            },
+            {
+                "name": "giga-impact",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-arceus"
+                ]
+            },
+            {
+                "name": "stone-edge",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-arceus"
+                ]
+            },
+            {
+                "name": "stealth-rock",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-arceus"
+                ]
+            },
+            {
+                "name": "bulldoze",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-arceus"
                 ]
             }
         ]

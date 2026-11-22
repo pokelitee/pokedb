@@ -20,5 +20,7 @@
         "mega-dimension": "This Pokémon automatically switches out when its HP drops below half.",
         "champions": "This Pokémon automatically switches out when its HP drops below half."
     },
-    "flavor_text": {}
+    "flavor_text": {
+        "scarlet-violet": "The Pokémon, sensing danger, switches out when its HP drops to half or less."
+    }
 }

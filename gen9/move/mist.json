@@ -63,7 +63,8 @@
         "champions": "Protects the user’s stats from being changed by enemy moves."
     },
     "flavor_text": {
-        "scarlet-violet": "The user cloaks itself and its allies in a white mist that prevents any of their stats from being lowered for five turns."
+        "scarlet-violet": "The user cloaks itself and its allies in a white mist that prevents any of their stats from being lowered for five turns.",
+        "legends-za": "The user cloaks the area in a white mist. Pokémon within the mist cannot have their stats lowered by opponents."
     },
     "stat_changes": [],
     "machine": {

@@ -63,7 +63,8 @@
         "champions": "Raises the user’s Special Defense by one stage. User’s Electric moves have doubled power next turn."
     },
     "flavor_text": {
-        "scarlet-violet": "The user becomes charged, boosting the power of the next Electric-type move it uses. This also boosts the user's Sp. Def stat."
+        "scarlet-violet": "The user becomes charged, boosting the power of the next Electric-type move it uses. This also boosts the user’s Sp. Def stat.",
+        "legends-za": "The user charges up to boost the power of the next Electric-type move it uses. This also boosts the user’s Sp. Def stat for a short time."
     },
     "stat_changes": [
         {

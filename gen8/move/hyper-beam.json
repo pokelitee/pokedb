@@ -57,6 +57,7 @@
     },
     "flavor_text": {
         "sword-shield": "The target is attacked with a powerful beam. The user can’t move on the next turn.",
+        "brilliant-diamond-shining-pearl": "The target is attacked with a powerful beam. The user can’t move on the next turn.",
         "legends-arceus": "The target is attacked with a powerful beam."
     },
     "stat_changes": [],
@@ -64,7 +65,7 @@
         "sword-shield": "tm08",
         "the-isle-of-armor": null,
         "the-crown-tundra": null,
-        "brilliant-diamond-shining-pearl": null,
+        "brilliant-diamond-shining-pearl": "tm15",
         "legends-arceus": null
     },
     "metadata": {

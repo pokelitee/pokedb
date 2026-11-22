@@ -57,6 +57,7 @@
     },
     "flavor_text": {
         "sword-shield": "This move enables the user to protect itself from all attacks. Its chance of failing rises if it is used in succession.",
+        "brilliant-diamond-shining-pearl": "This move enables the user to protect itself from all attacks. Its chance of failing rises if it is used in succession.",
         "legends-arceus": "This move enables the user to protect itself from all attacks. Its chance of failing rises if it is used in succession."
     },
     "stat_changes": [],
@@ -64,7 +65,7 @@
         "sword-shield": "tm25",
         "the-isle-of-armor": null,
         "the-crown-tundra": null,
-        "brilliant-diamond-shining-pearl": null,
+        "brilliant-diamond-shining-pearl": "tm17",
         "legends-arceus": null
     },
     "metadata": {

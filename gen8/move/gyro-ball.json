@@ -57,14 +57,15 @@
     },
     "flavor_text": {
         "sword-shield": "The user tackles the target with a high-speed spin. The slower the user compared to the target, the greater the move’s power.",
-        "legends-arceus": "The user tackles the target with a high-speed spin. The slower the user compared to the target, the greater the move's power."
+        "brilliant-diamond-shining-pearl": "The user tackles the target with a high-speed spin. The slower the user compared to the target, the greater the move’s power.",
+        "legends-arceus": "The user tackles the target with a high-speed spin. The slower the user compared to the target, the greater the move’s power."
     },
     "stat_changes": [],
     "machine": {
         "sword-shield": "tr52",
         "the-isle-of-armor": null,
         "the-crown-tundra": null,
-        "brilliant-diamond-shining-pearl": null,
+        "brilliant-diamond-shining-pearl": "tm74",
         "legends-arceus": null
     },
     "metadata": {

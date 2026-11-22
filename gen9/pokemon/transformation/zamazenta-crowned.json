@@ -447,6 +447,13 @@
                 ]
             },
             {
+                "name": "coaching",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "scarlet-violet"
+                ]
+            },
+            {
                 "name": "tera-blast",
                 "level_learned_at": 0,
                 "version_groups": [

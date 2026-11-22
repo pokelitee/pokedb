@@ -321,6 +321,13 @@
                 ]
             },
             {
+                "name": "sleep-talk",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "scarlet-violet"
+                ]
+            },
+            {
                 "name": "metal-claw",
                 "level_learned_at": 0,
                 "version_groups": [
@@ -750,7 +757,7 @@
                 ]
             }
         ],
-        "egg": [
+        "reminder": [
             {
                 "name": "electric-terrain",
                 "level_learned_at": 0,

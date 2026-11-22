@@ -63,14 +63,15 @@
         "champions": "Has an increased chance for a critical hit and a chance to burn the target."
     },
     "flavor_text": {
-        "scarlet-violet": "The user launches a kick that has a heightened chance of landing a critical hit. This may also leave the target with a burn."
+        "scarlet-violet": "The user launches a kick that has a heightened chance of landing a critical hit. This may also leave the target with a burn.",
+        "legends-za": "The user attacks with a kick that may also leave targets with a burn. This move has a heightened chance of landing a critical hit."
     },
     "stat_changes": [],
     "machine": {
         "scarlet-violet": null,
         "the-teal-mask": null,
         "the-indigo-disk": null,
-        "legends-za": null,
+        "legends-za": "tm133",
         "mega-dimension": "tm133",
         "champions": null
     },

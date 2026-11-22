@@ -63,7 +63,8 @@
         "champions": "Lowers the user’s Special Attack by two stages after inflicting damage."
     },
     "flavor_text": {
-        "scarlet-violet": "The user unleashes a strong beam. The recoil from this move harshly lowers the user's Sp. Atk stat."
+        "scarlet-violet": "The user unleashes a strong beam. The recoil from this move harshly lowers the user’s Sp. Atk stat.",
+        "legends-za": "The user attacks by unleashing a powerful beam. The recoil will lower the user’s Sp. Atk stat for a while."
     },
     "stat_changes": [
         {

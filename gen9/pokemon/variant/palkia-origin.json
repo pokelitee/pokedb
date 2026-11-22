@@ -151,6 +151,13 @@
                 ]
             },
             {
+                "name": "roar",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "scarlet-violet"
+                ]
+            },
+            {
                 "name": "flamethrower",
                 "level_learned_at": 0,
                 "version_groups": [
@@ -326,6 +333,20 @@
                 ]
             },
             {
+                "name": "psych-up",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "scarlet-violet"
+                ]
+            },
+            {
+                "name": "whirlpool",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "scarlet-violet"
+                ]
+            },
+            {
                 "name": "facade",
                 "level_learned_at": 0,
                 "version_groups": [
@@ -383,6 +404,13 @@
             },
             {
                 "name": "water-pulse",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "scarlet-violet"
+                ]
+            },
+            {
+                "name": "gravity",
                 "level_learned_at": 0,
                 "version_groups": [
                     "scarlet-violet"
@@ -509,6 +537,27 @@
             },
             {
                 "name": "body-press",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "scarlet-violet"
+                ]
+            },
+            {
+                "name": "breaking-swipe",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "scarlet-violet"
+                ]
+            },
+            {
+                "name": "scale-shot",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "scarlet-violet"
+                ]
+            },
+            {
+                "name": "dual-wingbeat",
                 "level_learned_at": 0,
                 "version_groups": [
                     "scarlet-violet"

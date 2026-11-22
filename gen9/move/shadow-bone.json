@@ -62,7 +62,9 @@
         "mega-dimension": "Has a chance to lower the target’s Defense by one stage.",
         "champions": "Has a chance to lower the target’s Defense by one stage."
     },
-    "flavor_text": {},
+    "flavor_text": {
+        "legends-za": "The user attacks by beating targets with a bone in which a spirit resides. This may also lower targets’ Defense stats."
+    },
     "stat_changes": [
         {
             "change": -1,

@@ -63,14 +63,15 @@
         "champions": "Hits every turn for 2-3 turns, then confuses the user."
     },
     "flavor_text": {
-        "scarlet-violet": "The user attacks the target by scattering petals for two to three turns. The user then becomes confused."
+        "scarlet-violet": "The user attacks the target by scattering petals for two to three turns. The user then becomes confused.",
+        "legends-za": "The user attacks by scattering petals in three waves, one after another. The user then becomes confused."
     },
     "stat_changes": [],
     "machine": {
         "scarlet-violet": null,
         "the-teal-mask": null,
         "the-indigo-disk": null,
-        "legends-za": null,
+        "legends-za": "tm151",
         "mega-dimension": "tm151",
         "champions": null
     },

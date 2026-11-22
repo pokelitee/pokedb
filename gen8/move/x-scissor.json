@@ -57,14 +57,15 @@
     },
     "flavor_text": {
         "sword-shield": "The user slashes at the target by crossing its scythes or claws as if they were a pair of scissors.",
-        "legends-arceus": "The user strikes at the target by crossing its scythes or claws as if they were a pair of scissors. This move has a heightened chance of landing a critical hit."
+        "brilliant-diamond-shining-pearl": "The user slashes at the target by crossing its scythes or claws as if they were a pair of scissors.",
+        "legends-arceus": "The user slashes at the target by crossing its scythes or claws as if they were a pair of scissors. This move has a heightened chance of landing a critical hit."
     },
     "stat_changes": [],
     "machine": {
         "sword-shield": "tr60",
         "the-isle-of-armor": null,
         "the-crown-tundra": null,
-        "brilliant-diamond-shining-pearl": null,
+        "brilliant-diamond-shining-pearl": "tm81",
         "legends-arceus": null
     },
     "metadata": {

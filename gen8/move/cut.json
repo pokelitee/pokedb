@@ -56,14 +56,15 @@
         "legends-arceus": "Inflicts regular damage with no additional effect."
     },
     "flavor_text": {
-        "sword-shield": "The target is cut with a scythe or claw."
+        "sword-shield": "The target is cut with a scythe or claw.",
+        "brilliant-diamond-shining-pearl": "The target is cut with a scythe or claw. It’s also one of the Pokétch’s hidden moves."
     },
     "stat_changes": [],
     "machine": {
         "sword-shield": null,
         "the-isle-of-armor": null,
         "the-crown-tundra": null,
-        "brilliant-diamond-shining-pearl": "hm01",
+        "brilliant-diamond-shining-pearl": "tm93",
         "legends-arceus": null
     },
     "metadata": {

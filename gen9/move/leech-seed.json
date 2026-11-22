@@ -63,7 +63,8 @@
         "champions": "Seeds the target, stealing HP from it every turn."
     },
     "flavor_text": {
-        "scarlet-violet": "A seed is planted on the target. It steals some HP from the target every turn."
+        "scarlet-violet": "A seed is planted on the target. It steals some HP from the target every turn.",
+        "legends-za": "The user plants seeds that will slowly but continually absorb HP from targets and restore the user’s HP."
     },
     "stat_changes": [],
     "machine": {

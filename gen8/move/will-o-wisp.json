@@ -57,6 +57,7 @@
     },
     "flavor_text": {
         "sword-shield": "The user shoots a sinister flame at the target to inflict a burn.",
+        "brilliant-diamond-shining-pearl": "The user shoots a sinister flame at the target to inflict a burn.",
         "legends-arceus": "The user shoots a sinister flame at the target to inflict a burn."
     },
     "stat_changes": [],
@@ -64,7 +65,7 @@
         "sword-shield": "tm38",
         "the-isle-of-armor": null,
         "the-crown-tundra": null,
-        "brilliant-diamond-shining-pearl": null,
+        "brilliant-diamond-shining-pearl": "tm61",
         "legends-arceus": null
     },
     "metadata": {

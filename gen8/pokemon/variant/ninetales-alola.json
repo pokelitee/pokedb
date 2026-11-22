@@ -429,6 +429,13 @@
                 ]
             },
             {
+                "name": "ice-beam",
+                "level_learned_at": 37,
+                "version_groups": [
+                    "legends-arceus"
+                ]
+            },
+            {
                 "name": "blizzard",
                 "level_learned_at": 1,
                 "version_groups": [
@@ -436,10 +443,24 @@
                 ]
             },
             {
+                "name": "blizzard",
+                "level_learned_at": 47,
+                "version_groups": [
+                    "legends-arceus"
+                ]
+            },
+            {
                 "name": "aurora-beam",
                 "level_learned_at": 1,
                 "version_groups": [
                     "sword-shield"
+                ]
+            },
+            {
+                "name": "quick-attack",
+                "level_learned_at": 5,
+                "version_groups": [
+                    "legends-arceus"
                 ]
             },
             {
@@ -460,6 +481,7 @@
                 "name": "powder-snow",
                 "level_learned_at": 1,
                 "version_groups": [
+                    "legends-arceus",
                     "sword-shield"
                 ]
             },
@@ -506,10 +528,31 @@
                 ]
             },
             {
+                "name": "nasty-plot",
+                "level_learned_at": 9,
+                "version_groups": [
+                    "legends-arceus"
+                ]
+            },
+            {
                 "name": "ice-shard",
                 "level_learned_at": 1,
                 "version_groups": [
                     "sword-shield"
+                ]
+            },
+            {
+                "name": "ice-fang",
+                "level_learned_at": 21,
+                "version_groups": [
+                    "legends-arceus"
+                ]
+            },
+            {
+                "name": "draining-kiss",
+                "level_learned_at": 15,
+                "version_groups": [
+                    "legends-arceus"
                 ]
             },
             {
@@ -524,6 +567,13 @@
                 "level_learned_at": 1,
                 "version_groups": [
                     "sword-shield"
+                ]
+            },
+            {
+                "name": "dazzling-gleam",
+                "level_learned_at": 29,
+                "version_groups": [
+                    "legends-arceus"
                 ]
             },
             {

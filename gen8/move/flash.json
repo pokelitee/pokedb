@@ -56,7 +56,8 @@
         "legends-arceus": "Lowers the target’s accuracy by one stage."
     },
     "flavor_text": {
-        "sword-shield": "This move can’t be used. It’s recommended that this move is forgotten. Once forgotten, this move can’t be remembered."
+        "sword-shield": "This move can’t be used. It’s recommended that this move is forgotten. Once forgotten, this move can’t be remembered.",
+        "brilliant-diamond-shining-pearl": "The user flashes a light that lowers the target’s accuracy. It can also be used to illuminate caves."
     },
     "stat_changes": [
         {
@@ -68,7 +69,7 @@
         "sword-shield": null,
         "the-isle-of-armor": null,
         "the-crown-tundra": null,
-        "brilliant-diamond-shining-pearl": null,
+        "brilliant-diamond-shining-pearl": "tm70",
         "legends-arceus": null
     },
     "metadata": {

@@ -63,7 +63,8 @@
         "champions": "Ignores the target’s stat modifiers."
     },
     "flavor_text": {
-        "scarlet-violet": "The user attacks by slicing with a sword. The target's stat changes don't affect the damage inflicted by this move."
+        "scarlet-violet": "The user attacks by slicing with a sword. The target’s stat changes don’t affect the damage inflicted by this move.",
+        "legends-za": "The user attacks by slicing targets with a sword. This move ignores any stat changes affecting its targets."
     },
     "stat_changes": [],
     "machine": {

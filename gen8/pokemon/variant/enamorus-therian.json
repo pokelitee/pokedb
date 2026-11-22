@@ -83,7 +83,166 @@
     },
     "base_experience": 116,
     "held_items": {},
-    "moves": {},
+    "moves": {
+        "level-up": [
+            {
+                "name": "tackle",
+                "level_learned_at": 1,
+                "version_groups": [
+                    "legends-arceus"
+                ]
+            },
+            {
+                "name": "bite",
+                "level_learned_at": 7,
+                "version_groups": [
+                    "legends-arceus"
+                ]
+            },
+            {
+                "name": "twister",
+                "level_learned_at": 11,
+                "version_groups": [
+                    "legends-arceus"
+                ]
+            },
+            {
+                "name": "crunch",
+                "level_learned_at": 41,
+                "version_groups": [
+                    "legends-arceus"
+                ]
+            },
+            {
+                "name": "extrasensory",
+                "level_learned_at": 31,
+                "version_groups": [
+                    "legends-arceus"
+                ]
+            },
+            {
+                "name": "iron-defense",
+                "level_learned_at": 22,
+                "version_groups": [
+                    "legends-arceus"
+                ]
+            },
+            {
+                "name": "draining-kiss",
+                "level_learned_at": 14,
+                "version_groups": [
+                    "legends-arceus"
+                ]
+            },
+            {
+                "name": "moonblast",
+                "level_learned_at": 47,
+                "version_groups": [
+                    "legends-arceus"
+                ]
+            },
+            {
+                "name": "springtide-storm",
+                "level_learned_at": 52,
+                "version_groups": [
+                    "legends-arceus"
+                ]
+            }
+        ],
+        "tutor": [
+            {
+                "name": "hyper-beam",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-arceus"
+                ]
+            },
+            {
+                "name": "psychic",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-arceus"
+                ]
+            },
+            {
+                "name": "rest",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-arceus"
+                ]
+            },
+            {
+                "name": "sludge-bomb",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-arceus"
+                ]
+            },
+            {
+                "name": "rock-smash",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-arceus"
+                ]
+            },
+            {
+                "name": "calm-mind",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-arceus"
+                ]
+            },
+            {
+                "name": "earth-power",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-arceus"
+                ]
+            },
+            {
+                "name": "giga-impact",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-arceus"
+                ]
+            },
+            {
+                "name": "zen-headbutt",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-arceus"
+                ]
+            },
+            {
+                "name": "play-rough",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-arceus"
+                ]
+            },
+            {
+                "name": "mystical-fire",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-arceus"
+                ]
+            },
+            {
+                "name": "dazzling-gleam",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-arceus"
+                ]
+            },
+            {
+                "name": "power-shift",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-arceus"
+                ]
+            }
+        ]
+    },
     "base_happiness": 50,
     "capture_rate": 3,
     "hatch_counter": 20,

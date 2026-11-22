@@ -63,14 +63,15 @@
         "champions": "Cannot lower the target’s HP below 1."
     },
     "flavor_text": {
-        "scarlet-violet": "A restrained attack that prevents the target from fainting. The target is left with at least 1 HP."
+        "scarlet-violet": "A restrained attack that prevents the target from fainting. The target is left with at least 1 HP.",
+        "legends-za": "The user attacks with restraint to ensure that targets are left with at least 1 HP."
     },
     "stat_changes": [],
     "machine": {
         "scarlet-violet": "tm57",
         "the-teal-mask": null,
         "the-indigo-disk": null,
-        "legends-za": null,
+        "legends-za": "tm122",
         "mega-dimension": "tm122",
         "champions": null
     },

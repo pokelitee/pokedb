@@ -63,7 +63,8 @@
         "champions": "Lowers the target’s accuracy by one stage."
     },
     "flavor_text": {
-        "scarlet-violet": "The user releases an obscuring cloud of smoke or ink. This lowers the target's accuracy."
+        "scarlet-violet": "The user releases an obscuring cloud of smoke or ink. This lowers the target’s accuracy.",
+        "legends-za": "The user cloaks the area in a cloud of smoke or ink. Those within the cloud will be undetectable to wild Pokémon."
     },
     "stat_changes": [
         {

@@ -829,22 +829,6 @@
                     "champions"
                 ]
             }
-        ],
-        "egg": [
-            {
-                "name": "last-resort",
-                "level_learned_at": 0,
-                "version_groups": [
-                    "scarlet-violet"
-                ]
-            },
-            {
-                "name": "baby-doll-eyes",
-                "level_learned_at": 0,
-                "version_groups": [
-                    "scarlet-violet"
-                ]
-            }
         ]
     },
     "base_happiness": 50,

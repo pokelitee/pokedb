@@ -62,7 +62,9 @@
         "mega-dimension": "User receives 1/2 the damage inflicted in recoil.",
         "champions": "User receives 1/2 the damage inflicted in recoil."
     },
-    "flavor_text": {},
+    "flavor_text": {
+        "legends-za": "The user attacks by drawing power from the Eternal Flower to fire off a powerful beam of light. The user will also take some damage."
+    },
     "stat_changes": [],
     "machine": {
         "scarlet-violet": null,

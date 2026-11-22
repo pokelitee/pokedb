@@ -63,7 +63,8 @@
         "champions": "Resets all Pokémon’s stats, accuracy, and evasion."
     },
     "flavor_text": {
-        "scarlet-violet": "The user creates a haze that eliminates every stat change among all the Pokémon engaged in battle."
+        "scarlet-violet": "The user creates a haze that eliminates every stat change among all the Pokémon engaged in battle.",
+        "legends-za": "The user cloaks the area in a dark haze. Pokémon touched by the haze will have their stat changes reverted."
     },
     "stat_changes": [],
     "machine": {

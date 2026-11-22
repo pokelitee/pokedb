@@ -63,7 +63,8 @@
         "champions": "Raises the target’s Attack by two stages and confuses the target."
     },
     "flavor_text": {
-        "scarlet-violet": "The user enrages and confuses the target. However, this also sharply boosts the target's Attack stat."
+        "scarlet-violet": "The user enrages and confuses the target. However, this also sharply boosts the target’s Attack stat.",
+        "legends-za": "The user enrages targets, leaving them confused but boosting their Attack stats for a while."
     },
     "stat_changes": [
         {
@@ -75,7 +76,7 @@
         "scarlet-violet": null,
         "the-teal-mask": null,
         "the-indigo-disk": null,
-        "legends-za": null,
+        "legends-za": "tm139",
         "mega-dimension": "tm139",
         "champions": null
     },

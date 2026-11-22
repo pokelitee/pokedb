@@ -20,5 +20,7 @@
         "mega-dimension": "Damages attacking Pokémon for 1/8 their max HP on contact.",
         "champions": "Damages attacking Pokémon for 1/8 their max HP on contact."
     },
-    "flavor_text": {}
+    "flavor_text": {
+        "scarlet-violet": "The Pokémon’s iron barbs damage the attacker if it makes direct contact."
+    }
 }

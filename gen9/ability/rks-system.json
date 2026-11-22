@@ -20,5 +20,7 @@
         "mega-dimension": "Changes this Pokémon's type to match its held Memory.",
         "champions": "Changes this Pokémon's type to match its held Memory."
     },
-    "flavor_text": {}
+    "flavor_text": {
+        "scarlet-violet": "Changes the Pokémon’s type to match the memory disc it holds."
+    }
 }

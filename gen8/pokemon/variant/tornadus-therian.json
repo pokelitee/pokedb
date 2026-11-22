@@ -92,6 +92,13 @@
                 ]
             },
             {
+                "name": "tackle",
+                "level_learned_at": 1,
+                "version_groups": [
+                    "legends-arceus"
+                ]
+            },
+            {
                 "name": "thrash",
                 "level_learned_at": 70,
                 "version_groups": [
@@ -113,6 +120,13 @@
                 ]
             },
             {
+                "name": "bite",
+                "level_learned_at": 7,
+                "version_groups": [
+                    "legends-arceus"
+                ]
+            },
+            {
                 "name": "agility",
                 "level_learned_at": 25,
                 "version_groups": [
@@ -127,6 +141,13 @@
                 ]
             },
             {
+                "name": "twister",
+                "level_learned_at": 11,
+                "version_groups": [
+                    "legends-arceus"
+                ]
+            },
+            {
                 "name": "rain-dance",
                 "level_learned_at": 60,
                 "version_groups": [
@@ -138,6 +159,13 @@
                 "level_learned_at": 40,
                 "version_groups": [
                     "sword-shield"
+                ]
+            },
+            {
+                "name": "crunch",
+                "level_learned_at": 41,
+                "version_groups": [
+                    "legends-arceus"
                 ]
             },
             {
@@ -162,10 +190,24 @@
                 ]
             },
             {
+                "name": "air-cutter",
+                "level_learned_at": 14,
+                "version_groups": [
+                    "legends-arceus"
+                ]
+            },
+            {
                 "name": "extrasensory",
                 "level_learned_at": 45,
                 "version_groups": [
                     "sword-shield"
+                ]
+            },
+            {
+                "name": "extrasensory",
+                "level_learned_at": 31,
+                "version_groups": [
+                    "legends-arceus"
                 ]
             },
             {
@@ -190,10 +232,31 @@
                 ]
             },
             {
+                "name": "nasty-plot",
+                "level_learned_at": 22,
+                "version_groups": [
+                    "legends-arceus"
+                ]
+            },
+            {
                 "name": "hurricane",
                 "level_learned_at": 65,
                 "version_groups": [
                     "sword-shield"
+                ]
+            },
+            {
+                "name": "hurricane",
+                "level_learned_at": 47,
+                "version_groups": [
+                    "legends-arceus"
+                ]
+            },
+            {
+                "name": "bleakwind-storm",
+                "level_learned_at": 52,
+                "version_groups": [
+                    "legends-arceus"
                 ]
             }
         ],
@@ -508,6 +571,83 @@
             }
         ],
         "tutor": [
+            {
+                "name": "hyper-beam",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-arceus"
+                ]
+            },
+            {
+                "name": "psychic",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-arceus"
+                ]
+            },
+            {
+                "name": "rest",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-arceus"
+                ]
+            },
+            {
+                "name": "sludge-bomb",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-arceus"
+                ]
+            },
+            {
+                "name": "icy-wind",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-arceus"
+                ]
+            },
+            {
+                "name": "iron-tail",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-arceus"
+                ]
+            },
+            {
+                "name": "rock-smash",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-arceus"
+                ]
+            },
+            {
+                "name": "aerial-ace",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-arceus"
+                ]
+            },
+            {
+                "name": "bulk-up",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-arceus"
+                ]
+            },
+            {
+                "name": "dark-pulse",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-arceus"
+                ]
+            },
+            {
+                "name": "giga-impact",
+                "level_learned_at": 0,
+                "version_groups": [
+                    "legends-arceus"
+                ]
+            },
             {
                 "name": "lash-out",
                 "level_learned_at": 0,

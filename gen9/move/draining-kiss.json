@@ -63,7 +63,8 @@
         "champions": "Drains 75% of the damage inflicted to heal the user."
     },
     "flavor_text": {
-        "scarlet-violet": "The user steals the target's HP with a kiss. The user's HP is restored by over half the damage taken by the target."
+        "scarlet-violet": "The user steals the target’s HP with a kiss. The user’s HP is restored by over half the damage taken by the target.",
+        "legends-za": "The user attacks with a draining kiss that steals HP from targets to restore the user’s own HP."
     },
     "stat_changes": [],
     "machine": {

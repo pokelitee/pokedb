@@ -916,37 +916,9 @@
                 ]
             }
         ],
-        "egg": [
-            {
-                "name": "defense-curl",
-                "level_learned_at": 0,
-                "version_groups": [
-                    "scarlet-violet"
-                ]
-            },
-            {
-                "name": "rollout",
-                "level_learned_at": 0,
-                "version_groups": [
-                    "scarlet-violet"
-                ]
-            },
-            {
-                "name": "recycle",
-                "level_learned_at": 0,
-                "version_groups": [
-                    "scarlet-violet"
-                ]
-            },
+        "reminder": [
             {
                 "name": "yawn",
-                "level_learned_at": 0,
-                "version_groups": [
-                    "scarlet-violet"
-                ]
-            },
-            {
-                "name": "sucker-punch",
                 "level_learned_at": 0,
                 "version_groups": [
                     "scarlet-violet"

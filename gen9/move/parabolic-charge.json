@@ -63,7 +63,8 @@
         "champions": "Heals the user for half the total damage dealt to all targets."
     },
     "flavor_text": {
-        "scarlet-violet": "The user attacks everything around it. The user's HP is restored by half the damage taken by those hit."
+        "scarlet-violet": "The user attacks everything around it. The user’s HP is restored by half the damage taken by those hit.",
+        "legends-za": "The user attacks by unleashing a wave of electricity. The user’s HP will be restored by a portion of the damage dealt."
     },
     "stat_changes": [],
     "machine": {
