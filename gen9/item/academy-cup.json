@@ -16,7 +16,10 @@
     "category": "picnic",
     "effect": null,
     "short_effect": null,
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "The academy’s standard-issue cup for picnicking. The careful design of its mouth makes it popular both inside and outside the academy.",
+        "legends-za": "The academy’s standard-issue cup for picnicking. The careful design of its mouth makes it popular both inside and outside the academy."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/academy-cup.png",
     "unverified_historical_fields": []
 }

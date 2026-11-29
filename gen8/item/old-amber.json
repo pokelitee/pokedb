@@ -18,7 +18,9 @@
     "effect": "Give to a scientist in the Mining Museum in Oreburgh City or the Museum of Science in Pewter City to receive an Aerodactyl.",
     "short_effect": "Can be revived into an Aerodactyl.",
     "flavor_text": {
-        "sword-shield": "A piece of amber that still contains the genetic material of an ancient Pokémon. It’s clear with a tawny, reddish tint."
+        "sword-shield": "A piece of amber that still contains the genetic material of an ancient Pokémon. It’s clear with a tawny, reddish tint.",
+        "brilliant-diamond-shining-pearl": "A piece of amber that still contains the genetic material of an ancient Pokémon. It’s clear with a tawny, reddish tint.",
+        "legends-arceus": "A piece of amber that still contains the genetic material of an ancient Pokémon. It’s clear with a tawny, reddish tint."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/old-amber.png",
     "unverified_historical_fields": [

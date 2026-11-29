@@ -479,7 +479,10 @@
         "water1",
         "ground"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "brilliant-diamond": "This Pokémon lives on icebergs. It uses the sharp point on its head to break up ice as it swims in the sea.",
+        "shining-pearl": "This Pokémon lives on icebergs. It uses the sharp point on its head to break up ice as it swims in the sea."
+    },
     "genus": "Sea Lion Pokémon",
     "generation": "generation-i",
     "evolution_chain": {

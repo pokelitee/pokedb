@@ -652,7 +652,10 @@
     "egg_groups": [
         "ground"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet": "They live on large trees. They are said to communicate by connecting their tails to those of others.",
+        "violet": "Split into two, the tails are so adept at handling and doing things that Ambipom rarely uses its hands."
+    },
     "genus": "Long Tail Pokémon",
     "generation": "generation-iv",
     "evolution_chain": {

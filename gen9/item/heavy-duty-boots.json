@@ -16,7 +16,10 @@
     "category": "held-items",
     "effect": null,
     "short_effect": null,
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "An item to be held by a Pokémon. These boots protect the holder from the effects of traps and the like set on the battlefield.",
+        "legends-za": "An item to be held by a Pokémon. These boots protect the holder from the effects of traps and the like set on the battlefield."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/heavy-duty-boots.png",
     "unverified_historical_fields": []
 }

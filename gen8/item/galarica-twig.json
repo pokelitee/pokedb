@@ -16,7 +16,9 @@
     "effect": null,
     "short_effect": null,
     "flavor_text": {
-        "sword-shield": "A twig from a species of tree called Galarica that grows in certain areas around the Galar region. It’s a material for an accessory for a certain Pokémon."
+        "sword-shield": "A twig from a species of tree called Galarica that grows in certain areas around the Galar region. It’s a material for an accessory for a certain Pokémon.",
+        "brilliant-diamond-shining-pearl": "A twig from a species of tree called Galarica that grows in certain areas around the Galar region. It’s a material for an accessory for a certain Pokémon.",
+        "legends-arceus": "A twig from a species of tree called Galarica that grows in certain areas around the Galar region. It’s a material for an accessory for a certain Pokémon."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/galarica-twig.png",
     "unverified_historical_fields": [

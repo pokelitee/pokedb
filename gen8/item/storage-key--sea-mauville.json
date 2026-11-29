@@ -16,7 +16,9 @@
     "effect": "XXX new effect for storage-key--sea-mauville",
     "short_effect": "XXX new effect for storage-key--sea-mauville",
     "flavor_text": {
-        "sword-shield": "A key that opens the storage hold inside Sea Mauville."
+        "sword-shield": "A key that opens the storage hold inside Sea Mauville.",
+        "brilliant-diamond-shining-pearl": "A key that opens the storage hold inside Sea Mauville.",
+        "legends-arceus": "A key that opens the storage hold inside Sea Mauville."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/storage-key--sea-mauville.png",
     "unverified_historical_fields": [

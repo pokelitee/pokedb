@@ -13,7 +13,8 @@
     "effect": "Teaches Rock Smash to a compatible Pokémon.",
     "short_effect": "Teaches Dive to a compatible Pokémon. (Gen IV & III: Rock Smash Gen II: Whirlpool)",
     "flavor_text": {
-        "x-y": "Diving on the first turn, the user floats up and attacks on the next turn."
+        "x-y": "Diving on the first turn, the user floats up and attacks on the next turn.",
+        "omega-ruby-alpha-sapphire": "The user attacks with a punch. This may also lower the target’s Defense stat. This move can also shatter rocks in the field."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/hm-normal.png",
     "unverified_historical_fields": [

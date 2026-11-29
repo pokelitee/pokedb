@@ -16,7 +16,10 @@
     "category": "plot-advancement",
     "effect": "Causes Groudon to appear in the Embedded Tower.",
     "short_effect": "Summons Groudon to the Embedded Tower.",
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "A shiny red orb that is said to have a deep connection to a legend of the Hoenn region.",
+        "legends-za": "A shiny red orb that is said to have a deep connection to a legend of the Hoenn region."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/red-orb.png",
     "unverified_historical_fields": []
 }

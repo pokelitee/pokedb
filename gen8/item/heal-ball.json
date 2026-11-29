@@ -31,7 +31,9 @@
     "effect": "Used in battle : Attempts to catch a wild Pokémon, using a catch rate of 1×. The caught Pokémon’s HP is immediately restored, PP for all its moves is restored, and any status ailment is cured. If used in a trainer battle, nothing happens and the ball is lost.",
     "short_effect": "Tries to catch a wild Pokémon. Caught Pokémon are immediately healed.",
     "flavor_text": {
-        "sword-shield": "A remedial Poké Ball that restores the HP of a Pokémon caught with it and eliminates any status conditions."
+        "sword-shield": "A remedial Poké Ball that restores the HP of a Pokémon caught with it and eliminates any status conditions.",
+        "brilliant-diamond-shining-pearl": "A remedial Poké Ball that restores the HP of a Pokémon caught with it and eliminates any status conditions.",
+        "legends-arceus": "A remedial Poké Ball that restores the HP of a Pokémon caught with it and eliminates any status conditions."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/heal-ball.png",
     "unverified_historical_fields": [

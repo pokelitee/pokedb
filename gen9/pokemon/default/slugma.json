@@ -601,7 +601,10 @@
     "egg_groups": [
         "indeterminate"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet": "Its lava body can cool and chip away at times, but a magma bath will heal it right up.",
+        "violet": "It’s said that in ancient times, when volcanoes were more active, there were many more Slugma than there are now."
+    },
     "genus": "Lava Pokémon",
     "generation": "generation-ii",
     "evolution_chain": {

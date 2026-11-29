@@ -16,7 +16,9 @@
     "effect": "Teaches Natural Gift to a compatible Pokémon.",
     "short_effect": "Teaches Work Up to a compatible Pokémon. (Gen IV: Natural Gift)",
     "flavor_text": {
-        "sword-shield": "The user cuts its target with sharp shells. This may also lower the target’s Defense stat."
+        "sword-shield": "The user cuts its target with sharp shells. This may also lower the target’s Defense stat.",
+        "brilliant-diamond-shining-pearl": "The user strikes everything around it by stomping down on the ground. This lowers the Speed stats of those hit.",
+        "legends-arceus": "The user cuts its target with sharp shells. This may also lower the target’s Defense stat."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/tm-normal.png",
     "unverified_historical_fields": [

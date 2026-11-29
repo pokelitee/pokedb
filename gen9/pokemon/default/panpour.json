@@ -468,7 +468,9 @@
     "egg_groups": [
         "ground"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "legends-za": "The water stored inside the tuft on its head is full of nutrients. It provides this water to plants by using its tail."
+    },
     "genus": "Spray Pokémon",
     "generation": "generation-v",
     "evolution_chain": {

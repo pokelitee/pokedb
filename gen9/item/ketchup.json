@@ -16,7 +16,10 @@
     "category": "sandwich-ingredients",
     "effect": null,
     "short_effect": null,
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "A condiment with very salty and tart flavor. While a number of other ingredients go into its signature flavor, the noble tomato is its heart and soul.",
+        "legends-za": "A condiment with very salty and tart flavor. While a number of other ingredients go into its signature flavor, the noble tomato is its heart and soul."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/ketchup.png",
     "unverified_historical_fields": []
 }

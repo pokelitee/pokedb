@@ -16,7 +16,10 @@
     "category": "unused",
     "effect": "XXX new effect for roto-encounter",
     "short_effect": "XXX new effect for roto-encounter",
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "One of the Rotom Powers. When used, it increases the chance of encountering high-level wild Pokémon for a certain period of time.",
+        "legends-za": "One of the Rotom Powers. When used, it increases the chance of encountering high-level wild Pokémon for a certain period of time."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/roto-encounter.png",
     "unverified_historical_fields": []
 }

@@ -13,7 +13,8 @@
     "effect": "Teaches a Pokémon TM100.",
     "short_effect": "Teaches a Pokémon TM100.",
     "flavor_text": {
-        "x-y": "The user tells the target a secret, and the target loses its ability to concentrate. This lowers the target’s Sp. Atk stat."
+        "x-y": "The user tells the target a secret, and the target loses its ability to concentrate. This lowers the target’s Sp. Atk stat.",
+        "omega-ruby-alpha-sapphire": "The user tells the target a secret, and the target loses its ability to concentrate. This lowers the target’s Sp. Atk stat."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/tm-normal.png",
     "unverified_historical_fields": [

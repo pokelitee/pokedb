@@ -16,7 +16,10 @@
     "category": "sandwich-ingredients",
     "effect": null,
     "short_effect": null,
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "A seasoning packing very spicy flavor. It goes nicely with oilier foods and works especially well when you add just a pinch for a hint of flavor.",
+        "legends-za": "A seasoning packing very spicy flavor. It goes nicely with oilier foods and works especially well when you add just a pinch for a hint of flavor."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/pepper.png",
     "unverified_historical_fields": []
 }

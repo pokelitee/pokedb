@@ -664,7 +664,10 @@
         "monster",
         "dragon"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet": "This Pokémon nests in caves and abandoned mines. It is docile, but it will become incredibly angry if its tusks are touched, so beware.",
+        "violet": "It overwhelms enemies with its prized tusks, which are sharp enough to cut through a metal transmission tower in one strike."
+    },
     "genus": "Axe Jaw Pokémon",
     "generation": "generation-v",
     "evolution_chain": {

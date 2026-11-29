@@ -13,7 +13,8 @@
     "effect": "Teaches Charge Beam to a compatible Pokémon.",
     "short_effect": "Teaches Charge Beam to a compatible Pokémon.",
     "flavor_text": {
-        "x-y": "The user attacks with an electric charge. The user may use any remaining electricity to raise its Sp. Atk stat."
+        "x-y": "The user attacks with an electric charge. The user may use any remaining electricity to raise its Sp. Atk stat.",
+        "omega-ruby-alpha-sapphire": "The user attacks with an electric charge. The user may use any remaining electricity to raise its Sp. Atk stat."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/tm-normal.png",
     "unverified_historical_fields": [

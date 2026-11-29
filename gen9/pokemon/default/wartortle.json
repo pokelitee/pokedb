@@ -654,7 +654,11 @@
         "monster",
         "water1"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet": "Wartortle’s long, furry tail is a symbol of longevity, so this Pokémon is quite popular among older people.",
+        "violet": "It often hides in water to stalk unwary prey. While swimming quickly, it moves its ears to maintain balance.",
+        "legends-za": "When tapped on its head, this Pokémon will pull it in, but its tail will still stick out a little bit."
+    },
     "genus": "Turtle Pokémon",
     "generation": "generation-i",
     "evolution_chain": {

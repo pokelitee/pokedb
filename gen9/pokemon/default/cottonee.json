@@ -491,7 +491,10 @@
         "fairy",
         "plant"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet": "Pillows and beds stuffed with cotton exhaled by Cottonee are soft and puffy, light and airy— altogether top quality.",
+        "violet": "When attacked, it escapes by shooting cotton from its body. The cotton serves as a decoy to distract the attacker."
+    },
     "genus": "Cotton Puff Pokémon",
     "generation": "generation-v",
     "evolution_chain": {

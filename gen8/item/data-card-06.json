@@ -16,7 +16,9 @@
     "effect": "Records the number of times the trainer has come in first in the Pokéathlon Relay Run.",
     "short_effect": "Records the number of times the trainer has come in first in the Pokéathlon Relay Run.",
     "flavor_text": {
-        "sword-shield": "It holds Pokéathlon records. It is a card that shows how many times you won the Pokéathlon’s Relay Run."
+        "sword-shield": "It holds Pokéathlon records. It is a card that shows how many times you won the Pokéathlon’s Relay Run.",
+        "brilliant-diamond-shining-pearl": "It holds Pokéathlon records. It is a card that shows how many times you won the Pokéathlon’s Relay Run.",
+        "legends-arceus": "It holds Pokéathlon records. It is a card that shows how many times you won the Pokéathlon’s Relay Run."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/data-card.png",
     "unverified_historical_fields": [

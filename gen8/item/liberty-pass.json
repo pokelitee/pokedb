@@ -16,7 +16,9 @@
     "effect": "Allows passage on the Castelia City ship, which leads to Liberty Garden and Victini.",
     "short_effect": "Allows access to Liberty Garden and Victini.",
     "flavor_text": {
-        "sword-shield": "A special pass to go to Liberty Garden. Board the ship in Castelia City."
+        "sword-shield": "A special pass to go to Liberty Garden. Board the ship in Castelia City.",
+        "brilliant-diamond-shining-pearl": "A special pass to go to Liberty Garden. Board the ship in Castelia City.",
+        "legends-arceus": "A special pass to go to Liberty Garden. Board the ship in Castelia City."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/liberty-pass.png",
     "unverified_historical_fields": [

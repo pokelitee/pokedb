@@ -1186,7 +1186,10 @@
     "egg_groups": [
         "bug"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet": "It’s usually found hanging on to a fat tree trunk. It shoots out bits of its shell when it sees action.",
+        "violet": "Its entire body is shielded by a steel-hard shell. What lurks inside this shell is a total mystery."
+    },
     "genus": "Bagworm Pokémon",
     "generation": "generation-ii",
     "evolution_chain": {

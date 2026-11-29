@@ -21,7 +21,10 @@
     "category": "evolution",
     "effect": "The Linking Cord triggers the evolution of certain Pokémon (all of which can alternatively evolve when traded) upon use. This consumes the Linking Cord.",
     "short_effect": "Allows a Pokemon whose evolution is usually triggered by trading to evolve",
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "A string exuding a mysterious energy that makes you feel a strange sense of connection. It’s loved by certain Pokémon.",
+        "legends-za": "A string exuding a mysterious energy that makes you feel a strange sense of connection. It’s loved by certain Pokémon."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/linking-cord.png",
     "unverified_historical_fields": []
 }

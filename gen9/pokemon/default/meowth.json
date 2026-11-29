@@ -835,7 +835,10 @@
     "egg_groups": [
         "ground"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet": "All it does is sleep during the daytime. At night, it patrols its territory with its eyes aglow.",
+        "violet": "It loves things that sparkle. When it sees a shiny object, the gold coin on its head shines, too."
+    },
     "genus": "Scratch Cat Pokémon",
     "generation": "generation-i",
     "evolution_chain": {

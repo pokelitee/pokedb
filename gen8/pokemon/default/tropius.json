@@ -536,7 +536,10 @@
         "monster",
         "plant"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "brilliant-diamond": "Because it continually ate only its favorite fruit, the fruit started growing around its neck.",
+        "shining-pearl": "Because it continually ate only its favorite fruit, the fruit started growing around its neck."
+    },
     "genus": "Fruit Pokémon",
     "generation": "generation-iii",
     "evolution_chain": {

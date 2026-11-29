@@ -16,7 +16,10 @@
     "category": "held-items",
     "effect": "Acts as currency to activate Pass Powers in the Entralink.",
     "short_effect": "Activates Pass Powers.",
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "A mysterious orb containing the power of the Unova region, to be used when generating Pass Power.",
+        "legends-za": "A mysterious orb containing the power of the Unova region, to be used when generating Pass Power."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/pass-orb.png",
     "unverified_historical_fields": []
 }

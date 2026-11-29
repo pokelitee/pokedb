@@ -16,7 +16,10 @@
     "category": "standard-balls",
     "effect": null,
     "short_effect": null,
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "A ball that is too heavy to fly high or far, but it is highly effective if you manage to hit an unsuspecting Pokémon.",
+        "legends-za": "A ball that is too heavy to fly high or far, but it is highly effective if you manage to hit an unsuspecting Pokémon."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/laheavy-ball.png",
     "unverified_historical_fields": []
 }

@@ -16,7 +16,10 @@
     "category": "unused",
     "effect": "XXX new effect for decidium-z--bag",
     "short_effect": "XXX new effect for decidium-z--bag",
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "It converts Z-Power into crystals that upgrade Decidueye’s Spirit Shackle to a Z-Move.",
+        "legends-za": "It converts Z-Power into crystals that upgrade Decidueye’s Spirit Shackle to a Z-Move."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/decidium-z--bag.png",
     "unverified_historical_fields": []
 }

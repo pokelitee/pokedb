@@ -977,7 +977,11 @@
     "egg_groups": [
         "bug"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet": "The patterns on this Pokémon depend on the climate and topography of the land it was born in. This form is from frigid lands.",
+        "violet": "This Pokémon was born in frigid lands. It scatters colorful, toxic scales from its wings during battle.",
+        "legends-za": "The patterns on this Pokémon depend on the climate and topography of the land it was born in. This form is from frigid lands."
+    },
     "genus": "Scale Pokémon",
     "generation": "generation-vi",
     "evolution_chain": {

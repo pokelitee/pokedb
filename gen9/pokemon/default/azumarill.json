@@ -1122,7 +1122,10 @@
         "water1",
         "fairy"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet": "Its long ears are superb sensors. It can distinguish the movements of things in water and tell what they are.",
+        "violet": "By keeping still and listening intently, it can tell what is in even wild, fast-moving rivers."
+    },
     "genus": "Aqua Rabbit Pokémon",
     "generation": "generation-ii",
     "evolution_chain": {

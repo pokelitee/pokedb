@@ -426,7 +426,9 @@
         "monster",
         "dragon"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "legends-za": "The frills on either side of its head have cells that generate electricity when exposed to sunlight."
+    },
     "genus": "Generator Pokémon",
     "generation": "generation-vi",
     "evolution_chain": {

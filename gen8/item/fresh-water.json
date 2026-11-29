@@ -22,7 +22,9 @@
     "effect": "Used on a party Pokémon : Restores 50 HP.",
     "short_effect": "Restores 50 HP.",
     "flavor_text": {
-        "sword-shield": "Water with high mineral content. It can be used to restore 30 HP to a single Pokémon."
+        "sword-shield": "Water with high mineral content. It can be used to restore 30 HP to a single Pokémon.",
+        "brilliant-diamond-shining-pearl": "Water with high mineral content. It can be used to restore 30 HP to a single Pokémon.",
+        "legends-arceus": "Water with high mineral content. It can be used to restore 30 HP to a single Pokémon."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/fresh-water.png",
     "unverified_historical_fields": [

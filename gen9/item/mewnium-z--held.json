@@ -16,7 +16,10 @@
     "category": "z-crystals",
     "effect": "Held: Allows Mew to upgrade Psychic into Genesis Supernova.",
     "short_effect": "Held: Allows Mew to upgrade Psychic into Genesis Supernova.",
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "This is a crystallized form of Z-Power. It upgrades Mew’s Psychic to a Z-Move.",
+        "legends-za": "This is a crystallized form of Z-Power. It upgrades Mew’s Psychic to a Z-Move."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/mewnium-z--held.png",
     "unverified_historical_fields": []
 }

@@ -13,7 +13,8 @@
     "effect": null,
     "short_effect": "Holds medals recieved in the medal rally.",
     "flavor_text": {
-        "x-y": "A box-shaped machine that stores Medals and Medal information."
+        "x-y": "A box-shaped machine that stores Medals and Medal information.",
+        "omega-ruby-alpha-sapphire": "A box-shaped machine that stores Medals and Medal information."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/medal-box.png",
     "unverified_historical_fields": [

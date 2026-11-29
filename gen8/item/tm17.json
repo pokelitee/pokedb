@@ -16,7 +16,9 @@
     "effect": "Teaches Protect to a compatible Pokémon.",
     "short_effect": "Teaches Protect to a compatible Pokémon. (Gen I: Submission)",
     "flavor_text": {
-        "sword-shield": "A wondrous wall of light is put up to reduce damage from special attacks for five turns."
+        "sword-shield": "A wondrous wall of light is put up to reduce damage from special attacks for five turns.",
+        "brilliant-diamond-shining-pearl": "This move enables the user to protect itself from all attacks. Its chance of failing rises if it is used in succession.",
+        "legends-arceus": "A wondrous wall of light is put up to reduce damage from special attacks for five turns."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/tm-normal.png",
     "unverified_historical_fields": [

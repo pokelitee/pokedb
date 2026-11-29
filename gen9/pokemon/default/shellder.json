@@ -504,7 +504,10 @@
     "egg_groups": [
         "water3"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet": "It is encased in a shell that is harder than diamond. Inside, however, it is surprisingly tender.",
+        "violet": "Clamping on to an opponent reveals its vulnerable parts, so it uses this move only as a last resort."
+    },
     "genus": "Bivalve Pokémon",
     "generation": "generation-i",
     "evolution_chain": {

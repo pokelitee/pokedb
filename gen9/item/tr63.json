@@ -16,7 +16,10 @@
     "category": "all-machines",
     "effect": null,
     "short_effect": null,
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "The user attacks with a ray of light that sparkles as if it were made of gemstones.",
+        "legends-za": "The user attacks with a ray of light that sparkles as if it were made of gemstones."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/tr63.png",
     "unverified_historical_fields": []
 }

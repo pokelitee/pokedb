@@ -13,7 +13,8 @@
     "effect": "Cult vendor trash.",
     "short_effect": "Sell to Ore Collector for 60000 Pokédollars.",
     "flavor_text": {
-        "x-y": "A shard that fell to the ground when a comet approached. It can be sold at a high price to shops."
+        "x-y": "A shard that fell to the ground when a comet approached. It can be sold at a high price to shops.",
+        "omega-ruby-alpha-sapphire": "A shard that fell to the ground when a comet approached. It can be sold at a high price to shops."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/comet-shard.png",
     "unverified_historical_fields": [

@@ -16,7 +16,9 @@
     "effect": "Teaches Grass Knot to a compatible Pokémon.",
     "short_effect": "Teaches Grass Knot to a compatible Pokémon.",
     "flavor_text": {
-        "sword-shield": "The user vanishes somewhere, then strikes the target on the next turn. This move hits even if the target protects itself."
+        "sword-shield": "The user vanishes somewhere, then strikes the target on the next turn. This move hits even if the target protects itself.",
+        "brilliant-diamond-shining-pearl": "The user snares the target with grass and trips it. The heavier the target, the greater the move’s power.",
+        "legends-arceus": "The user vanishes somewhere, then strikes the target on the next turn. This move hits even if the target protects itself."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/tm-normal.png",
     "unverified_historical_fields": [

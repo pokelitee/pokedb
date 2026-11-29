@@ -534,7 +534,10 @@
     "egg_groups": [
         "plant"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet": "The fragrance of the garland on its head has a relaxing effect, but taking care of it is very difficult.",
+        "violet": "No matter how much time and money is spent raising it, its flowers are the most beautiful when they bloom in the wild."
+    },
     "genus": "Flowering Pokémon",
     "generation": "generation-v",
     "evolution_chain": {

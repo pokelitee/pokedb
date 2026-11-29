@@ -18,7 +18,8 @@
     "effect": "Teaches Focus Punch to a compatible Pokémon.",
     "short_effect": "Teaches Hone Claws to a compatible Pokémon. (Gen IV & III: Focus Punch Gen II: DynamicPunch Gen I: Mega Punch)",
     "flavor_text": {
-        "x-y": "The user sharpens its claws to boost its Attack stat and accuracy."
+        "x-y": "The user sharpens its claws to boost its Attack stat and accuracy.",
+        "omega-ruby-alpha-sapphire": "The user sharpens its claws to boost its Attack stat and accuracy."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/tm-normal.png",
     "unverified_historical_fields": [

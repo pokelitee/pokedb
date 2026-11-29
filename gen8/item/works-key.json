@@ -16,7 +16,9 @@
     "effect": "Opens the front door of the Valley Windworks. Reusable.",
     "short_effect": "Grants access to Valley Windworks.",
     "flavor_text": {
-        "sword-shield": "A large key for operating the doors of the Valley Windworks in the canyon. It was held by a Team Galactic Grunt."
+        "sword-shield": "A large key for operating the doors of the Valley Windworks in the canyon. It was held by a Team Galactic Grunt.",
+        "brilliant-diamond-shining-pearl": "A large key for operating the doors of the Valley Windworks in the canyon. It was held by a Team Galactic Grunt.",
+        "legends-arceus": "A large key for operating the doors of the Valley Windworks in the canyon. It was held by a Team Galactic Grunt."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/works-key.png",
     "unverified_historical_fields": [

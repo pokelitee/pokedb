@@ -16,7 +16,9 @@
     "effect": "Advances the Looker postgame plot.",
     "short_effect": "Advances the Looker postgame plot.",
     "flavor_text": {
-        "sword-shield": "A ticket that was handmade by Looker. It’s decorated with a liberal amount of glittery paint."
+        "sword-shield": "A ticket that was handmade by Looker. It’s decorated with a liberal amount of glittery paint.",
+        "brilliant-diamond-shining-pearl": "A ticket that was handmade by Looker. It’s decorated with a liberal amount of glittery paint.",
+        "legends-arceus": "A ticket that was handmade by Looker. It’s decorated with a liberal amount of glittery paint."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/looker-ticket.png",
     "unverified_historical_fields": [

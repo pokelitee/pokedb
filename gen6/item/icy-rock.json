@@ -17,7 +17,8 @@
     "effect": "Held: The holder’s Hail will create a hailstorm lasting for eight turns rather than five. As this item affects the move rather than the weather itself, the effect is not lost if the holder leaves battle or drops this item.",
     "short_effect": "Held: Hail by the holder lasts 8 rounds instead of 5.",
     "flavor_text": {
-        "x-y": "An item to be held by a Pokémon. It extends the duration of the move Hail when it’s used by the holder."
+        "x-y": "An item to be held by a Pokémon. It extends the duration of the move Hail when it’s used by the holder.",
+        "omega-ruby-alpha-sapphire": "An item to be held by a Pokémon. It extends the duration of the move Hail when it’s used by the holder."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/icy-rock.png",
     "unverified_historical_fields": [

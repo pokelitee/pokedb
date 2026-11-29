@@ -1122,7 +1122,10 @@
     "egg_groups": [
         "ground"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet": "A master of a sword-drawing art called iaijutsu, Samurott settles its battles with a single swing of either large sword sheathed in its foreleg armor.",
+        "violet": "Samurott leads its group strictly. Those who do not follow its rules receive a merciless thrashing."
+    },
     "genus": "Formidable Pokémon",
     "generation": "generation-v",
     "evolution_chain": {

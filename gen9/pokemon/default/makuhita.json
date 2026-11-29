@@ -686,7 +686,10 @@
     "egg_groups": [
         "humanshape"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet": "It grows stronger by enduring harsh training. It is a gutsy Pokémon that can withstand any attack.",
+        "violet": "It toughens up by slamming into thick trees over and over. It gains a sturdy body and dauntless spirit."
+    },
     "genus": "Guts Pokémon",
     "generation": "generation-iii",
     "evolution_chain": {

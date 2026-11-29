@@ -16,7 +16,9 @@
     "effect": "Used on a party Pokémon : Evolves an Alola Sandshrew into Alola Sandslash or an Alola Vulpix into Alola Ninetales.",
     "short_effect": "Evolves an Alola Sandshrew into Alola Sandslash or an Alola Vulpix into Alola Ninetales.",
     "flavor_text": {
-        "sword-shield": "A peculiar stone that can make certain species of Pokémon evolve. It has an unmistakable snowflake pattern."
+        "sword-shield": "A peculiar stone that can make certain species of Pokémon evolve. It has an unmistakable snowflake pattern.",
+        "brilliant-diamond-shining-pearl": "A peculiar stone that can make certain species of Pokémon evolve. It has an unmistakable snowflake pattern.",
+        "legends-arceus": "A peculiar stone that can make certain species of Pokémon evolve. It has a snowflake pattern in it."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/ice-stone.png",
     "unverified_historical_fields": [

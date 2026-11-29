@@ -16,7 +16,10 @@
     "category": "event-items",
     "effect": null,
     "short_effect": null,
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "The latest model of smartphone. A Pokémon called Rotom lives within it, and it can be used to run all sorts of handy apps.",
+        "legends-za": "The latest model of smartphone. A Pokémon called Rotom lives within it, and it can be used to run all sorts of handy apps."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/rotom-phone.png",
     "unverified_historical_fields": []
 }

@@ -16,7 +16,10 @@
     "category": "unused",
     "effect": "XXX new effect for roto-stealth",
     "short_effect": "XXX new effect for roto-stealth",
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "One of the Rotom Powers. When used, it prevents you from encountering any wild Pokémon for a certain period of time.",
+        "legends-za": "One of the Rotom Powers. When used, it prevents you from encountering any wild Pokémon for a certain period of time."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/roto-stealth.png",
     "unverified_historical_fields": []
 }

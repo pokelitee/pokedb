@@ -1294,7 +1294,11 @@
         "ground",
         "dragon"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet": "The pattern on its belly appears to be a frightening face. Weak foes will flee just at the sight of the pattern.",
+        "violet": "This Pokémon is very tenacious. Once it targets its prey, it won’t give up the chase, no matter how far the prey goes.",
+        "legends-za": "To intimidate foes, it spreads its chest wide and makes eerie sounds by expelling air from its mouth."
+    },
     "genus": "Cobra Pokémon",
     "generation": "generation-i",
     "evolution_chain": {

@@ -16,7 +16,10 @@
     "category": "all-machines",
     "effect": null,
     "short_effect": null,
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "While it is asleep, the user randomly uses one of the moves it knows.",
+        "legends-za": "While it is asleep, the user randomly uses one of the moves it knows."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/tr27.png",
     "unverified_historical_fields": []
 }

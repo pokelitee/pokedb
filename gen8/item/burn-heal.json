@@ -22,7 +22,9 @@
     "effect": "Used on a party Pokémon : Cures a burn.",
     "short_effect": "Cures a burn.",
     "flavor_text": {
-        "sword-shield": "A spray-type medicine for treating burns. It can be used to heal a single Pokémon suffering from a burn."
+        "sword-shield": "A spray-type medicine for treating burns. It can be used to heal a single Pokémon suffering from a burn.",
+        "brilliant-diamond-shining-pearl": "A spray-type medicine for treating burns. It can be used to heal a single Pokémon suffering from a burn.",
+        "legends-arceus": "A spray-type medicine for treating burns. It can be used to heal a single Pokémon suffering from a burn."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/burn-heal.png",
     "unverified_historical_fields": [

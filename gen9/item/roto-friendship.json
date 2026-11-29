@@ -16,7 +16,10 @@
     "category": "unused",
     "effect": "XXX new effect for roto-friendship",
     "short_effect": "XXX new effect for roto-friendship",
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "One of the Rotom Powers. When used, it helps Pokémon in your party grow friendly quite a lot faster.",
+        "legends-za": "One of the Rotom Powers. When used, it helps Pokémon in your party grow friendly quite a lot faster."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/roto-friendship.png",
     "unverified_historical_fields": []
 }

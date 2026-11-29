@@ -16,7 +16,9 @@
     "effect": "XXX new effect for bike--green",
     "short_effect": "XXX new effect for bike--green",
     "flavor_text": {
-        "sword-shield": "A folding bike that enables a rider to get around much faster than with Running Shoes."
+        "sword-shield": "A folding bike that enables a rider to get around much faster than with Running Shoes.",
+        "brilliant-diamond-shining-pearl": "A folding bike that enables a rider to get around much faster than with Running Shoes.",
+        "legends-arceus": "A folding bike that enables a rider to get around much faster than with Running Shoes."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/bike--green.png",
     "unverified_historical_fields": [

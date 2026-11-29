@@ -16,7 +16,9 @@
     "effect": "XXX new effect for meteorite--4",
     "short_effect": "XXX new effect for meteorite--4",
     "flavor_text": {
-        "sword-shield": "A Meteorite that you got at Mt. Chimney. Some sort of pattern has risen to the surface, and it’s shining with seven colors of light."
+        "sword-shield": "A Meteorite that you got at Mt. Chimney. Some sort of pattern has risen to the surface, and it’s shining with seven colors of light.",
+        "brilliant-diamond-shining-pearl": "A Meteorite that you got at Mt. Chimney. Some sort of pattern has risen to the surface, and it’s shining with seven colors of light.",
+        "legends-arceus": "A Meteorite that you got at Mt. Chimney. Some sort of pattern has risen to the surface, and it’s shining with seven colors of light."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/meteorite--4.png",
     "unverified_historical_fields": [

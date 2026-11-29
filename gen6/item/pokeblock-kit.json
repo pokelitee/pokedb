@@ -12,7 +12,9 @@
     "category": "gameplay",
     "effect": "Creates and stores Pokéblocks.",
     "short_effect": "Creates and stores Pokéblocks.",
-    "flavor_text": {},
+    "flavor_text": {
+        "omega-ruby-alpha-sapphire": "A set containing a Berry Blender for making Pokéblocks and a Pokéblock Case for storing Pokéblocks."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/pokeblock-kit.png",
     "unverified_historical_fields": [
         "fling_power",

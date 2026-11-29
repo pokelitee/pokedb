@@ -739,7 +739,10 @@
     "egg_groups": [
         "bug"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet": "It builds its nest on a steep cliff. When it is done gliding, it hops along the ground back to its nest.",
+        "violet": "It glides as if sliding. It startles foes by clamping on to their faces, then jabs with its poison stinger."
+    },
     "genus": "Fly Scorpion Pokémon",
     "generation": "generation-ii",
     "evolution_chain": {

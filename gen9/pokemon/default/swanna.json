@@ -524,7 +524,10 @@
         "water1",
         "flying"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet": "Centered around its leader, the flock dances in perfect sync to strengthen its unity.",
+        "violet": "It’s said that many artists have taken inspiration from the sight of a Swanna performing a beautiful dance in the light of dawn."
+    },
     "genus": "White Bird Pokémon",
     "generation": "generation-v",
     "evolution_chain": {

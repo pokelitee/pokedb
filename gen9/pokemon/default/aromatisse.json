@@ -750,7 +750,9 @@
     "egg_groups": [
         "fairy"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "legends-za": "Its scent is so overpowering that, unless they happen to really enjoy the smell, Trainers will have a hard time walking alongside it."
+    },
     "genus": "Fragrance Pokémon",
     "generation": "generation-vi",
     "evolution_chain": {

@@ -443,7 +443,10 @@
         "fairy",
         "plant"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "brilliant-diamond": "Blown by seasonal winds, it circles the globe, scattering cotton spores as it goes.",
+        "shining-pearl": "Blown by seasonal winds, it circles the globe, scattering cotton spores as it goes."
+    },
     "genus": "Cottonweed Pokémon",
     "generation": "generation-ii",
     "evolution_chain": {

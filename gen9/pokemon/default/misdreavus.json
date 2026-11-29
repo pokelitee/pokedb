@@ -704,7 +704,10 @@
     "egg_groups": [
         "indeterminate"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet": "This Pokémon startles people in the middle of the night. It gathers fear as its energy.",
+        "violet": "It loves to bite and yank people’s hair from behind without warning, just to see their shocked reactions."
+    },
     "genus": "Screech Pokémon",
     "generation": "generation-ii",
     "evolution_chain": {

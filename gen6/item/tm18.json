@@ -13,7 +13,8 @@
     "effect": "Teaches Rain Dance to a compatible Pokémon.",
     "short_effect": "Teaches Rain Dance to a compatible Pokémon. (Gen I: Counter)",
     "flavor_text": {
-        "x-y": "The user summons a heavy rain that falls for five turns, powering up Water-type moves."
+        "x-y": "The user summons a heavy rain that falls for five turns, powering up Water-type moves.",
+        "omega-ruby-alpha-sapphire": "The user summons a heavy rain that falls for five turns, powering up Water-type moves."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/tm-normal.png",
     "unverified_historical_fields": [

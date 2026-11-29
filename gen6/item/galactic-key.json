@@ -13,7 +13,8 @@
     "effect": "Grants access to Galactic HQ in Veilstone City.",
     "short_effect": "Grants access to Galactic HQ in Veilstone City.",
     "flavor_text": {
-        "x-y": "A card key for disengaging the security systems in the Galactic HQ. Losing it can result in punishment, apparently."
+        "x-y": "A card key for disengaging the security systems in the Galactic HQ. Losing it can result in punishment, apparently.",
+        "omega-ruby-alpha-sapphire": "A card key for disengaging the security systems in the Galactic HQ. Losing it can result in punishment, apparently."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/galactic-key.png",
     "unverified_historical_fields": [

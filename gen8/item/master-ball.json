@@ -21,7 +21,9 @@
     "effect": "Used in battle : Catches a wild Pokémon without fail. If used in a trainer battle, nothing happens and the ball is lost.",
     "short_effect": "Catches a wild Pokémon every time.",
     "flavor_text": {
-        "sword-shield": "The best Poké Ball with the ultimate level of performance. With it, you will catch any wild Pokémon without fail."
+        "sword-shield": "The best Poké Ball with the ultimate level of performance. With it, you will catch any wild Pokémon without fail.",
+        "brilliant-diamond-shining-pearl": "The best Poké Ball with the ultimate level of performance. With it, you will catch any wild Pokémon without fail.",
+        "legends-arceus": "The best Poké Ball with the ultimate level of performance. With it, you will catch any wild Pokémon without fail."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/master-ball.png",
     "unverified_historical_fields": [

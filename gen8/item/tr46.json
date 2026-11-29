@@ -16,7 +16,9 @@
     "effect": null,
     "short_effect": null,
     "flavor_text": {
-        "sword-shield": "The user hardens its body’s surface like iron, sharply raising its Defense stat."
+        "sword-shield": "The user hardens its body’s surface like iron, sharply raising its Defense stat.",
+        "brilliant-diamond-shining-pearl": "The user hardens its body’s surface like iron, sharply raising its Defense stat.",
+        "legends-arceus": "The user hardens its body’s surface like iron, sharply raising its Defense stat."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/tr46.png",
     "unverified_historical_fields": [

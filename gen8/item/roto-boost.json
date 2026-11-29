@@ -16,7 +16,9 @@
     "effect": "XXX new effect for roto-boost",
     "short_effect": "XXX new effect for roto-boost",
     "flavor_text": {
-        "sword-shield": "One of the Rotom Powers. It raises all stats of your battling Pokémon."
+        "sword-shield": "One of the Rotom Powers. It raises all stats of your battling Pokémon.",
+        "brilliant-diamond-shining-pearl": "One of the Rotom Powers. It raises all stats of your battling Pokémon.",
+        "legends-arceus": "One of the Rotom Powers. It raises all stats of your battling Pokémon."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/roto-boost.png",
     "unverified_historical_fields": [

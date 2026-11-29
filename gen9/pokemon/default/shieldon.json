@@ -611,7 +611,10 @@
     "egg_groups": [
         "monster"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet": "It is outstandingly armored. As a result, it has no particular need to battle with others and can spend its time feeding on grass and berries.",
+        "violet": "This Pokémon lived in primeval jungles. It’s thought that Shieldon had few enemies thanks to its sturdy face."
+    },
     "genus": "Shield Pokémon",
     "generation": "generation-iv",
     "evolution_chain": {

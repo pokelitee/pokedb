@@ -16,7 +16,10 @@
     "category": "apricorn-balls",
     "effect": "Used by a trainer in battle : Attempts to catch a wild Pokémon. If used in a trainer battle, nothing happens and the ball is lost. If caught, the wild Pokémon’s happiness starts at 200.",
     "short_effect": "Caught Pokémon start with 200 happiness. Made from Grn Apricorn.",
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "A somewhat different Poké Ball that makes a wild Pokémon more friendly toward you immediately after it’s caught.",
+        "legends-za": "A somewhat different Poké Ball that makes a wild Pokémon more friendly toward you immediately after it’s caught."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/friend-ball.png",
     "unverified_historical_fields": []
 }

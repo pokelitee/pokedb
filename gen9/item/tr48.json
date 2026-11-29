@@ -16,7 +16,10 @@
     "category": "all-machines",
     "effect": null,
     "short_effect": null,
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "The user tenses its muscles to bulk up its body, raising both its Attack and Defense stats.",
+        "legends-za": "The user tenses its muscles to bulk up its body, raising both its Attack and Defense stats."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/tr48.png",
     "unverified_historical_fields": []
 }

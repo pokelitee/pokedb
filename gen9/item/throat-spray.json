@@ -16,7 +16,10 @@
     "category": "held-items",
     "effect": null,
     "short_effect": null,
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "An item to be held by a Pokémon. If the holder uses a sound-based move, this throat spray will boost its Sp. Atk stat.",
+        "legends-za": "An item to be held by a Pokémon. If the holder uses a sound-based move, this throat spray will boost its Sp. Atk stat."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/throat-spray.png",
     "unverified_historical_fields": []
 }

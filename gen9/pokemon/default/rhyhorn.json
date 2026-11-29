@@ -691,7 +691,10 @@
         "monster",
         "ground"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet": "Rhyhorn claims an area with over a six mile radius as its territory. It apparently forgets where this territory is when running, however.",
+        "violet": "Once it starts running, it won’t stop—even if it crashes through boulders. This disposition is what’s caused its habitat to expand."
+    },
     "genus": "Spikes Pokémon",
     "generation": "generation-i",
     "evolution_chain": {

@@ -22,7 +22,9 @@
     "effect": "Used on a party Pokémon : Cures sleep.",
     "short_effect": "Cures sleep.",
     "flavor_text": {
-        "sword-shield": "A spray-type medicine to wake the sleeping. It can be used to rouse a single Pokémon from the clutches of sleep."
+        "sword-shield": "A spray-type medicine to wake the sleeping. It can be used to rouse a single Pokémon from the clutches of sleep.",
+        "brilliant-diamond-shining-pearl": "A spray-type medicine to wake the sleeping. It can be used to rouse a single Pokémon from the clutches of sleep.",
+        "legends-arceus": "A spray-type medicine to wake the sleeping. It can be used to rouse a single Pokémon from the clutches of sleep."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/awakening.png",
     "unverified_historical_fields": [

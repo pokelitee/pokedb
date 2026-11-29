@@ -718,7 +718,10 @@
         "monster",
         "dragon"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "brilliant-diamond": "The soles of its feet are covered by countless tiny hooks, enabling it to walk on walls and ceilings.",
+        "shining-pearl": "The soles of its feet are covered by countless tiny hooks, enabling it to walk on walls and ceilings."
+    },
     "genus": "Wood Gecko Pokémon",
     "generation": "generation-iii",
     "evolution_chain": {

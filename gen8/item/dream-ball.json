@@ -16,7 +16,9 @@
     "effect": "Can only be used in Entree Forest, to catch Pokémon encountered in the Dream World. Used in battle : Catches a wild Pokémon without fail.",
     "short_effect": "Catches Pokémon found in the Dream World.",
     "flavor_text": {
-        "sword-shield": "A somewhat different Poké Ball that makes it easier to catch wild Pokémon while they’re asleep."
+        "sword-shield": "A somewhat different Poké Ball that makes it easier to catch wild Pokémon while they’re asleep.",
+        "brilliant-diamond-shining-pearl": "A somewhat different Poké Ball that makes it easier to catch wild Pokémon while they’re asleep.",
+        "legends-arceus": "A somewhat different Poké Ball that makes it easier to catch wild Pokémon while they’re asleep."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/dream-ball.png",
     "unverified_historical_fields": [

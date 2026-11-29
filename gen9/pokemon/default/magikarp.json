@@ -203,7 +203,11 @@
         "water2",
         "dragon"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet": "An underpowered, pathetic Pokémon. It may jump high on rare occasions but never more than seven feet.",
+        "violet": "In the distant past, it was somewhat stronger than the horribly weak descendants that exist today.",
+        "legends-za": "It is virtually worthless in terms of both power and speed. It is the weakest and most pathetic Pokémon in the world."
+    },
     "genus": "Fish Pokémon",
     "generation": "generation-i",
     "evolution_chain": {

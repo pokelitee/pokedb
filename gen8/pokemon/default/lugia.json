@@ -776,7 +776,10 @@
     "egg_groups": [
         "no-eggs"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "brilliant-diamond": "It sleeps in a deep-sea trench. If it flaps its wings, it is said to cause a 40-day storm.",
+        "shining-pearl": "It sleeps in a deep-sea trench. If it flaps its wings, it is said to cause a 40-day storm."
+    },
     "genus": "Diving Pokémon",
     "generation": "generation-ii",
     "evolution_chain": {

@@ -1340,7 +1340,11 @@
     "egg_groups": [
         "bug"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet": "It loves sweet nectar. To keep all the nectar to itself, it hurls rivals away with its prized horn.",
+        "violet": "With its herculean powers, it can easily throw around an object that is 100 times its own weight.",
+        "legends-za": "This powerful Pokémon thrusts its prized horn under its enemies’ bellies, then lifts and throws them."
+    },
     "genus": "Single Horn Pokémon",
     "generation": "generation-ii",
     "evolution_chain": {

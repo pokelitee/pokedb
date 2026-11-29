@@ -13,7 +13,8 @@
     "effect": "Records the number of times the trainer has come in first in the Pokéathlon Block Smash.",
     "short_effect": "Records the number of times the trainer has come in first in the Pokéathlon Block Smash.",
     "flavor_text": {
-        "x-y": "It holds Pokéathlon records. It is a card that shows how many times you won the Pokéathlon’s Block Smash."
+        "x-y": "It holds Pokéathlon records. It is a card that shows how many times you won the Pokéathlon’s Block Smash.",
+        "omega-ruby-alpha-sapphire": "It holds Pokéathlon records. It is a card that shows how many times you won the Pokéathlon’s Block Smash."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/data-card.png",
     "unverified_historical_fields": [

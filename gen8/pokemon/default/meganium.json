@@ -478,7 +478,10 @@
         "monster",
         "plant"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "brilliant-diamond": "Its breath has the fantastic ability to revive dead plants and flowers.",
+        "shining-pearl": "Its breath has the fantastic ability to revive dead plants and flowers."
+    },
     "genus": "Herb Pokémon",
     "generation": "generation-ii",
     "evolution_chain": {

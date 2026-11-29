@@ -16,7 +16,9 @@
     "effect": null,
     "short_effect": null,
     "flavor_text": {
-        "sword-shield": "A peculiar teapot that can make a certain species of Pokémon evolve. It may be cracked, but tea poured from it is delicious."
+        "sword-shield": "A peculiar teapot that can make a certain species of Pokémon evolve. It may be cracked, but tea poured from it is delicious.",
+        "brilliant-diamond-shining-pearl": "A peculiar teapot that can make a certain species of Pokémon evolve. It may be cracked, but tea poured from it is delicious.",
+        "legends-arceus": "A peculiar teapot that can make a certain species of Pokémon evolve. It may be cracked, but tea poured from it is delicious."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/cracked-pot.png",
     "unverified_historical_fields": [

@@ -1231,7 +1231,11 @@
     "egg_groups": [
         "fairy"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet": "Said to live in quiet, remote mountains, this type of fairy has a strong aversion to being seen.",
+        "violet": "It has an acute sense of hearing. It can easily hear a pin being dropped nearly 1,100 yards away.",
+        "legends-za": "A timid fairy Pokémon that is rarely seen, it will run and hide the moment it senses people."
+    },
     "genus": "Fairy Pokémon",
     "generation": "generation-i",
     "evolution_chain": {

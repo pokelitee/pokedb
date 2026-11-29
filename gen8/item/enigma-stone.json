@@ -16,7 +16,9 @@
     "effect": "When taken to the Pewter City museum, causes Latias or Latios to attack the trainer. The Pokémon to appear will be whicher can’t be encountered roaming in the wild.",
     "short_effect": "S: Summons Latias H: Summons Latios.",
     "flavor_text": {
-        "sword-shield": "A crystal ball that was excavated from the ground. It’s a very beautiful stone that is covered with bits of rock and earth."
+        "sword-shield": "A crystal ball that was excavated from the ground. It’s a very beautiful stone that is covered with bits of rock and earth.",
+        "brilliant-diamond-shining-pearl": "A crystal ball that was excavated from the ground. It’s a very beautiful stone that is covered with bits of rock and earth.",
+        "legends-arceus": "A crystal ball that was excavated from the ground. It’s a very beautiful stone that is covered with bits of rock and earth."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/enigma-stone.png",
     "unverified_historical_fields": [

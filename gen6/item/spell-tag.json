@@ -16,7 +16,8 @@
     "effect": "Held: Increases the power of the holder’s Ghost moves by 20%.",
     "short_effect": "Held: Ghost-Type moves from holder do 20% more damage.",
     "flavor_text": {
-        "x-y": "An item to be held by a Pokémon. It’s a sinister, eerie tag that boosts the power of Ghost-type moves."
+        "x-y": "An item to be held by a Pokémon. It’s a sinister, eerie tag that boosts the power of Ghost-type moves.",
+        "omega-ruby-alpha-sapphire": "An item to be held by a Pokémon. It’s a sinister, eerie tag that boosts the power of Ghost-type moves."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/spell-tag.png",
     "unverified_historical_fields": [

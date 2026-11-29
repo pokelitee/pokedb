@@ -1971,7 +1971,10 @@
     "egg_groups": [
         "no-eggs"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "brilliant-diamond": "Because it can use all kinds of moves, many scientists believe Mew to be the ancestor of Pokémon.",
+        "shining-pearl": "Because it can use all kinds of moves, many scientists believe Mew to be the ancestor of Pokémon."
+    },
     "genus": "New Species Pokémon",
     "generation": "generation-i",
     "evolution_chain": {

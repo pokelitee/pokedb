@@ -16,7 +16,10 @@
     "category": "spelunking",
     "effect": null,
     "short_effect": null,
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "A bottle of perfume that makes rare Pokémon more likely to appear for a short time when sprayed about.",
+        "legends-za": "A bottle of perfume that makes rare Pokémon more likely to appear for a short time when sprayed about."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/lure.png",
     "unverified_historical_fields": []
 }

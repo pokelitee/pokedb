@@ -18,7 +18,10 @@
     "category": "species-specific",
     "effect": "Held by Pikachu: Doubles the holder’s initial Attack and Special Attack.",
     "short_effect": "Doubles Pikachu’s Attack and Special Attack. Breed on Pikachu or Raichu: Pichu Egg will have Volt Tackle.",
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "An item to be held by Pikachu. It’s a mysterious orb that boosts Pikachu’s Attack and Sp. Atk stats.",
+        "legends-za": "An item to be held by Pikachu. It’s a mysterious orb that boosts Pikachu’s Attack and Sp. Atk stats."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/light-ball.png",
     "unverified_historical_fields": []
 }

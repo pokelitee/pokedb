@@ -16,7 +16,9 @@
     "effect": "Vendor trash.",
     "short_effect": "Fire Red and Leaf Green: Trade two for prior Level-up moves. Sell for 250 Pokédollars, or to Hungry Maid for 500 Pokédollars.",
     "flavor_text": {
-        "sword-shield": "A very small and rare mushroom. It’s popular with a certain class of collectors."
+        "sword-shield": "A very small and rare mushroom. It’s popular with a certain class of collectors.",
+        "brilliant-diamond-shining-pearl": "A very small and rare mushroom. It’s popular with a certain class of collectors.",
+        "legends-arceus": "A very small and rare mushroom. It’s popular with a certain class of collectors."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/tiny-mushroom.png",
     "unverified_historical_fields": [

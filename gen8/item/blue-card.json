@@ -16,7 +16,9 @@
     "effect": "Allows the trainer to answer the daily question on Buena’s radio show. Records the points earned for correct answers.",
     "short_effect": "Keeps track of points from Buena’s show.",
     "flavor_text": {
-        "sword-shield": "A card to save points for the Buena’s Password show."
+        "sword-shield": "A card to save points for the Buena’s Password show.",
+        "brilliant-diamond-shining-pearl": "A card to save points for the Buena’s Password show.",
+        "legends-arceus": "A card to save points for the Buena’s Password show."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/blue-card.png",
     "unverified_historical_fields": [

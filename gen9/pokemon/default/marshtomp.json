@@ -798,7 +798,10 @@
         "monster",
         "water1"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet": "Living on muddy ground that provides poor footing has served to train its lower body and caused it to develop sturdy legs.",
+        "violet": "It is at its best when on muddy ground that offers poor footing. It quickly overwhelms opponents that are bogged down and unable to move."
+    },
     "genus": "Mud Fish Pokémon",
     "generation": "generation-iii",
     "evolution_chain": {

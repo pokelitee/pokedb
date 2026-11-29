@@ -760,7 +760,10 @@
     "egg_groups": [
         "ground"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet": "Spoink will die if it stops bouncing. The pearl on its head amplifies its psychic powers.",
+        "violet": "Using its tail like a spring, it keeps its heart beating by bouncing constantly. If it stops, it dies."
+    },
     "genus": "Bounce Pokémon",
     "generation": "generation-iii",
     "evolution_chain": {

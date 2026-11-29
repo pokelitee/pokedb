@@ -16,7 +16,10 @@
     "category": "all-machines",
     "effect": null,
     "short_effect": null,
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "The user lets loose a horribly echoing shout with the power to inflict damage.",
+        "legends-za": "The user lets loose a horribly echoing shout with the power to inflict damage."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/tr42.png",
     "unverified_historical_fields": []
 }

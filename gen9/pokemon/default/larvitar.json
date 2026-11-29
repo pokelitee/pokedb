@@ -714,7 +714,11 @@
     "egg_groups": [
         "monster"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet": "Born deep underground, this Pokémon becomes a pupa after eating enough dirt to make a mountain.",
+        "violet": "It is born deep underground. It can’t emerge until it has entirely consumed the soil around it.",
+        "legends-za": "It feeds on soil. After it has eaten a large mountain, it will fall asleep so it can grow."
+    },
     "genus": "Rock Skin Pokémon",
     "generation": "generation-ii",
     "evolution_chain": {

@@ -538,7 +538,10 @@
     "egg_groups": [
         "ground"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet": "It’s said that people modeled swordplay after the way Dewott’s movements flow like water while it’s wielding its two scalchops.",
+        "violet": "Dewott has a studious and stern personality. It masters the use of its scalchops through dedicated, repeated training."
+    },
     "genus": "Discipline Pokémon",
     "generation": "generation-v",
     "evolution_chain": {

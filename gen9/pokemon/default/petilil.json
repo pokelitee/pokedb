@@ -466,7 +466,10 @@
     "egg_groups": [
         "plant"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet": "The leaves on its head grow right back even if they fall out. These bitter leaves refresh those who eat them.",
+        "violet": "If the leaves on its head are pruned with regularity, this Pokémon can be grown into a fine plump shape."
+    },
     "genus": "Bulb Pokémon",
     "generation": "generation-v",
     "evolution_chain": {

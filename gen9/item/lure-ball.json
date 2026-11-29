@@ -16,7 +16,10 @@
     "category": "apricorn-balls",
     "effect": "Used by trainer in battle : Attempts to catch a wild Pokémon. If used in a trainer battle, nothing happens and the ball is lost. If the wild Pokémon was encountered by fishing, the wild Pokémon’s catch rate is 3× normal.",
     "short_effect": "3× effectiveness while fishing. Made from Blu Apricorn.",
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "A somewhat different Poké Ball that is more effective when catching Pokémon in or on the water.",
+        "legends-za": "A somewhat different Poké Ball that is more effective when catching Pokémon in or on the water."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/lure-ball.png",
     "unverified_historical_fields": []
 }

@@ -18,7 +18,10 @@
     "category": "dex-completion",
     "effect": "Give to a scientist in the Mining Museum in Oreburgh City or the Museum of Science in Pewter City to receive an Omanyte.",
     "short_effect": "Can be revived into an Omanyte.",
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "A fossil from a prehistoric Pokémon that once lived in the sea. It might be a piece of a seashell.",
+        "legends-za": "A fossil from a prehistoric Pokémon that once lived in the sea. It might be a piece of a seashell."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/helix-fossil.png",
     "unverified_historical_fields": []
 }

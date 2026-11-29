@@ -16,7 +16,9 @@
     "effect": null,
     "short_effect": null,
     "flavor_text": {
-        "sword-shield": "A small whitish stone picked up at the edge of the road."
+        "sword-shield": "A small whitish stone picked up at the edge of the road.",
+        "brilliant-diamond-shining-pearl": "A small whitish stone picked up at the edge of the road.",
+        "legends-arceus": "A small whitish stone picked up at the edge of the road."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/chalky-stone.png",
     "unverified_historical_fields": [

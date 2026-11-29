@@ -1478,7 +1478,11 @@
         "humanshape",
         "indeterminate"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet": "To protect its Trainer, it will expend all its psychic power to create a small black hole.",
+        "violet": "It unleashes psychokinetic energy at full power when protecting a Trainer it has bonded closely with.",
+        "legends-za": "It has the power to predict the future. Its power peaks when it is protecting its Trainer."
+    },
     "genus": "Embrace Pokémon",
     "generation": "generation-iii",
     "evolution_chain": {

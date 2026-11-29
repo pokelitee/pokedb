@@ -21,7 +21,9 @@
     "effect": "Used outside of battle : Doubles the wild Pokémon encounter rate.",
     "short_effect": "Doubles the wild Pokémon encounter rate.",
     "flavor_text": {
-        "sword-shield": "A flute made from white glass. It makes it easier to encounter weak Pokémon in the place you use it."
+        "sword-shield": "A flute made from white glass. It makes it easier to encounter weak Pokémon in the place you use it.",
+        "brilliant-diamond-shining-pearl": "A flute made from white glass. It makes it easier to encounter weak Pokémon in the place you use it.",
+        "legends-arceus": "A flute made from white glass. It makes it easier to encounter weak Pokémon in the place you use it."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/white-flute.png",
     "unverified_historical_fields": [

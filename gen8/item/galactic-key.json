@@ -16,7 +16,9 @@
     "effect": "Grants access to Galactic HQ in Veilstone City.",
     "short_effect": "Grants access to Galactic HQ in Veilstone City.",
     "flavor_text": {
-        "sword-shield": "A card key for disengaging the security systems in the Galactic HQ. Losing it can result in punishment, apparently."
+        "sword-shield": "A card key for disengaging the security systems in the Galactic HQ. Losing it can result in punishment, apparently.",
+        "brilliant-diamond-shining-pearl": "A card key for disengaging the security systems in the Galactic HQ. Losing it can result in punishment, apparently.",
+        "legends-arceus": "A card key for disengaging the security systems in the Galactic HQ. Losing it can result in punishment, apparently."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/galactic-key.png",
     "unverified_historical_fields": [

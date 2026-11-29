@@ -16,7 +16,10 @@
     "category": "plot-advancement",
     "effect": null,
     "short_effect": null,
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "Produce that the King of Bountiful Harvests’ beloved steed likes to eat. It grew in a field covered in snow.",
+        "legends-za": "Produce that the King of Bountiful Harvests’ beloved steed likes to eat. It grew in a field covered in snow."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/iceroot-carrot.png",
     "unverified_historical_fields": []
 }

@@ -16,7 +16,10 @@
     "category": "loot",
     "effect": "Vendor trash.",
     "short_effect": "Fire Red and Leaf Green: Trade for prior Level-up moves. Sell for 2500 Pokédollars, or to Hungry Maid for 5000 Pokédollars.",
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "A large and rare mushroom. It’s extremely popular with a certain class of collectors.",
+        "legends-za": "A large and rare mushroom. It’s extremely popular with a certain class of collectors."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/big-mushroom.png",
     "unverified_historical_fields": []
 }

@@ -16,7 +16,10 @@
     "category": "all-machines",
     "effect": null,
     "short_effect": null,
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "The user fiercely attacks the target using its entire body.",
+        "legends-za": "The user fiercely attacks the target using its entire body."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/tr94.png",
     "unverified_historical_fields": []
 }

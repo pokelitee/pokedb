@@ -13,7 +13,8 @@
     "effect": "Teaches Dragon Claw to a compatible Pokémon.",
     "short_effect": "Teaches Dragon Claw to a compatible Pokémon. (Gen II: Headbutt Gen I: Razor Wind)",
     "flavor_text": {
-        "x-y": "The user slashes the target with huge, sharp claws."
+        "x-y": "The user slashes the target with huge, sharp claws.",
+        "omega-ruby-alpha-sapphire": "The user slashes the target with huge, sharp claws."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/tm-normal.png",
     "unverified_historical_fields": [

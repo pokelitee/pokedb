@@ -737,7 +737,10 @@
     "egg_groups": [
         "fairy"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet": "This kindly Pokémon lays highly nutritious eggs and shares them with injured Pokémon or people.",
+        "violet": "It walks carefully to prevent its egg from breaking. However, it is extremely fast at running away."
+    },
     "genus": "Egg Pokémon",
     "generation": "generation-i",
     "evolution_chain": {

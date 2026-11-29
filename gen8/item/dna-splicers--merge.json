@@ -15,7 +15,10 @@
     "category": "unused",
     "effect": "XXX new effect for dna-splicers--merge",
     "short_effect": "XXX new effect for dna-splicers--merge",
-    "flavor_text": {},
+    "flavor_text": {
+        "brilliant-diamond-shining-pearl": "A splicer that fuses Kyurem and a certain Pokémon. They are said to have been one in the beginning.",
+        "legends-arceus": "A splicer that fuses Kyurem and a certain Pokémon. They are said to have been one in the beginning."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/dna-splicers--merge.png",
     "unverified_historical_fields": [
         "fling_power",

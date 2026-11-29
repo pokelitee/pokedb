@@ -736,7 +736,11 @@
     "egg_groups": [
         "mineral"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet": "It is formed by two Beldum joining together. Its two brains are linked, amplifying its psychic power.",
+        "violet": "It adores magnetic minerals, so it pursues Nosepass at speeds exceeding 60 mph.",
+        "legends-za": "It is formed by two Beldum joining together. Its steel body won’t be scratched if it collides with a jet."
+    },
     "genus": "Iron Claw Pokémon",
     "generation": "generation-iii",
     "evolution_chain": {

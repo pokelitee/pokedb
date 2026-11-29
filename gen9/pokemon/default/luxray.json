@@ -956,7 +956,10 @@
     "egg_groups": [
         "ground"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet": "It can see clearly through walls to track down its prey and seek its lost young.",
+        "violet": "Luxray’s ability to see through objects comes in handy when it’s scouting for danger."
+    },
     "genus": "Gleam Eyes Pokémon",
     "generation": "generation-iv",
     "evolution_chain": {

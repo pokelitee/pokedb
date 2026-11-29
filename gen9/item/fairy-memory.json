@@ -16,7 +16,10 @@
     "category": "memories",
     "effect": "Held: Changes Silvally to its Fairy form. Changes Multi-Attack’s type to Fairy.",
     "short_effect": "Held: Changes Silvally to its Fairy form. Changes Multi-Attack’s type to Fairy.",
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "A memory disc that contains Fairy-type data. It changes the type of the holder if held by a certain species of Pokémon.",
+        "legends-za": "A memory disc that contains Fairy-type data. It changes the type of the holder if held by a certain species of Pokémon."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/fairy-memory.png",
     "unverified_historical_fields": []
 }

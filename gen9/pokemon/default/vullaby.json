@@ -564,7 +564,10 @@
     "egg_groups": [
         "flying"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet": "They tend to guard their posteriors with suitable bones they have found. They pursue weak Pokémon.",
+        "violet": "Its healthy appetite leads to visible growth spurts. It often has to replace the bones it wears as its size increases."
+    },
     "genus": "Diapered Pokémon",
     "generation": "generation-v",
     "evolution_chain": {

@@ -641,7 +641,10 @@
         "monster",
         "water1"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "brilliant-diamond": "Using the fin on its head, Mudkip senses the flow of water to keep track of what’s going on around it. Mudkip has the strength to heft boulders.",
+        "shining-pearl": "Using the fin on its head, Mudkip senses the flow of water to keep track of what’s going on around it. Mudkip has the strength to heft boulders."
+    },
     "genus": "Mud Fish Pokémon",
     "generation": "generation-iii",
     "evolution_chain": {

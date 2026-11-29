@@ -16,7 +16,10 @@
     "category": "sandwich-ingredients",
     "effect": null,
     "short_effect": null,
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "A very bitter ingredient that’s quite versatile, as herbs go. It’s fragrant and goes well with tomatoes.",
+        "legends-za": "A very bitter ingredient that’s quite versatile, as herbs go. It’s fragrant and goes well with tomatoes."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/basil.png",
     "unverified_historical_fields": []
 }

@@ -12,7 +12,9 @@
     "category": "gameplay",
     "effect": "Increases movement speed outside or in caves. Slower than the Mach Bike. Can perform various tricks, allowing the trainer to reach certain special areas.",
     "short_effect": "More maneuverable than the Mach Bike, and allows hopping along rails.",
-    "flavor_text": {},
+    "flavor_text": {
+        "omega-ruby-alpha-sapphire": "This folding Bike allows you to perform actions such as wheelies and bunny hops."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/acro-bike.png",
     "unverified_historical_fields": [
         "fling_power",

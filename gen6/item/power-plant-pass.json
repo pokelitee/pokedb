@@ -13,7 +13,8 @@
     "effect": "Permits entry to the Kalos Power Plant.",
     "short_effect": "Permits entry to the Kalos Power Plant.",
     "flavor_text": {
-        "x-y": "This pass serves as an ID card for gaining access to the power plant that lies along Route 13."
+        "x-y": "This pass serves as an ID card for gaining access to the power plant that lies along Route 13.",
+        "omega-ruby-alpha-sapphire": "This pass serves as an ID card for gaining access to the power plant that lies along Route 13."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/power-plant-pass.png",
     "unverified_historical_fields": [

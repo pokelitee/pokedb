@@ -16,7 +16,9 @@
     "effect": "Teaches Dig to a compatible Pokémon.",
     "short_effect": "Teaches Dig to a compatible Pokémon.",
     "flavor_text": {
-        "sword-shield": "A nutrient-draining attack. The user’s HP is restored by half the damage taken by the target."
+        "sword-shield": "A nutrient-draining attack. The user’s HP is restored by half the damage taken by the target.",
+        "brilliant-diamond-shining-pearl": "The user burrows into the ground, then attacks on the next turn. It can also be used to exit dungeons.",
+        "legends-arceus": "A nutrient-draining attack. The user’s HP is restored by half the damage taken by the target."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/tm-normal.png",
     "unverified_historical_fields": [

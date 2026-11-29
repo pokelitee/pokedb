@@ -16,7 +16,10 @@
     "category": "all-machines",
     "effect": null,
     "short_effect": null,
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "The user drains the target’s blood. The user’s HP is restored by half the damage taken by the target.",
+        "legends-za": "The user drains the target’s blood. The user’s HP is restored by half the damage taken by the target."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/tr18.png",
     "unverified_historical_fields": []
 }

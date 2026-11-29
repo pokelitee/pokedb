@@ -553,7 +553,10 @@
     "egg_groups": [
         "ground"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet": "Its stomach fills most of its torso. It wanders the same path every day, searching for fresh food.",
+        "violet": "It spends its waking hours searching endlessly for food. When Yungoos is hungry, its ferocity gains a certain edge."
+    },
     "genus": "Loitering Pokémon",
     "generation": "generation-vii",
     "evolution_chain": {

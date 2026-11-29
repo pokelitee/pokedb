@@ -16,7 +16,9 @@
     "effect": "Held: Allows Alola Raichu to upgrade Thunderbolt into Stoked Sparksurfer.",
     "short_effect": "Held: Allows Alola Raichu to upgrade Thunderbolt into Stoked Sparksurfer.",
     "flavor_text": {
-        "sword-shield": "This is a crystallized form of Z-Power. It upgrades Alolan Raichu’s Thunderbolt to a Z-Move."
+        "sword-shield": "This is a crystallized form of Z-Power. It upgrades Alolan Raichu’s Thunderbolt to a Z-Move.",
+        "brilliant-diamond-shining-pearl": "This is a crystallized form of Z-Power. It upgrades Alolan Raichu’s Thunderbolt to a Z-Move.",
+        "legends-arceus": "This is a crystallized form of Z-Power. It upgrades Alolan Raichu’s Thunderbolt to a Z-Move."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/aloraichium-z--held.png",
     "unverified_historical_fields": [

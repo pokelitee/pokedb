@@ -13,7 +13,8 @@
     "effect": "Contains the Coins used by the Game Corner, to a maximum of 50,000.",
     "short_effect": "Holds coins for the Game Corner.",
     "flavor_text": {
-        "x-y": "A case for holding coins obtained at the Game Corner. It can hold up to 50,000 coins."
+        "x-y": "A case for holding coins obtained at the Game Corner. It can hold up to 50,000 coins.",
+        "omega-ruby-alpha-sapphire": "A case for holding coins obtained at the Game Corner. It can hold up to 50,000 coins."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/coin-case.png",
     "unverified_historical_fields": [

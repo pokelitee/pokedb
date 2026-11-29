@@ -16,7 +16,9 @@
     "effect": null,
     "short_effect": null,
     "flavor_text": {
-        "sword-shield": "The user fights the target up close without guarding itself. This also lowers the user’s Defense and Sp. Def stats."
+        "sword-shield": "The user fights the target up close without guarding itself. This also lowers the user’s Defense and Sp. Def stats.",
+        "brilliant-diamond-shining-pearl": "The user fights the target up close without guarding itself. This also lowers the user’s Defense and Sp. Def stats.",
+        "legends-arceus": "The user fights the target up close without guarding itself. This also lowers the user’s Defense and Sp. Def stats."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/tr53.png",
     "unverified_historical_fields": [

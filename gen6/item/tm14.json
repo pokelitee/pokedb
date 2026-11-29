@@ -13,7 +13,8 @@
     "effect": "Teaches Blizzard to a compatible Pokémon.",
     "short_effect": "Teaches Blizzard to a compatible Pokémon.",
     "flavor_text": {
-        "x-y": "A howling blizzard is summoned to strike opposing Pokémon. This may also leave the opposing Pokémon frozen."
+        "x-y": "A howling blizzard is summoned to strike opposing Pokémon. This may also leave the opposing Pokémon frozen.",
+        "omega-ruby-alpha-sapphire": "A howling blizzard is summoned to strike opposing Pokémon. This may also leave the opposing Pokémon frozen."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/tm-normal.png",
     "unverified_historical_fields": [

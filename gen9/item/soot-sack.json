@@ -16,7 +16,10 @@
     "category": "gameplay",
     "effect": "Collects soot when walking through tall grass on Route 113.",
     "short_effect": "Stores volcanic ash from Route 113.",
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "A sack used to gather and hold volcanic ash.",
+        "legends-za": "A sack used to gather and hold volcanic ash."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/soot-sack.png",
     "unverified_historical_fields": []
 }

@@ -16,7 +16,10 @@
     "category": "memories",
     "effect": "Held: Changes Silvally to its Dark form. Changes Multi-Attack’s type to Dark.",
     "short_effect": "Held: Changes Silvally to its Dark form. Changes Multi-Attack’s type to Dark.",
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "A memory disc that contains Dark-type data. It changes the type of the holder if held by a certain species of Pokémon.",
+        "legends-za": "A memory disc that contains Dark-type data. It changes the type of the holder if held by a certain species of Pokémon."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/dark-memory.png",
     "unverified_historical_fields": []
 }

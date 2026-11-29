@@ -16,7 +16,10 @@
     "category": "unused",
     "effect": "XXX new effect for roto-pp-restore",
     "short_effect": "XXX new effect for roto-pp-restore",
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "One of the Rotom Powers. When used, it fully restores the max PP of your battling Pokémon.",
+        "legends-za": "One of the Rotom Powers. When used, it fully restores the max PP of your battling Pokémon."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/roto-pp-restore.png",
     "unverified_historical_fields": []
 }

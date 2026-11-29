@@ -600,7 +600,10 @@
         "ground",
         "humanshape"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet": "When Mienshao lets out a bizarre wail, you’re in danger. A flurry of kicks and chops too fast to see is about to be unleashed!",
+        "violet": "Using the long fur on its arms like whips, it launches into combo attacks that, once started, no one can stop."
+    },
     "genus": "Martial Arts Pokémon",
     "generation": "generation-v",
     "evolution_chain": {

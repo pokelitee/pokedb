@@ -19,7 +19,8 @@
     "effect": "Used on a party Pokémon : Restores 10 PP for each move.",
     "short_effect": "Restores 10 PP for each move.",
     "flavor_text": {
-        "x-y": "This medicine can restore 10 PP to each of the moves that have been learned by a Pokémon."
+        "x-y": "This medicine can restore 10 PP to each of the moves that have been learned by a Pokémon.",
+        "omega-ruby-alpha-sapphire": "This medicine can restore 10 PP to each of the moves that have been learned by a Pokémon."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/elixir.png",
     "unverified_historical_fields": [

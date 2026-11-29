@@ -395,7 +395,10 @@
         "fairy",
         "plant"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "brilliant-diamond": "It spouts poison spores from the top of its head. These spores cause pain all over the body if inhaled.",
+        "shining-pearl": "It spouts poison spores from the top of its head. These spores cause pain all over the body if inhaled."
+    },
     "genus": "Mushroom Pokémon",
     "generation": "generation-iii",
     "evolution_chain": {

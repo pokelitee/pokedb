@@ -1263,7 +1263,10 @@
         "water1",
         "ground"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet": "If anyone were to hurt its pride, it would slash them in two with wings that can cleave through an ice floe.",
+        "violet": "It avoids unnecessary disputes, but it will mercilessly decimate anything that threatens the safety of its colony."
+    },
     "genus": "Emperor Pokémon",
     "generation": "generation-iv",
     "evolution_chain": {

@@ -226,7 +226,10 @@
         "plant",
         "dragon"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet": "It grows by eating the flesh of an apple. Applin uses its own body fluid to strengthen the apple’s skin and prevent it from rotting.",
+        "violet": "Applin lives inside an apple. When an Applin is separated from its apple, its body loses moisture and the Pokémon grows weak."
+    },
     "genus": "Apple Core Pokémon",
     "generation": "generation-viii",
     "evolution_chain": {

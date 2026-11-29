@@ -562,7 +562,10 @@
         "water1",
         "flying"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet": "It soars high in the sky, riding on updrafts like a glider. It carries food tucked in its bill.",
+        "violet": "It rides upon ocean winds as if it were a glider. In the winter, it hides food around its nest."
+    },
     "genus": "Seagull Pokémon",
     "generation": "generation-iii",
     "evolution_chain": {

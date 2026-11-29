@@ -12,7 +12,9 @@
     "category": "unused",
     "effect": "XXX new effect for dropped-item--red",
     "short_effect": "XXX new effect for dropped-item--red",
-    "flavor_text": {},
+    "flavor_text": {
+        "omega-ruby-alpha-sapphire": "The Xtransceiver found at the Nimbasa City amusement park. It seems it belongs to a boy."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/dropped-item--red.png",
     "unverified_historical_fields": [
         "fling_power",

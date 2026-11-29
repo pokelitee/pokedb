@@ -16,7 +16,9 @@
     "effect": "Teaches Toxic to a compatible Pokémon.",
     "short_effect": "Teaches Toxic to a compatible Pokémon.",
     "flavor_text": {
-        "sword-shield": "The user flies up into the sky and then strikes its target on the next turn."
+        "sword-shield": "The user flies up into the sky and then strikes its target on the next turn.",
+        "brilliant-diamond-shining-pearl": "A move that leaves the target badly poisoned. Its poison damage worsens every turn.",
+        "legends-arceus": "The user flies up into the sky and then strikes its target on the next turn."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/tm-normal.png",
     "unverified_historical_fields": [

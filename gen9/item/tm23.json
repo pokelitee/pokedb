@@ -16,7 +16,10 @@
     "category": "all-machines",
     "effect": "Teaches Iron Tail to a compatible Pokémon.",
     "short_effect": "Teaches Smack Down to a compatible Pokémon. (Gen IV & III & II: Iron Tail Gen I: Dragon Rage)",
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "N/A",
+        "legends-za": "N/A"
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/tm-normal.png",
     "unverified_historical_fields": []
 }

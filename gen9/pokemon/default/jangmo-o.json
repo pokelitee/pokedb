@@ -545,7 +545,10 @@
     "egg_groups": [
         "dragon"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet": "The scale atop its head is useful for both offense and defense. It bravely stands and faces its foes rather than turning tail, even if its foes are strong.",
+        "violet": "They communicate with their allies using the sounds their scales make when struck. A group of these Pokémon causes quite a racket."
+    },
     "genus": "Scaly Pokémon",
     "generation": "generation-vii",
     "evolution_chain": {

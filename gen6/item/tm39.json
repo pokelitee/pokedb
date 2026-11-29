@@ -13,7 +13,8 @@
     "effect": "Teaches Rock Tomb to a compatible Pokémon.",
     "short_effect": "Teaches Rock Tomb to a compatible Pokémon. (Gen II & I: Swift)",
     "flavor_text": {
-        "x-y": "Boulders are hurled at the target. This also lowers the target’s Speed stat by preventing its movement."
+        "x-y": "Boulders are hurled at the target. This also lowers the target’s Speed stat by preventing its movement.",
+        "omega-ruby-alpha-sapphire": "Boulders are hurled at the target. This also lowers the target’s Speed stat by preventing its movement."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/tm-normal.png",
     "unverified_historical_fields": [

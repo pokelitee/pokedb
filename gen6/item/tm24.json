@@ -13,7 +13,8 @@
     "effect": "Teaches Thunderbolt to a compatible Pokémon.",
     "short_effect": "Teaches Thunderbolt to a compatible Pokémon. (Gen II: DragonBreath)",
     "flavor_text": {
-        "x-y": "A strong electric blast crashes down on the target. This may also leave the target with paralysis."
+        "x-y": "A strong electric blast crashes down on the target. This may also leave the target with paralysis.",
+        "omega-ruby-alpha-sapphire": "A strong electric blast crashes down on the target. This may also leave the target with paralysis."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/tm-normal.png",
     "unverified_historical_fields": [

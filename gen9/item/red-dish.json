@@ -16,7 +16,10 @@
     "category": "picnic",
     "effect": null,
     "short_effect": null,
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "A dish for picnics. Comes in plenty of colors to choose from based on the food or the mood. The red variety never fails to sell well.",
+        "legends-za": "A dish for picnics. Comes in plenty of colors to choose from based on the food or the mood. The red variety never fails to sell well."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/red-dish.png",
     "unverified_historical_fields": []
 }

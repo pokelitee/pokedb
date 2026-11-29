@@ -15,7 +15,9 @@
     "category": "standard-balls",
     "effect": null,
     "short_effect": null,
-    "flavor_text": {},
+    "flavor_text": {
+        "legends-arceus": "ー ー ー"
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/lastrange-ball.png",
     "unverified_historical_fields": [
         "fling_power",

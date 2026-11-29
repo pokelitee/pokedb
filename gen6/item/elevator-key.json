@@ -13,7 +13,8 @@
     "effect": "Unlocks the elevator in Lysandre Labs.",
     "short_effect": "Unlocks the elevator in Lysandre Labs.",
     "flavor_text": {
-        "x-y": "A card key that activates the elevator in Lysandre Labs. It is emblazoned with Team Flare’s logo."
+        "x-y": "A card key that activates the elevator in Lysandre Labs. It is emblazoned with Team Flare’s logo.",
+        "omega-ruby-alpha-sapphire": "A card key that activates the elevator in Lysandre Labs. It is emblazoned with Team Flare’s logo."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/elevator-key.png",
     "unverified_historical_fields": [

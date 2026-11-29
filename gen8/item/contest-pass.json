@@ -16,7 +16,9 @@
     "effect": "Allows the trainer to enter Contests.",
     "short_effect": "Allows participation in Pokémon Contests.",
     "flavor_text": {
-        "sword-shield": "A pass required for entering Pokémon Contests. It has a drawing of an award ribbon on its front."
+        "sword-shield": "A pass required for entering Pokémon Contests. It has a drawing of an award ribbon on its front.",
+        "brilliant-diamond-shining-pearl": "A pass required for entering Pokémon Contests. It has a drawing of an award ribbon on its front.",
+        "legends-arceus": "A pass required for entering Pokémon Contests. It has a drawing of an award ribbon on its front."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/contest-pass.png",
     "unverified_historical_fields": [

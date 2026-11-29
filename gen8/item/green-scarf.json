@@ -18,7 +18,9 @@
     "effect": "Held: Increases the holder’s Smartness during a Super Contest’s Visual Competition.",
     "short_effect": "Raises the holder’s Smartness while in a contest.",
     "flavor_text": {
-        "sword-shield": "An item to be held by a Pokémon. During a contest, it raises the Clever aspect of the Pokémon holding it."
+        "sword-shield": "An item to be held by a Pokémon. During a contest, it raises the Clever aspect of the Pokémon holding it.",
+        "brilliant-diamond-shining-pearl": "An item to be held by a Pokémon. During a Super Contest Show, it raises the Cleverness of the Pokémon holding it.",
+        "legends-arceus": "An item to be held by a Pokémon. During a contest, it raises the Clever aspect of the Pokémon holding it."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/green-scarf.png",
     "unverified_historical_fields": [

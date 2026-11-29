@@ -16,7 +16,10 @@
     "category": "sandwich-ingredients",
     "effect": null,
     "short_effect": null,
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "When used in a sandwich, this very salty and bitter ingredient is at its best paired with sour seasonings.",
+        "legends-za": "When used in a sandwich, this very salty and bitter ingredient is at its best paired with sour seasonings."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/fried-fillet.png",
     "unverified_historical_fields": []
 }

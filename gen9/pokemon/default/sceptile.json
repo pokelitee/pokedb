@@ -1488,7 +1488,10 @@
         "monster",
         "dragon"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet": "It agilely flits through the jungle and uses the sharp-edged leaves on its arms to cut down its prey.",
+        "violet": "The leaves on its arms are as sharp as swords. It agilely leaps about the branches of trees to strike its enemies."
+    },
     "genus": "Forest Pokémon",
     "generation": "generation-iii",
     "evolution_chain": {

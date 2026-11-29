@@ -16,7 +16,9 @@
     "effect": "Teaches Swords Dance to a compatible Pokémon.",
     "short_effect": "Teaches Swords Dance to a compatible Pokémon.",
     "flavor_text": {
-        "sword-shield": "The user makes a swift attack on the target’s legs, which lowers the target’s Speed stat."
+        "sword-shield": "The user makes a swift attack on the target’s legs, which lowers the target’s Speed stat.",
+        "brilliant-diamond-shining-pearl": "A frenetic dance to uplift the fighting spirit. This sharply raises the user’s Attack stat.",
+        "legends-arceus": "The user makes a swift attack on the target’s legs, which lowers the target’s Speed stat."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/tm-normal.png",
     "unverified_historical_fields": [

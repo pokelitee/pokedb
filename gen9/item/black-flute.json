@@ -21,7 +21,10 @@
     "category": "spelunking",
     "effect": "Used outside of battle : Decreases the wild Pokémon encounter rate by 50%.",
     "short_effect": "Halves the wild Pokémon encounter rate.",
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "A flute made from black glass. It makes it easier to encounter high-level Pokémon in the place you use it.",
+        "legends-za": "A flute made from black glass. It makes it easier to encounter high-level Pokémon in the place you use it."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/black-flute.png",
     "unverified_historical_fields": []
 }

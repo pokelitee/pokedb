@@ -610,7 +610,10 @@
     "egg_groups": [
         "ground"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet": "If it is attacked by an enemy that is stronger than itself, it feigns injury to fool the enemy and escapes.",
+        "violet": "As its body grows larger, its six warm tails become more beautiful, with a more luxurious coat of fur."
+    },
     "genus": "Fox Pokémon",
     "generation": "generation-i",
     "evolution_chain": {

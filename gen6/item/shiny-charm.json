@@ -13,7 +13,8 @@
     "effect": null,
     "short_effect": "Raises the chance of finding a shiny Pokémon.",
     "flavor_text": {
-        "x-y": "A shiny charm said to increase the chance of finding a Shiny Pokémon in the wild."
+        "x-y": "A shiny charm said to increase the chance of finding a Shiny Pokémon in the wild.",
+        "omega-ruby-alpha-sapphire": "A shiny charm said to increase the chance of finding a Shiny Pokémon in the wild."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/shiny-charm.png",
     "unverified_historical_fields": [

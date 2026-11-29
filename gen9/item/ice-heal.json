@@ -22,7 +22,10 @@
     "category": "status-cures",
     "effect": "Used on a party Pokémon : Cures freezing.",
     "short_effect": "Cures freezing.",
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "A spray-type medicine for treating freezing. It can be used to thaw out a Pokémon that has been frozen solid.",
+        "legends-za": "A spray-type medicine for treating freezing. It can be used to thaw out a Pokémon that has been frozen solid."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/ice-heal.png",
     "unverified_historical_fields": []
 }

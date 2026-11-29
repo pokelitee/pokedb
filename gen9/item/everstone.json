@@ -20,7 +20,10 @@
     "category": "training",
     "effect": "Held: Prevents the holder from evolving naturally. Evolution initiated by the trainer (Stones, etc) will still work.",
     "short_effect": "Held: Prevents level-based evolution from occuring.",
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "An item to be held by a Pokémon. A Pokémon holding this peculiar stone is prevented from evolving.",
+        "legends-za": "An item to be held by a Pokémon. A Pokémon holding this peculiar stone is prevented from evolving."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/everstone.png",
     "unverified_historical_fields": []
 }

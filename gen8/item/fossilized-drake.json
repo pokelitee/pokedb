@@ -16,7 +16,9 @@
     "effect": null,
     "short_effect": null,
     "flavor_text": {
-        "sword-shield": "The fossil of an ancient Pokémon that once roamed the land. What it looked like is a mystery."
+        "sword-shield": "The fossil of an ancient Pokémon that once roamed the land. What it looked like is a mystery.",
+        "brilliant-diamond-shining-pearl": "The fossil of an ancient Pokémon that once roamed the land. What it looked like is a mystery.",
+        "legends-arceus": "The fossil of an ancient Pokémon that once roamed the land. What it looked like is a mystery."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/fossilized-drake.png",
     "unverified_historical_fields": [

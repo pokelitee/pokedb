@@ -305,7 +305,10 @@
     "egg_groups": [
         "water1"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "brilliant-diamond": "It makes a single pearl during its lifetime. The pearl is said to amplify psychic power.",
+        "shining-pearl": "It makes a single pearl during its lifetime. The pearl is said to amplify psychic power."
+    },
     "genus": "Bivalve Pokémon",
     "generation": "generation-iii",
     "evolution_chain": {

@@ -106,7 +106,10 @@
         "monster",
         "water1"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "brilliant-diamond": "It can swim while towing a large ship. It bashes down foes with a swing of its thick arms.",
+        "shining-pearl": "It can swim while towing a large ship. It bashes down foes with a swing of its thick arms."
+    },
     "genus": "Mud Fish Pokémon",
     "generation": "generation-iii",
     "evolution_chain": {

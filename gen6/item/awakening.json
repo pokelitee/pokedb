@@ -19,7 +19,8 @@
     "effect": "Used on a party Pokémon : Cures sleep.",
     "short_effect": "Cures sleep.",
     "flavor_text": {
-        "x-y": "A spray-type medicine used against sleep. It can be used once to rouse a Pokémon from the clutches of sleep."
+        "x-y": "A spray-type medicine used against sleep. It can be used once to rouse a Pokémon from the clutches of sleep.",
+        "omega-ruby-alpha-sapphire": "A spray-type medicine used against sleep. It can be used once to rouse a Pokémon from the clutches of sleep."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/awakening.png",
     "unverified_historical_fields": [

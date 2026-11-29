@@ -16,7 +16,10 @@
     "category": "vitamins",
     "effect": null,
     "short_effect": null,
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "A candy that is packed with energy. If consumed, it grants a Pokémon a very large number of Exp. Points.",
+        "legends-za": "A candy that is packed with energy. If consumed, it grants a Pokémon a very large number of Exp. Points."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/exp-candy-xl.png",
     "unverified_historical_fields": []
 }

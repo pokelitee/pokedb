@@ -16,7 +16,9 @@
     "effect": "Held : When the holder uses a damaging Dragon-type move, the move has 1.5× power and this item is consumed.",
     "short_effect": "Held: When the holder uses a damaging Dragon-type move, the move has 1.5× power and this item is consumed.",
     "flavor_text": {
-        "sword-shield": "A gem with a draconic essence. When held, it strengthens the power of a Dragon-type move one time."
+        "sword-shield": "A gem with a draconic essence. When held, it strengthens the power of a Dragon-type move one time.",
+        "brilliant-diamond-shining-pearl": "A gem with a draconic essence. When held, it strengthens the power of a Dragon-type move one time.",
+        "legends-arceus": "A gem with a draconic essence. When held, it strengthens the power of a Dragon-type move one time."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/dragon-gem.png",
     "unverified_historical_fields": [

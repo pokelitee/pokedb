@@ -16,7 +16,9 @@
     "effect": "Causes Lugia to appear in the Whirl Islands.",
     "short_effect": "Summons Lugia to the Whirl Islands.",
     "flavor_text": {
-        "sword-shield": "A strange, silvery feather that sparkles."
+        "sword-shield": "A strange, silvery feather that sparkles.",
+        "brilliant-diamond-shining-pearl": "A strange, silvery feather that sparkles.",
+        "legends-arceus": "A strange, silvery feather that sparkles."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/silver-wing.png",
     "unverified_historical_fields": [

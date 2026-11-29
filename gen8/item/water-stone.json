@@ -18,7 +18,9 @@
     "effect": "Used on a party Pokémon : Evolves an Eevee into Vaporeon, a Lombre into Ludicolo, a Panpour into Simipour, a Poliwhirl into Poliwrath, a Shellder into Cloyster, or a Staryu into Starmie.",
     "short_effect": "Evolves an Eevee into Vaporeon, a Lombre into Ludicolo, a Panpour into Simipour, a Poliwhirl into Poliwrath, a Shellder into Cloyster, or a Staryu into Starmie.",
     "flavor_text": {
-        "sword-shield": "A peculiar stone that can make certain species of Pokémon evolve. It is the blue of a pool of clear water."
+        "sword-shield": "A peculiar stone that can make certain species of Pokémon evolve. It is the blue of a pool of clear water.",
+        "brilliant-diamond-shining-pearl": "A peculiar stone that can make certain species of Pokémon evolve. It is the blue of a pool of clear water.",
+        "legends-arceus": "A peculiar stone that can make certain species of Pokémon evolve. It is the clear blue of a deep pool."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/water-stone.png",
     "unverified_historical_fields": [

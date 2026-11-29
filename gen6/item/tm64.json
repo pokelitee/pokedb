@@ -13,7 +13,8 @@
     "effect": "Teaches Explosion to a compatible Pokémon.",
     "short_effect": "Teaches Explosion to a compatible Pokémon.",
     "flavor_text": {
-        "x-y": "The user attacks everything around it by causing a tremendous explosion. The user faints upon using this move."
+        "x-y": "The user attacks everything around it by causing a tremendous explosion. The user faints upon using this move.",
+        "omega-ruby-alpha-sapphire": "The user attacks everything around it by causing a tremendous explosion. The user faints upon using this move."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/tm-normal.png",
     "unverified_historical_fields": [

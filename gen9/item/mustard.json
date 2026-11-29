@@ -16,7 +16,10 @@
     "category": "sandwich-ingredients",
     "effect": null,
     "short_effect": null,
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "A very spicy condiment that’s indispensable when bread is on the table. It pairs tremendously with ketchup.",
+        "legends-za": "A very spicy condiment that’s indispensable when bread is on the table. It pairs tremendously with ketchup."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/mustard.png",
     "unverified_historical_fields": []
 }

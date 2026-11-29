@@ -16,7 +16,9 @@
     "effect": "Used on a friendly Pokémon : Restores 20 HP.",
     "short_effect": "Restores 20 HP.",
     "flavor_text": {
-        "sword-shield": "A piece of cloyingly sweet chocolate. It can be used to restore 20 HP to a single Pokémon."
+        "sword-shield": "A piece of cloyingly sweet chocolate. It can be used to restore 20 HP to a single Pokémon.",
+        "brilliant-diamond-shining-pearl": "A piece of cloyingly sweet chocolate. It can be used to restore 20 HP to a single Pokémon.",
+        "legends-arceus": "A piece of cloyingly sweet chocolate. It can be used to restore 20 HP to a single Pokémon."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/sweet-heart.png",
     "unverified_historical_fields": [

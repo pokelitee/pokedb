@@ -16,7 +16,9 @@
     "effect": "Contains collected Zygarde cells/cores. Can teach Zygarde moves.",
     "short_effect": "Contains collected Zygarde cells/cores. Can teach Zygarde moves.",
     "flavor_text": {
-        "sword-shield": "An item in which Zygarde Cores and Cells are gathered. You can also use it to change Zygarde’s forms."
+        "sword-shield": "An item in which Zygarde Cores and Cells are gathered. You can also use it to change Zygarde’s forms.",
+        "brilliant-diamond-shining-pearl": "An item to store Zygarde Cores and Cells. You can also use it to teach Zygarde moves.",
+        "legends-arceus": "An item to store Zygarde Cores and Cells. You can also use it to teach Zygarde moves."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/zygarde-cube.png",
     "unverified_historical_fields": [

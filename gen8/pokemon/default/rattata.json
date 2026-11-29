@@ -485,7 +485,10 @@
     "egg_groups": [
         "ground"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "brilliant-diamond": "It’s cautious in the extreme, and its hardy vitality lets it live in any kind of environment.",
+        "shining-pearl": "It’s cautious in the extreme, and its hardy vitality lets it live in any kind of environment."
+    },
     "genus": "Mouse Pokémon",
     "generation": "generation-i",
     "evolution_chain": {

@@ -16,7 +16,10 @@
     "category": "sandwich-ingredients",
     "effect": null,
     "short_effect": null,
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "This very sour ingredient is made by pickling veggies in a flavorful brine made from spices and vinegar.",
+        "legends-za": "This very sour ingredient is made by pickling veggies in a flavorful brine made from spices and vinegar."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/pickle.png",
     "unverified_historical_fields": []
 }

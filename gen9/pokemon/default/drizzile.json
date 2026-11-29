@@ -427,7 +427,10 @@
         "water1",
         "ground"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet": "It extends its long, slimy tongue at blinding speeds and finishes off its prey with great skill.",
+        "violet": "Highly intelligent but also very lazy, it defends its home by laying traps."
+    },
     "genus": "Water Lizard Pokémon",
     "generation": "generation-viii",
     "evolution_chain": {

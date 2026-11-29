@@ -16,7 +16,10 @@
     "category": "vitamins",
     "effect": null,
     "short_effect": null,
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "A patch that can be used to change the regular Ability of a Pokémon to a rarer Ability.",
+        "legends-za": "A patch that can be used to change the regular Ability of a Pokémon to a rarer Ability."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/ability-patch.png",
     "unverified_historical_fields": []
 }

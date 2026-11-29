@@ -13,7 +13,8 @@
     "effect": "Cult vendor trash.",
     "short_effect": "Sell to Villa Owner 10000 Pokédollars.",
     "flavor_text": {
-        "x-y": "A gold coin used by an ancient civilization about 3,000 years ago."
+        "x-y": "A gold coin used by an ancient civilization about 3,000 years ago.",
+        "omega-ruby-alpha-sapphire": "A gold coin used by an ancient civilization about 3,000 years ago."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/relic-gold.png",
     "unverified_historical_fields": [

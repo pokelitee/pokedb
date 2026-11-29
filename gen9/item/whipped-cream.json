@@ -16,7 +16,10 @@
     "category": "sandwich-ingredients",
     "effect": null,
     "short_effect": null,
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "A very sweet condiment. Folks in Paldea seem to love the varieties that really let the sweetness sing.",
+        "legends-za": "A very sweet condiment. Folks in Paldea seem to love the varieties that really let the sweetness sing."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/whipped-cream.png",
     "unverified_historical_fields": []
 }

@@ -643,7 +643,10 @@
     "egg_groups": [
         "ground"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet": "This Pokémon is extremely cautious. Its supple tail is well muscled and firm to the touch.",
+        "violet": "If it encounters a foe, it will stand up on its tail, making itself look bigger than usual to intimidate them."
+    },
     "genus": "Scout Pokémon",
     "generation": "generation-ii",
     "evolution_chain": {

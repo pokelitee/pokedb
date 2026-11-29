@@ -539,7 +539,10 @@
     "egg_groups": [
         "ground"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "brilliant-diamond": "It becomes angry if it sees an opponent’s eyes and gets angrier if the opponent runs. Even after it beats the opponent, it is still angry.",
+        "shining-pearl": "It becomes angry if it sees an opponent’s eyes and gets angrier if the opponent runs. Even after it beats the opponent, it is still angry."
+    },
     "genus": "Pig Monkey Pokémon",
     "generation": "generation-i",
     "evolution_chain": {

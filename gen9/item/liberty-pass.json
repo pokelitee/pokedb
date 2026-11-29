@@ -16,7 +16,10 @@
     "category": "event-items",
     "effect": "Allows passage on the Castelia City ship, which leads to Liberty Garden and Victini.",
     "short_effect": "Allows access to Liberty Garden and Victini.",
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "A special pass to go to Liberty Garden. Board the ship in Castelia City.",
+        "legends-za": "A special pass to go to Liberty Garden. Board the ship in Castelia City."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/liberty-pass.png",
     "unverified_historical_fields": []
 }

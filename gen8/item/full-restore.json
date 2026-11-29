@@ -22,7 +22,9 @@
     "effect": "Used on a party Pokémon : Restores HP to full and cures any status ailment and confusion.",
     "short_effect": "Restores HP to full and cures any status ailment and confusion.",
     "flavor_text": {
-        "sword-shield": "A medicine that can be used to fully restore the HP of a single Pokémon and heal any status conditions it has."
+        "sword-shield": "A medicine that can be used to fully restore the HP of a single Pokémon and heal any status conditions it has.",
+        "brilliant-diamond-shining-pearl": "A spray-type medicine that can be used to fully restore the HP of a single Pokémon and heal any status conditions it has.",
+        "legends-arceus": "A topical medicine meant to be applied to Pokémon. It can be used to fully restore the max HP of a single Pokémon and cure any status conditions it has."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/full-restore.png",
     "unverified_historical_fields": [

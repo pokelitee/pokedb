@@ -16,7 +16,10 @@
     "category": "unused",
     "effect": "XXX new effect for dna-splicers--split",
     "short_effect": "XXX new effect for dna-splicers--split",
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "A splicer that separates Kyurem and a certain Pokémon when they have been fused.",
+        "legends-za": "A splicer that separates Kyurem and a certain Pokémon when they have been fused."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/dna-splicers--split.png",
     "unverified_historical_fields": []
 }

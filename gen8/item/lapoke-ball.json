@@ -15,7 +15,9 @@
     "category": "standard-balls",
     "effect": null,
     "short_effect": null,
-    "flavor_text": {},
+    "flavor_text": {
+        "legends-arceus": "A mysterious ball that can be thrown at wild Pokémon in order to catch them. These balls can be crafted by hand if you gather the necessary materials."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/lapoke-ball.png",
     "unverified_historical_fields": [
         "fling_power",

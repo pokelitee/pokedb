@@ -238,7 +238,11 @@
     "egg_groups": [
         "indeterminate"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet": "While one alone doesn’t have much power, a chain of many Tynamo can be as powerful as lightning.",
+        "violet": "These Pokémon move in schools. They have an electricity-generating organ, so they discharge electricity if in danger.",
+        "legends-za": "One alone can emit only a trickle of electricity, so a group of them gathers to unleash a powerful electric shock."
+    },
     "genus": "EleFish Pokémon",
     "generation": "generation-v",
     "evolution_chain": {

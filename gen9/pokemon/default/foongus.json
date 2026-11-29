@@ -579,7 +579,10 @@
     "egg_groups": [
         "plant"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet": "There is a theory that the developer of the modern-day Poké Ball really liked Foongus, but this has not been confirmed.",
+        "violet": "This Pokémon prefers damp places. It spurts out poison spores to repel approaching enemies."
+    },
     "genus": "Mushroom Pokémon",
     "generation": "generation-v",
     "evolution_chain": {

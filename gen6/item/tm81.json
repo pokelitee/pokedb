@@ -13,7 +13,8 @@
     "effect": "Teaches X-Scissor to a compatible Pokémon.",
     "short_effect": "Teaches X-Scissor to a compatible Pokémon.",
     "flavor_text": {
-        "x-y": "The user slashes at the target by crossing its scythes or claws as if they were a pair of scissors."
+        "x-y": "The user slashes at the target by crossing its scythes or claws as if they were a pair of scissors.",
+        "omega-ruby-alpha-sapphire": "The user slashes at the target by crossing its scythes or claws as if they were a pair of scissors."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/tm-normal.png",
     "unverified_historical_fields": [

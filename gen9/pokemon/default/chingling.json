@@ -662,7 +662,10 @@
     "egg_groups": [
         "no-eggs"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet": "There is an orb inside its mouth. When it hops, the orb bounces all over and makes a ringing sound.",
+        "violet": "It emits high-frequency cries that people can’t hear. Once it starts, it can cry for an awfully long time."
+    },
     "genus": "Bell Pokémon",
     "generation": "generation-iv",
     "evolution_chain": {

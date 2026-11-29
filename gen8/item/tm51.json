@@ -16,7 +16,9 @@
     "effect": "Teaches Roost to a compatible Pokémon.",
     "short_effect": "Teaches Ally Switch to a compatible Pokémon. (Gen IV: Roost)",
     "flavor_text": {
-        "sword-shield": "The user launches sharp icicles at the target two to five times in a row."
+        "sword-shield": "The user launches sharp icicles at the target two to five times in a row.",
+        "brilliant-diamond-shining-pearl": "The user lands and rests its body. This move restores the user’s HP by up to half of its max HP.",
+        "legends-arceus": "The user launches sharp icicles at the target two to five times in a row."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/tm-normal.png",
     "unverified_historical_fields": [

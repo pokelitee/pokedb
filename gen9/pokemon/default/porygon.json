@@ -664,7 +664,10 @@
     "egg_groups": [
         "mineral"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet": "It is an artificial Pokémon. Since it doesn’t breathe, people are excited by its potential to be useful in any environment.",
+        "violet": "Porygon is an artificial Pokémon created using advanced scientific means. It can move freely through cyberspace."
+    },
     "genus": "Virtual Pokémon",
     "generation": "generation-i",
     "evolution_chain": {

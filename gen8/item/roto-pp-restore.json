@@ -16,7 +16,9 @@
     "effect": "XXX new effect for roto-pp-restore",
     "short_effect": "XXX new effect for roto-pp-restore",
     "flavor_text": {
-        "sword-shield": "One of the Rotom Powers. It fully restores the PP of your battling Pokémon."
+        "sword-shield": "One of the Rotom Powers. It fully restores the PP of your battling Pokémon.",
+        "brilliant-diamond-shining-pearl": "One of the Rotom Powers. It fully restores the PP of your battling Pokémon.",
+        "legends-arceus": "One of the Rotom Powers. It fully restores the PP of your battling Pokémon."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/roto-pp-restore.png",
     "unverified_historical_fields": [

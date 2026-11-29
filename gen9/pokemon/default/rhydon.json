@@ -787,7 +787,10 @@
         "monster",
         "ground"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet": "The horn of a Rhydon is powerful enough to crush raw diamonds. These Pokémon polish their horns by bashing them together.",
+        "violet": "It evolved to walk using only its hind legs, which has allowed it to expand its habitat even onto steep mountains."
+    },
     "genus": "Drill Pokémon",
     "generation": "generation-i",
     "evolution_chain": {

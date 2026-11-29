@@ -16,7 +16,9 @@
     "effect": "Stores TMs and HMs.",
     "short_effect": "Holds TMs.",
     "flavor_text": {
-        "sword-shield": "- - -"
+        "sword-shield": "- - -",
+        "brilliant-diamond-shining-pearl": "- - -",
+        "legends-arceus": "- - -"
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/tm-case.png",
     "unverified_historical_fields": [

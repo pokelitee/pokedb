@@ -626,7 +626,11 @@
     "egg_groups": [
         "flying"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet": "Fletchinder scatters embers in tall grass where bug Pokémon might be hiding and then catches them as they come leaping out.",
+        "violet": "Its territory has a radius of just over a mile. If any bird Pokémon should enter, it will show them no mercy.",
+        "legends-za": "The hotter the flame sac in its belly, the faster it can fly, but it takes some time to get the fire going."
+    },
     "genus": "Ember Pokémon",
     "generation": "generation-vi",
     "evolution_chain": {

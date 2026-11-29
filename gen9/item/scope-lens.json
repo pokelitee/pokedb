@@ -19,7 +19,10 @@
     "category": "held-items",
     "effect": "Held: Raises the holder’s critical hit counter by 1.",
     "short_effect": "Held: Raises the holder’s critical hit ratio by one stage.",
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "An item to be held by a Pokémon. It’s a lens for scoping out weak points. It boosts the holder’s critical-hit ratio.",
+        "legends-za": "An item to be held by a Pokémon. It’s a lens for scoping out weak points. It boosts the holder’s critical-hit ratio."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/scope-lens.png",
     "unverified_historical_fields": []
 }

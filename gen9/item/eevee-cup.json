@@ -16,7 +16,10 @@
     "category": "picnic",
     "effect": null,
     "short_effect": null,
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "A cup for big-time Pokémon fans. Kids will happily drink out of it, making it a boon to parents.",
+        "legends-za": "A cup for big-time Pokémon fans. Kids will happily drink out of it, making it a boon to parents."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/eevee-cup.png",
     "unverified_historical_fields": []
 }

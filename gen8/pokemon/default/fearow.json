@@ -388,7 +388,10 @@
     "egg_groups": [
         "flying"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "brilliant-diamond": "It has the stamina to fly all day on its broad wings. It fights by using its sharp beak.",
+        "shining-pearl": "It has the stamina to fly all day on its broad wings. It fights by using its sharp beak."
+    },
     "genus": "Beak Pokémon",
     "generation": "generation-i",
     "evolution_chain": {

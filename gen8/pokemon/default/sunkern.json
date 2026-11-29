@@ -429,7 +429,10 @@
     "egg_groups": [
         "plant"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "brilliant-diamond": "They may suddenly fall out of the sky in the morning. In the year following a cold summer, their population explodes.",
+        "shining-pearl": "They may suddenly fall out of the sky in the morning. In the year following a cold summer, their population explodes."
+    },
     "genus": "Seed Pokémon",
     "generation": "generation-ii",
     "evolution_chain": {

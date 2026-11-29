@@ -16,7 +16,10 @@
     "category": "loot",
     "effect": "Vendor trash.",
     "short_effect": "Sell for 3750 Pokédollars, or to Ore Collector for 7500 Pokédollars.",
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "A rather large pearl that has a nice silvery sheen to it. It can be sold at a high price to shops.",
+        "legends-za": "A rather large pearl that has a nice silvery sheen to it. It can be sold at a high price to shops."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/big-pearl.png",
     "unverified_historical_fields": []
 }

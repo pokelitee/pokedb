@@ -134,7 +134,10 @@
     "egg_groups": [
         "bug"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "brilliant-diamond": "It eats its weight in leaves every day. It fends off attackers with the needle on its head.",
+        "shining-pearl": "It eats its weight in leaves every day. It fends off attackers with the needle on its head."
+    },
     "genus": "Hairy Bug Pokémon",
     "generation": "generation-i",
     "evolution_chain": {

@@ -16,7 +16,9 @@
     "effect": "Teaches Safeguard to a compatible Pokémon.",
     "short_effect": "Teaches Safeguard to a compatible Pokémon. (Gen II: Endure Gen I: Rage)",
     "flavor_text": {
-        "sword-shield": "The user attacks everything around it by causing an explosion. The user faints upon using this move."
+        "sword-shield": "The user attacks everything around it by causing an explosion. The user faints upon using this move.",
+        "brilliant-diamond-shining-pearl": "The user creates a protective field that prevents status conditions for five turns.",
+        "legends-arceus": "The user attacks everything around it by causing an explosion. The user faints upon using this move."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/tm-normal.png",
     "unverified_historical_fields": [

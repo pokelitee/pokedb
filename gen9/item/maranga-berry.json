@@ -16,7 +16,10 @@
     "category": "other",
     "effect": "Held: When the holder is hit by a special move, increases its Special Defense by one stage.",
     "short_effect": "Held: When the holder is hit by a special move, increases its Special Defense by one stage.",
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "If a Pokémon holding this Berry is hit with a special move, the holder’s Sp. Def stat will be boosted.",
+        "legends-za": "If a Pokémon holding this Berry is hit with a special move, the holder’s Sp. Def stat will be boosted."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/maranga-berry.png",
     "unverified_historical_fields": []
 }

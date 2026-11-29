@@ -541,7 +541,10 @@
         "fairy",
         "plant"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "brilliant-diamond": "Its short arms stretch when it throws punches. Its technique is equal to that of pro boxers.",
+        "shining-pearl": "Its short arms stretch when it throws punches. Its technique is equal to that of pro boxers."
+    },
     "genus": "Mushroom Pokémon",
     "generation": "generation-iii",
     "evolution_chain": {

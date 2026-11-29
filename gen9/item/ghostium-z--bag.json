@@ -16,7 +16,10 @@
     "category": "unused",
     "effect": "XXX new effect for ghostium-z--bag",
     "short_effect": "XXX new effect for ghostium-z--bag",
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "It converts Z-Power into crystals that upgrade Ghost-type moves to Ghost-type Z-Moves.",
+        "legends-za": "It converts Z-Power into crystals that upgrade Ghost-type moves to Ghost-type Z-Moves."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/ghostium-z--bag.png",
     "unverified_historical_fields": []
 }

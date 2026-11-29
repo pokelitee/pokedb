@@ -104,7 +104,10 @@
     "egg_groups": [
         "indeterminate"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "brilliant-diamond": "A doll bore a grudge over being junked, and it became a Pokémon. It seeks the child that disowned it.",
+        "shining-pearl": "A doll bore a grudge over being junked, and it became a Pokémon. It seeks the child that disowned it."
+    },
     "genus": "Marionette Pokémon",
     "generation": "generation-iii",
     "evolution_chain": {

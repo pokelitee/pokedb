@@ -13,7 +13,8 @@
     "effect": "Contains friend codes for up to 32 other players, as well as their sprite, gender, and basic statistics for those that have been seen on WFC.",
     "short_effect": "Use to record Friend Codes and check your own.",
     "flavor_text": {
-        "x-y": "A convenient notepad that is used to register your Friends and friend codes and keep a record of your gameplay."
+        "x-y": "A convenient notepad that is used to register your Friends and friend codes and keep a record of your gameplay.",
+        "omega-ruby-alpha-sapphire": "A convenient notepad that is used to register your Friends and friend codes and keep a record of your gameplay."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/pal-pad.png",
     "unverified_historical_fields": [

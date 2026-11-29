@@ -16,7 +16,10 @@
     "category": "sandwich-ingredients",
     "effect": null,
     "short_effect": null,
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "A very salty ingredient and a popular dish in Paldea. It’s undeniably filling.",
+        "legends-za": "A very salty ingredient and a popular dish in Paldea. It’s undeniably filling."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/potato-tortilla.png",
     "unverified_historical_fields": []
 }

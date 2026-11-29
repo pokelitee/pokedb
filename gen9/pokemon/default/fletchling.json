@@ -588,7 +588,11 @@
     "egg_groups": [
         "flying"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet": "This Pokémon is normally calm, but once it enters battle, its hormonal balance changes and it becomes aggressive.",
+        "violet": "Fletchling can be found in both rural and urban areas. They once had a huge territorial dispute with Squawkabilly. Fights broke out all over town.",
+        "legends-za": "Despite the beauty of its lilting voice, it’s merciless to intruders that enter its territory."
+    },
     "genus": "Tiny Robin Pokémon",
     "generation": "generation-vi",
     "evolution_chain": {

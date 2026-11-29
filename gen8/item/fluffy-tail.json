@@ -21,7 +21,9 @@
     "effect": "Used in battle : Ends a wild battle. Cannot be used in trainer battles.",
     "short_effect": "Ends a wild battle.",
     "flavor_text": {
-        "sword-shield": "A toy that attracts the attention of a Pokémon. It guarantees escape from any battle with wild Pokémon."
+        "sword-shield": "A toy that attracts the attention of a Pokémon. It guarantees escape from any battle with wild Pokémon.",
+        "brilliant-diamond-shining-pearl": "A toy that attracts the attention of a Pokémon. It guarantees escape from any battle with wild Pokémon.",
+        "legends-arceus": "A toy that attracts the attention of a Pokémon. It guarantees escape from any battle with wild Pokémon."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/fluffy-tail.png",
     "unverified_historical_fields": [

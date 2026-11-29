@@ -16,7 +16,10 @@
     "category": "unused",
     "effect": "XXX new effect for n-lunarizer--split",
     "short_effect": "XXX new effect for n-lunarizer--split",
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "A machine to separate Necrozma, which needed light, from Lunala.",
+        "legends-za": "A machine to separate Necrozma, which needed light, from Lunala."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/n-lunarizer--split.png",
     "unverified_historical_fields": []
 }

@@ -696,7 +696,10 @@
     "egg_groups": [
         "ground"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet": "It lives atop tall trees. When leaping from branch to branch, it deftly uses its tail for balance.",
+        "violet": "Its tail moves with greater dexterity than its hands. Making deft use of this tail, Aipom lives high among the treetops."
+    },
     "genus": "Long Tail Pokémon",
     "generation": "generation-ii",
     "evolution_chain": {

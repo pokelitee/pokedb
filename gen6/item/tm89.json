@@ -13,7 +13,8 @@
     "effect": "Teaches U-Turn to a compatible Pokémon.",
     "short_effect": "Teaches U-turn to a compatible Pokémon.",
     "flavor_text": {
-        "x-y": "After making its attack, the user rushes back to switch places with a party Pokémon in waiting."
+        "x-y": "After making its attack, the user rushes back to switch places with a party Pokémon in waiting.",
+        "omega-ruby-alpha-sapphire": "After making its attack, the user rushes back to switch places with a party Pokémon in waiting."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/tm-normal.png",
     "unverified_historical_fields": [

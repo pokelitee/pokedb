@@ -16,7 +16,10 @@
     "category": "picnic",
     "effect": null,
     "short_effect": null,
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "A big ball designed for exercising. It can work as a seat if you get tired, too.",
+        "legends-za": "A big ball designed for exercising. It can work as a seat if you get tired, too."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/exercise-ball.png",
     "unverified_historical_fields": []
 }

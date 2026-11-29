@@ -13,7 +13,8 @@
     "effect": "May be given to Kurt in Azalea Town to produce a Level Ball.",
     "short_effect": "Used to make a Level Ball.",
     "flavor_text": {
-        "x-y": "A red Apricorn. It assails your nostrils."
+        "x-y": "A red Apricorn. It assails your nostrils.",
+        "omega-ruby-alpha-sapphire": "A red Apricorn. It assails your nostrils."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/red-apricorn.png",
     "unverified_historical_fields": [

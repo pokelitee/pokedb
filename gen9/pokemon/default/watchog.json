@@ -853,7 +853,9 @@
     "egg_groups": [
         "ground"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "legends-za": "Using luminescent matter within its body, it makes its eyes and body glow and stuns attacking opponents."
+    },
     "genus": "Lookout Pokémon",
     "generation": "generation-v",
     "evolution_chain": {

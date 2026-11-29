@@ -645,7 +645,10 @@
     "egg_groups": [
         "no-eggs"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "brilliant-diamond": "It is said to have fallen with lightning. It can fire thunderbolts from the rain clouds on its back.",
+        "shining-pearl": "It is said to have fallen with lightning. It can fire thunderbolts from the rain clouds on its back."
+    },
     "genus": "Thunder Pokémon",
     "generation": "generation-ii",
     "evolution_chain": {

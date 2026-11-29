@@ -16,7 +16,9 @@
     "effect": "Held : When the holder is hit by a contact move, the attacking Pokémon takes 1/6 its max HP in damage.",
     "short_effect": "Held: When the holder is hit by a contact move, the attacking Pokémon takes 1/6 its max HP in damage.",
     "flavor_text": {
-        "sword-shield": "An item to be held by a Pokémon. If the holder is hit, the attacker will also be damaged upon contact."
+        "sword-shield": "An item to be held by a Pokémon. If the holder is hit, the attacker will also be damaged upon contact.",
+        "brilliant-diamond-shining-pearl": "An item to be held by a Pokémon. If the holder is hit, the attacker will also be damaged upon contact.",
+        "legends-arceus": "An item to be held by a Pokémon. If the holder is hit, the attacker will also be damaged upon contact."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/rocky-helmet.png",
     "unverified_historical_fields": [

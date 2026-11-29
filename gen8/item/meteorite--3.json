@@ -16,7 +16,9 @@
     "effect": "XXX new effect for meteorite--3",
     "short_effect": "XXX new effect for meteorite--3",
     "flavor_text": {
-        "sword-shield": "A Meteorite that you got at Mt. Chimney. It continues to give off a faint glow and is slightly warm to the touch."
+        "sword-shield": "A Meteorite that you got at Mt. Chimney. It continues to give off a faint glow and is slightly warm to the touch.",
+        "brilliant-diamond-shining-pearl": "A Meteorite that you got at Mt. Chimney. It continues to give off a faint glow and is slightly warm to the touch.",
+        "legends-arceus": "A Meteorite that you got at Mt. Chimney. It continues to give off a faint glow and is slightly warm to the touch."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/meteorite--3.png",
     "unverified_historical_fields": [

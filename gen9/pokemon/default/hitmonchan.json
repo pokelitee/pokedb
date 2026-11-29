@@ -662,7 +662,10 @@
     "egg_groups": [
         "humanshape"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet": "It corners its foes with combo punches from both sides, then finishes them off with a single straight punch launched at over 300 mph.",
+        "violet": "Its fists are masses of muscle. It takes a break every three minutes to steady its breath and mood."
+    },
     "genus": "Punching Pokémon",
     "generation": "generation-i",
     "evolution_chain": {

@@ -16,7 +16,10 @@
     "category": "all-machines",
     "effect": "Teaches Drain Punch to a compatible Pokémon.",
     "short_effect": "Teaches Quash to a compatible Pokémon. (Gen IV: Drain Punch)",
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "N/A",
+        "legends-za": "N/A"
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/tm-normal.png",
     "unverified_historical_fields": []
 }

@@ -22,7 +22,10 @@
     "category": "flutes",
     "effect": "Used on a party Pokémon : Cures sleep.",
     "short_effect": "Cures sleep.",
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "A flute made from blue glass. It awakens sleeping Pokémon.",
+        "legends-za": "A flute made from blue glass. It awakens sleeping Pokémon."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/blue-flute.png",
     "unverified_historical_fields": []
 }

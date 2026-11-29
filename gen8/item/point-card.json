@@ -16,7 +16,9 @@
     "effect": "Tracks Battle Points.",
     "short_effect": "Keeps count of Battle Points earned.",
     "flavor_text": {
-        "sword-shield": "A card that lists how many Battle Points you have earned."
+        "sword-shield": "A card that lists how many Battle Points you have earned.",
+        "brilliant-diamond-shining-pearl": "A card that lists how many Battle Points you have earned.",
+        "legends-arceus": "A card that lists how many Battle Points you have earned."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/point-card.png",
     "unverified_historical_fields": [

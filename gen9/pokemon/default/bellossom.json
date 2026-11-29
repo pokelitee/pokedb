@@ -559,7 +559,10 @@
     "egg_groups": [
         "plant"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet": "Due to the effects of the Sun Stone, it is now active during the daytime. It likes to dance in pools of sunlight.",
+        "violet": "After it grows up, it leaves the forest it was born in to form groups with other Bellossom. It breaks into dance when it gets excited."
+    },
     "genus": "Flower Pokémon",
     "generation": "generation-ii",
     "evolution_chain": {

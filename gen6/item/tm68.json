@@ -13,7 +13,8 @@
     "effect": "Teaches Giga Impact to a compatible Pokémon.",
     "short_effect": "Teaches Giga Impact to a compatible Pokémon.",
     "flavor_text": {
-        "x-y": "The user charges at the target using every bit of its power. The user can’t move on the next turn."
+        "x-y": "The user charges at the target using every bit of its power. The user can’t move on the next turn.",
+        "omega-ruby-alpha-sapphire": "The user charges at the target using every bit of its power. The user can’t move on the next turn."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/tm-normal.png",
     "unverified_historical_fields": [

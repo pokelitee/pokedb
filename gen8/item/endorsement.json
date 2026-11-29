@@ -16,7 +16,9 @@
     "effect": null,
     "short_effect": null,
     "flavor_text": {
-        "sword-shield": "A letter of recommendation that you’ll need in order to participate in the Gym Challenge."
+        "sword-shield": "A letter of recommendation that you’ll need in order to participate in the Gym Challenge.",
+        "brilliant-diamond-shining-pearl": "A letter of recommendation that you’ll need in order to participate in the Gym Challenge.",
+        "legends-arceus": "A letter of recommendation that you’ll need in order to participate in the Gym Challenge."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/endorsement.png",
     "unverified_historical_fields": [

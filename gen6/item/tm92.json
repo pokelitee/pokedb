@@ -13,7 +13,8 @@
     "effect": "Teaches Trick Room to a compatible Pokémon.",
     "short_effect": "Teaches Trick Room to a compatible Pokémon.",
     "flavor_text": {
-        "x-y": "The user creates a bizarre area in which slower Pokémon get to move first for five turns."
+        "x-y": "The user creates a bizarre area in which slower Pokémon get to move first for five turns.",
+        "omega-ruby-alpha-sapphire": "The user creates a bizarre area in which slower Pokémon get to move first for five turns."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/tm-normal.png",
     "unverified_historical_fields": [

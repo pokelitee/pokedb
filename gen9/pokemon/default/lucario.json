@@ -1557,7 +1557,11 @@
         "ground",
         "humanshape"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet": "It’s said that no foe can remain invisible to Lucario, since it can detect auras—even those of foes it could not otherwise see.",
+        "violet": "A well-trained one can use its aura to identify and take in the feelings of creatures over half a mile away.",
+        "legends-za": "By reading the auras of all things, it can tell how others are feeling from over half a mile away."
+    },
     "genus": "Aura Pokémon",
     "generation": "generation-iv",
     "evolution_chain": {

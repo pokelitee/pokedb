@@ -16,7 +16,9 @@
     "effect": "Teaches Giga Impact to a compatible Pokémon.",
     "short_effect": "Teaches Giga Impact to a compatible Pokémon.",
     "flavor_text": {
-        "sword-shield": "The user bites with flame-cloaked fangs. This may also make the target flinch or leave it with a burn."
+        "sword-shield": "The user bites with flame-cloaked fangs. This may also make the target flinch or leave it with a burn.",
+        "brilliant-diamond-shining-pearl": "The user charges at the target using every bit of its power. The user can’t move on the next turn.",
+        "legends-arceus": "The user bites with flame-cloaked fangs. This may also make the target flinch or leave it with a burn."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/tm-normal.png",
     "unverified_historical_fields": [

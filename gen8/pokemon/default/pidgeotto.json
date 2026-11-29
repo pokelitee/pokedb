@@ -372,7 +372,10 @@
     "egg_groups": [
         "flying"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "brilliant-diamond": "It flies over its wide territory in search of prey, downing it with its highly developed claws.",
+        "shining-pearl": "It flies over its wide territory in search of prey, downing it with its highly developed claws."
+    },
     "genus": "Bird Pokémon",
     "generation": "generation-i",
     "evolution_chain": {

@@ -689,7 +689,10 @@
     "egg_groups": [
         "indeterminate"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet": "It is said to take lost spirits into its pliant body and take them to the afterlife.",
+        "violet": "It comes and goes between this world and the afterlife. People fear this Pokémon because it is said to suck in lost spirits and take them along."
+    },
     "genus": "Gripper Pokémon",
     "generation": "generation-iv",
     "evolution_chain": {

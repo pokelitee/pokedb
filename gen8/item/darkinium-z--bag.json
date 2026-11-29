@@ -16,7 +16,9 @@
     "effect": "XXX new effect for darkinium-z--bag",
     "short_effect": "XXX new effect for darkinium-z--bag",
     "flavor_text": {
-        "sword-shield": "It converts Z-Power into crystals that upgrade Dark-type moves to Dark-type Z-Moves."
+        "sword-shield": "It converts Z-Power into crystals that upgrade Dark-type moves to Dark-type Z-Moves.",
+        "brilliant-diamond-shining-pearl": "It converts Z-Power into crystals that upgrade Dark-type moves to Dark-type Z-Moves.",
+        "legends-arceus": "It converts Z-Power into crystals that upgrade Dark-type moves to Dark-type Z-Moves."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/darkinium-z--bag.png",
     "unverified_historical_fields": [

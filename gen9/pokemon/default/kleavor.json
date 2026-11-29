@@ -1150,7 +1150,10 @@
     "egg_groups": [
         "bug"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet": "Parts of its body turned to stone when it evolved thanks to an extremely rare ore found in volcanic areas.",
+        "violet": "This Pokémon is a rough, crude, and violent sort. It swings around its large, heavy stone axes to finish off its prey."
+    },
     "genus": "Axe Pokémon",
     "generation": "generation-viii",
     "evolution_chain": {

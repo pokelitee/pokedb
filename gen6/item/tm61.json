@@ -13,7 +13,8 @@
     "effect": "Teaches Will-O-Wisp to a compatible Pokémon.",
     "short_effect": "Teaches Will-O-Wisp to a compatible Pokémon.",
     "flavor_text": {
-        "x-y": "The user shoots a sinister, bluish-white flame at the target to inflict a burn."
+        "x-y": "The user shoots a sinister, bluish-white flame at the target to inflict a burn.",
+        "omega-ruby-alpha-sapphire": "The user shoots a sinister, bluish-white flame at the target to inflict a burn."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/tm-normal.png",
     "unverified_historical_fields": [

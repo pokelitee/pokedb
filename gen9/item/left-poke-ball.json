@@ -16,7 +16,10 @@
     "category": "unused",
     "effect": "XXX new effect for left-poke-ball",
     "short_effect": "XXX new effect for left-poke-ball",
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "A Poké Ball containing a Pokémon that lost its Trainer. It seems the Trainer hails from Ula’ula Island.",
+        "legends-za": "A Poké Ball containing a Pokémon that lost its Trainer. It seems the Trainer hails from Ula’ula Island."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/left-poke-ball.png",
     "unverified_historical_fields": []
 }

@@ -17,7 +17,8 @@
     "effect": "Held: Increases the power of the holder’s Psychic moves by 20%. Held by a Multitype Pokémon: Holder’s type becomes Psychic.",
     "short_effect": "Held: Psychic-Type moves from holder do 20% more damage. Changes Arceus’s and Judgment’s type to Psychic.",
     "flavor_text": {
-        "x-y": "An item to be held by a Pokémon. It’s a stone tablet that boosts the power of Psychic-type moves."
+        "x-y": "An item to be held by a Pokémon. It’s a stone tablet that boosts the power of Psychic-type moves.",
+        "omega-ruby-alpha-sapphire": "An item to be held by a Pokémon. It’s a stone tablet that boosts the power of Psychic-type moves."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/mind-plate.png",
     "unverified_historical_fields": [

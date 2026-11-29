@@ -16,7 +16,10 @@
     "category": "held-items",
     "effect": "Makes wild Pokémon more likely to summon allies. Held: increases the holder’s Speed by one stage when affected by Intimidate.",
     "short_effect": "Makes wild Pokémon more likely to summon allies. Held: increases the holder’s Speed by one stage when affected by Intimidate.",
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "An item to be held by a Pokémon. This orb boosts the Speed stat if the holder is intimidated.",
+        "legends-za": "An item to be held by a Pokémon. This orb boosts the Speed stat if the holder is intimidated."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/adrenaline-orb.png",
     "unverified_historical_fields": []
 }

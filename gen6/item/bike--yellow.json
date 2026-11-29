@@ -12,7 +12,9 @@
     "category": "unused",
     "effect": "XXX new effect for bike--yellow",
     "short_effect": "XXX new effect for bike--yellow",
-    "flavor_text": {},
+    "flavor_text": {
+        "omega-ruby-alpha-sapphire": "A folding Bike that enables a rider to get around much faster than with Running Shoes."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/bike--yellow.png",
     "unverified_historical_fields": [
         "fling_power",

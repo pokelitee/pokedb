@@ -16,7 +16,9 @@
     "effect": "Used to send short messages to other players via Pokémon trading. Trainer may compose a message from a finite list of words when giving this item to a Pokémon. Once taken and read, a message may be erased and this item can be reused, or the message may be stored in the trainer’s PC. Held : Holder cannot be placed in the PC. Any move attempting to remove this item from the holder will fail.",
     "short_effect": "Lets a Trainer write a message and send it via Pokémon trade.",
     "flavor_text": {
-        "sword-shield": "Stationery featuring an illustration of a majestically arched bridge. Have a Pokémon hold it for delivery."
+        "sword-shield": "Stationery featuring an illustration of a majestically arched bridge. Have a Pokémon hold it for delivery.",
+        "brilliant-diamond-shining-pearl": "Stationery featuring an illustration of a majestically arched bridge. Have a Pokémon hold it for delivery.",
+        "legends-arceus": "Stationery featuring an illustration of a majestically arched bridge. Have a Pokémon hold it for delivery."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/bridge-mail-m.png",
     "unverified_historical_fields": [

@@ -16,7 +16,10 @@
     "category": "z-crystals",
     "effect": "Held: Allows Marshadow to upgrade Spectral Thief into Soul-Stealing 7-Star Strike.",
     "short_effect": "Held: Allows Marshadow to upgrade Spectral Thief into Soul-Stealing 7 Star Strike.",
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "This is a crystallized form of Z-Power. It upgrades Marshadow’s Spectral Thief to a Z-Move.",
+        "legends-za": "This is a crystallized form of Z-Power. It upgrades Marshadow’s Spectral Thief to a Z-Move."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/marshadium-z--held.png",
     "unverified_historical_fields": []
 }

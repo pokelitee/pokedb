@@ -16,7 +16,10 @@
     "category": "sandwich-ingredients",
     "effect": null,
     "short_effect": null,
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "A very spicy condiment. Just watch out—use too much of this potent seasoning, and it’ll cancel out the other flavors.",
+        "legends-za": "A very spicy condiment. Just watch out—use too much of this potent seasoning, and it’ll cancel out the other flavors."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/curry-powder.png",
     "unverified_historical_fields": []
 }

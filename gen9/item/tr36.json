@@ -16,7 +16,10 @@
     "category": "all-machines",
     "effect": null,
     "short_effect": null,
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "The user attacks by exhaling hot breath on opposing Pokémon. This may also leave those Pokémon with a burn.",
+        "legends-za": "The user attacks by exhaling hot breath on opposing Pokémon. This may also leave those Pokémon with a burn."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/tr36.png",
     "unverified_historical_fields": []
 }

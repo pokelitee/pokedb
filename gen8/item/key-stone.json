@@ -16,7 +16,9 @@
     "effect": "Allows the player’s Pokémon to Mega Evolve.",
     "short_effect": "Allows the player’s Pokémon to Mega Evolve.",
     "flavor_text": {
-        "sword-shield": "A stone filled with an unexplained power. It makes Pokémon that battle with a Mega Stone Mega Evolve."
+        "sword-shield": "A stone filled with an unexplained power. It makes Pokémon that battle with a Mega Stone Mega Evolve.",
+        "brilliant-diamond-shining-pearl": "A stone filled with an unexplained power. It makes Pokémon that battle with a Mega Stone Mega Evolve.",
+        "legends-arceus": "A stone filled with an unexplained power. It makes Pokémon that battle with a Mega Stone Mega Evolve."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/key-stone.png",
     "unverified_historical_fields": [

@@ -16,7 +16,10 @@
     "category": "unused",
     "effect": "XXX new effect for basement-key--new-mauville",
     "short_effect": "XXX new effect for basement-key--new-mauville",
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "The key to New Mauville, which was constructed beneath Mauville City.",
+        "legends-za": "The key to New Mauville, which was constructed beneath Mauville City."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/basement-key--new-mauville.png",
     "unverified_historical_fields": []
 }

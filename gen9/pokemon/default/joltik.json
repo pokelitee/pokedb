@@ -525,7 +525,10 @@
     "egg_groups": [
         "bug"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet": "Joltik that live in cities have learned a technique for sucking electricity from the outlets in houses.",
+        "violet": "Since it can’t generate its own electricity, it sticks onto large-bodied Pokémon and absorbs static electricity."
+    },
     "genus": "Attaching Pokémon",
     "generation": "generation-v",
     "evolution_chain": {

@@ -15,7 +15,8 @@
     "effect": "Vendor trash.",
     "short_effect": "Platinum: Trade for one of each color Shard. Black and White: Trade for PP Up. Sell for 4900 Pokédollars, or to Ore Collector for 9800 Pokédollars.",
     "flavor_text": {
-        "x-y": "A small shard of a beautiful gem that demonstrates a distinctly red sparkle. It can be sold at a high price to shops."
+        "x-y": "A small shard of a beautiful gem that demonstrates a distinctly red sparkle. It can be sold at a high price to shops.",
+        "omega-ruby-alpha-sapphire": "A small shard of a beautiful gem that demonstrates a distinctly red sparkle. It can be sold at a high price to shops."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/star-piece.png",
     "unverified_historical_fields": [

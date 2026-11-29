@@ -16,7 +16,9 @@
     "effect": "Increases the total number of Berries by 2.",
     "short_effect": "Increases the total number of Berries by 2.",
     "flavor_text": {
-        "sword-shield": "A fertilizer for growing Berries. However, it appears to be unsuitable for the soil in the Hoenn region and has no effect."
+        "sword-shield": "A fertilizer for growing Berries. However, it appears to be unsuitable for the soil in the Hoenn region and has no effect.",
+        "brilliant-diamond-shining-pearl": "A fertilizer for growing Berries. However, it appears to be unsuitable for the soil in the Hoenn region and has no effect.",
+        "legends-arceus": "A fertilizer for growing Berries. However, it appears to be unsuitable for the soil in the Hoenn region and has no effect."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/rich-mulch.png",
     "unverified_historical_fields": [

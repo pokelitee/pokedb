@@ -16,7 +16,10 @@
     "category": "sandwich-ingredients",
     "effect": null,
     "short_effect": null,
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "This spicy veggie is indispensable to many sandwiches. It goes well with rich ingredients.",
+        "legends-za": "This spicy veggie is indispensable to many sandwiches. It goes well with rich ingredients."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/onion.png",
     "unverified_historical_fields": []
 }

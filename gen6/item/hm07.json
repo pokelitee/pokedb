@@ -12,7 +12,9 @@
     "category": "all-machines",
     "effect": "Teaches Waterfall to a compatible Pokémon.",
     "short_effect": "Teaches a move to a compatible Pokémon. (Gen IV & III & II: Waterfall)",
-    "flavor_text": {},
+    "flavor_text": {
+        "omega-ruby-alpha-sapphire": "Diving on the first turn, the user floats up and attacks on the second turn. It can be used to dive deep in the ocean."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/hm-normal.png",
     "unverified_historical_fields": [
         "fling_power",

@@ -12,7 +12,9 @@
     "category": "gameplay",
     "effect": "Summons Latias or Latios for a ride.",
     "short_effect": "Summons Latias or Latios for a ride.",
-    "flavor_text": {},
+    "flavor_text": {
+        "omega-ruby-alpha-sapphire": "A flute that can be used to summon Latios or Latias no matter where you are."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/eon-flute.png",
     "unverified_historical_fields": [
         "fling_power",

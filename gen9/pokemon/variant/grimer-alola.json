@@ -736,7 +736,10 @@
     "egg_groups": [
         "indeterminate"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet": "Born from sludge, these Pokémon now gather in polluted places and increase the bacteria in their bodies.",
+        "violet": "When two of these Pokémon’s bodies are combined together, new poisons are created."
+    },
     "genus": "Sludge Pokémon",
     "generation": "generation-i",
     "evolution_chain": {

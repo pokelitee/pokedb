@@ -16,7 +16,10 @@
     "category": "unused",
     "effect": "XXX new effect for meteorite--4",
     "short_effect": "XXX new effect for meteorite--4",
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "A meteorite that you got at Mt. Chimney. Some sort of pattern has risen to the surface, and it’s shining with rainbow-colored light.",
+        "legends-za": "A meteorite that you got at Mt. Chimney. Some sort of pattern has risen to the surface, and it’s shining with rainbow-colored light."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/meteorite--4.png",
     "unverified_historical_fields": []
 }

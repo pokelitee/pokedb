@@ -16,7 +16,9 @@
     "effect": "XXX new effect for roto-encounter",
     "short_effect": "XXX new effect for roto-encounter",
     "flavor_text": {
-        "sword-shield": "One of the Rotom Powers. It increases the chance of encountering high-level wild Pokémon a lot for a certain period of time."
+        "sword-shield": "One of the Rotom Powers. It increases the chance of encountering high-level wild Pokémon a lot for a certain period of time.",
+        "brilliant-diamond-shining-pearl": "One of the Rotom Powers. It increases the chance of encountering high-level wild Pokémon a lot for a certain period of time.",
+        "legends-arceus": "One of the Rotom Powers. It increases the chance of encountering high-level wild Pokémon a lot for a certain period of time."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/roto-encounter.png",
     "unverified_historical_fields": [

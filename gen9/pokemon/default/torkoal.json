@@ -1038,7 +1038,10 @@
     "egg_groups": [
         "ground"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet": "It burns coal inside its shell for energy. It blows out black soot if it is endangered.",
+        "violet": "Coal is the source of Torkoal’s energy. Large amounts of coal can be found in the mountains where they live."
+    },
     "genus": "Coal Pokémon",
     "generation": "generation-iii",
     "evolution_chain": {

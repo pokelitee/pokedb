@@ -15,7 +15,8 @@
     "effect": "Held in battle : When the holder is paralyzed, it consumes this item to cure the paralysis. Used on a party Pokémon : Cures paralysis.",
     "short_effect": "Held: Consumed when paralyzed to cure paralysis.",
     "flavor_text": {
-        "x-y": "A Berry to be consumed by Pokémon. If a Pokémon holds one, it can recover from paralysis on its own in battle."
+        "x-y": "A Berry to be consumed by Pokémon. If a Pokémon holds one, it can recover from paralysis on its own in battle.",
+        "omega-ruby-alpha-sapphire": "A Berry to be consumed by Pokémon. If a Pokémon holds one, it can recover from paralysis on its own in battle."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/cheri-berry.png",
     "unverified_historical_fields": [

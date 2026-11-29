@@ -13,7 +13,8 @@
     "effect": "Can be revived into an Amaura.",
     "short_effect": "Can be revived into an Amaura.",
     "flavor_text": {
-        "x-y": "A fossil from a prehistoric Pokémon that once lived on the land. It looks like the impression from a skin sail."
+        "x-y": "A fossil from a prehistoric Pokémon that once lived on the land. It looks like the impression from a skin sail.",
+        "omega-ruby-alpha-sapphire": "A fossil from a prehistoric Pokémon that once lived on the land. It looks like the impression from a skin sail."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/sail-fossil.png",
     "unverified_historical_fields": [

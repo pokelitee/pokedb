@@ -13,7 +13,8 @@
     "effect": "Used by trainer outside of battle : Opens the door to the basement tunnel under Goldenrod City.",
     "short_effect": "HS: Key to the tunnel under Goldenrod City. Gen III: Key to New Mauville.",
     "flavor_text": {
-        "x-y": "A key that opens a door in the Goldenrod Tunnel."
+        "x-y": "A key that opens a door in the Goldenrod Tunnel.",
+        "omega-ruby-alpha-sapphire": "A key that opens a door in the Goldenrod Tunnel."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/basement-key.png",
     "unverified_historical_fields": [

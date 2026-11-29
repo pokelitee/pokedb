@@ -16,7 +16,9 @@
     "effect": "Teaches Blizzard to a compatible Pokémon.",
     "short_effect": "Teaches Blizzard to a compatible Pokémon.",
     "flavor_text": {
-        "sword-shield": "The user launches a weak jolt of electricity that paralyzes the target."
+        "sword-shield": "The user launches a weak jolt of electricity that paralyzes the target.",
+        "brilliant-diamond-shining-pearl": "A howling blizzard is summoned to strike opposing Pokémon. This may also leave the opposing Pokémon frozen.",
+        "legends-arceus": "The user launches a weak jolt of electricity that paralyzes the target."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/tm-normal.png",
     "unverified_historical_fields": [

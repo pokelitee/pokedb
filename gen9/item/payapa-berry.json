@@ -18,7 +18,10 @@
     "category": "type-protection",
     "effect": "Held in battle : When the holder would take super-effective Psychic-type damage, it consumes this item to halve the amount of damage taken.",
     "short_effect": "Held: Consumed when struck by a super-effective Psychic-type attack to halve the damage.",
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "If a Pokémon holding this Berry is hit with a supereffective Psychic-type move, the power of that move will be weakened.",
+        "legends-za": "If a Pokémon holding this Berry is hit with a supereffective Psychic-type move, the power of that move will be weakened."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/payapa-berry.png",
     "unverified_historical_fields": []
 }

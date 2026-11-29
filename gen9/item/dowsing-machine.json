@@ -16,7 +16,10 @@
     "category": "gameplay",
     "effect": "Used by trainer outside of battle : Searches for hidden items.",
     "short_effect": "Use to find hidden items on the field. AKA Itemfinder.",
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "The latest device for showing the location of hidden items. It’s worn on the head when in use.",
+        "legends-za": "The latest device for showing the location of hidden items. It’s worn on the head when in use."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/dowsing-machine.png",
     "unverified_historical_fields": []
 }

@@ -22,7 +22,10 @@
     "category": "healing",
     "effect": "Used on a party Pokémon : Restores 50 HP.",
     "short_effect": "Restores 50 HP.",
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "Water with high mineral content. It can be used to restore 30 HP to a Pokémon.",
+        "legends-za": "Water with high mineral content. It can be used to restore 30 HP to a Pokémon."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/fresh-water.png",
     "unverified_historical_fields": []
 }

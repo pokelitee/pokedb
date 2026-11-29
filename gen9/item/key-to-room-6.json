@@ -16,7 +16,10 @@
     "category": "plot-advancement",
     "effect": "Unlocks the door to Room 6 in Sea Mauville.",
     "short_effect": "Unlocks the door to Room 6 in Sea Mauville.",
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "A key that opens a door inside Sea Mauville.",
+        "legends-za": "A key that opens a door inside Sea Mauville."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/key-to-room-6.png",
     "unverified_historical_fields": []
 }

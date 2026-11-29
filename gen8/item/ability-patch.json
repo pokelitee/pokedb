@@ -16,7 +16,9 @@
     "effect": null,
     "short_effect": null,
     "flavor_text": {
-        "sword-shield": "A patch that allows a Pokémon with a regular Ability to have a rare Ability."
+        "sword-shield": "A patch that allows a Pokémon with a regular Ability to have a rare Ability.",
+        "brilliant-diamond-shining-pearl": "A patch that allows a Pokémon with a regular Ability to have a rare Ability.",
+        "legends-arceus": "A patch that allows a Pokémon with a regular Ability to have a rare Ability."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/ability-patch.png",
     "unverified_historical_fields": [

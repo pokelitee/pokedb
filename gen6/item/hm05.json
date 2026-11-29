@@ -13,7 +13,8 @@
     "effect": "Teaches Defog to a compatible Pokémon.",
     "short_effect": "Teaches Waterfall to a compatible Pokémon. (HS: Whirlpool DPP: Defog Gen III & II & I: Flash)",
     "flavor_text": {
-        "x-y": "The user charges at the target and may make it flinch. This can also be used to climb a waterfall."
+        "x-y": "The user charges at the target and may make it flinch. This can also be used to climb a waterfall.",
+        "omega-ruby-alpha-sapphire": "The user charges at the target and may make it flinch. This can also be used to climb a waterfall."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/hm-normal.png",
     "unverified_historical_fields": [

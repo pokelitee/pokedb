@@ -16,7 +16,9 @@
     "effect": null,
     "short_effect": null,
     "flavor_text": {
-        "sword-shield": "The user tenses its muscles to bulk up its body, raising both its Attack and Defense stats."
+        "sword-shield": "The user tenses its muscles to bulk up its body, raising both its Attack and Defense stats.",
+        "brilliant-diamond-shining-pearl": "The user tenses its muscles to bulk up its body, raising both its Attack and Defense stats.",
+        "legends-arceus": "The user tenses its muscles to bulk up its body, raising both its Attack and Defense stats."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/tr48.png",
     "unverified_historical_fields": [

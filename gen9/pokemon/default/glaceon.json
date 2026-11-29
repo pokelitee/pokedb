@@ -1181,7 +1181,11 @@
     "egg_groups": [
         "ground"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet": "It can control its body temperature at will. This enables it to freeze the moisture in the atmosphere, creating flurries of diamond dust.",
+        "violet": "It lowers its body heat to freeze its fur. The hairs then become like needles it can fire.",
+        "legends-za": "By controlling its body heat, it can freeze the atmosphere around it to make a diamond-dust flurry."
+    },
     "genus": "Fresh Snow Pokémon",
     "generation": "generation-iv",
     "evolution_chain": {

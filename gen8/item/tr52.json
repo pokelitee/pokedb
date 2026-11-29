@@ -16,7 +16,9 @@
     "effect": null,
     "short_effect": null,
     "flavor_text": {
-        "sword-shield": "The user tackles the target with a high-speed spin. The slower the user compared to the target, the greater the move’s power."
+        "sword-shield": "The user tackles the target with a high-speed spin. The slower the user compared to the target, the greater the move’s power.",
+        "brilliant-diamond-shining-pearl": "The user tackles the target with a high-speed spin. The slower the user compared to the target, the greater the move’s power.",
+        "legends-arceus": "The user tackles the target with a high-speed spin. The slower the user compared to the target, the greater the move’s power."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/tr52.png",
     "unverified_historical_fields": [

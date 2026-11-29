@@ -16,7 +16,10 @@
     "category": "loot",
     "effect": null,
     "short_effect": null,
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "A small and rare bamboo shoot. It’s quite popular with a certain class of gourmands.",
+        "legends-za": "A small and rare bamboo shoot. It’s quite popular with a certain class of gourmands."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/tiny-bamboo-shoot.png",
     "unverified_historical_fields": []
 }

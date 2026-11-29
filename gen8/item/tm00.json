@@ -16,7 +16,9 @@
     "effect": null,
     "short_effect": null,
     "flavor_text": {
-        "sword-shield": "The target is slugged by a punch thrown with muscle-packed power."
+        "sword-shield": "The target is slugged by a punch thrown with muscle-packed power.",
+        "brilliant-diamond-shining-pearl": "The target is slugged by a punch thrown with muscle-packed power.",
+        "legends-arceus": "The target is slugged by a punch thrown with muscle-packed power."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/tm-normal.png",
     "unverified_historical_fields": [

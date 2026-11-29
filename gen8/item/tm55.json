@@ -16,7 +16,9 @@
     "effect": "Teaches Brine to a compatible Pokémon.",
     "short_effect": "Teaches Scald to a compatible Pokémon. (Gen IV: Brine)",
     "flavor_text": {
-        "sword-shield": "If the target’s HP is half or less, this attack will hit with double the power."
+        "sword-shield": "If the target’s HP is half or less, this attack will hit with double the power.",
+        "brilliant-diamond-shining-pearl": "If the target’s HP is half or less, this attack will hit with double the power.",
+        "legends-arceus": "If the target’s HP is half or less, this attack will hit with double the power."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/tm-normal.png",
     "unverified_historical_fields": [

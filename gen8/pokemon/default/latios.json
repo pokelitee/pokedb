@@ -815,7 +815,10 @@
     "egg_groups": [
         "no-eggs"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "brilliant-diamond": "It is a highly intelligent Pokémon. By folding back its forelegs in flight, it can overtake jet planes.",
+        "shining-pearl": "It is a highly intelligent Pokémon. By folding back its forelegs in flight, it can overtake jet planes."
+    },
     "genus": "Eon Pokémon",
     "generation": "generation-iii",
     "evolution_chain": {

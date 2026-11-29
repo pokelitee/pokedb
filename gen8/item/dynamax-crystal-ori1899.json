@@ -16,7 +16,9 @@
     "effect": null,
     "short_effect": null,
     "flavor_text": {
-        "sword-shield": "An item that causes [VAR (0000)] to appear from the Watchtower Lair in the Wild Area until the end of the day."
+        "sword-shield": "An item that causes [VAR (0000)] to appear from the Watchtower Lair in the Wild Area until the end of the day.",
+        "brilliant-diamond-shining-pearl": "An item that causes to appear from the Watchtower Lair in the Wild Area until the end of the day.",
+        "legends-arceus": "An item that causes [VAR]\u0002ā"
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/dynamax-crystal-ori1899.png",
     "unverified_historical_fields": [

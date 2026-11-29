@@ -594,7 +594,10 @@
     "egg_groups": [
         "indeterminate"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet": "Because their bodies are enveloped in a special liquid, they can survive in any environment.",
+        "violet": "They drive away attackers by unleashing psychic power. They can use telepathy to talk with others."
+    },
     "genus": "Cell Pokémon",
     "generation": "generation-v",
     "evolution_chain": {

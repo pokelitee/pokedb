@@ -16,7 +16,9 @@
     "effect": null,
     "short_effect": null,
     "flavor_text": {
-        "sword-shield": "These boots prevent the effects of traps set on the battlefield."
+        "sword-shield": "These boots prevent the effects of traps set on the battlefield.",
+        "brilliant-diamond-shining-pearl": "These boots prevent the effects of traps set on the battlefield.",
+        "legends-arceus": "These boots prevent the effects of traps set on the battlefield."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/heavy-duty-boots.png",
     "unverified_historical_fields": [

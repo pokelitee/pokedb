@@ -829,7 +829,9 @@
     "egg_groups": [
         "ground"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "legends-za": "It discharges electricity from its mane. The Pokémon creates a thundercloud overhead from which to drop lightning bolts."
+    },
     "genus": "Discharge Pokémon",
     "generation": "generation-iii",
     "evolution_chain": {

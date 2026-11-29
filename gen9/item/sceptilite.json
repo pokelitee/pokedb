@@ -16,7 +16,10 @@
     "category": "mega-stones",
     "effect": "Held: Allows Sceptile to Mega Evolve into Mega Sceptile.",
     "short_effect": "Held: Allows Sceptile to Mega Evolve into Mega Sceptile.",
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "One of a variety of mysterious Mega Stones. Have Sceptile hold it, and this stone will enable it to Mega Evolve during battle.",
+        "legends-za": "One of a variety of mysterious Mega Stones. A Sceptile holding this stone will be able to Mega Evolve during battle."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/sceptilite.png",
     "unverified_historical_fields": []
 }

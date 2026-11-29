@@ -18,7 +18,8 @@
     "effect": "Used outside of battle : Decreases the wild Pokémon encounter rate by 50%.",
     "short_effect": "Halves the wild Pokémon encounter rate.",
     "flavor_text": {
-        "x-y": "A lovely toy flute to admire. It’s made from black glass."
+        "x-y": "A lovely toy flute to admire. It’s made from black glass.",
+        "omega-ruby-alpha-sapphire": "A flute made from black glass. It makes it easier to encounter strong Pokémon in the place you use it."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/black-flute.png",
     "unverified_historical_fields": [

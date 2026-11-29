@@ -16,7 +16,10 @@
     "category": "unused",
     "effect": "Unknown. Currently unused.",
     "short_effect": "Unknown. Currently unused.",
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "A rare stone.",
+        "legends-za": "A rare stone."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/god-stone.png",
     "unverified_historical_fields": []
 }

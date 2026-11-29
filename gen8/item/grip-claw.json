@@ -19,7 +19,9 @@
     "effect": "Held: Increases the duration of the holder’s multiturn (2-5 turn) moves by three turns.",
     "short_effect": "Held: Holder’s multi-turn trapping moves last 5 turns.",
     "flavor_text": {
-        "sword-shield": "An item to be held by a Pokémon. It extends the duration of multi-turn attacks, such as Bind and Wrap."
+        "sword-shield": "An item to be held by a Pokémon. It extends the duration of multi-turn attacks, such as Bind and Wrap.",
+        "brilliant-diamond-shining-pearl": "An item to be held by a Pokémon. It extends the duration of multi-turn attacks, such as Bind and Wrap.",
+        "legends-arceus": "An item to be held by a Pokémon. It extends the duration of multi-turn attacks, such as Bind and Wrap."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/grip-claw.png",
     "unverified_historical_fields": [

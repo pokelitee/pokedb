@@ -23,7 +23,8 @@
     "effect": "Used by trainer in battle : Attempts to catch a wild Pokémon. If used in a trainer battle, nothing happens and the ball is lost. If the trainer’s Pokémon’s level is higher than: * four times the wild Pokémon’s, the wild Pokémon’s catch rate is 8× normal. * than twice the wild Pokémon’s, the wild Pokémon’s catch rate is 4× normal. * the wild Pokémon’s, the wild Pokémon’s catch rate is 2× normal.",
     "short_effect": "Success rate based off of fraction target Pokémon is of user’s Pokémon. Made from Red Apricorn.",
     "flavor_text": {
-        "x-y": "A Poké Ball that makes it easier to catch Pokémon that are at a lower level than your own Pokémon."
+        "x-y": "A Poké Ball that makes it easier to catch Pokémon that are at a lower level than your own Pokémon.",
+        "omega-ruby-alpha-sapphire": "A Poké Ball that makes it easier to catch Pokémon that are at a lower level than your own Pokémon."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/level-ball.png",
     "unverified_historical_fields": [

@@ -16,7 +16,9 @@
     "effect": "Traded to the player’s mom for the Town Map and a Potion.",
     "short_effect": "Traded to the player’s mom for the Town Map and a Potion.",
     "flavor_text": {
-        "sword-shield": "A letter that Professor Sycamore wrote to your mother. A faint but pleasant perfume seems to cling to the paper."
+        "sword-shield": "A letter that Professor Sycamore wrote to your mother. A faint but pleasant perfume seems to cling to the paper.",
+        "brilliant-diamond-shining-pearl": "A letter that Professor Sycamore wrote to your mother. A faint but pleasant perfume seems to cling to the paper.",
+        "legends-arceus": "A letter that Professor Sycamore wrote to your mother. A faint but pleasant perfume seems to cling to the paper."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/profs-letter.png",
     "unverified_historical_fields": [

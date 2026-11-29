@@ -13,7 +13,8 @@
     "effect": "Teaches Recycle to a compatible Pokémon.",
     "short_effect": "Teaches Retaliate to a compatible Pokémon. (Gen IV: Recycle)",
     "flavor_text": {
-        "x-y": "The user gets revenge for a fainted ally. If an ally fainted in the previous turn, this move becomes more powerful."
+        "x-y": "The user gets revenge for a fainted ally. If an ally fainted in the previous turn, this move becomes more powerful.",
+        "omega-ruby-alpha-sapphire": "The user gets revenge for a fainted ally. If an ally fainted in the previous turn, this move becomes more powerful."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/tm-normal.png",
     "unverified_historical_fields": [

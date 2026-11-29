@@ -18,7 +18,9 @@
     "effect": "Held by Happiny : Holder evolves into Chansey when it levels up during the daytime.",
     "short_effect": "Level-up during Day on a Happiny: Holder evolves into Chansey.",
     "flavor_text": {
-        "sword-shield": "A peculiar stone that can make certain species of Pokémon evolve. It’s as round as a Pokémon Egg."
+        "sword-shield": "A peculiar stone that can make certain species of Pokémon evolve. It’s as round as a Pokémon Egg.",
+        "brilliant-diamond-shining-pearl": "A peculiar stone that can make certain species of Pokémon evolve. It’s as round as a Pokémon Egg.",
+        "legends-arceus": "A peculiar stone that can make certain species of Pokémon evolve. It is round and smooth."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/oval-stone.png",
     "unverified_historical_fields": [

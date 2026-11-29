@@ -16,7 +16,9 @@
     "effect": null,
     "short_effect": null,
     "flavor_text": {
-        "sword-shield": "When a Pokémon smells this mint, all of its stats will grow at an equal rate."
+        "sword-shield": "When a Pokémon smells this mint, all of its stats will grow at an equal rate.",
+        "brilliant-diamond-shining-pearl": "When a Pokémon smells this mint, all of its stats will grow at an equal rate.",
+        "legends-arceus": "When a Pokémon smells this mint, its Attack, Defense, Sp. Atk, Sp. Def, and Speed will grow at their usual rates."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/serious-mint.png",
     "unverified_historical_fields": [

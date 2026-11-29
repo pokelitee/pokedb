@@ -16,7 +16,9 @@
     "effect": "Teaches Silver Wind to a compatible Pokémon.",
     "short_effect": "Teaches Acrobatics to a compatible Pokémon. (Gen IV: Silver Wind)",
     "flavor_text": {
-        "sword-shield": "The user exchanges Speed stats with the target."
+        "sword-shield": "The user exchanges Speed stats with the target.",
+        "brilliant-diamond-shining-pearl": "The user generates a damaging sound wave by vibration. This may also lower the target’s Sp. Def stat.",
+        "legends-arceus": "The user exchanges Speed stats with the target."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/tm-normal.png",
     "unverified_historical_fields": [

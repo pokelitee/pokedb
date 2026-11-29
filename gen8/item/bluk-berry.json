@@ -16,7 +16,9 @@
     "effect": "No effect; only useful for planting and cooking.",
     "short_effect": "Used for creating PokéBlocks and Poffins.",
     "flavor_text": {
-        "sword-shield": "Used to make Pokéblocks that will enhance your Beauty. Its blue flesh is dry when eaten."
+        "sword-shield": "Used to make Pokéblocks that will enhance your Beauty. Its blue flesh is dry when eaten.",
+        "brilliant-diamond-shining-pearl": "A Poffin ingredient. Bury it in soft soil to grow a Bluk Berry plant.",
+        "legends-arceus": "Used to make Pokéblocks that will enhance your Beauty. Its blue flesh is dry when eaten."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/bluk-berry.png",
     "unverified_historical_fields": [

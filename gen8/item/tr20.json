@@ -16,7 +16,9 @@
     "effect": null,
     "short_effect": null,
     "flavor_text": {
-        "sword-shield": "The user creates a substitute for itself using some of its HP. The substitute serves as the user’s decoy."
+        "sword-shield": "The user creates a substitute for itself using some of its HP. The substitute serves as the user’s decoy.",
+        "brilliant-diamond-shining-pearl": "The user creates a substitute for itself using some of its HP. The substitute serves as the user’s decoy.",
+        "legends-arceus": "The user creates a substitute for itself using some of its HP. The substitute serves as the user’s decoy."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/tr20.png",
     "unverified_historical_fields": [

@@ -16,7 +16,9 @@
     "effect": "Teaches Secret Power to a compatible Pokémon.",
     "short_effect": "Teaches Flame Charge to a compatible Pokémon. (Gen IV & III: Secret Power Gen II: Detect Gen I: Sky Attack)",
     "flavor_text": {
-        "sword-shield": "The user attacks with a swift chop. It can also break barriers, such as Light Screen and Reflect."
+        "sword-shield": "The user attacks with a swift chop. It can also break barriers, such as Light Screen and Reflect.",
+        "brilliant-diamond-shining-pearl": "After making its attack, the user rushes back to switch places with a party Pokémon in waiting.",
+        "legends-arceus": "The user attacks with a swift chop. It can also break barriers, such as Light Screen and Reflect."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/tm-normal.png",
     "unverified_historical_fields": [

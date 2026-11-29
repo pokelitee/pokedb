@@ -16,7 +16,10 @@
     "category": "event-items",
     "effect": "Opens the locked building in the lakeside resort.",
     "short_effect": "Opens a locked building in the Lakeside Resort.",
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "A key to one of the suites at a certain luxury hotel by a lake. For some odd reason, it often disappears.",
+        "legends-za": "A key to one of the suites at a certain luxury hotel by a lake. For some odd reason, it often disappears."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/suite-key.png",
     "unverified_historical_fields": []
 }

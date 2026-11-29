@@ -13,7 +13,8 @@
     "effect": "Records the number of times the trainer has instructed Pokémon in the Pokéathlon.",
     "short_effect": "Records the number of times the trainer has instructed Pokémon in the Pokéathlon.",
     "flavor_text": {
-        "x-y": "It holds Pokéathlon records. It is a card that shows how many times you instructed your Pokémon."
+        "x-y": "It holds Pokéathlon records. It is a card that shows how many times you instructed your Pokémon.",
+        "omega-ruby-alpha-sapphire": "It holds Pokéathlon records. It is a card that shows how many times you instructed your Pokémon."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/data-card.png",
     "unverified_historical_fields": [

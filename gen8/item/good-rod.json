@@ -16,7 +16,9 @@
     "effect": "Used to find Pokémon on the Good Rod list for an area, which are generally mediocre.",
     "short_effect": "Used to catch Pokémon in bodies of water.",
     "flavor_text": {
-        "sword-shield": "A new, good-quality fishing rod. Use it at any body of water to fish for wild aquatic Pokémon."
+        "sword-shield": "A new, good-quality fishing rod. Use it at any body of water to fish for wild aquatic Pokémon.",
+        "brilliant-diamond-shining-pearl": "A new, good-quality fishing rod. Use it at any body of water to fish for wild aquatic Pokémon.",
+        "legends-arceus": "A new, good-quality fishing rod. Use it at any body of water to fish for wild aquatic Pokémon."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/good-rod.png",
     "unverified_historical_fields": [

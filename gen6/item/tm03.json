@@ -13,7 +13,8 @@
     "effect": "Teaches Water Pulse to a compatible Pokémon.",
     "short_effect": "Teaches Psyshock to a compatible Pokémon. (Gen IV & III: Water Pulse Gen II: Curse Gen I: Swords Dance)",
     "flavor_text": {
-        "x-y": "The user materializes an odd psychic wave to attack the target. This attack does physical damage."
+        "x-y": "The user materializes an odd psychic wave to attack the target. This attack does physical damage.",
+        "omega-ruby-alpha-sapphire": "The user materializes an odd psychic wave to attack the target. This attack does physical damage."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/tm-normal.png",
     "unverified_historical_fields": [

@@ -479,7 +479,10 @@
         "ground",
         "dragon"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "brilliant-diamond": "It sneaks through grass without making a sound and strikes unsuspecting prey from behind.",
+        "shining-pearl": "It sneaks through grass without making a sound and strikes unsuspecting prey from behind."
+    },
     "genus": "Snake Pokémon",
     "generation": "generation-i",
     "evolution_chain": {

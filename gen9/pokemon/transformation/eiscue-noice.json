@@ -551,7 +551,10 @@
         "water1",
         "ground"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet": "On hot days, these Pokémon press their ice cube heads together and pass the time cooling each other down.",
+        "violet": "If you lick the ice covering its face, you’ll find it has a faintly salty taste. This species rode here on ocean currents from a cold, faraway land."
+    },
     "genus": "Penguin Pokémon",
     "generation": "generation-viii",
     "evolution_chain": {

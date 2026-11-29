@@ -22,7 +22,10 @@
     "category": "status-cures",
     "effect": "Used on a party Pokémon : Cures a burn.",
     "short_effect": "Cures a burn.",
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "A spray-type medicine for treating burns. It can be used to cure a Pokémon suffering from a burn.",
+        "legends-za": "A spray-type medicine for treating burns. It can be used to cure a Pokémon suffering from a burn."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/burn-heal.png",
     "unverified_historical_fields": []
 }

@@ -13,7 +13,8 @@
     "effect": "Teaches Payback to a compatible Pokémon.",
     "short_effect": "Teaches Payback to a compatible Pokémon.",
     "flavor_text": {
-        "x-y": "The user stores power, then attacks. If the user moves after the target, this attack’s power will be doubled."
+        "x-y": "The user stores power, then attacks. If the user moves after the target, this attack’s power will be doubled.",
+        "omega-ruby-alpha-sapphire": "The user stores power, then attacks. If the user moves after the target, this attack’s power will be doubled."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/tm-normal.png",
     "unverified_historical_fields": [

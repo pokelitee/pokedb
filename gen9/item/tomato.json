@@ -16,7 +16,10 @@
     "category": "sandwich-ingredients",
     "effect": null,
     "short_effect": null,
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "This very tart ingredient has a lot of savory elements to it, making it popular with many Pokémon.",
+        "legends-za": "This very tart ingredient has a lot of savory elements to it, making it popular with many Pokémon."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/tomato.png",
     "unverified_historical_fields": []
 }

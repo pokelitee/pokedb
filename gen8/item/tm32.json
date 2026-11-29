@@ -16,7 +16,9 @@
     "effect": "Teaches Double Team to a compatible Pokémon.",
     "short_effect": "Teaches Double Team to a compatible Pokémon.",
     "flavor_text": {
-        "sword-shield": "A five-turn sandstorm is summoned to hurt all combatants except Rock, Ground, and Steel types. It raises the Sp. Def stat of Rock types."
+        "sword-shield": "A five-turn sandstorm is summoned to hurt all combatants except Rock, Ground, and Steel types. It raises the Sp. Def stat of Rock types.",
+        "brilliant-diamond-shining-pearl": "By moving rapidly, the user makes illusory copies of itself to raise its evasiveness.",
+        "legends-arceus": "A five-turn sandstorm is summoned to hurt all combatants except Rock, Ground, and Steel types. It raises the Sp. Def stat of Rock types."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/tm-normal.png",
     "unverified_historical_fields": [

@@ -16,7 +16,9 @@
     "effect": "Allows the player’s Pokémon to use Z-moves.",
     "short_effect": "Allows the player’s Pokémon to use Z-moves.",
     "flavor_text": {
-        "sword-shield": "A mysterious ring that enables Pokémon to use Z-Power. It requires both the willpower and the physical power of the Trainer wearing it."
+        "sword-shield": "A mysterious ring that enables Pokémon to use Z-Power. It requires both the willpower and the physical power of the Trainer wearing it.",
+        "brilliant-diamond-shining-pearl": "A mysterious ring that enables Pokémon to use Z-Power. It requires both the willpower and the physical power of the Trainer wearing it.",
+        "legends-arceus": "A mysterious ring that enables Pokémon to use Z-Power. It requires both the willpower and the physical power of the Trainer wearing it."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/z-ring.png",
     "unverified_historical_fields": [

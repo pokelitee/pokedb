@@ -16,7 +16,9 @@
     "effect": "Teaches Sandstorm to a compatible Pokémon.",
     "short_effect": "Teaches Sandstorm to a compatible Pokémon. (Gen I: Egg Bomb)",
     "flavor_text": {
-        "sword-shield": "The user gets all party Pokémon to attack the target. The more party Pokémon, the greater the number of attacks."
+        "sword-shield": "The user gets all party Pokémon to attack the target. The more party Pokémon, the greater the number of attacks.",
+        "brilliant-diamond-shining-pearl": "A five-turn sandstorm is summoned to hurt all combatants except Rock, Ground, and Steel types. It raises the Sp. Def stat of Rock types.",
+        "legends-arceus": "The user gets all party Pokémon to attack the target. The more party Pokémon, the greater the number of attacks."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/tm-normal.png",
     "unverified_historical_fields": [

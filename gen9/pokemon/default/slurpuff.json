@@ -701,7 +701,9 @@
     "egg_groups": [
         "fairy"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "legends-za": "It can distinguish the faintest of scents. It puts its sensitive sense of smell to use by helping pastry chefs in their work."
+    },
     "genus": "Meringue Pokémon",
     "generation": "generation-vi",
     "evolution_chain": {

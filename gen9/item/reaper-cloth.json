@@ -16,7 +16,10 @@
     "category": "evolution",
     "effect": "Held by Dusclops: Evolves the holder into Dusknoir when traded.",
     "short_effect": "Traded on a Dusclops: Holder evolves into Dusknoir.",
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "A cloth imbued with horrifyingly strong spiritual energy. It’s loved by a certain Pokémon.",
+        "legends-za": "A cloth imbued with horrifyingly strong spiritual energy. It’s loved by a certain Pokémon."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/reaper-cloth.png",
     "unverified_historical_fields": []
 }

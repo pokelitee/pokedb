@@ -12,7 +12,9 @@
     "category": "mega-stones",
     "effect": "Held: Allows Metagross to Mega Evolve into Mega Metagross.",
     "short_effect": "Held: Allows Metagross to Mega Evolve into Mega Metagross.",
-    "flavor_text": {},
+    "flavor_text": {
+        "omega-ruby-alpha-sapphire": "One of a variety of mysterious Mega Stones. Have Metagross hold it, and this stone will enable it to Mega Evolve during battle."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/metagrossite.png",
     "unverified_historical_fields": [
         "fling_power",

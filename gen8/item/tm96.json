@@ -16,7 +16,9 @@
     "effect": "Teaches a Pokémon TM96.",
     "short_effect": "Teaches a Pokémon TM96.",
     "flavor_text": {
-        "sword-shield": "The user stabs the target with a sharp horn. This attack never misses."
+        "sword-shield": "The user stabs the target with a sharp horn. This attack never misses.",
+        "brilliant-diamond-shining-pearl": "The user stabs the target with a sharp horn. This attack never misses.",
+        "legends-arceus": "The user stabs the target with a sharp horn. This attack never misses."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/tm-normal.png",
     "unverified_historical_fields": [

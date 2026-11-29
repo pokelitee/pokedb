@@ -19,7 +19,10 @@
     "category": "type-enhancement",
     "effect": "Held: Increases the power of the holder’s Ground moves by 20%.",
     "short_effect": "Held: Ground-Type moves from holder do 20% more damage.",
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "An item to be held by a Pokémon. It’s a loose, silky sand that boosts the power of the holder’s Ground-type moves.",
+        "legends-za": "An item to be held by a Pokémon. This loose, silky sand boosts the power of the holder’s Ground-type moves."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/soft-sand.png",
     "unverified_historical_fields": []
 }

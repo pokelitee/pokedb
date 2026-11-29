@@ -1064,7 +1064,9 @@
     "egg_groups": [
         "water3"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "legends-za": "Barbaracle’s legs and hands have minds of their own, and they will move independently. But they usually follow the head’s orders."
+    },
     "genus": "Collective Pokémon",
     "generation": "generation-vi",
     "evolution_chain": {

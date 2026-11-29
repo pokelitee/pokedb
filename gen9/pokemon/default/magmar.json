@@ -587,7 +587,10 @@
     "egg_groups": [
         "humanshape"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet": "Found near the mouth of a volcano. This fire-breather’s body temperature is nearly 2,200 degrees Fahrenheit.",
+        "violet": "Wavering flames similar to those of the sun appear on the surface of this Pokémon’s body."
+    },
     "genus": "Spitfire Pokémon",
     "generation": "generation-i",
     "evolution_chain": {

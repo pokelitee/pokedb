@@ -16,7 +16,10 @@
     "category": "gameplay",
     "effect": "Allows the player to move quickly and off the grid.",
     "short_effect": "Allows the player to move quickly and off the grid.",
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "Attaches roller skates to the bottom of your shoes, allowing you to glide quickly around and perform tricks.",
+        "legends-za": "Attaches roller skates to the bottom of your shoes, allowing you to glide quickly around and perform tricks."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/roller-skates.png",
     "unverified_historical_fields": []
 }

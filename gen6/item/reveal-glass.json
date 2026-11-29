@@ -13,7 +13,8 @@
     "effect": null,
     "short_effect": "Switches Tornadus, Thundurus, and Landorus between Incarnate and Therian Forme.",
     "flavor_text": {
-        "x-y": "A looking glass that reveals the truth. It’s a mysterious glass that returns a Pokémon to its original shape."
+        "x-y": "A looking glass that reveals the truth. It’s a mysterious glass that returns a Pokémon to its original shape.",
+        "omega-ruby-alpha-sapphire": "A looking glass that reveals the truth. It’s a mysterious glass that returns a Pokémon to its original shape."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/reveal-glass.png",
     "unverified_historical_fields": [

@@ -16,7 +16,10 @@
     "category": "unused",
     "effect": null,
     "short_effect": null,
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "The autograph you got from the Vermilion City Gym Leader, Lt. Surge. He wrote, “Good luck!”",
+        "legends-za": "The autograph you got from the Vermilion City Gym Leader, Lt. Surge. He wrote, “Good luck!”"
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/autograph.png",
     "unverified_historical_fields": []
 }

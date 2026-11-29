@@ -16,7 +16,8 @@
     "effect": "Held: When the holder attacks with most damaging moves, provides an extra 11.7% (30/256) chance for the target to flinch. Held by Gligar: Evolves the holder into Gliscor when it levels up.",
     "short_effect": "Held: Damaging moves gain a 10% chance to make their target flinch. Held by a Gligar while levelling up: Holder evolves into Gliscor.",
     "flavor_text": {
-        "x-y": "An item to be held by a Pokémon. When the holder successfully inflicts damage, the target may also flinch."
+        "x-y": "An item to be held by a Pokémon. When the holder successfully inflicts damage, the target may also flinch.",
+        "omega-ruby-alpha-sapphire": "An item to be held by a Pokémon. When the holder successfully inflicts damage, the target may also flinch."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/razor-fang.png",
     "unverified_historical_fields": [

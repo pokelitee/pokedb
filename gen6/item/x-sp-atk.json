@@ -18,7 +18,8 @@
     "effect": "Used on a party Pokémon in battle : Raises the target’s Special Attack by one stage. Increases happiness by 1/1/0.",
     "short_effect": "Raises Special Attack by one stage in battle. Raises happiness.",
     "flavor_text": {
-        "x-y": "An item that boosts the Sp. Atk stat of a Pokémon during a battle. It wears off once the Pokémon is withdrawn."
+        "x-y": "An item that boosts the Sp. Atk stat of a Pokémon during a battle. It wears off once the Pokémon is withdrawn.",
+        "omega-ruby-alpha-sapphire": "An item that boosts the Sp. Atk stat of a Pokémon during a battle. It wears off once the Pokémon is withdrawn."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/x-sp-atk.png",
     "unverified_historical_fields": [

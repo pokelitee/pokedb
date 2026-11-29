@@ -16,7 +16,9 @@
     "effect": null,
     "short_effect": null,
     "flavor_text": {
-        "sword-shield": "The user violently whirls its vines, tentacles, or the like to harshly lash the target."
+        "sword-shield": "The user violently whirls its vines, tentacles, or the like to harshly lash the target.",
+        "brilliant-diamond-shining-pearl": "The user violently whirls its vines, tentacles, or the like to harshly lash the target.",
+        "legends-arceus": "The user violently whirls its vines, tentacles, or the like to harshly lash the target."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/tr72.png",
     "unverified_historical_fields": [

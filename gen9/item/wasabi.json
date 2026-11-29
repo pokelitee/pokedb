@@ -16,7 +16,10 @@
     "category": "sandwich-ingredients",
     "effect": null,
     "short_effect": null,
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "This very spicy condiment seems close to horseradish at first, but you’ll find that it has a superb flavor all its own.",
+        "legends-za": "This very spicy condiment seems close to horseradish at first, but you’ll find that it has a superb flavor all its own."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/wasabi.png",
     "unverified_historical_fields": []
 }

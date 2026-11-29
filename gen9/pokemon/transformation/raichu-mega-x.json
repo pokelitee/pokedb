@@ -968,7 +968,11 @@
         "ground",
         "fairy"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet": "Its tail discharges electricity into the ground, protecting it from getting shocked.",
+        "violet": "If the electric pouches in its cheeks become fully charged, both ears will stand straight up.",
+        "legends-za": "When its electricity builds, its muscles are stimulated, and it becomes more aggressive than usual."
+    },
     "genus": "Mouse Pokémon",
     "generation": "generation-i",
     "evolution_chain": {

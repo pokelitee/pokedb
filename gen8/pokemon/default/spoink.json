@@ -499,7 +499,10 @@
     "egg_groups": [
         "ground"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "brilliant-diamond": "It bounces constantly, using its tail like a spring. The shock of bouncing keeps its heart beating.",
+        "shining-pearl": "It bounces constantly, using its tail like a spring. The shock of bouncing keeps its heart beating."
+    },
     "genus": "Bounce Pokémon",
     "generation": "generation-iii",
     "evolution_chain": {

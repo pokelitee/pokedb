@@ -13,7 +13,8 @@
     "effect": "Teaches Iron Tail to a compatible Pokémon.",
     "short_effect": "Teaches Smack Down to a compatible Pokémon. (Gen IV & III & II: Iron Tail Gen I: Dragon Rage)",
     "flavor_text": {
-        "x-y": "The user throws a stone or similar projectile to attack an opponent. A flying Pokémon will fall to the ground when it’s hit."
+        "x-y": "The user throws a stone or similar projectile to attack an opponent. A flying Pokémon will fall to the ground when it’s hit.",
+        "omega-ruby-alpha-sapphire": "The user throws a stone or similar projectile to attack an opponent. A flying Pokémon will fall to the ground when it’s hit."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/tm-normal.png",
     "unverified_historical_fields": [

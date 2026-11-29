@@ -18,7 +18,10 @@
     "category": "species-specific",
     "effect": "Held by Clamperl: Doubles the holder’s Special Defense. Evolves the holder into Gorebyss when traded.",
     "short_effect": "Doubles Clamperl’s Special Defense. Traded on a Clamperl: Holder evolves into Gorebyss.",
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "An item to be held by Clamperl. This scale shines with a faint pink and boosts Clamperl’s Sp. Def stat.",
+        "legends-za": "An item to be held by Clamperl. This scale shines with a faint pink and boosts Clamperl’s Sp. Def stat."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/deep-sea-scale.png",
     "unverified_historical_fields": []
 }

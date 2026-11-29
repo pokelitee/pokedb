@@ -16,7 +16,9 @@
     "effect": "Unobtainable, but allows the player to change clothes anywhere.",
     "short_effect": "Unobtainable, but allows the player to change clothes anywhere.",
     "flavor_text": {
-        "sword-shield": "A light and yet incredibly effective trunk, which can contain every last piece of clothing that can be bought."
+        "sword-shield": "A light and yet incredibly effective trunk, which can contain every last piece of clothing that can be bought.",
+        "brilliant-diamond-shining-pearl": "A light and yet incredibly effective trunk, which can contain every last piece of clothing that can be bought.",
+        "legends-arceus": "A light and yet incredibly effective trunk, which can contain every last piece of clothing that can be bought."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/travel-trunk.png",
     "unverified_historical_fields": [

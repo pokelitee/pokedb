@@ -587,7 +587,10 @@
     "egg_groups": [
         "humanshape"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet": "Its body constantly discharges electricity. Getting close to it will make your hair stand on end.",
+        "violet": "Research is progressing on storing lightning in Electabuzz so this energy can be used at any time."
+    },
     "genus": "Electric Pokémon",
     "generation": "generation-i",
     "evolution_chain": {

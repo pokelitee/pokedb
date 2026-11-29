@@ -1292,7 +1292,10 @@
     "egg_groups": [
         "ground"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet": "When its fighting spirit is set alight, the flames around its waist become especially intense.",
+        "violet": "After hurling ferocious punches and flinging furious kicks, it finishes opponents off by spewing fire from around its navel."
+    },
     "genus": "Heel Pokémon",
     "generation": "generation-vii",
     "evolution_chain": {

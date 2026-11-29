@@ -408,7 +408,10 @@
     "egg_groups": [
         "water1"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "brilliant-diamond": "It lives at the bottom of the sea. In the springtime, its pink body turns more vivid for some reason.",
+        "shining-pearl": "It lives at the bottom of the sea. In the springtime, its pink body turns more vivid for some reason."
+    },
     "genus": "South Sea Pokémon",
     "generation": "generation-iii",
     "evolution_chain": {

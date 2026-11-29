@@ -16,7 +16,10 @@
     "category": "gameplay",
     "effect": "Contains collected Zygarde cells/cores. Can teach Zygarde moves.",
     "short_effect": "Contains collected Zygarde cells/cores. Can teach Zygarde moves.",
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "An item in which Zygarde Cores and Cells are gathered. You can also use it to change Zygarde’s forms.",
+        "legends-za": "An item in which Zygarde Cores and Cells are gathered. You can also use it to change Zygarde’s form."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/zygarde-cube.png",
     "unverified_historical_fields": []
 }

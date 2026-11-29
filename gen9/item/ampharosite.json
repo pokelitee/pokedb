@@ -16,7 +16,10 @@
     "category": "mega-stones",
     "effect": "Held: Allows Ampharos to Mega Evolve into Mega Ampharos.",
     "short_effect": "Held: Allows Ampharos to Mega Evolve into Mega Ampharos.",
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "One of a variety of mysterious Mega Stones. Have Ampharos hold it, and this stone will enable it to Mega Evolve during battle.",
+        "legends-za": "One of a variety of mysterious Mega Stones. An Ampharos holding this stone will be able to Mega Evolve during battle."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/ampharosite.png",
     "unverified_historical_fields": []
 }

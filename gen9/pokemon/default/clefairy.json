@@ -995,7 +995,11 @@
     "egg_groups": [
         "fairy"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet": "On nights with a full moon, Clefairy gather from all over and dance. Bathing in moonlight makes them float.",
+        "violet": "On nights with a full moon, they gather together and dance. The surrounding area is enveloped in an abnormal magnetic field.",
+        "legends-za": "The moonlight that it stores in the wings on its back apparently gives it the ability to float in midair."
+    },
     "genus": "Fairy Pokémon",
     "generation": "generation-i",
     "evolution_chain": {

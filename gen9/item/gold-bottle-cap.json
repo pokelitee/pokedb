@@ -16,7 +16,10 @@
     "category": "loot",
     "effect": "Trade to Mr. Hyper to set all of a Pokémon’s genes to 31.",
     "short_effect": "Trade to Mr. Hyper to maximize all of a Pokémon’s genes.",
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "A lovely gold bottle cap, which is even rarer than a silver bottle cap. Certain people are delighted to be given one of these.",
+        "legends-za": "A lovely gold bottle cap, which is even rarer than a regular silver one. Certain people are delighted to be given one of these."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/gold-bottle-cap.png",
     "unverified_historical_fields": []
 }

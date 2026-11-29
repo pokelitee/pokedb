@@ -459,7 +459,10 @@
     "egg_groups": [
         "bug"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "brilliant-diamond": "It looks just like a pinecone. Its shell protects it from bird Pokémon that peck it by mistake.",
+        "shining-pearl": "It looks just like a pinecone. Its shell protects it from bird Pokémon that peck it by mistake."
+    },
     "genus": "Bagworm Pokémon",
     "generation": "generation-ii",
     "evolution_chain": {

@@ -21,7 +21,10 @@
     "category": "all-machines",
     "effect": "Teaches Dragon Claw to a compatible Pokémon.",
     "short_effect": "Teaches Dragon Claw to a compatible Pokémon. (Gen II: Headbutt Gen I: Razor Wind)",
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "N/A",
+        "legends-za": "N/A"
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/tm-normal.png",
     "unverified_historical_fields": []
 }

@@ -16,7 +16,9 @@
     "effect": "Allows the player to change their eye color.",
     "short_effect": "Allows the player to change their eye color.",
     "flavor_text": {
-        "sword-shield": "A rather chic-looking case for carrying contact lenses."
+        "sword-shield": "A rather chic-looking case for carrying contact lenses.",
+        "brilliant-diamond-shining-pearl": "A rather chic-looking case for carrying contact lenses.",
+        "legends-arceus": "A rather chic-looking case for carrying contact lenses."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/lens-case.png",
     "unverified_historical_fields": [

@@ -16,7 +16,10 @@
     "category": "plot-advancement",
     "effect": "May be traded to the Copycat for a Pass.",
     "short_effect": "A Poké Doll lost by the Copycat who lives in Saffron City. Trade for a Pass.",
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "The Mime Jr. doll that was lost by the Copycat.",
+        "legends-za": "The Mime Jr. doll that was lost by the Copycat."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/lost-item.png",
     "unverified_historical_fields": []
 }

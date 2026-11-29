@@ -1245,7 +1245,11 @@
     "egg_groups": [
         "ground"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet": "If you are burned by the flames it shoots from its mouth, the pain will never go away.",
+        "violet": "Upon hearing its eerie howls, other Pokémon get the shivers and head straight back to their nests.",
+        "legends-za": "The flames it breathes when angry contain toxins. If they cause a burn, it will hurt forever."
+    },
     "genus": "Dark Pokémon",
     "generation": "generation-ii",
     "evolution_chain": {

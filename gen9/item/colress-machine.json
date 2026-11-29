@@ -16,7 +16,10 @@
     "category": "plot-advancement",
     "effect": null,
     "short_effect": "Wakes up the Crustle blocking the way in Seaside Cave.",
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "A special device that wrings out the potential of Pokémon. It’s an imperfect prototype.",
+        "legends-za": "A special device that wrings out the potential of Pokémon. It’s an imperfect prototype."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/colress-machine.png",
     "unverified_historical_fields": []
 }

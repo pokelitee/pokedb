@@ -19,7 +19,9 @@
     "effect": "Held: Increases the power of the holder’s Electric moves by 20%.",
     "short_effect": "Held: Electric-Type moves from holder do 20% more damage.",
     "flavor_text": {
-        "sword-shield": "An item to be held by a Pokémon. It’s a powerful magnet that boosts the power of Electric-type moves."
+        "sword-shield": "An item to be held by a Pokémon. It’s a powerful magnet that boosts the power of Electric-type moves.",
+        "brilliant-diamond-shining-pearl": "An item to be held by a Pokémon. It’s a powerful magnet that boosts the power of Electric-type moves.",
+        "legends-arceus": "An item to be held by a Pokémon. It’s a powerful magnet that boosts the power of Electric-type moves."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/magnet.png",
     "unverified_historical_fields": [

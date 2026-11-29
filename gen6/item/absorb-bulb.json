@@ -13,7 +13,8 @@
     "effect": "Held : When the holder takes Water-type damage from a move, its Special Attack rises by one stage and this item is consumed.",
     "short_effect": "Held: Raises the holder’s Special Attack by one stage when it takes Water-type damage.",
     "flavor_text": {
-        "x-y": "An item to be held by a Pokémon. It boosts Sp. Atk if hit with a Water- type attack. It can only be used once."
+        "x-y": "An item to be held by a Pokémon. It boosts Sp. Atk if hit with a Water- type attack. It can only be used once.",
+        "omega-ruby-alpha-sapphire": "An item to be held by a Pokémon. It boosts Sp. Atk if hit with a Water- type attack. It can only be used once."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/absorb-bulb.png",
     "unverified_historical_fields": [

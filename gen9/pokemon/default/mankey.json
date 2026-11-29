@@ -924,7 +924,10 @@
     "egg_groups": [
         "ground"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet": "It lives in groups in the treetops. If it loses sight of its group, it becomes infuriated by its loneliness.",
+        "violet": "It is extremely quick to anger. It could be docile one moment, then thrashing away the next instant."
+    },
     "genus": "Pig Monkey Pokémon",
     "generation": "generation-i",
     "evolution_chain": {

@@ -16,7 +16,10 @@
     "category": "sandwich-ingredients",
     "effect": null,
     "short_effect": null,
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "This very salty ingredient is the thing to add if you want to make your sandwich truly filling.",
+        "legends-za": "This very salty ingredient is the thing to add if you want to make your sandwich truly filling."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/hamburger.png",
     "unverified_historical_fields": []
 }

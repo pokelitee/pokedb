@@ -22,7 +22,9 @@
     "effect": "Used on a party Pokémon : Cures any status ailment and confusion.",
     "short_effect": "Cures any status ailment and confusion.",
     "flavor_text": {
-        "sword-shield": "The Old Chateau’s hidden specialty. It can be used once to heal all the status conditions of a Pokémon."
+        "sword-shield": "The Old Chateau’s hidden specialty. It can be used once to heal all the status conditions of a Pokémon.",
+        "brilliant-diamond-shining-pearl": "The Old Chateau’s hidden specialty. It can be used once to heal all the status conditions of a Pokémon.",
+        "legends-arceus": "A hidden gem found in Jubilife Village. This sweet treat can be fed to a Pokémon to cure any status conditions it may have."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/old-gateau.png",
     "unverified_historical_fields": [

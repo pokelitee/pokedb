@@ -15,7 +15,9 @@
     "category": "standard-balls",
     "effect": null,
     "short_effect": null,
-    "flavor_text": {},
+    "flavor_text": {
+        "legends-arceus": "A mysterious ball that provides a higher success rate for catching Pokémon than a standard Poké Ball."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/lagreat-ball.png",
     "unverified_historical_fields": [
         "fling_power",

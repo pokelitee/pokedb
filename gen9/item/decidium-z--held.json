@@ -16,7 +16,10 @@
     "category": "z-crystals",
     "effect": "Held: Allows Decidueye to upgrade Spirit Shackle into Sinister Arrow Raid.",
     "short_effect": "Held: Allows Decidueye to upgrade Spirit Shackle into Sinister Arrow Raid.",
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "This is a crystallized form of Z-Power. It upgrades Decidueye’s Spirit Shackle to a Z-Move.",
+        "legends-za": "This is a crystallized form of Z-Power. It upgrades Decidueye’s Spirit Shackle to a Z-Move."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/decidium-z--held.png",
     "unverified_historical_fields": []
 }

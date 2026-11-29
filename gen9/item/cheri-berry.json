@@ -18,7 +18,10 @@
     "category": "medicine",
     "effect": "Held in battle : When the holder is paralyzed, it consumes this item to cure the paralysis. Used on a party Pokémon : Cures paralysis.",
     "short_effect": "Held: Consumed when paralyzed to cure paralysis.",
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "If a Pokémon holds one of these Berries, it will be able to free itself from paralysis.",
+        "legends-za": "If a Pokémon holds one of these Berries, it will be able to free itself from paralysis."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/cheri-berry.png",
     "unverified_historical_fields": []
 }

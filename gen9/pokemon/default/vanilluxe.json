@@ -671,7 +671,9 @@
     "egg_groups": [
         "mineral"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "legends-za": "If both heads get angry simultaneously, this Pokémon expels a blizzard from its horn, burying everything in snow."
+    },
     "genus": "Snowstorm Pokémon",
     "generation": "generation-v",
     "evolution_chain": {

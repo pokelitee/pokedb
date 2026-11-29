@@ -16,7 +16,10 @@
     "category": "loot",
     "effect": "Can be used at a boutique for a 50% discount. Consumed once used.",
     "short_effect": "Can be used at a boutique for a 50% discount. Consumed once used.",
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "This special coupon allows you to buy items at a discount when you are shopping at a boutique.",
+        "legends-za": "This special coupon allows you to buy items at a discount when you are shopping at a boutique."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/discount-coupon.png",
     "unverified_historical_fields": []
 }

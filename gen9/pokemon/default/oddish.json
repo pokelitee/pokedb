@@ -506,7 +506,10 @@
     "egg_groups": [
         "plant"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet": "Its scientific name is Oddium wanderus. It is said to cover distances as far as 1,000 feet when night falls, walking on its two roots.",
+        "violet": "When it is woken by moonlight, it wanders about. But during the day, it stays still underground."
+    },
     "genus": "Weed Pokémon",
     "generation": "generation-i",
     "evolution_chain": {

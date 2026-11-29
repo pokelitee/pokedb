@@ -16,7 +16,9 @@
     "effect": "Teaches Bulk Up to a compatible Pokémon.",
     "short_effect": "Teaches Bulk Up to a compatible Pokémon. (Gen II: Rock Smash Gen I: Body Slam)",
     "flavor_text": {
-        "sword-shield": "The target is attacked with a powerful beam. The user can’t move on the next turn."
+        "sword-shield": "The target is attacked with a powerful beam. The user can’t move on the next turn.",
+        "brilliant-diamond-shining-pearl": "The user tenses its muscles to bulk up its body, raising both its Attack and Defense stats.",
+        "legends-arceus": "The target is attacked with a powerful beam. The user can’t move on the next turn."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/tm-normal.png",
     "unverified_historical_fields": [

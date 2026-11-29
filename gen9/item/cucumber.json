@@ -16,7 +16,10 @@
     "category": "sandwich-ingredients",
     "effect": null,
     "short_effect": null,
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "A tart and bitter ingredient. Using it together with rich- tasting ingredients in a sandwich will really make the most of a cucumber’s fresh-veggie aroma.",
+        "legends-za": "A tart and bitter ingredient. Using it together with rich- tasting ingredients in a sandwich will really make the most of a cucumber’s fresh-veggie aroma."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/cucumber.png",
     "unverified_historical_fields": []
 }

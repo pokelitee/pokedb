@@ -13,7 +13,8 @@
     "effect": "Teaches Dragon Pulse to a compatible Pokémon.",
     "short_effect": "Teaches Incinerate to a compatible Pokémon. (Gen IV: Dragon Pulse)",
     "flavor_text": {
-        "x-y": "The user attacks opposing Pokémon with fire. If a Pokémon is holding a certain item, such as a Berry, the item becomes burned up and unusable."
+        "x-y": "The user attacks opposing Pokémon with fire. If a Pokémon is holding a certain item, such as a Berry, the item becomes burned up and unusable.",
+        "omega-ruby-alpha-sapphire": "The user attacks opposing Pokémon with fire. If a Pokémon is holding a certain item, such as a Berry, the item becomes burned up and unusable."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/tm-normal.png",
     "unverified_historical_fields": [

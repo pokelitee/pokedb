@@ -19,7 +19,9 @@
     "effect": "Held: When the holder becomes Attracted, the Pokémon it is Attracted to becomes Attracted back.",
     "short_effect": "Held: Infatuates opposing Pokémon when holder is inflicted with infatuation.",
     "flavor_text": {
-        "sword-shield": "An item to be held by a Pokémon. If the holder becomes infatuated, the opposing Pokémon will be, too."
+        "sword-shield": "An item to be held by a Pokémon. If the holder becomes infatuated, the opposing Pokémon will be, too.",
+        "brilliant-diamond-shining-pearl": "An item to be held by a Pokémon. If the holder becomes infatuated, the opposing Pokémon will be, too.",
+        "legends-arceus": "An item to be held by a Pokémon. If the holder becomes infatuated, the opposing Pokémon will be, too."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/destiny-knot.png",
     "unverified_historical_fields": [

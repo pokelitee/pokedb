@@ -523,7 +523,10 @@
     "egg_groups": [
         "bug"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet": "They employ an electrically charged web to trap their prey. While it is immobilized by shock, they leisurely consume it.",
+        "violet": "When attacked, they create an electric barrier by spitting out many electrically charged threads."
+    },
     "genus": "EleSpider Pokémon",
     "generation": "generation-v",
     "evolution_chain": {

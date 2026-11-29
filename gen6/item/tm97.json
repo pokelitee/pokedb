@@ -13,7 +13,8 @@
     "effect": "Teaches a Pokémon TM97.",
     "short_effect": "Teaches a Pokémon TM97.",
     "flavor_text": {
-        "x-y": "The user releases a horrible aura imbued with dark thoughts. This may also make the target flinch."
+        "x-y": "The user releases a horrible aura imbued with dark thoughts. This may also make the target flinch.",
+        "omega-ruby-alpha-sapphire": "The user releases a horrible aura imbued with dark thoughts. This may also make the target flinch."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/tm-normal.png",
     "unverified_historical_fields": [

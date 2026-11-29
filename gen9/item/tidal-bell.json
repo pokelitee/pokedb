@@ -16,7 +16,10 @@
     "category": "plot-advancement",
     "effect": "May be given to the Kimono Girls to summon Lugia to the top of the Bell Tower.",
     "short_effect": "Allows Kimono-girls to summon Lugia.",
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "A very old-fashioned bell that makes a gentle ringing sound.",
+        "legends-za": "A very old-fashioned bell that makes a gentle ringing sound."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/tidal-bell.png",
     "unverified_historical_fields": []
 }

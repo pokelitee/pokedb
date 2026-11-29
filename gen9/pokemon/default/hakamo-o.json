@@ -607,7 +607,10 @@
     "egg_groups": [
         "dragon"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet": "It gets into fistfights so intense that the scales on its arms peel off. Bare arms are a sign of valiance.",
+        "violet": "It fires itself up by striking its scales with force as it dances. Its roar is a battle cry."
+    },
     "genus": "Scaly Pokémon",
     "generation": "generation-vii",
     "evolution_chain": {

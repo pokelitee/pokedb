@@ -12,7 +12,9 @@
     "category": "plot-advancement",
     "effect": "May be traded to Captain Stern for a Deep Sea Tooth or a Deep Sea Scale.",
     "short_effect": "Trade to Captain Stern for a DeepSeaTooth or DeepSeaScale.",
-    "flavor_text": {},
+    "flavor_text": {
+        "omega-ruby-alpha-sapphire": "A device found inside Sea Mauville."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/scanner.png",
     "unverified_historical_fields": [
         "fling_power",

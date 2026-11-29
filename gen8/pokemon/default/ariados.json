@@ -449,7 +449,10 @@
     "egg_groups": [
         "bug"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "brilliant-diamond": "It attaches silk to its prey and sets it free. Later, it tracks the silk to the prey and its friends.",
+        "shining-pearl": "It attaches silk to its prey and sets it free. Later, it tracks the silk to the prey and its friends."
+    },
     "genus": "Long Leg Pokémon",
     "generation": "generation-ii",
     "evolution_chain": {

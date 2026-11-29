@@ -16,7 +16,9 @@
     "effect": "Held: Prevents side effects of contact moves used on the holder.",
     "short_effect": "Held: Prevents side effects of contact moves used on the holder.",
     "flavor_text": {
-        "sword-shield": "An item to be held by a Pokémon. These pads protect the holder from effects caused by making direct contact with the target."
+        "sword-shield": "An item to be held by a Pokémon. These pads protect the holder from effects caused by making direct contact with the target.",
+        "brilliant-diamond-shining-pearl": "An item to be held by a Pokémon. These pads protect the holder from effects caused by making direct contact with the target.",
+        "legends-arceus": "An item to be held by a Pokémon. These pads protect the holder from effects caused by making direct contact with the target."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/protective-pads.png",
     "unverified_historical_fields": [

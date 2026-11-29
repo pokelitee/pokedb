@@ -13,7 +13,8 @@
     "effect": "Used to find Pokémon on the Super Rod list for an area, which are generally the best available there.",
     "short_effect": "Used to catch Pokémon in bodies of water.",
     "flavor_text": {
-        "x-y": "An awesome, high-tech fishing rod. Use it at any body of water to fish for wild aquatic Pokémon."
+        "x-y": "An awesome, high-tech fishing rod. Use it at any body of water to fish for wild aquatic Pokémon.",
+        "omega-ruby-alpha-sapphire": "An awesome, high-tech fishing rod. Use it at any body of water to fish for wild aquatic Pokémon."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/super-rod.png",
     "unverified_historical_fields": [

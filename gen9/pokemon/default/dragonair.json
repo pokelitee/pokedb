@@ -673,7 +673,11 @@
         "water1",
         "dragon"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet": "They say that if it emits an aura from its whole body, the weather will begin to change instantly.",
+        "violet": "It is called the divine Pokémon. When its entire body brightens slightly, the weather changes.",
+        "legends-za": "Its crystalline orbs appear to give this Pokémon the power to freely control the weather."
+    },
     "genus": "Dragon Pokémon",
     "generation": "generation-i",
     "evolution_chain": {

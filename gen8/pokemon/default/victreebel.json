@@ -423,7 +423,10 @@
     "egg_groups": [
         "plant"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "brilliant-diamond": "In its mouth, it pools a fragrant nectar-like fluid. The fluid is really an acid that dissolves anything.",
+        "shining-pearl": "In its mouth, it pools a fragrant nectar-like fluid. The fluid is really an acid that dissolves anything."
+    },
     "genus": "Flycatcher Pokémon",
     "generation": "generation-i",
     "evolution_chain": {

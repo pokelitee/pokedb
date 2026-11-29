@@ -476,7 +476,10 @@
         "fairy",
         "indeterminate"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "brilliant-diamond": "Its appearance changes with the weather. Recently, its molecules were found to be just like water.",
+        "shining-pearl": "Its appearance changes with the weather. Recently, its molecules were found to be just like water."
+    },
     "genus": "Weather Pokémon",
     "generation": "generation-iii",
     "evolution_chain": {

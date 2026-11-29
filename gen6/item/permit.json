@@ -13,7 +13,8 @@
     "effect": null,
     "short_effect": "Grants access to the Nature Preserve.",
     "flavor_text": {
-        "x-y": "A permit that is needed to enter the Nature Preserve. Not many know about it."
+        "x-y": "A permit that is needed to enter the Nature Preserve. Not many know about it.",
+        "omega-ruby-alpha-sapphire": "A permit that is needed to enter the Nature Preserve. Not many know about it."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/permit.png",
     "unverified_historical_fields": [

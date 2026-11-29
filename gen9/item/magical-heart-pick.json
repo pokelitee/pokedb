@@ -16,7 +16,10 @@
     "category": "picnic",
     "effect": null,
     "short_effect": null,
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "A pick shaped after a magic wand. Perhaps the real magic is the food maker’s wish for a delicious dish.",
+        "legends-za": "A pick shaped after a magic wand. Perhaps the real magic is the food maker’s wish for a delicious dish."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/magical-heart-pick.png",
     "unverified_historical_fields": []
 }

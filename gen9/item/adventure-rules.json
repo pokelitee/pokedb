@@ -16,7 +16,10 @@
     "category": "gameplay",
     "effect": "Contains basic gameplay information.",
     "short_effect": "Contains basic gameplay information.",
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "A mysterious and convenient notebook that contains all the advice a Trainer receives out on an adventure.",
+        "legends-za": "A mysterious and convenient notebook that contains all the advice a Trainer receives out on an adventure."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/adventure-rules.png",
     "unverified_historical_fields": []
 }

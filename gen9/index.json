@@ -11,39 +11,7 @@
             "variant"
         ],
         "resource_provenance": {
-            "pokemon": {
-                "version": "2.0.0",
-                "commit": "209329c4fab81432104d2c293442d5fd7a819a06",
-                "dependencies": {
-                    "requests": "2.34.2",
-                    "tqdm": "4.70.1"
-                }
-            },
-            "cosmetic": {
-                "version": "2.0.0",
-                "commit": "209329c4fab81432104d2c293442d5fd7a819a06",
-                "dependencies": {
-                    "requests": "2.34.2",
-                    "tqdm": "4.70.1"
-                }
-            },
-            "transformation": {
-                "version": "2.0.0",
-                "commit": "209329c4fab81432104d2c293442d5fd7a819a06",
-                "dependencies": {
-                    "requests": "2.34.2",
-                    "tqdm": "4.70.1"
-                }
-            },
             "variant": {
-                "version": "2.0.0",
-                "commit": "209329c4fab81432104d2c293442d5fd7a819a06",
-                "dependencies": {
-                    "requests": "2.34.2",
-                    "tqdm": "4.70.1"
-                }
-            },
-            "move": {
                 "version": "2.0.0",
                 "commit": "209329c4fab81432104d2c293442d5fd7a819a06",
                 "dependencies": {
@@ -59,7 +27,39 @@
                     "tqdm": "4.70.1"
                 }
             },
+            "pokemon": {
+                "version": "2.0.0",
+                "commit": "209329c4fab81432104d2c293442d5fd7a819a06",
+                "dependencies": {
+                    "requests": "2.34.2",
+                    "tqdm": "4.70.1"
+                }
+            },
             "item": {
+                "version": "2.0.0",
+                "commit": "209329c4fab81432104d2c293442d5fd7a819a06",
+                "dependencies": {
+                    "requests": "2.34.2",
+                    "tqdm": "4.70.1"
+                }
+            },
+            "transformation": {
+                "version": "2.0.0",
+                "commit": "209329c4fab81432104d2c293442d5fd7a819a06",
+                "dependencies": {
+                    "requests": "2.34.2",
+                    "tqdm": "4.70.1"
+                }
+            },
+            "cosmetic": {
+                "version": "2.0.0",
+                "commit": "209329c4fab81432104d2c293442d5fd7a819a06",
+                "dependencies": {
+                    "requests": "2.34.2",
+                    "tqdm": "4.70.1"
+                }
+            },
+            "move": {
                 "version": "2.0.0",
                 "commit": "209329c4fab81432104d2c293442d5fd7a819a06",
                 "dependencies": {
@@ -68,7 +68,7 @@
                 }
             }
         },
-        "content_sha256": "6ee5e6e9f83c19547d4b208522ee9f4fa0017168a84d74e28e02ba36d4e10ed5",
+        "content_sha256": "55d461dbb63f420b22502e702407e0f631932ba10f673045efbcc2c474b3fea8",
         "source": "pokeapi",
         "api_base_url": "https://pokeapi.co/api/v2/",
         "is_historical": false,
@@ -92,7 +92,7 @@
             "the-teal-mask-violet",
             "violet"
         ],
-        "created_at": "2026-11-22T06:18:22.467708+00:00",
+        "created_at": "2026-11-29T06:57:32.986889+00:00",
         "counts": {
             "ability": 374,
             "move": 938,

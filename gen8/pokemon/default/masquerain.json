@@ -498,7 +498,10 @@
         "water1",
         "bug"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "brilliant-diamond": "Its antennae have eye patterns on them. Its four wings enable it to hover and fly in any direction.",
+        "shining-pearl": "Its antennae have eye patterns on them. Its four wings enable it to hover and fly in any direction."
+    },
     "genus": "Eyeball Pokémon",
     "generation": "generation-iii",
     "evolution_chain": {

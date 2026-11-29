@@ -160,7 +160,9 @@
     "egg_groups": [
         "mineral"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "legends-za": "Consuming garbage makes new kinds of poison gases and liquids inside their bodies."
+    },
     "genus": "Trash Heap Pokémon",
     "generation": "generation-v",
     "evolution_chain": {

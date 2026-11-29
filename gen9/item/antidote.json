@@ -22,7 +22,10 @@
     "category": "status-cures",
     "effect": "Used on a party Pokémon : Cures poison.",
     "short_effect": "Cures poison.",
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "A spray-type medicine for treating poisoning. It can be used to lift the effects of being poisoned from a Pokémon.",
+        "legends-za": "A spray-type medicine for treating poisoning. It can be used to lift the effects of being poisoned from a Pokémon."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/antidote.png",
     "unverified_historical_fields": []
 }

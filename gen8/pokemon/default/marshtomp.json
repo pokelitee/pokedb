@@ -652,7 +652,10 @@
         "monster",
         "water1"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "brilliant-diamond": "Its sturdy legs give it sure footing, even in mud. It burrows into dirt to sleep.",
+        "shining-pearl": "Its sturdy legs give it sure footing, even in mud. It burrows into dirt to sleep."
+    },
     "genus": "Mud Fish Pokémon",
     "generation": "generation-iii",
     "evolution_chain": {

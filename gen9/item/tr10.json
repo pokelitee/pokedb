@@ -16,7 +16,10 @@
     "category": "all-machines",
     "effect": null,
     "short_effect": null,
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "The user sets off an earthquake that strikes every Pokémon around it.",
+        "legends-za": "The user sets off an earthquake that strikes every Pokémon around it."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/tr10.png",
     "unverified_historical_fields": []
 }

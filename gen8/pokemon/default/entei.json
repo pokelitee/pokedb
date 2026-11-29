@@ -646,7 +646,10 @@
     "egg_groups": [
         "no-eggs"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "brilliant-diamond": "It is said that when it roars, a volcano erupts somewhere around the globe.",
+        "shining-pearl": "It is said that when it roars, a volcano erupts somewhere around the globe."
+    },
     "genus": "Volcano Pokémon",
     "generation": "generation-ii",
     "evolution_chain": {

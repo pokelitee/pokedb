@@ -595,7 +595,10 @@
     "egg_groups": [
         "ground"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet": "It searches for food by digging into the ground with its snout. Even frozen ground doesn’t give it any trouble.",
+        "violet": "It rubs its snout against the ground, digging through the soil as it searches for food. Sometimes it digs up hot springs."
+    },
     "genus": "Pig Pokémon",
     "generation": "generation-ii",
     "evolution_chain": {

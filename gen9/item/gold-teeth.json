@@ -16,7 +16,10 @@
     "category": "plot-advancement",
     "effect": "The Safari Zone warden’s teeth, to be returned to him for HM04.",
     "short_effect": "The Safari Zone Warden’s dentures. Trade for HM04 (Strength).",
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "A set of golden false teeth lost by the Safari Zone’s warden. They make his smile sparkle.",
+        "legends-za": "A set of golden false teeth lost by the Safari Zone’s warden. They make his smile sparkle."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/gold-teeth.png",
     "unverified_historical_fields": []
 }

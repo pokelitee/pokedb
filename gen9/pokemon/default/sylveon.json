@@ -1132,7 +1132,11 @@
     "egg_groups": [
         "ground"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet": "This Pokémon uses its ribbonlike feelers to send a soothing aura into its opponents, erasing their hostility.",
+        "violet": "Sylveon cuts an elegant figure as it dances lightly around, feelers fluttering, but its piercing moves aim straight for its opponents’ weak spots.",
+        "legends-za": "It wraps its ribbonlike feelers around the arm of its beloved Trainer and walks with them."
+    },
     "genus": "Intertwining Pokémon",
     "generation": "generation-vi",
     "evolution_chain": {

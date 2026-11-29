@@ -16,7 +16,9 @@
     "effect": null,
     "short_effect": null,
     "flavor_text": {
-        "sword-shield": "A powerful low kick that makes the target fall over. The heavier the target, the greater the move’s power."
+        "sword-shield": "A powerful low kick that makes the target fall over. The heavier the target, the greater the move’s power.",
+        "brilliant-diamond-shining-pearl": "A powerful low kick that makes the target fall over. The heavier the target, the greater the move’s power.",
+        "legends-arceus": "A powerful low kick that makes the target fall over. The heavier the target, the greater the move’s power."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/tr07.png",
     "unverified_historical_fields": [

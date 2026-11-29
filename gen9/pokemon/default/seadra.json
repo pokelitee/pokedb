@@ -485,7 +485,10 @@
         "water1",
         "dragon"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet": "The male raises the young. If it is approached while caring for young, it will use its toxic spines to fend off the intruder.",
+        "violet": "Its fin tips leak poison. Its fins and bones are highly valued as ingredients in herbal medicine."
+    },
     "genus": "Dragon Pokémon",
     "generation": "generation-i",
     "evolution_chain": {

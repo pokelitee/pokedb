@@ -536,7 +536,10 @@
     "egg_groups": [
         "ground"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "brilliant-diamond": "Its heart beats at 10 times its previous rate, so it cannot sit still for even a moment.",
+        "shining-pearl": "Its heart beats at 10 times its previous rate, so it cannot sit still for even a moment."
+    },
     "genus": "Wild Monkey Pokémon",
     "generation": "generation-iii",
     "evolution_chain": {

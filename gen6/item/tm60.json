@@ -13,7 +13,8 @@
     "effect": "Teaches Drain Punch to a compatible Pokémon.",
     "short_effect": "Teaches Quash to a compatible Pokémon. (Gen IV: Drain Punch)",
     "flavor_text": {
-        "x-y": "The user suppresses the target and makes its move go last."
+        "x-y": "The user suppresses the target and makes its move go last.",
+        "omega-ruby-alpha-sapphire": "The user suppresses the target and makes its move go last."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/tm-normal.png",
     "unverified_historical_fields": [

@@ -16,7 +16,9 @@
     "effect": "Held: Changes Silvally to its Grass form. Changes Multi-Attack’s type to Grass.",
     "short_effect": "Held: Changes Silvally to its Grass form. Changes Multi-Attack’s type to Grass.",
     "flavor_text": {
-        "sword-shield": "A memory disc that contains Grass-type data. It changes the type of the holder if held by a certain species of Pokémon."
+        "sword-shield": "A memory disc that contains Grass-type data. It changes the type of the holder if held by a certain species of Pokémon.",
+        "brilliant-diamond-shining-pearl": "A memory disc that contains Grass-type data. It changes the type of the holder if held by a certain species of Pokémon.",
+        "legends-arceus": "A memory disc that contains Grass-type data. It changes the type of the holder if held by a certain species of Pokémon."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/grass-memory.png",
     "unverified_historical_fields": [

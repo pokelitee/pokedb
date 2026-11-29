@@ -16,7 +16,10 @@
     "category": "held-items",
     "effect": "Held: When the holder changes the Terrain (whether by move or ability), it will last 8 turns instead of 5.",
     "short_effect": "Held: Extends the holder’s Terrain effects to 8 turns.",
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "An item to be held by a Pokémon. It extends the duration of terrain caused by the holder’s move or Ability.",
+        "legends-za": "An item to be held by a Pokémon. It extends the duration of terrain caused by the holder’s move or Ability."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/terrain-extender.png",
     "unverified_historical_fields": []
 }

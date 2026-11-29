@@ -16,7 +16,10 @@
     "category": "plot-advancement",
     "effect": "Trade for a Sun Stone in X and Y, or Pidgeotite in Omega Ruby and Alpha Sapphire.",
     "short_effect": "Trade for a Sun Stone in X and Y, or Pidgeotite in Omega Ruby and Alpha Sapphire.",
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "A rather curious stone that might appear valuable to some. It’s all in the eye of the beholder.",
+        "legends-za": "A rather curious stone that might appear valuable to some. It’s all in the eye of the beholder."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/intriguing-stone.png",
     "unverified_historical_fields": []
 }

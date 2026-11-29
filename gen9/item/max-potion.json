@@ -22,7 +22,10 @@
     "category": "healing",
     "effect": "Used on a party Pokémon : Restores HP to full.",
     "short_effect": "Restores HP to full.",
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "A spray-type medicine for treating wounds. It can be used to fully restore the max HP of a Pokémon.",
+        "legends-za": "A spray-type medicine for treating wounds. It can be used to fully restore the max HP of a Pokémon."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/max-potion.png",
     "unverified_historical_fields": []
 }

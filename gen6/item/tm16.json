@@ -13,7 +13,8 @@
     "effect": "Teaches Light Screen to a compatible Pokémon.",
     "short_effect": "Teaches Light Screen to a compatible Pokémon. (Gen II: Icy Wind Gen I: Pay Day)",
     "flavor_text": {
-        "x-y": "A wondrous wall of light is put up to reduce damage from special attacks for five turns."
+        "x-y": "A wondrous wall of light is put up to reduce damage from special attacks for five turns.",
+        "omega-ruby-alpha-sapphire": "A wondrous wall of light is put up to reduce damage from special attacks for five turns."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/tm-normal.png",
     "unverified_historical_fields": [

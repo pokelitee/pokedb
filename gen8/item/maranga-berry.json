@@ -16,7 +16,9 @@
     "effect": "Held: When the holder is hit by a special move, increases its Special Defense by one stage.",
     "short_effect": "Held: When the holder is hit by a special move, increases its Special Defense by one stage.",
     "flavor_text": {
-        "sword-shield": "If held by a Pokémon, this Berry will increase the holder’s Sp. Def if it’s hit with a special move."
+        "sword-shield": "If held by a Pokémon, this Berry will increase the holder’s Sp. Def if it’s hit with a special move.",
+        "brilliant-diamond-shining-pearl": "If held by a Pokémon, this Berry will increase the holder’s Sp. Def if it’s hit with a special move.",
+        "legends-arceus": "If held by a Pokémon, this Berry will increase the holder’s Sp. Def if it’s hit with a special move."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/maranga-berry.png",
     "unverified_historical_fields": [

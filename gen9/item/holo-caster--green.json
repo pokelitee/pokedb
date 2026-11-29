@@ -16,7 +16,10 @@
     "category": "unused",
     "effect": "XXX new effect for holo-caster--green",
     "short_effect": "XXX new effect for holo-caster--green",
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "A device that allows you to view the hologram clips you have received at any time.",
+        "legends-za": "A device that allows you to view the hologram clips you have received at any time."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/holo-caster--green.png",
     "unverified_historical_fields": []
 }

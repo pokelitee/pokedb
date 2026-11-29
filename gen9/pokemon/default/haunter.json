@@ -776,7 +776,11 @@
     "egg_groups": [
         "indeterminate"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet": "It likes to lurk in the dark and tap shoulders with a gaseous hand. Its touch causes endless shuddering.",
+        "violet": "In total darkness, where nothing is visible, Haunter lurks, silently stalking its next victim.",
+        "legends-za": "It licks with its gaseous tongue to steal its victim’s life force. It lurks in darkness, waiting for prey."
+    },
     "genus": "Gas Pokémon",
     "generation": "generation-i",
     "evolution_chain": {

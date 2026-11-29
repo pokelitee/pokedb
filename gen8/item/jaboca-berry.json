@@ -18,7 +18,9 @@
     "effect": "Held in battle : When the holder takes physical damage, it consumes this item to damage the attacking Pokémon for 1/8 its max HP.",
     "short_effect": "Held: Consumed to deal 1/8 attacker’s max HP when holder is struck by a physical attack.",
     "flavor_text": {
-        "sword-shield": "A Berry to be consumed by Pokémon. If a physical attack hits the Pokémon holding it, the attacker will also be hurt."
+        "sword-shield": "A Berry to be consumed by Pokémon. If a physical attack hits the Pokémon holding it, the attacker will also be hurt.",
+        "brilliant-diamond-shining-pearl": "A Berry to be consumed by Pokémon. If a physical attack hits the Pokémon holding it, the attacker will also be hurt.",
+        "legends-arceus": "A Berry to be consumed by Pokémon. If a physical attack hits the Pokémon holding it, the attacker will also be hurt."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/jaboca-berry.png",
     "unverified_historical_fields": [

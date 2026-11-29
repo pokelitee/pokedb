@@ -16,7 +16,9 @@
     "effect": "Used by trainer on a Shaymin : Changes the target Shaymin from Land Forme to Sky Forme. This item cannot be used on a frozen Shaymin or at night. Sky Forme Shaymin will revert to Land Forme overnight, when frozen, and upon entering a link battle. This item must be used again to change it back.",
     "short_effect": "Changes an unfrozen Shaymin to Sky Forme in the day.",
     "flavor_text": {
-        "sword-shield": "A flower sometimes bundled in bouquets to convey gratitude on special occasions, such as birthdays."
+        "sword-shield": "A flower sometimes bundled in bouquets to convey gratitude on special occasions, such as birthdays.",
+        "brilliant-diamond-shining-pearl": "A flower sometimes bundled in bouquets to convey gratitude on special occasions, such as birthdays.",
+        "legends-arceus": "A flower sometimes bundled in bouquets to convey gratitude on special occasions, such as birthdays or anniversaries."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/gracidea.png",
     "unverified_historical_fields": [

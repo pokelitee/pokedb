@@ -630,7 +630,11 @@
     "egg_groups": [
         "ground"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet": "Until recently, people living in the mountains would ride on the backs of these Pokémon to traverse the mountain paths.",
+        "violet": "As long as it has sunlight and water, Skiddo can make energy with the leaves on its body, allowing it to live on rocky mountains barren of food.",
+        "legends-za": "If it has sunshine and water, it doesn’t need to eat, because it can generate energy from the leaves on its back."
+    },
     "genus": "Mount Pokémon",
     "generation": "generation-vi",
     "evolution_chain": {

@@ -16,7 +16,10 @@
     "category": "sandwich-ingredients",
     "effect": null,
     "short_effect": null,
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "A condiment that packs a very tart punch yet pairs well with various ingredients.",
+        "legends-za": "A condiment that packs a very tart punch yet pairs well with various ingredients."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/mayonnaise.png",
     "unverified_historical_fields": []
 }

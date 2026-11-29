@@ -471,7 +471,10 @@
     "egg_groups": [
         "plant"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet": "Fomantis hates having its naps interrupted. It fires off beams using energy it gathers by bathing in the sun.",
+        "violet": "Many Trainers give their Fomantis their own flowerpots so they can sunbathe in peace and quiet."
+    },
     "genus": "Sickle Grass Pokémon",
     "generation": "generation-vii",
     "evolution_chain": {

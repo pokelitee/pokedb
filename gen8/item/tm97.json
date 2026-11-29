@@ -16,7 +16,9 @@
     "effect": "Teaches a Pokémon TM97.",
     "short_effect": "Teaches a Pokémon TM97.",
     "flavor_text": {
-        "sword-shield": "The user swings its body around violently to inflict damage on everything in its vicinity."
+        "sword-shield": "The user swings its body around violently to inflict damage on everything in its vicinity.",
+        "brilliant-diamond-shining-pearl": "The user swings its body around violently to inflict damage on everything in its vicinity.",
+        "legends-arceus": "The user swings its body around violently to inflict damage on everything in its vicinity."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/tm-normal.png",
     "unverified_historical_fields": [

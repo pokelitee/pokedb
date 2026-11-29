@@ -16,7 +16,10 @@
     "category": "sandwich-ingredients",
     "effect": null,
     "short_effect": null,
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "A very salty ingredient—and that very saltiness is what makes it such a nice companion to veggies.",
+        "legends-za": "A very salty ingredient—and that very saltiness is what makes it such a nice companion to veggies."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/ham.png",
     "unverified_historical_fields": []
 }

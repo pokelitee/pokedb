@@ -16,7 +16,9 @@
     "effect": null,
     "short_effect": null,
     "flavor_text": {
-        "sword-shield": "While it is asleep, the user randomly uses one of the moves it knows."
+        "sword-shield": "While it is asleep, the user randomly uses one of the moves it knows.",
+        "brilliant-diamond-shining-pearl": "While it is asleep, the user randomly uses one of the moves it knows.",
+        "legends-arceus": "While it is asleep, the user randomly uses one of the moves it knows."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/tr27.png",
     "unverified_historical_fields": [

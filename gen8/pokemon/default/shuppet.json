@@ -506,7 +506,10 @@
     "egg_groups": [
         "indeterminate"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "brilliant-diamond": "They love vengeful emotions and hang in rows under the eaves of houses where vengeful people live.",
+        "shining-pearl": "They love vengeful emotions and hang in rows under the eaves of houses where vengeful people live."
+    },
     "genus": "Puppet Pokémon",
     "generation": "generation-iii",
     "evolution_chain": {

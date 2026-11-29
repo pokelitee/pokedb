@@ -639,7 +639,10 @@
         "bug",
         "dragon"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet": "Rather than using its underdeveloped wings for flight, it rubs them together, emitting ultrasonic waves to attack its enemies.",
+        "violet": "It generates ultrasonic waves by vigorously vibrating its wings. After making its prey faint, it dissolves the prey with its digestive juices."
+    },
     "genus": "Vibration Pokémon",
     "generation": "generation-iii",
     "evolution_chain": {

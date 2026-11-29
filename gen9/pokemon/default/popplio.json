@@ -513,7 +513,10 @@
         "water1",
         "ground"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet": "This Pokémon can control balloons made of water. It practices diligently so it can learn to make big balloons.",
+        "violet": "The balloons it inflates with its nose grow larger and larger as it practices day by day."
+    },
     "genus": "Sea Lion Pokémon",
     "generation": "generation-vii",
     "evolution_chain": {

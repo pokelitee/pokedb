@@ -16,7 +16,9 @@
     "effect": "Teaches a Pokémon TM99.",
     "short_effect": "Teaches a Pokémon TM99.",
     "flavor_text": {
-        "sword-shield": "The user swings its tough tail wildly and attacks opposing Pokémon. This also lowers their Attack stats."
+        "sword-shield": "The user swings its tough tail wildly and attacks opposing Pokémon. This also lowers their Attack stats.",
+        "brilliant-diamond-shining-pearl": "The user swings its tough tail wildly and attacks opposing Pokémon. This also lowers their Attack stats.",
+        "legends-arceus": "The user swings its tough tail wildly and attacks opposing Pokémon. This also lowers their Attack stats."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/tm-normal.png",
     "unverified_historical_fields": [

@@ -16,7 +16,10 @@
     "category": "plot-advancement",
     "effect": "One of three coupons needed to receive a Pokétch.",
     "short_effect": "The last of three tickets used to obtain a Pokétch.",
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "A coupon to be exchanged for a Pokémon Watch— Pokétch for short. Three coupons are needed.",
+        "legends-za": "A coupon to be exchanged for a Pokémon Watch— Pokétch for short. Three coupons are needed."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/coupon-3.png",
     "unverified_historical_fields": []
 }

@@ -18,7 +18,9 @@
     "effect": "Used on a party Pokémon : Evolves a Clefairy into Clefable, a Jigglypuff into Wigglytuff, a Munna into Musharna, a Nidorina into Nidoqueen, a Nidorino into Nidoking, or a Skitty into Delcatty.",
     "short_effect": "Evolves a Clefairy into Clefable, a Jigglypuff into Wigglytuff, a Munna into Musharna, a Nidorina into Nidoqueen, a Nidorino into Nidoking, or a Skitty into Delcatty.",
     "flavor_text": {
-        "sword-shield": "A peculiar stone that can make certain species of Pokémon evolve. It is as black as the night sky."
+        "sword-shield": "A peculiar stone that can make certain species of Pokémon evolve. It is as black as the night sky.",
+        "brilliant-diamond-shining-pearl": "A peculiar stone that can make certain species of Pokémon evolve. It is as black as the night sky.",
+        "legends-arceus": "A peculiar stone that can make certain species of Pokémon evolve. It is dark like the night sky."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/moon-stone.png",
     "unverified_historical_fields": [

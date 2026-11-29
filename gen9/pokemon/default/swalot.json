@@ -779,7 +779,10 @@
     "egg_groups": [
         "indeterminate"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet": "It gulps anything that fits in its mouth. Its special enzymes can dissolve anything.",
+        "violet": "It can swallow a tire whole in one gulp. It secretes a horribly toxic fluid from the pores on its body."
+    },
     "genus": "Poison Bag Pokémon",
     "generation": "generation-iii",
     "evolution_chain": {

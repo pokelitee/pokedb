@@ -16,7 +16,10 @@
     "category": "gameplay",
     "effect": "Worn during Pokémon Contests.",
     "short_effect": "Worn during Pokémon Contests.",
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "A very cool suit to be worn during the Contest Spectacular.",
+        "legends-za": "A very cool suit to be worn during the Contest Spectacular."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/contest-costume--jacket.png",
     "unverified_historical_fields": []
 }

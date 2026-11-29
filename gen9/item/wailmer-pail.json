@@ -16,7 +16,10 @@
     "category": "gameplay",
     "effect": "Waters Berry plants.",
     "short_effect": "Used to water berries.",
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "A watering can shaped like a Wailmer. It helps promote the healthy growth of any Berries planted in soil.",
+        "legends-za": "A watering can shaped like a Wailmer. It helps promote the healthy growth of any Berries planted in soil."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/wailmer-pail.png",
     "unverified_historical_fields": []
 }

@@ -22,7 +22,10 @@
     "category": "healing",
     "effect": "Used on a party Pokémon : Restores 50 HP. Decreases happiness by 5/5/10.",
     "short_effect": "Restores 50 HP, but lowers happiness.",
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "A very bitter medicinal powder. It can be used to restore 60 HP to a Pokémon.",
+        "legends-za": "A very bitter medicinal powder. It can be used to restore 60 HP to a Pokémon."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/energy-powder.png",
     "unverified_historical_fields": []
 }

@@ -468,7 +468,9 @@
     "egg_groups": [
         "no-eggs"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "legends-za": "Diancie is a spontaneous mutation of Carbink. Its pink, glimmering body is said to be the loveliest sight in the whole world."
+    },
     "genus": "Jewel Pokémon",
     "generation": "generation-vi",
     "evolution_chain": {

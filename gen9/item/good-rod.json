@@ -16,7 +16,10 @@
     "category": "gameplay",
     "effect": "Used to find Pokémon on the Good Rod list for an area, which are generally mediocre.",
     "short_effect": "Used to catch Pokémon in bodies of water.",
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "A new, good-quality fishing rod. Use it at bodies of water to fish for Pokémon.",
+        "legends-za": "A new, good-quality fishing rod. Use it at bodies of water to fish for Pokémon."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/good-rod.png",
     "unverified_historical_fields": []
 }

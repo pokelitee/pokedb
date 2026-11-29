@@ -16,7 +16,9 @@
     "effect": "XXX new effect for left-poke-ball",
     "short_effect": "XXX new effect for left-poke-ball",
     "flavor_text": {
-        "sword-shield": "A Poké Ball with a Pokémon that lost its Trainer inside. It seems to be from Ula’ula Island."
+        "sword-shield": "A Poké Ball with a Pokémon that lost its Trainer inside. It seems to be from Ula’ula Island.",
+        "brilliant-diamond-shining-pearl": "A Poké Ball with a Pokémon that lost its Trainer inside. It seems to be from Ula’ula Island.",
+        "legends-arceus": "A Poké Ball with a Pokémon that lost its Trainer inside. It seems to be from Ula’ula Island."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/left-poke-ball.png",
     "unverified_historical_fields": [

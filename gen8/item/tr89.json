@@ -16,7 +16,9 @@
     "effect": null,
     "short_effect": null,
     "flavor_text": {
-        "sword-shield": "The user attacks by wrapping its opponent in a fierce wind that flies up into the sky. This may also confuse the target."
+        "sword-shield": "The user attacks by wrapping its opponent in a fierce wind that flies up into the sky. This may also confuse the target.",
+        "brilliant-diamond-shining-pearl": "The user attacks by wrapping its opponent in a fierce wind that flies up into the sky. This may also confuse the target.",
+        "legends-arceus": "The user attacks by wrapping its opponent in a fierce wind that flies up into the sky. This may also confuse the target."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/tr89.png",
     "unverified_historical_fields": [

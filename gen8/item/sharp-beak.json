@@ -19,7 +19,9 @@
     "effect": "Held: Increases the power of the holder’s Flying moves by 20%.",
     "short_effect": "Held: Flying-Type moves from holder do 20% more damage.",
     "flavor_text": {
-        "sword-shield": "An item to be held by a Pokémon. It’s a long, sharp beak that boosts the power of Flying-type moves."
+        "sword-shield": "An item to be held by a Pokémon. It’s a long, sharp beak that boosts the power of Flying-type moves.",
+        "brilliant-diamond-shining-pearl": "An item to be held by a Pokémon. It’s a long, sharp beak that boosts the power of Flying-type moves.",
+        "legends-arceus": "An item to be held by a Pokémon. It’s a long, sharp beak that boosts the power of Flying-type moves."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/sharp-beak.png",
     "unverified_historical_fields": [

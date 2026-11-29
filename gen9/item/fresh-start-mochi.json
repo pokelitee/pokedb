@@ -16,7 +16,10 @@
     "category": "vitamins",
     "effect": null,
     "short_effect": null,
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "A mochi cake with Berries kneaded into its dough. It causes a Pokémon to lose all its base points.",
+        "legends-za": "A mochi cake with Berries kneaded into its dough. It causes a Pokémon to lose all its base points."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/fresh-start-mochi.png",
     "unverified_historical_fields": []
 }

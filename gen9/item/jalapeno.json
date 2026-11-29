@@ -16,7 +16,10 @@
     "category": "sandwich-ingredients",
     "effect": null,
     "short_effect": null,
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "A very spicy ingredient—so spicy as to leave no room for ambivalence about it. You either like it or you don’t.",
+        "legends-za": "A very spicy ingredient—so spicy as to leave no room for ambivalence about it. You either like it or you don’t."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/jalapeno.png",
     "unverified_historical_fields": []
 }

@@ -16,7 +16,9 @@
     "effect": null,
     "short_effect": null,
     "flavor_text": {
-        "sword-shield": "A wicked thunderbolt is dropped on the target to inflict damage. This may also leave the target with paralysis."
+        "sword-shield": "A wicked thunderbolt is dropped on the target to inflict damage. This may also leave the target with paralysis.",
+        "brilliant-diamond-shining-pearl": "A wicked thunderbolt is dropped on the target to inflict damage. This may also leave the target with paralysis.",
+        "legends-arceus": "A wicked thunderbolt is dropped on the target to inflict damage. This may also leave the target with paralysis."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/tr09.png",
     "unverified_historical_fields": [

@@ -383,7 +383,9 @@
     "egg_groups": [
         "flying"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "legends-za": "This Pokémon has a sprawling territory and will fiercely peck at any intruder."
+    },
     "genus": "Bird Pokémon",
     "generation": "generation-i",
     "evolution_chain": {

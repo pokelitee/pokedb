@@ -16,7 +16,9 @@
     "effect": "XXX new effect for buginium-z--bag",
     "short_effect": "XXX new effect for buginium-z--bag",
     "flavor_text": {
-        "sword-shield": "It converts Z-Power into crystals that upgrade Bug-type moves to Bug-type Z-Moves."
+        "sword-shield": "It converts Z-Power into crystals that upgrade Bug-type moves to Bug-type Z-Moves.",
+        "brilliant-diamond-shining-pearl": "It converts Z-Power into crystals that upgrade Bug-type moves to Bug-type Z-Moves.",
+        "legends-arceus": "It converts Z-Power into crystals that upgrade Bug-type moves to Bug-type Z-Moves."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/buginium-z--bag.png",
     "unverified_historical_fields": [

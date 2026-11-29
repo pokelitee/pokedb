@@ -18,7 +18,9 @@
     "effect": "Held in battle : When the holder is burned, it consumes this item to cure the burn. Used on a party Pokémon : Cures a burn.",
     "short_effect": "Held: Consumed when burned to cure a burn.",
     "flavor_text": {
-        "sword-shield": "A Berry to be consumed by Pokémon. If a Pokémon holds one, it can recover from a burn on its own in battle."
+        "sword-shield": "A Berry to be consumed by Pokémon. If a Pokémon holds one, it can recover from a burn on its own in battle.",
+        "brilliant-diamond-shining-pearl": "A Berry to be consumed by Pokémon. If a Pokémon holds one, it can recover from a burn on its own in battle.",
+        "legends-arceus": "A Berry that can be fed to a Pokémon to cure its burn. You can also throw this Berry near wild Pokémon to draw their attention."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/rawst-berry.png",
     "unverified_historical_fields": [

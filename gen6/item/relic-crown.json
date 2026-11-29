@@ -13,7 +13,8 @@
     "effect": "Cult vendor trash.",
     "short_effect": "Sell to Villa Owner for 300000 Pokédollars.",
     "flavor_text": {
-        "x-y": "A heavy crown made by an ancient civilization about 3,000 years ago."
+        "x-y": "A heavy crown made by an ancient civilization about 3,000 years ago.",
+        "omega-ruby-alpha-sapphire": "A heavy crown made by an ancient civilization about 3,000 years ago."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/relic-crown.png",
     "unverified_historical_fields": [

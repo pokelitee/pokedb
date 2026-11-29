@@ -439,7 +439,9 @@
     "egg_groups": [
         "monster"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "legends-za": "It loves iron ore. Groups of them fight for territory by bashing one another with their steel bodies."
+    },
     "genus": "Iron Armor Pokémon",
     "generation": "generation-iii",
     "evolution_chain": {

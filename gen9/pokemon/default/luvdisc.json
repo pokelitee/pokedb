@@ -485,7 +485,10 @@
     "egg_groups": [
         "water2"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet": "Its heart-shaped body makes it popular. In some places, you would give a Luvdisc to someone you love.",
+        "violet": "During the spawning season, countless Luvdisc congregate at coral reefs, turning the waters pink."
+    },
     "genus": "Rendezvous Pokémon",
     "generation": "generation-iii",
     "evolution_chain": {

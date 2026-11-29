@@ -19,7 +19,8 @@
     "effect": "Used on a party Pokémon : Restores 100 HP.",
     "short_effect": "Restores 100 HP.",
     "flavor_text": {
-        "x-y": "A bottle of highly nutritious milk. When consumed, it restores 100 HP to an injured Pokémon."
+        "x-y": "A bottle of highly nutritious milk. When consumed, it restores 100 HP to an injured Pokémon.",
+        "omega-ruby-alpha-sapphire": "A bottle of highly nutritious milk. When consumed, it restores 100 HP to an injured Pokémon."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/moomoo-milk.png",
     "unverified_historical_fields": [

@@ -620,7 +620,11 @@
     "egg_groups": [
         "dragon"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet": "The cells within its shell transform with explosive speed, preparing it for evolution.",
+        "violet": "Its armored body makes all attacks bounce off. The armor is too tough, however, making it heavy and somewhat sluggish.",
+        "legends-za": "Within its rugged shell, its cells have begun changing. The shell peels off the instant the Pokémon evolves."
+    },
     "genus": "Endurance Pokémon",
     "generation": "generation-iii",
     "evolution_chain": {

@@ -16,7 +16,10 @@
     "category": "unused",
     "effect": "XXX new effect for lycanium-z--bag",
     "short_effect": "XXX new effect for lycanium-z--bag",
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "It converts Z-Power into crystals that upgrade Lycanroc’s Stone Edge to a Z-Move.",
+        "legends-za": "It converts Z-Power into crystals that upgrade Lycanroc’s Stone Edge to a Z-Move."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/lycanium-z--bag.png",
     "unverified_historical_fields": []
 }

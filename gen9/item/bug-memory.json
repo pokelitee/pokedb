@@ -16,7 +16,10 @@
     "category": "memories",
     "effect": "Held: Changes Silvally to its Bug form. Changes Multi-Attack’s type to Bug.",
     "short_effect": "Held: Changes Silvally to its Bug form. Changes Multi-Attack’s type to Bug.",
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "A memory disc that contains Bug-type data. It changes the type of the holder if held by a certain species of Pokémon.",
+        "legends-za": "A memory disc that contains Bug-type data. It changes the type of the holder if held by a certain species of Pokémon."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/bug-memory.png",
     "unverified_historical_fields": []
 }

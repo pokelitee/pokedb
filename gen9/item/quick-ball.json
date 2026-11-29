@@ -31,7 +31,10 @@
     "category": "special-balls",
     "effect": "Used in battle : Attempts to catch a wild Pokémon, using a catch rate of 4× on the first turn of a battle, but 1× any other time. If used in a trainer battle, nothing happens and the ball is lost.",
     "short_effect": "Tries to catch a wild Pokémon. Success rate is 4× (Gen V: 5×), but only on the first turn.",
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "A somewhat different Poké Ball that is more effective at catching Pokémon when used first thing in a battle.",
+        "legends-za": "A somewhat different Poké Ball that is more effective at catching Pokémon if it is used before they spot you."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/quick-ball.png",
     "unverified_historical_fields": []
 }

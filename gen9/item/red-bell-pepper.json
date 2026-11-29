@@ -16,7 +16,10 @@
     "category": "sandwich-ingredients",
     "effect": null,
     "short_effect": null,
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "An ingredient with some bitterness—but its bitter notes and overall flavor are pleasantly mild compared to its green cousin.",
+        "legends-za": "An ingredient with some bitterness—but its bitter notes and overall flavor are pleasantly mild compared to its green cousin."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/red-bell-pepper.png",
     "unverified_historical_fields": []
 }

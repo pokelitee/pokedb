@@ -16,7 +16,10 @@
     "category": "dex-completion",
     "effect": null,
     "short_effect": null,
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "A fossil piece left behind by a prehistoric Pokémon that once lived in the sea. What it looked like is a mystery.",
+        "legends-za": "A fossil piece left behind by a prehistoric Pokémon that once lived in the sea. What it looked like is a mystery."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/fossilized-fish.png",
     "unverified_historical_fields": []
 }

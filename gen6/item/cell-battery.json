@@ -13,7 +13,8 @@
     "effect": "Held : When the holder takes Electric-type damage from a move, its Attack rises by one stage and this item is consumed.",
     "short_effect": "Held: Raises the holder’s Attack by one stage when it takes Electric-type damage.",
     "flavor_text": {
-        "x-y": "An item to be held by a Pokémon. It boosts Attack if hit with an Electric- type attack. It can only be used once."
+        "x-y": "An item to be held by a Pokémon. It boosts Attack if hit with an Electric- type attack. It can only be used once.",
+        "omega-ruby-alpha-sapphire": "An item to be held by a Pokémon. It boosts Attack if hit with an Electric- type attack. It can only be used once."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/cell-battery.png",
     "unverified_historical_fields": [

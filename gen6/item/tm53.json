@@ -13,7 +13,8 @@
     "effect": "Teaches Energy Ball to a compatible Pokémon.",
     "short_effect": "Teaches Energy Ball to a compatible Pokémon.",
     "flavor_text": {
-        "x-y": "The user draws power from nature and fires it at the target. This may also lower the target’s Sp. Def."
+        "x-y": "The user draws power from nature and fires it at the target. This may also lower the target’s Sp. Def.",
+        "omega-ruby-alpha-sapphire": "The user draws power from nature and fires it at the target. This may also lower the target’s Sp. Def."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/tm-normal.png",
     "unverified_historical_fields": [

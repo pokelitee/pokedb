@@ -16,7 +16,9 @@
     "effect": null,
     "short_effect": null,
     "flavor_text": {
-        "sword-shield": "The user attacks the target at full power. The attack’s recoil harshly lowers the user’s Sp. Atk stat."
+        "sword-shield": "The user attacks the target at full power. The attack’s recoil harshly lowers the user’s Sp. Atk stat.",
+        "brilliant-diamond-shining-pearl": "The user attacks the target at full power. The attack’s recoil harshly lowers the user’s Sp. Atk stat.",
+        "legends-arceus": "The user attacks the target at full power. The attack’s recoil harshly lowers the user’s Sp. Atk stat."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/tr43.png",
     "unverified_historical_fields": [

@@ -16,7 +16,9 @@
     "effect": "Teaches Sleep Talk to a compatible Pokémon.",
     "short_effect": "Teaches Dragon Tail to a compatible Pokémon. (Gen IV: Sleep Talk)",
     "flavor_text": {
-        "sword-shield": "The user attacks and captures opposing Pokémon using an electric net. This lowers their Speed stats."
+        "sword-shield": "The user attacks and captures opposing Pokémon using an electric net. This lowers their Speed stats.",
+        "brilliant-diamond-shining-pearl": "While it is asleep, the user randomly uses one of the moves it knows.",
+        "legends-arceus": "The user attacks and captures opposing Pokémon using an electric net. This lowers their Speed stats."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/tm-normal.png",
     "unverified_historical_fields": [

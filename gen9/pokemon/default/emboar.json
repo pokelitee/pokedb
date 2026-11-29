@@ -1522,7 +1522,11 @@
     "egg_groups": [
         "ground"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet": "The flames blazing deep inside Emboar’s chest erupt vigorously from its chin, forming a beard of fire.",
+        "violet": "The direr the situation, the more it seems to enjoy itself. The flames around its neck intensify, too, increasing Emboar’s power and speed.",
+        "legends-za": "It has mastered fast and powerful fighting moves. It grows a beard of fire."
+    },
     "genus": "Mega Fire Pig Pokémon",
     "generation": "generation-v",
     "evolution_chain": {

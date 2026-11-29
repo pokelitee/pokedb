@@ -162,7 +162,10 @@
         "monster",
         "water1"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet": "It ferries people across the sea on its back. It may sing an enchanting cry if it is in a good mood.",
+        "violet": "Able to understand human speech and very intelligent, it loves to swim in the sea with people on its back."
+    },
     "genus": "Transport Pokémon",
     "generation": "generation-i",
     "evolution_chain": {

@@ -1081,7 +1081,10 @@
         "water1",
         "ground"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet": "To Primarina, every battle is a stage. It takes down its prey with beautiful singing and dancing.",
+        "violet": "Also known as a songstress, it is a sight to behold on moonlit nights when it sings in front of the colony it leads."
+    },
     "genus": "Soloist Pokémon",
     "generation": "generation-vii",
     "evolution_chain": {

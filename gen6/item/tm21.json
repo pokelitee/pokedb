@@ -13,7 +13,8 @@
     "effect": "Teaches Frustration to a compatible Pokémon.",
     "short_effect": "Teaches Frustration to a compatible Pokémon. (Gen I: Mega Drain)",
     "flavor_text": {
-        "x-y": "A full-power attack that grows more powerful the less the user likes its Trainer."
+        "x-y": "A full-power attack that grows more powerful the less the user likes its Trainer.",
+        "omega-ruby-alpha-sapphire": "A full-power attack that grows more powerful the less the user likes its Trainer."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/tm-normal.png",
     "unverified_historical_fields": [

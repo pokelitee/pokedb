@@ -13,7 +13,8 @@
     "effect": "Teaches a Pokémon TM96.",
     "short_effect": "Teaches a Pokémon TM96.",
     "flavor_text": {
-        "x-y": "An attack that makes use of nature’s power. Its effects vary depending on the user’s environment."
+        "x-y": "An attack that makes use of nature’s power. Its effects vary depending on the user’s environment.",
+        "omega-ruby-alpha-sapphire": "An attack that makes use of nature’s power. Its effects vary depending on the user’s environment."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/tm-normal.png",
     "unverified_historical_fields": [

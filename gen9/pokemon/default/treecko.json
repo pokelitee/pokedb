@@ -743,7 +743,10 @@
         "monster",
         "dragon"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet": "The small hooks on the soles of its feet latch on to walls and ceilings, so it will never fall even while hanging upside down.",
+        "violet": "Treecko can quickly scale even vertical surfaces. It senses humidity with its tail to predict the next day’s weather."
+    },
     "genus": "Wood Gecko Pokémon",
     "generation": "generation-iii",
     "evolution_chain": {

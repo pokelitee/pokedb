@@ -589,7 +589,10 @@
     "egg_groups": [
         "humanshape"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet": "Pawniard will fearlessly challenge even powerful foes. In a pinch, it will cling to opponents and pierce them with the blades all over its body.",
+        "violet": "Any chips in its blades would prove fatal for it. After each battle, it diligently maintains its blades using its favorite sharpening stone."
+    },
     "genus": "Sharp Blade Pokémon",
     "generation": "generation-v",
     "evolution_chain": {

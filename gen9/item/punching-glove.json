@@ -16,7 +16,10 @@
     "category": "held-items",
     "effect": null,
     "short_effect": null,
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "An item to be held by a Pokémon. This protective glove boosts the power of the holder’s punching moves and prevents direct contact with targets.",
+        "legends-za": "An item to be held by a Pokémon. This protective glove boosts the power of the holder’s punching moves and prevents direct contact with targets."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/punching-glove.png",
     "unverified_historical_fields": []
 }

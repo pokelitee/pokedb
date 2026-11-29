@@ -16,7 +16,10 @@
     "category": "sandwich-ingredients",
     "effect": null,
     "short_effect": null,
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "An ingredient with sweet notes—though its flavor is very mild. The avocado’s richness, however, makes it satisfying to eat.",
+        "legends-za": "An ingredient with sweet notes—though its flavor is very mild. The avocado’s richness, however, makes it satisfying to eat."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/avocado.png",
     "unverified_historical_fields": []
 }

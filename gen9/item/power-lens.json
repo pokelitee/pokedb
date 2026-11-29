@@ -19,7 +19,10 @@
     "category": "effort-training",
     "effect": "Held: Decreases the holder’s Speed by 50%. Whenever the holder gains Special Attack effort from battle, increases that effort by 4; this applies before the PokéRUS doubling effect.",
     "short_effect": "Held: Holder gains 4 Special Attack effort values, but has halved Speed in battle.",
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "An item to be held by a Pokémon. Holding this lens reduces a Pokémon’s Speed in battle but allows its Sp. Atk stat to grow more quickly.",
+        "legends-za": "An item to be held by a Pokémon. This lens reduces a Pokémon’s Speed in battle but allows its Sp. Atk stat to grow more quickly."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/power-lens.png",
     "unverified_historical_fields": []
 }

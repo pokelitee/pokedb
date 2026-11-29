@@ -16,7 +16,9 @@
     "effect": "No effect; only useful for planting and cooking.",
     "short_effect": "Used for creating PokéBlocks and Poffins.",
     "flavor_text": {
-        "sword-shield": "Used to make Pokéblocks that will enhance your Cleverness. Its green flesh is bitter when eaten."
+        "sword-shield": "Used to make Pokéblocks that will enhance your Cleverness. Its green flesh is bitter when eaten.",
+        "brilliant-diamond-shining-pearl": "A Poffin ingredient. Bury it in soft soil to grow a Wepear Berry plant.",
+        "legends-arceus": "Used to make Pokéblocks that will enhance your Cleverness. Its green flesh is bitter when eaten."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/wepear-berry.png",
     "unverified_historical_fields": [

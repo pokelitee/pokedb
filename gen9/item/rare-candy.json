@@ -22,7 +22,10 @@
     "category": "vitamins",
     "effect": "Used on a party Pokémon : Increases level by 1. Increases happiness by 5/3/2.",
     "short_effect": "Causes a level-up and raises happiness.",
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "A candy that is packed with energy. If consumed, it raises a Pokémon’s level by one.",
+        "legends-za": "A candy that is packed with energy. If consumed, it raises a Pokémon’s level by one."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/rare-candy.png",
     "unverified_historical_fields": []
 }

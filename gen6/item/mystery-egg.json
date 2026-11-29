@@ -13,7 +13,8 @@
     "effect": "Must be obtained to trigger the break-in at Professor Elm’s lab, the first rival battle, and access to Route 31.",
     "short_effect": "Deliver to Professor Elm.",
     "flavor_text": {
-        "x-y": "A mysterious Egg obtained from Mr. Pokémon. What is in the Egg is unknown."
+        "x-y": "A mysterious Egg obtained from Mr. Pokémon. What is in the Egg is unknown.",
+        "omega-ruby-alpha-sapphire": "A mysterious Egg obtained from Mr. Pokémon. What is in the Egg is unknown."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/mystery-egg.png",
     "unverified_historical_fields": [

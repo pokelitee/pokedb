@@ -928,7 +928,9 @@
     "egg_groups": [
         "monster"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "legends-za": "The diamond-shaped crystals on its body expel air as cold as −240 degrees Fahrenheit, surrounding its enemies and encasing them in ice."
+    },
     "genus": "Tundra Pokémon",
     "generation": "generation-vi",
     "evolution_chain": {

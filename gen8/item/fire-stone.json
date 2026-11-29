@@ -18,7 +18,9 @@
     "effect": "Used on a party Pokémon : Evolves an Eevee into Flareon, a Growlithe into Arcanine, a Pansear into Simisear, or a Vulpix into Ninetales.",
     "short_effect": "Evolves an Eevee into Flareon, a Growlithe into Arcanine, a Pansear into Simisear, or a Vulpix into Ninetales.",
     "flavor_text": {
-        "sword-shield": "A peculiar stone that can make certain species of Pokémon evolve. The stone has a fiery orange heart."
+        "sword-shield": "A peculiar stone that can make certain species of Pokémon evolve. The stone has a fiery orange heart.",
+        "brilliant-diamond-shining-pearl": "A peculiar stone that can make certain species of Pokémon evolve. The stone has a fiery orange heart.",
+        "legends-arceus": "A peculiar stone that can make certain species of Pokémon evolve. The stone has a fiery orange heart."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/fire-stone.png",
     "unverified_historical_fields": [

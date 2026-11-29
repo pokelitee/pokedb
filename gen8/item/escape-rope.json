@@ -16,7 +16,9 @@
     "effect": "Used outside of battle : Transports the trainer to the last-entered dungeon entrance. Cannot be used outside, in buildings, or in Distortion World, Hall Of Origin, Spear Pillar, or Turnback Cave.",
     "short_effect": "Transports user to the outside entrance of a cave.",
     "flavor_text": {
-        "sword-shield": "A long and durable rope. Use it to escape instantly from locations like caves or dungeons. It can be used any number of times."
+        "sword-shield": "A long and durable rope. Use it to escape instantly from locations like caves or dungeons. It can be used any number of times.",
+        "brilliant-diamond-shining-pearl": "A long and durable rope. Use it to escape instantly from locations like caves or dungeons.",
+        "legends-arceus": "A long and durable rope. Use it to escape instantly from locations like caves or dungeons. It can be used any number of times."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/escape-rope.png",
     "unverified_historical_fields": [

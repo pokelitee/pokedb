@@ -16,7 +16,10 @@
     "category": "all-machines",
     "effect": null,
     "short_effect": null,
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "The user shrouds itself in electricity and smashes into its target. This also damages the user a little.",
+        "legends-za": "The user shrouds itself in electricity and smashes into its target. This also damages the user a little."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/tr86.png",
     "unverified_historical_fields": []
 }

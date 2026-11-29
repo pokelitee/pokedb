@@ -493,7 +493,10 @@
         "bug",
         "humanshape"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "brilliant-diamond": "It communicates with others by lighting up its rear at night. It loves Illumise’s sweet aroma.",
+        "shining-pearl": "It communicates with others by lighting up its rear at night. It loves Illumise’s sweet aroma."
+    },
     "genus": "Firefly Pokémon",
     "generation": "generation-iii",
     "evolution_chain": {

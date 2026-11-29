@@ -16,7 +16,10 @@
     "category": "gameplay",
     "effect": null,
     "short_effect": null,
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "Having one of these cards increases the selection available to you in boutiques and hair salons.",
+        "legends-za": "Having one of these cards increases the selection available to you in boutiques and hair salons."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/style-card.png",
     "unverified_historical_fields": []
 }

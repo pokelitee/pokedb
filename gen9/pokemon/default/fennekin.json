@@ -637,7 +637,11 @@
     "egg_groups": [
         "ground"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet": "This Pokémon gets worked up easily. Its body can also overheat, so it uses its ears to dissipate the heat and calm down.",
+        "violet": "Twigs make for Fennekin’s snacks. When it nibbles on twigs, it finds the courage to face strong foes.",
+        "legends-za": "Eating a twig fills it with energy, and its roomy ears give vent to air hotter than 390 degrees Fahrenheit."
+    },
     "genus": "Fox Pokémon",
     "generation": "generation-vi",
     "evolution_chain": {

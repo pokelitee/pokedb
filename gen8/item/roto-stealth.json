@@ -16,7 +16,9 @@
     "effect": "XXX new effect for roto-stealth",
     "short_effect": "XXX new effect for roto-stealth",
     "flavor_text": {
-        "sword-shield": "One of the Rotom Powers. It prevents you from encountering wild Pokémon for a certain period of time."
+        "sword-shield": "One of the Rotom Powers. It prevents you from encountering wild Pokémon for a certain period of time.",
+        "brilliant-diamond-shining-pearl": "One of the Rotom Powers. It prevents you from encountering wild Pokémon for a certain period of time.",
+        "legends-arceus": "One of the Rotom Powers. It prevents you from encountering wild Pokémon for a certain period of time."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/roto-stealth.png",
     "unverified_historical_fields": [

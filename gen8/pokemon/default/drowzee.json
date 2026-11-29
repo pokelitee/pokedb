@@ -541,7 +541,10 @@
     "egg_groups": [
         "humanshape"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "brilliant-diamond": "It can tell what people are dreaming by sniffing with its big nose. It loves fun dreams.",
+        "shining-pearl": "It can tell what people are dreaming by sniffing with its big nose. It loves fun dreams."
+    },
     "genus": "Hypnosis Pokémon",
     "generation": "generation-i",
     "evolution_chain": {

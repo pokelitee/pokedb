@@ -592,7 +592,10 @@
     "egg_groups": [
         "ground"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "brilliant-diamond": "It is the world’s laziest Pokémon. When it is lounging, it is actually saving energy for striking back.",
+        "shining-pearl": "It is the world’s laziest Pokémon. When it is lounging, it is actually saving energy for striking back."
+    },
     "genus": "Lazy Pokémon",
     "generation": "generation-iii",
     "evolution_chain": {

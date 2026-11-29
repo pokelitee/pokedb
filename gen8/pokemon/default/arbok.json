@@ -477,7 +477,10 @@
         "ground",
         "dragon"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "brilliant-diamond": "The pattern on its belly is for intimidation. It constricts foes while they are frozen in fear.",
+        "shining-pearl": "The pattern on its belly is for intimidation. It constricts foes while they are frozen in fear."
+    },
     "genus": "Cobra Pokémon",
     "generation": "generation-i",
     "evolution_chain": {

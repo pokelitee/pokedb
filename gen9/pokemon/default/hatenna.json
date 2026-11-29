@@ -529,7 +529,10 @@
     "egg_groups": [
         "fairy"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet": "Because the emotions of others constantly flow into its head, this Pokémon prefers environments where no other creatures live.",
+        "violet": "It senses the feelings of other living creatures. Be careful not to expose it to strong emotions for too long, or it will end up exhausted."
+    },
     "genus": "Calm Pokémon",
     "generation": "generation-viii",
     "evolution_chain": {

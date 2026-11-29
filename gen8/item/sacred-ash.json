@@ -22,7 +22,9 @@
     "effect": "Used : Revives all fainted Pokémon in the party and restores their HP to full.",
     "short_effect": "Revives all fainted Pokémon with full HP.",
     "flavor_text": {
-        "sword-shield": "This rare ash can revive all fainted Pokémon in a party. In doing so, it also fully restores their max HP."
+        "sword-shield": "This rare ash can revive all fainted Pokémon in a party. In doing so, it also fully restores their max HP.",
+        "brilliant-diamond-shining-pearl": "This rare ash can revive all fainted Pokémon in a party. In doing so, it also fully restores their max HP.",
+        "legends-arceus": "This rare ash can revive all fainted Pokémon in a party. In doing so, it also fully restores their max HP."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/sacred-ash.png",
     "unverified_historical_fields": [

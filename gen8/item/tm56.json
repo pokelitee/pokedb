@@ -16,7 +16,9 @@
     "effect": "Teaches Fling to a compatible Pokémon.",
     "short_effect": "Teaches Fling to a compatible Pokémon.",
     "flavor_text": {
-        "sword-shield": "After making its attack, the user rushes back to switch places with a party Pokémon in waiting."
+        "sword-shield": "After making its attack, the user rushes back to switch places with a party Pokémon in waiting.",
+        "brilliant-diamond-shining-pearl": "The user flings its held item at the target to attack. This move’s power and effects depend on the item.",
+        "legends-arceus": "After making its attack, the user rushes back to switch places with a party Pokémon in waiting."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/tm-normal.png",
     "unverified_historical_fields": [

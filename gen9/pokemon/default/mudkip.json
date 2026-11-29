@@ -765,7 +765,10 @@
         "monster",
         "water1"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet": "It has the power to crush large boulders into pieces. To rest, it buries itself in mud at the bottom of a river.",
+        "violet": "When it uses its large tail fin, it picks up speed rapidly in the water. It is strong in spite of its small size."
+    },
     "genus": "Mud Fish Pokémon",
     "generation": "generation-iii",
     "evolution_chain": {

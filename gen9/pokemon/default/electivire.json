@@ -650,7 +650,10 @@
     "egg_groups": [
         "humanshape"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet": "When it gets excited, it thumps its chest. With every thud, thunder roars and electric sparks shower all around.",
+        "violet": "This Pokémon presses the tips of its tails onto an opponent and instantly sends over 20,000 volts of high-voltage electricity through them."
+    },
     "genus": "Thunderbolt Pokémon",
     "generation": "generation-iv",
     "evolution_chain": {

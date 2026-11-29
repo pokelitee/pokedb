@@ -19,7 +19,8 @@
     "effect": "Used on a party Pokémon : Restores 20 HP.",
     "short_effect": "Restores 20 HP.",
     "flavor_text": {
-        "x-y": "A 100 percent pure juice made of Berries. When consumed, it restores 20 HP to an injured Pokémon."
+        "x-y": "A 100 percent pure juice made of Berries. When consumed, it restores 20 HP to an injured Pokémon.",
+        "omega-ruby-alpha-sapphire": "A 100 percent pure juice made of Berries. When consumed, it restores 20 HP to an injured Pokémon."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/berry-juice.png",
     "unverified_historical_fields": [

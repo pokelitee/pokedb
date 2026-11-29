@@ -16,7 +16,10 @@
     "category": "unused",
     "effect": "XXX new effect for dna-splicers--merge",
     "short_effect": "XXX new effect for dna-splicers--merge",
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "A splicer that fuses Kyurem and a certain Pokémon. They are said to have originally been one.",
+        "legends-za": "A splicer that fuses Kyurem and a certain Pokémon. They are said to have originally been one."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/dna-splicers--merge.png",
     "unverified_historical_fields": []
 }

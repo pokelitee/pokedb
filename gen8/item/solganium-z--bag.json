@@ -16,7 +16,9 @@
     "effect": "XXX new effect for solganium-z--bag",
     "short_effect": "XXX new effect for solganium-z--bag",
     "flavor_text": {
-        "sword-shield": "It converts Z-Power into crystals that upgrade Solgaleo’s Sunsteel Strike to an exclusive Z-Move."
+        "sword-shield": "It converts Z-Power into crystals that upgrade Solgaleo’s Sunsteel Strike to an exclusive Z-Move.",
+        "brilliant-diamond-shining-pearl": "It converts Z-Power into crystals that upgrade Solgaleo’s Sunsteel Strike to an exclusive Z-Move.",
+        "legends-arceus": "It converts Z-Power into crystals that upgrade Solgaleo’s Sunsteel Strike to an exclusive Z-Move."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/solganium-z--bag.png",
     "unverified_historical_fields": [

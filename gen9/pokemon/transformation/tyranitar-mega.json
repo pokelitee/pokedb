@@ -1281,7 +1281,11 @@
     "egg_groups": [
         "monster"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet": "Extremely strong, it can change the landscape. It is so insolent that it doesn’t care about others.",
+        "violet": "In just one of its mighty hands, it has the power to make the ground shake and mountains crumble.",
+        "legends-za": "If it rampages, it knocks down mountains and buries rivers. Maps must be redrawn afterward."
+    },
     "genus": "Armor Pokémon",
     "generation": "generation-ii",
     "evolution_chain": {

@@ -696,7 +696,11 @@
     "egg_groups": [
         "bug"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet": "It slashes through grass with its sharp scythes, moving too fast for the human eye to track.",
+        "violet": "The sharp scythes on its forearms become increasingly sharp by cutting through hard objects.",
+        "legends-za": "It tears and shreds prey with its wickedly sharp scythes. It very rarely spreads its wings to fly."
+    },
     "genus": "Mantis Pokémon",
     "generation": "generation-i",
     "evolution_chain": {

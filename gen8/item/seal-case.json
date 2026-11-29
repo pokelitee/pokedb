@@ -16,7 +16,9 @@
     "effect": "Contains Seals used for decorating Pokéballs.",
     "short_effect": "Stores Seals that can be applied to Poké Ball capsules.",
     "flavor_text": {
-        "sword-shield": "A case for storing Seals that can be applied to the exteriors of Poké Balls."
+        "sword-shield": "A case for storing Seals that can be applied to the exteriors of Poké Balls.",
+        "brilliant-diamond-shining-pearl": "A case for storing Stickers that can be applied to Ball Capsules.",
+        "legends-arceus": "A case for storing Seals that can be applied to the exteriors of Poké Balls."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/seal-case.png",
     "unverified_historical_fields": [

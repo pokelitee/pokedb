@@ -18,7 +18,10 @@
     "category": "dex-completion",
     "effect": "Give to a scientist in the Mining Museum in Oreburgh City or the Museum of Science in Pewter City to receive a Kabuto.",
     "short_effect": "Can be revived into a Kabuto.",
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "A fossil from a prehistoric Pokémon that once lived in the sea. It could be a shell or carapace.",
+        "legends-za": "A fossil from a prehistoric Pokémon that once lived in the sea. It could be a shell or carapace."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/dome-fossil.png",
     "unverified_historical_fields": []
 }

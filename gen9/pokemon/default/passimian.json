@@ -1131,7 +1131,10 @@
     "egg_groups": [
         "ground"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet": "This Pokémon battles by throwing hard berries. It won’t obey a Trainer who throws Poké Balls without skill.",
+        "violet": "The boss chooses 10 members of the group to go out hunting. The hunting party will evenly split the food they find with the rest of the group."
+    },
     "genus": "Teamwork Pokémon",
     "generation": "generation-vii",
     "evolution_chain": {

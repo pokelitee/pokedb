@@ -584,7 +584,10 @@
     "egg_groups": [
         "bug"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet": "The wings are covered with dustlike scales. Every time it flaps its wings, it looses highly toxic dust.",
+        "violet": "When it attacks, it flaps its large wings violently to scatter its poisonous powder all around."
+    },
     "genus": "Poison Moth Pokémon",
     "generation": "generation-i",
     "evolution_chain": {

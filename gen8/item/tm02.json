@@ -21,7 +21,9 @@
     "effect": "Teaches Dragon Claw to a compatible Pokémon.",
     "short_effect": "Teaches Dragon Claw to a compatible Pokémon. (Gen II: Headbutt Gen I: Razor Wind)",
     "flavor_text": {
-        "sword-shield": "Numerous coins are hurled at the target to inflict damage. Money is earned after the battle."
+        "sword-shield": "Numerous coins are hurled at the target to inflict damage. Money is earned after the battle.",
+        "brilliant-diamond-shining-pearl": "The user slashes the target with huge sharp claws.",
+        "legends-arceus": "Numerous coins are hurled at the target to inflict damage. Money is earned after the battle."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/tm-normal.png",
     "unverified_historical_fields": [

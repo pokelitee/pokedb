@@ -18,7 +18,9 @@
     "effect": "Held in battle : When the holder is afflicted with a major status ailment, it consumes this item to cure the ailment. Used on a party Pokémon : Cures any major status ailment.",
     "short_effect": "Held: Consumed to cure any status condition or confusion.",
     "flavor_text": {
-        "sword-shield": "A Berry to be consumed by Pokémon. If a Pokémon holds one, it can recover from any status condition during battle."
+        "sword-shield": "A Berry to be consumed by Pokémon. If a Pokémon holds one, it can recover from any status condition during battle.",
+        "brilliant-diamond-shining-pearl": "A Berry to be consumed by Pokémon. If a Pokémon holds one, it can recover from any status condition during battle.",
+        "legends-arceus": "A Berry that can be fed to a Pokémon to cure any status conditions it may have. You can also throw this Berry near wild Pokémon to draw their attention."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/lum-berry.png",
     "unverified_historical_fields": [

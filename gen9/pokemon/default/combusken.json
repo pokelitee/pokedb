@@ -802,7 +802,10 @@
     "egg_groups": [
         "ground"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet": "It boosts its concentration by emitting harsh cries. Its kicks have outstanding destructive power.",
+        "violet": "When it enters battle, the flame inside its body burns stronger. Its kicks have outstanding destructive power."
+    },
     "genus": "Young Fowl Pokémon",
     "generation": "generation-iii",
     "evolution_chain": {

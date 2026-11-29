@@ -16,7 +16,10 @@
     "category": "unused",
     "effect": "XXX new effect for roto-bargain",
     "short_effect": "XXX new effect for roto-bargain",
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "One of the Rotom Powers. When used, it reduces the prices of products at Poké Marts by half.",
+        "legends-za": "One of the Rotom Powers. When used, it reduces the prices of products at Poké Marts by half."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/roto-bargain.png",
     "unverified_historical_fields": []
 }

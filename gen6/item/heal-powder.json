@@ -19,7 +19,8 @@
     "effect": "Used on a party Pokémon : Cures any status ailment. Decreases happiness by 5/5/10.",
     "short_effect": "Cures any status ailment, but lowers happiness.",
     "flavor_text": {
-        "x-y": "A very bitter medicine powder. When consumed, it heals all of a Pokémon’s status conditions."
+        "x-y": "A very bitter medicine powder. When consumed, it heals all of a Pokémon’s status conditions.",
+        "omega-ruby-alpha-sapphire": "A very bitter medicine powder. When consumed, it heals all of a Pokémon’s status conditions."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/heal-powder.png",
     "unverified_historical_fields": [

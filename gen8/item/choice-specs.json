@@ -19,7 +19,9 @@
     "effect": "Held: Increases the holder’s Special Attack by 50%, but restricts it to the first move it uses until it leaves battle or loses this item. If this item is swapped for another Choice item via Trick or Switcheroo, the holder’s restriction is still lifted, but it will again be restricted to the next move it uses. (Quirk: If the holder is switched in by U-Turn and it also knows U-Turn, U-Turn becomes its restricted move.)",
     "short_effect": "Held: Increases Special Attack by 50%, but restricts the holder to only one move.",
     "flavor_text": {
-        "sword-shield": "An item to be held by a Pokémon. These curious glasses boost Sp. Atk but only allow the use of one move."
+        "sword-shield": "An item to be held by a Pokémon. These curious glasses boost Sp. Atk but only allow the use of one move.",
+        "brilliant-diamond-shining-pearl": "An item to be held by a Pokémon. These curious glasses boost Sp. Atk but only allow the use of one move.",
+        "legends-arceus": "An item to be held by a Pokémon. These curious glasses boost Sp. Atk but only allow the use of one move."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/choice-specs.png",
     "unverified_historical_fields": [

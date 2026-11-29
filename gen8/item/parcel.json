@@ -16,7 +16,9 @@
     "effect": "Given to the trainer’s rival in Jubilife City. Contains two Town Maps, one of which is given to the trainer upon delivery.",
     "short_effect": "Given to the trainer’s rival in Jubilife City. Contains Town Maps.",
     "flavor_text": {
-        "sword-shield": "A parcel entrusted into your care. You’re supposed to deliver it to your childhood friend who left Twinleaf Town."
+        "sword-shield": "A parcel entrusted into your care. You’re supposed to deliver it to your childhood friend who left Twinleaf Town.",
+        "brilliant-diamond-shining-pearl": "A parcel entrusted into your care. You’re supposed to deliver it to your childhood friend who left Twinleaf Town.",
+        "legends-arceus": "A parcel entrusted into your care. You’re supposed to deliver it to your childhood friend who left Twinleaf Town."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/parcel.png",
     "unverified_historical_fields": [

@@ -12,7 +12,9 @@
     "category": "plot-advancement",
     "effect": "Contains a letter to be delivered to Steven.",
     "short_effect": "A letter to Steven from the Devon Corp president.",
-    "flavor_text": {},
+    "flavor_text": {
+        "omega-ruby-alpha-sapphire": "An extremely important letter to Steven from the President of Devon Corporation."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/letter.png",
     "unverified_historical_fields": [
         "fling_power",

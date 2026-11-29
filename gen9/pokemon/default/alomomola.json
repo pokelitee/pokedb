@@ -589,7 +589,10 @@
         "water1",
         "water2"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet": "It gently holds injured and weak Pokémon in its fins. Its special membrane heals their wounds.",
+        "violet": "They float upon the open sea. Many water Pokémon gather in the area around Alomomola."
+    },
     "genus": "Caring Pokémon",
     "generation": "generation-v",
     "evolution_chain": {

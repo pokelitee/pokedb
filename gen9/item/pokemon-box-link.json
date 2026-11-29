@@ -16,7 +16,10 @@
     "category": "gameplay",
     "effect": null,
     "short_effect": null,
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "A device that allows you to access the Pokémon storage system. There are some places where it won’t work.",
+        "legends-za": "A device that allows you to access the Pokémon storage system. There are some places where it won’t work."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/pokemon-box-link.png",
     "unverified_historical_fields": []
 }

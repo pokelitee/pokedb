@@ -688,7 +688,11 @@
         "monster",
         "plant"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet": "The spicy scent that wafts from around Bayleef’s neck somehow makes those who smell it want to fight.",
+        "violet": "The scent that wafts from the leaves on its neck causes anyone who smells it to become energetic.",
+        "legends-za": "The spicy aroma emanating from around its neck has an energizing effect."
+    },
     "genus": "Leaf Pokémon",
     "generation": "generation-ii",
     "evolution_chain": {

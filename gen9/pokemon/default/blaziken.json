@@ -1510,7 +1510,10 @@
     "egg_groups": [
         "ground"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet": "When facing a tough foe, it looses flames from its wrists. Its powerful legs let it jump clear over buildings.",
+        "violet": "It can jump powerfully, clearing a 30-story building in a single leap. Its flaming punches scorch its opponents."
+    },
     "genus": "Blaze Pokémon",
     "generation": "generation-iii",
     "evolution_chain": {

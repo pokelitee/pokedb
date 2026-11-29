@@ -458,7 +458,10 @@
     "egg_groups": [
         "bug"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "brilliant-diamond": "It’s so timid that it can’t move unless it’s with a swarm. It conveys its feelings through scent.",
+        "shining-pearl": "It’s so timid that it can’t move unless it’s with a swarm. It conveys its feelings through scent."
+    },
     "genus": "Five Star Pokémon",
     "generation": "generation-ii",
     "evolution_chain": {

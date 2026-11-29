@@ -16,7 +16,10 @@
     "category": "species-specific",
     "effect": "Held by Genesect : Holder’s buster is white, and its Techno Blast becomes Ice-type.",
     "short_effect": "Grants Genesect a white, Ice-type Techno Blast.",
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "A cassette to be held by Genesect. It changes Genesect’s Techno Blast move so it becomes Ice type.",
+        "legends-za": "A cassette to be held by Genesect. It changes Genesect’s Techno Blast move so it becomes Ice type."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/chill-drive.png",
     "unverified_historical_fields": []
 }

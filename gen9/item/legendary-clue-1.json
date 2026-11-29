@@ -16,7 +16,10 @@
     "category": "plot-advancement",
     "effect": null,
     "short_effect": null,
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "A clue about the King of Bountiful Harvests. It’s written by Peony, and an old photo is attached to it.",
+        "legends-za": "A clue about the King of Bountiful Harvests. It’s written by Peony, and an old photo is attached to it."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/legendary-clue-1.png",
     "unverified_historical_fields": []
 }

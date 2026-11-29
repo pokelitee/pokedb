@@ -715,7 +715,11 @@
     "egg_groups": [
         "water1"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet": "It excels at devising battle strategies that make use of the terrain, and it never misses its mark when throwing bubble-covered pebbles.",
+        "violet": "The tips of its fingers and toes stick firmly to vertical surfaces. Frogadier can scale skyscrapers with ease.",
+        "legends-za": "Its swiftness is unparalleled. It can scale a tower of more than 2,000 feet in a minute’s time."
+    },
     "genus": "Bubble Frog Pokémon",
     "generation": "generation-vi",
     "evolution_chain": {

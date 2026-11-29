@@ -683,7 +683,11 @@
         "monster",
         "dragon"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet": "In rare cases, it molts and sheds its scales. Medicine containing its scales as an ingredient will make a weary body feel invigorated.",
+        "violet": "It loves sparkly things. It seeks treasures in caves and hoards the loot in its nest.",
+        "legends-za": "As it digs to expand its nest, it unearths raw gemstones. It has a habit of hoarding these in its nest."
+    },
     "genus": "Cave Pokémon",
     "generation": "generation-iv",
     "evolution_chain": {

@@ -16,7 +16,10 @@
     "category": "gameplay",
     "effect": null,
     "short_effect": null,
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "Everything you need to set up a tent and get cooking in a Wild Area or at a camping spot.",
+        "legends-za": "Everything you need to set up a tent and get cooking in a Wild Area or at a camping spot."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/camping-gear.png",
     "unverified_historical_fields": []
 }

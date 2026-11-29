@@ -16,7 +16,10 @@
     "category": "all-machines",
     "effect": null,
     "short_effect": null,
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "The user drops onto the target with its full body weight. This may also leave the target with paralysis.",
+        "legends-za": "The user drops onto the target with its full body weight. This may also leave the target with paralysis."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/tr01.png",
     "unverified_historical_fields": []
 }

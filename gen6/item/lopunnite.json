@@ -12,7 +12,9 @@
     "category": "mega-stones",
     "effect": "Held: Allows Lopunny to Mega Evolve into Mega Lopunny.",
     "short_effect": "Held: Allows Lopunny to Mega Evolve into Mega Lopunny.",
-    "flavor_text": {},
+    "flavor_text": {
+        "omega-ruby-alpha-sapphire": "One of a variety of mysterious Mega Stones. Have Lopunny hold it, and this stone will enable it to Mega Evolve during battle."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/lopunnite.png",
     "unverified_historical_fields": [
         "fling_power",

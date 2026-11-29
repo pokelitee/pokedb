@@ -704,7 +704,11 @@
     "egg_groups": [
         "ground"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet": "When Chespin tenses up just before landing a headbutt, the spikes on its head sharpen to points, piercing the enemy’s body on contact.",
+        "violet": "Eating lots of berries makes the bark shell that covers Chespin’s head and body grow sturdier.",
+        "legends-za": "The quills on its head are usually soft. When it flexes them, the points become so hard and sharp that they can pierce rock."
+    },
     "genus": "Spiny Nut Pokémon",
     "generation": "generation-vi",
     "evolution_chain": {

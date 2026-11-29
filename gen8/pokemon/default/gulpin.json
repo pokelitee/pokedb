@@ -450,7 +450,10 @@
     "egg_groups": [
         "indeterminate"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "brilliant-diamond": "Almost all its body is its stomach. Its harsh digestive juices quickly dissolve anything it swallows.",
+        "shining-pearl": "Almost all its body is its stomach. Its harsh digestive juices quickly dissolve anything it swallows."
+    },
     "genus": "Stomach Pokémon",
     "generation": "generation-iii",
     "evolution_chain": {

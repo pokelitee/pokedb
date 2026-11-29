@@ -395,7 +395,10 @@
     "egg_groups": [
         "flying"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "brilliant-diamond": "It circles the sky in search of prey and dives sharply to catch its target.",
+        "shining-pearl": "It circles the sky in search of prey and dives sharply to catch its target."
+    },
     "genus": "Swallow Pokémon",
     "generation": "generation-iii",
     "evolution_chain": {

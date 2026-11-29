@@ -31,7 +31,9 @@
     "effect": "Used in battle : Attempts to catch a wild Pokémon. If it’s currently nighttime or the wild Pokémon was encountered while walking in a cave, this ball has a catch rate of 3.5×. Otherwise, it has a catch rate of 1×. If used in a trainer battle, nothing happens and the ball is lost.",
     "short_effect": "Tries to catch a wild Pokémon. Success rate is 3.5× at night and in caves.",
     "flavor_text": {
-        "sword-shield": "A somewhat different Poké Ball that makes it easier to catch wild Pokémon at night or in dark places such as caves."
+        "sword-shield": "A somewhat different Poké Ball that makes it easier to catch wild Pokémon at night or in dark places such as caves.",
+        "brilliant-diamond-shining-pearl": "A somewhat different Poké Ball that makes it easier to catch wild Pokémon at night or in dark places such as caves.",
+        "legends-arceus": "A somewhat different Poké Ball that makes it easier to catch wild Pokémon at night or in dark places such as caves."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/dusk-ball.png",
     "unverified_historical_fields": [

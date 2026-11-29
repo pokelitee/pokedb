@@ -16,7 +16,10 @@
     "category": "gameplay",
     "effect": "Allows the player to change their lipstick color.",
     "short_effect": "Allows the player to change their lipstick color.",
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "A chic-looking case for carrying lipsticks.",
+        "legends-za": "A chic-looking case for carrying lipsticks."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/makeup-bag.png",
     "unverified_historical_fields": []
 }

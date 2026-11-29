@@ -16,7 +16,10 @@
     "category": "mega-stones",
     "effect": "Held: Allows Abomasnow to Mega Evolve into Mega Abomasnow.",
     "short_effect": "Held: Allows Abomasnow to Mega Evolve into Mega Abomasnow.",
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "One of a variety of mysterious Mega Stones. Have Abomasnow hold it, and this stone will enable it to Mega Evolve during battle.",
+        "legends-za": "One of a variety of mysterious Mega Stones. An Abomasnow holding this stone will be able to Mega Evolve during battle."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/abomasite.png",
     "unverified_historical_fields": []
 }

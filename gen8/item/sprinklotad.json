@@ -16,7 +16,9 @@
     "effect": "Waters Berry plants.",
     "short_effect": "Waters Berry plants.",
     "flavor_text": {
-        "sword-shield": "A watering can shaped like a Lotad. It helps promote the healthy growth of any Berries planted in good, soft soil."
+        "sword-shield": "A watering can shaped like a Lotad. It helps promote the healthy growth of any Berries planted in good, soft soil.",
+        "brilliant-diamond-shining-pearl": "A watering can shaped like a Lotad. It helps promote the healthy growth of any Berries planted in good, soft soil.",
+        "legends-arceus": "A watering can shaped like a Lotad. It helps promote the healthy growth of any Berries planted in good, soft soil."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/sprinklotad.png",
     "unverified_historical_fields": [

@@ -565,7 +565,10 @@
     "egg_groups": [
         "bug"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "brilliant-diamond": "When Burmy evolves, its cloak becomes a part of its body. Wormadam’s cloak is never shed.",
+        "shining-pearl": "Its appearance changes depending on where it evolved. The materials on hand become a part of its body."
+    },
     "genus": "Bagworm Pokémon",
     "generation": "generation-iv",
     "evolution_chain": {

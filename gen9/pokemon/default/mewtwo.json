@@ -1067,7 +1067,9 @@
     "egg_groups": [
         "no-eggs"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "legends-za": "It was created by a scientist after years of horrific gene-splicing and DNA-engineering experiments."
+    },
     "genus": "Genetic Pokémon",
     "generation": "generation-i",
     "evolution_chain": {

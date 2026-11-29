@@ -15,7 +15,8 @@
     "effect": "No effect.",
     "short_effect": "No effect. Gen III: Trade four and four Shoal Shells for a Shell Bell.",
     "flavor_text": {
-        "x-y": "Pure salt that can be discovered only deep inside the Shoal Cave."
+        "x-y": "Pure salt that can be discovered only deep inside the Shoal Cave.",
+        "omega-ruby-alpha-sapphire": "Salt that you found inside Shoal Cave."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/shoal-salt.png",
     "unverified_historical_fields": [

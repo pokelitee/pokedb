@@ -16,7 +16,10 @@
     "category": "species-specific",
     "effect": "Held by Genesect : Holder’s buster is yellow, and its Techno Blast is Electric-type.",
     "short_effect": "Grants Genesect a yellow, Electric-type Techno Blast.",
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "A cassette to be held by Genesect. It changes Genesect’s Techno Blast move so it becomes Electric type.",
+        "legends-za": "A cassette to be held by Genesect. It changes Genesect’s Techno Blast move so it becomes Electric type."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/shock-drive.png",
     "unverified_historical_fields": []
 }

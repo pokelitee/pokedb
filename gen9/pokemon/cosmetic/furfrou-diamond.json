@@ -745,7 +745,9 @@
     "egg_groups": [
         "ground"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "legends-za": "Historically, in the Kalos region, these Pokémon were the designated guardians of the king."
+    },
     "genus": "Poodle Pokémon",
     "generation": "generation-vi",
     "evolution_chain": {

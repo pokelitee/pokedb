@@ -16,7 +16,9 @@
     "effect": "Unused.",
     "short_effect": "List of battle types and their rules.",
     "flavor_text": {
-        "sword-shield": "It lists the rules for holding battles. For Link Battles, you may choose which set of rules you wish to use."
+        "sword-shield": "It lists the rules for holding battles. For Link Battles, you may choose which set of rules you wish to use.",
+        "brilliant-diamond-shining-pearl": "It lists the rules for holding battles. For Link Battles, you may choose which set of rules you wish to use.",
+        "legends-arceus": "It lists the rules for holding battles. For Link Battles, you may choose which set of rules you wish to use."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/rule-book.png",
     "unverified_historical_fields": [

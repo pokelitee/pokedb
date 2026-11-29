@@ -668,7 +668,11 @@
     "egg_groups": [
         "monster"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet": "This pupa flies around wildly by venting with great force the gas pressurized inside its body.",
+        "violet": "Its shell is as hard as bedrock, and it is also very strong. Its thrashing can topple a mountain.",
+        "legends-za": "Its body is as hard as bedrock. By venting pressurized gas, it can launch itself like a rocket."
+    },
     "genus": "Hard Shell Pokémon",
     "generation": "generation-ii",
     "evolution_chain": {

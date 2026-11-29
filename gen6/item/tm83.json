@@ -13,7 +13,8 @@
     "effect": "Teaches Natural Gift to a compatible Pokémon.",
     "short_effect": "Teaches Work Up to a compatible Pokémon. (Gen IV: Natural Gift)",
     "flavor_text": {
-        "x-y": "The target is infested and attacked for four to five turns. The target can’t flee during this time."
+        "x-y": "The target is infested and attacked for four to five turns. The target can’t flee during this time.",
+        "omega-ruby-alpha-sapphire": "The target is infested and attacked for four to five turns. The target can’t flee during this time."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/tm-normal.png",
     "unverified_historical_fields": [

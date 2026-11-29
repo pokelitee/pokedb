@@ -707,7 +707,10 @@
     "egg_groups": [
         "water1"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet": "Although it’s skilled in a style of dynamic swimming that uses all its muscles, for some reason it lives on dry land.",
+        "violet": "It can use its well-developed arms and legs to run on the surface of the water for a split second."
+    },
     "genus": "Tadpole Pokémon",
     "generation": "generation-i",
     "evolution_chain": {

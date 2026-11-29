@@ -16,7 +16,9 @@
     "effect": null,
     "short_effect": null,
     "flavor_text": {
-        "sword-shield": "The user materializes an odd psychic wave to attack the target. This attack does physical damage."
+        "sword-shield": "The user materializes an odd psychic wave to attack the target. This attack does physical damage.",
+        "brilliant-diamond-shining-pearl": "The user materializes an odd psychic wave to attack the target. This attack does physical damage.",
+        "legends-arceus": "The user materializes an odd psychic wave to attack the target. This attack does physical damage."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/tr25.png",
     "unverified_historical_fields": [

@@ -19,7 +19,8 @@
     "effect": "Used on a party Pokémon : Restores 200 HP. Decreases happiness by 10/10/15.",
     "short_effect": "Restores 200 HP, but lowers happiness.",
     "flavor_text": {
-        "x-y": "An extremely bitter medicinal root. When consumed, it restores 200 HP to an injured Pokémon."
+        "x-y": "An extremely bitter medicinal root. When consumed, it restores 200 HP to an injured Pokémon.",
+        "omega-ruby-alpha-sapphire": "An extremely bitter medicinal root. When consumed, it restores 200 HP to an injured Pokémon."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/energy-root.png",
     "unverified_historical_fields": [

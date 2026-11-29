@@ -19,7 +19,9 @@
     "effect": "Held: Increases the power of the holder’s Fire moves by 20%.",
     "short_effect": "Held: Fire-Type moves from holder do 20% more damage.",
     "flavor_text": {
-        "sword-shield": "An item to be held by a Pokémon. It’s a combustible fuel that boosts the power of Fire-type moves."
+        "sword-shield": "An item to be held by a Pokémon. It’s a combustible fuel that boosts the power of Fire-type moves.",
+        "brilliant-diamond-shining-pearl": "An item to be held by a Pokémon. It’s a combustible fuel that boosts the power of Fire-type moves.",
+        "legends-arceus": "An item to be held by a Pokémon. It’s a combustible fuel that boosts the power of Fire-type moves."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/charcoal.png",
     "unverified_historical_fields": [

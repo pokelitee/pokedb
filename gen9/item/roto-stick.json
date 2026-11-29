@@ -16,7 +16,10 @@
     "category": "gameplay",
     "effect": null,
     "short_effect": null,
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "A stick to rest a Rotom Phone on. It allows you to take selfies from a little bit farther away than you could on your own.",
+        "legends-za": "A stick to rest a Rotom Phone on. It allows you to take selfies from a little bit farther away than you could on your own."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/roto-stick.png",
     "unverified_historical_fields": []
 }

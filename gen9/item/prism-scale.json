@@ -16,7 +16,10 @@
     "category": "evolution",
     "effect": "Held by Feebas : Holder evolves into Milotic when traded.",
     "short_effect": "Traded on a Feebas: Holder evolves into Milotic.",
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "A mysterious scale that causes a certain Pokémon to evolve. It shines in rainbow colors.",
+        "legends-za": "A mysterious scale that causes a certain Pokémon to evolve. It shines with a beautiful iridescence."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/prism-scale.png",
     "unverified_historical_fields": []
 }

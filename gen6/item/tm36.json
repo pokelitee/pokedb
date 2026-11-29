@@ -13,7 +13,8 @@
     "effect": "Teaches Sludge Bomb to a compatible Pokémon.",
     "short_effect": "Teaches Sludge Bomb to a compatible Pokémon. (Gen I: Selfdestruct)",
     "flavor_text": {
-        "x-y": "Unsanitary sludge is hurled at the target. This may also poison the target."
+        "x-y": "Unsanitary sludge is hurled at the target. This may also poison the target.",
+        "omega-ruby-alpha-sapphire": "Unsanitary sludge is hurled at the target. This may also poison the target."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/tm-normal.png",
     "unverified_historical_fields": [

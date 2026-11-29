@@ -403,7 +403,9 @@
     "egg_groups": [
         "ground"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "legends-za": "They use their large ears to dig burrows. They will dig the whole night through without rest."
+    },
     "genus": "Digging Pokémon",
     "generation": "generation-vi",
     "evolution_chain": {

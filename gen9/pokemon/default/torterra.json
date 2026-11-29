@@ -1183,7 +1183,10 @@
         "monster",
         "plant"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet": "Ancient people imagined that beneath the ground dwelt a gigantic Torterra.",
+        "violet": "Some Pokémon are born on a Torterra’s back and spend their entire life there."
+    },
     "genus": "Continent Pokémon",
     "generation": "generation-iv",
     "evolution_chain": {

@@ -16,7 +16,10 @@
     "category": "unused",
     "effect": "Unused. This is Wally’s Key Stone in Omega Ruby and Alpha Sapphire, but it cannot be obtained by the player.",
     "short_effect": "Unused NPC Key Stone.",
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "This necklace contains an unknown power that somehow enables a Pokémon carrying a Mega Stone to Mega Evolve in battle.",
+        "legends-za": "This necklace contains an unknown power that somehow enables a Pokémon carrying a Mega Stone to Mega Evolve in battle."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/mega-pendant.png",
     "unverified_historical_fields": []
 }

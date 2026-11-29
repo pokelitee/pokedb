@@ -609,7 +609,10 @@
         "water1",
         "ground"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet": "It spins its two tails like a screw to propel itself through water. The tails also slice clinging seaweed.",
+        "violet": "It inflates its flotation sac, keeping its face above water in order to watch for prey movement."
+    },
     "genus": "Sea Weasel Pokémon",
     "generation": "generation-iv",
     "evolution_chain": {

@@ -456,7 +456,10 @@
     "egg_groups": [
         "bug"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "brilliant-diamond": "It uses starlight as energy. When more stars appear at night, the patterns on its back grow larger.",
+        "shining-pearl": "It uses starlight as energy. When more stars appear at night, the patterns on its back grow larger."
+    },
     "genus": "Five Star Pokémon",
     "generation": "generation-ii",
     "evolution_chain": {

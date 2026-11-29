@@ -16,7 +16,9 @@
     "effect": null,
     "short_effect": "Wakes up the Crustle blocking the way in Seaside Cave.",
     "flavor_text": {
-        "sword-shield": "A special device that wrings out the potential of Pokémon. It’s an imperfect prototype."
+        "sword-shield": "A special device that wrings out the potential of Pokémon. It’s an imperfect prototype.",
+        "brilliant-diamond-shining-pearl": "A special device that wrings out the potential of Pokémon. It’s an imperfect prototype.",
+        "legends-arceus": "A special device that wrings out the potential of Pokémon. It’s an imperfect prototype."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/colress-machine.png",
     "unverified_historical_fields": [

@@ -1052,7 +1052,11 @@
     "egg_groups": [
         "flying"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet": "It has top-notch flying capabilities. It flies around easily, even while carrying prey that weighs more than 220 lbs.",
+        "violet": "When it gets excited, it vents sparks from the gaps between its feathers. These unburnable feathers are used as a fireproof material.",
+        "legends-za": "In the fever of an exciting battle, it showers embers from the gaps between its feathers as it flies."
+    },
     "genus": "Scorching Pokémon",
     "generation": "generation-vi",
     "evolution_chain": {

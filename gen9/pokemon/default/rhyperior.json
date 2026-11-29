@@ -1468,7 +1468,10 @@
         "monster",
         "ground"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet": "This Pokémon’s sturdy carapace protects it from volcanic eruptions. It shoots round rocks from the holes in its hands.",
+        "violet": "A Rhyperior’s brain is smaller than a Rhydon’s, but the Rhyperior is stronger because it spends more energy on battling and less on brainpower."
+    },
     "genus": "Drill Pokémon",
     "generation": "generation-iv",
     "evolution_chain": {

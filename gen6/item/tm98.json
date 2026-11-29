@@ -13,7 +13,8 @@
     "effect": "Teaches a Pokémon TM98.",
     "short_effect": "Teaches a Pokémon TM98.",
     "flavor_text": {
-        "x-y": "Striking opponents over and over makes the user’s fists harder. Hitting a target raises the Attack stat."
+        "x-y": "Striking opponents over and over makes the user’s fists harder. Hitting a target raises the Attack stat.",
+        "omega-ruby-alpha-sapphire": "Striking opponents over and over makes the user’s fists harder. Hitting a target raises the Attack stat."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/tm-normal.png",
     "unverified_historical_fields": [

@@ -16,7 +16,10 @@
     "category": "gameplay",
     "effect": "Allows the player’s Pokémon to Mega Evolve.",
     "short_effect": "Allows the player’s Pokémon to Mega Evolve.",
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "This bracelet contains an unknown power that somehow enables a Pokémon carrying a Mega Stone to Mega Evolve in battle.",
+        "legends-za": "This bracelet contains an unknown power that somehow enables a Pokémon carrying a Mega Stone to Mega Evolve in battle."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/mega-bracelet.png",
     "unverified_historical_fields": []
 }

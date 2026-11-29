@@ -16,7 +16,9 @@
     "effect": "Teaches X-Scissor to a compatible Pokémon.",
     "short_effect": "Teaches X-Scissor to a compatible Pokémon.",
     "flavor_text": {
-        "sword-shield": "The user strikes everything around it by stomping down on the ground. This lowers the Speed stats of those hit."
+        "sword-shield": "The user strikes everything around it by stomping down on the ground. This lowers the Speed stats of those hit.",
+        "brilliant-diamond-shining-pearl": "The user slashes at the target by crossing its scythes or claws as if they were a pair of scissors.",
+        "legends-arceus": "The user strikes everything around it by stomping down on the ground. This lowers the Speed stats of those hit."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/tm-normal.png",
     "unverified_historical_fields": [

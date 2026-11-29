@@ -16,7 +16,10 @@
     "category": "gameplay",
     "effect": null,
     "short_effect": null,
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "Having one of these mysterious and unique charms makes it more likely you’ll encounter a Pokémon with a mark.",
+        "legends-za": "Having one of these mysterious and unique charms makes it more likely you’ll encounter a Pokémon with a mark."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/mark-charm.png",
     "unverified_historical_fields": []
 }

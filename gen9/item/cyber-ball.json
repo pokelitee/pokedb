@@ -16,7 +16,10 @@
     "category": "picnic",
     "effect": null,
     "short_effect": null,
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "A ball themed after hardcore gaming PCs. It may not light up like its inspiration, but it still stands out.",
+        "legends-za": "A ball themed after hardcore gaming PCs. It may not light up like its inspiration, but it still stands out."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/cyber-ball.png",
     "unverified_historical_fields": []
 }

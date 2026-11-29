@@ -16,7 +16,10 @@
     "category": "held-items",
     "effect": "Held : Holder has 0.5× weight.",
     "short_effect": "Held: Holder has 0.5× weight.",
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "An item to be held by a Pokémon. This very light stone reduces the weight of the holder.",
+        "legends-za": "An item to be held by a Pokémon. This very light stone reduces the weight of the holder."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/float-stone.png",
     "unverified_historical_fields": []
 }

@@ -16,7 +16,9 @@
     "effect": null,
     "short_effect": null,
     "flavor_text": {
-        "sword-shield": "The user slams a barrage of hard-shelled seeds down on the target from above."
+        "sword-shield": "The user slams a barrage of hard-shelled seeds down on the target from above.",
+        "brilliant-diamond-shining-pearl": "The user slams a barrage of hard-shelled seeds down on the target from above.",
+        "legends-arceus": "The user slams a barrage of hard-shelled seeds down on the target from above."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/tr59.png",
     "unverified_historical_fields": [

@@ -16,7 +16,9 @@
     "effect": null,
     "short_effect": null,
     "flavor_text": {
-        "sword-shield": "The user charges at the target and may make it flinch."
+        "sword-shield": "The user charges at the target and may make it flinch.",
+        "brilliant-diamond-shining-pearl": "The user charges at the target and may make it flinch.",
+        "legends-arceus": "The user charges at the target and may make it flinch."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/tr16.png",
     "unverified_historical_fields": [

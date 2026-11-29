@@ -19,7 +19,9 @@
     "effect": "Held: HP restored from Absorb, Aqua Ring, Drain Punch, Dream Eater, Giga Drain, Ingrain, Leech Life, Leech Seed, and Mega Drain is increased by 30%. Damage inflicted is not affected.",
     "short_effect": "Held: Increases HP recovered from draining moves, Ingrain, and Aqua Ring by 3/10 (30%).",
     "flavor_text": {
-        "sword-shield": "An item to be held by a Pokémon. It boosts the amount of HP the holder restores from HP-stealing moves."
+        "sword-shield": "An item to be held by a Pokémon. It boosts the amount of HP the holder restores from HP-stealing moves.",
+        "brilliant-diamond-shining-pearl": "An item to be held by a Pokémon. It boosts the amount of HP the holder restores from HP-stealing moves.",
+        "legends-arceus": "An item to be held by a Pokémon. It boosts the amount of HP the holder restores from HP-stealing moves."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/big-root.png",
     "unverified_historical_fields": [

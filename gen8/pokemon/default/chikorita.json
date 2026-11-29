@@ -460,7 +460,10 @@
         "monster",
         "plant"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "brilliant-diamond": "It uses the leaf on its head to determine the air’s temperature and humidity. It loves to sunbathe.",
+        "shining-pearl": "It uses the leaf on its head to determine the air’s temperature and humidity. It loves to sunbathe."
+    },
     "genus": "Leaf Pokémon",
     "generation": "generation-ii",
     "evolution_chain": {

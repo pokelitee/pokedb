@@ -250,7 +250,10 @@
     "egg_groups": [
         "bug"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet": "At night, Combee sleep in a group of about a hundred, packed closely together in a lump.",
+        "violet": "The trio is together from birth. It constantly gathers nectar from flowers to please Vespiquen."
+    },
     "genus": "Tiny Bee Pokémon",
     "generation": "generation-iv",
     "evolution_chain": {

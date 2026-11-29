@@ -16,7 +16,9 @@
     "effect": null,
     "short_effect": null,
     "flavor_text": {
-        "sword-shield": "The user makes the ground under the target erupt with power. This may also lower the target’s Sp. Def stat."
+        "sword-shield": "The user makes the ground under the target erupt with power. This may also lower the target’s Sp. Def stat.",
+        "brilliant-diamond-shining-pearl": "The user makes the ground under the target erupt with power. This may also lower the target’s Sp. Def stat.",
+        "legends-arceus": "The user makes the ground under the target erupt with power. This may also lower the target’s Sp. Def stat."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/tr67.png",
     "unverified_historical_fields": [

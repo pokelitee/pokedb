@@ -16,7 +16,9 @@
     "effect": "One of three coupons needed to receive a Pokétch.",
     "short_effect": "The last of three tickets used to obtain a Pokétch.",
     "flavor_text": {
-        "sword-shield": "A coupon to be exchanged for a Pokémon Watch— Pokétch for short. Three coupons are needed."
+        "sword-shield": "A coupon to be exchanged for a Pokémon Watch— Pokétch for short. Three coupons are needed.",
+        "brilliant-diamond-shining-pearl": "A coupon to be exchanged for a Pokémon Watch— Pokétch for short. Three coupons are needed.",
+        "legends-arceus": "A coupon to be exchanged for a Pokémon Watch— Pokétch for short. Three coupons are needed."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/coupon-3.png",
     "unverified_historical_fields": [

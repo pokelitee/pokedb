@@ -16,7 +16,10 @@
     "category": "all-machines",
     "effect": null,
     "short_effect": null,
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "A frenetic dance to uplift the fighting spirit. This sharply raises the user’s Attack stat.",
+        "legends-za": "A frenetic dance to uplift the fighting spirit. This sharply raises the user’s Attack stat."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/tr00.png",
     "unverified_historical_fields": []
 }

@@ -16,7 +16,10 @@
     "category": "plot-advancement",
     "effect": "Does nothing, but signifies becoming Champion.",
     "short_effect": "Does nothing, but signifies becoming Champion.",
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "A precious symbol that is awarded to individuals who have done great things for the Kalos region.",
+        "legends-za": "A precious symbol that is awarded to individuals who have done great things for the Kalos region."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/honor-of-kalos.png",
     "unverified_historical_fields": []
 }

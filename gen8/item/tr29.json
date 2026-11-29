@@ -16,7 +16,9 @@
     "effect": null,
     "short_effect": null,
     "flavor_text": {
-        "sword-shield": "The user switches places with a party Pokémon in waiting and passes along any stat changes."
+        "sword-shield": "The user switches places with a party Pokémon in waiting and passes along any stat changes.",
+        "brilliant-diamond-shining-pearl": "The user switches places with a party Pokémon in waiting and passes along any stat changes.",
+        "legends-arceus": "The user switches places with a party Pokémon in waiting and passes along any stat changes."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/tr29.png",
     "unverified_historical_fields": [

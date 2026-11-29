@@ -417,7 +417,10 @@
     "egg_groups": [
         "water2"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "brilliant-diamond": "It lives in warm seas. It is said that couples who find this Pokémon will be blessed with eternal love.",
+        "shining-pearl": "It lives in warm seas. It is said that couples who find this Pokémon will be blessed with eternal love."
+    },
     "genus": "Rendezvous Pokémon",
     "generation": "generation-iii",
     "evolution_chain": {

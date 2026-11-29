@@ -16,7 +16,9 @@
     "effect": null,
     "short_effect": null,
     "flavor_text": {
-        "sword-shield": "A Berry that calms wild Pokémon you’re trying to catch drastically when given to them."
+        "sword-shield": "A Berry that calms wild Pokémon you’re trying to catch drastically when given to them.",
+        "brilliant-diamond-shining-pearl": "A Berry that calms wild Pokémon you’re trying to catch drastically when given to them.",
+        "legends-arceus": "A Berry that calms wild Pokémon you’re trying to catch drastically when given to them."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/golden-nanab-berry.png",
     "unverified_historical_fields": [

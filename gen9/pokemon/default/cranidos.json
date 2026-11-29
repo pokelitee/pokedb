@@ -603,7 +603,10 @@
     "egg_groups": [
         "monster"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet": "It lived in jungles around a hundred million years ago. It used its skillful headbutts to combat Aerodactyl.",
+        "violet": "Cranidos toughen up their already sturdy heads by headbutting one another."
+    },
     "genus": "Head Butt Pokémon",
     "generation": "generation-iv",
     "evolution_chain": {

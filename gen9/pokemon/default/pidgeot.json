@@ -616,7 +616,9 @@
     "egg_groups": [
         "flying"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "legends-za": "It flies over water as it hunts, skimming along the surface to catch Magikarp and other such prey."
+    },
     "genus": "Bird Pokémon",
     "generation": "generation-i",
     "evolution_chain": {

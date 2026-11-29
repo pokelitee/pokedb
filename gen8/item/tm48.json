@@ -16,7 +16,9 @@
     "effect": "Teaches Skill Swap to a compatible Pokémon.",
     "short_effect": "Teaches Round to a compatible Pokémon. (Gen IV & III: Skill Swap Gen II: Fire Punch Gen I: Rock Slide)",
     "flavor_text": {
-        "sword-shield": "Boulders are hurled at the target. This also lowers the target’s Speed stat by preventing its movement."
+        "sword-shield": "Boulders are hurled at the target. This also lowers the target’s Speed stat by preventing its movement.",
+        "brilliant-diamond-shining-pearl": "The user employs its psychic power to exchange Abilities with the target.",
+        "legends-arceus": "Boulders are hurled at the target. This also lowers the target’s Speed stat by preventing its movement."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/tm-normal.png",
     "unverified_historical_fields": [

@@ -16,7 +16,9 @@
     "effect": "Give to a scientist in a museum to receive an Archen.",
     "short_effect": "Can be revived into an Archen.",
     "flavor_text": {
-        "sword-shield": "A fossil from a prehistoric Pokémon that once lived in the sky. It looks as if it could come from part of its wing."
+        "sword-shield": "A fossil from a prehistoric Pokémon that once lived in the sky. It looks as if it could come from part of its wing.",
+        "brilliant-diamond-shining-pearl": "A fossil from a prehistoric Pokémon that once lived in the sky. It looks as if it could come from part of its wing.",
+        "legends-arceus": "A fossil from a prehistoric Pokémon that once lived in the sky. It looks as if it could come from part of its wing."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/plume-fossil.png",
     "unverified_historical_fields": [

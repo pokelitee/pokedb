@@ -16,7 +16,10 @@
     "category": "gameplay",
     "effect": "May be traded for a TM64 in the vertical Underground Path.",
     "short_effect": "HS: Traded for TM64. Gen II & Gen V: Acts as a Potion.",
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "Mahogany Town’s famous candy. It can be used to cure any status condition a Pokémon may have.",
+        "legends-za": "Mahogany Town’s famous candy. It can be used to cure any status condition a Pokémon may have."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/rage-candy-bar.png",
     "unverified_historical_fields": []
 }

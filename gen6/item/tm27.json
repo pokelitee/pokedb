@@ -13,7 +13,8 @@
     "effect": "Teaches Return to a compatible Pokémon.",
     "short_effect": "Teaches Return to a compatible Pokémon. (Gen I: Fissure)",
     "flavor_text": {
-        "x-y": "A full-power attack that grows more powerful the more the user likes its Trainer."
+        "x-y": "A full-power attack that grows more powerful the more the user likes its Trainer.",
+        "omega-ruby-alpha-sapphire": "A full-power attack that grows more powerful the more the user likes its Trainer."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/tm-normal.png",
     "unverified_historical_fields": [

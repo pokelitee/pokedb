@@ -16,7 +16,10 @@
     "category": "gameplay",
     "effect": "Records some of the trainer’s activities for the day.",
     "short_effect": "Records prior significant activities the player took.",
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "A notebook that keeps a record of your adventure so far.",
+        "legends-za": "A notebook that keeps a record of your adventure so far."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/journal.png",
     "unverified_historical_fields": []
 }

@@ -16,7 +16,9 @@
     "effect": null,
     "short_effect": null,
     "flavor_text": {
-        "sword-shield": "A parcel to be delivered to Professor Oak from Viridian City’s Poké Mart."
+        "sword-shield": "A parcel to be delivered to Professor Oak from Viridian City’s Poké Mart.",
+        "brilliant-diamond-shining-pearl": "A parcel to be delivered to Professor Oak from Viridian City’s Poké Mart.",
+        "legends-arceus": "A parcel to be delivered to Professor Oak from Viridian City’s Poké Mart."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/parcel--letsgo.png",
     "unverified_historical_fields": [

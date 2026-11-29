@@ -16,7 +16,10 @@
     "category": "all-machines",
     "effect": null,
     "short_effect": null,
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "The user vigorously performs a mystic, powerful dance that raises its Attack and Speed stats.",
+        "legends-za": "The user vigorously performs a mystic, powerful dance that raises its Attack and Speed stats."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/tr51.png",
     "unverified_historical_fields": []
 }

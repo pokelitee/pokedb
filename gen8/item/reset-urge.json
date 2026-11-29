@@ -16,7 +16,9 @@
     "effect": "Used on a party Pokémon in battle : Selects another friendly Pokémon at random. Removes all of that Pokémon’s stat changes. This item can only be obtained or used via the Wonder Launcher.",
     "short_effect": "Resets a friendly Pokémon’s stat changes.",
     "flavor_text": {
-        "sword-shield": "When used, it restores any stat changes of an ally Pokémon."
+        "sword-shield": "When used, it restores any stat changes of an ally Pokémon.",
+        "brilliant-diamond-shining-pearl": "When used, it restores any stat changes of an ally Pokémon.",
+        "legends-arceus": "When used, it restores any stat changes of an ally Pokémon."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/reset-urge.png",
     "unverified_historical_fields": [

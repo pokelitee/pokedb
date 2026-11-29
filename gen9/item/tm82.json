@@ -16,7 +16,10 @@
     "category": "all-machines",
     "effect": "Teaches Sleep Talk to a compatible Pokémon.",
     "short_effect": "Teaches Dragon Tail to a compatible Pokémon. (Gen IV: Sleep Talk)",
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "N/A",
+        "legends-za": "N/A"
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/tm-normal.png",
     "unverified_historical_fields": []
 }

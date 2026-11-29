@@ -16,7 +16,10 @@
     "category": "spelunking",
     "effect": "Used outside of battle : Trainer will skip encounters with wild Pokémon of a lower level than the lead party Pokémon. This effect wears off after the trainer takes 250 steps.",
     "short_effect": "For 250 steps, prevents wild encounters of level lower than your party’s lead Pokémon.",
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "An item that prevents low-level wild Pokémon from jumping out at you for a time. It lasts longer than Super Repel.",
+        "legends-za": "An item that prevents low-level wild Pokémon from jumping out at you for a time. It lasts longer than Super Repel."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/max-repel.png",
     "unverified_historical_fields": []
 }

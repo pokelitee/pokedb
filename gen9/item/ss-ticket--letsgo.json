@@ -16,7 +16,10 @@
     "category": "plot-advancement",
     "effect": null,
     "short_effect": null,
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "The ticket required to board the S.S. Anne. It has a drawing of a ship on it.",
+        "legends-za": "The ticket required to board the S.S. Anne. It has a drawing of a ship on it."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/ss-ticket--letsgo.png",
     "unverified_historical_fields": []
 }

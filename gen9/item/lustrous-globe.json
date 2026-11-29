@@ -16,7 +16,10 @@
     "category": "gameplay",
     "effect": null,
     "short_effect": null,
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "An item to be held by Palkia. This large, glowing orb wells with power and allows the Pokémon to change form.",
+        "legends-za": "An item to be held by Palkia. This large, glowing orb wells with power and allows the Pokémon to change form."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/lustrous-globe.png",
     "unverified_historical_fields": []
 }

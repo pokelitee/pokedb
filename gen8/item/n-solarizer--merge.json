@@ -16,7 +16,9 @@
     "effect": "XXX new effect for n-solarizer--merge",
     "short_effect": "XXX new effect for n-solarizer--merge",
     "flavor_text": {
-        "sword-shield": "A machine to fuse Necrozma, which needs light, and Solgaleo."
+        "sword-shield": "A machine to fuse Necrozma, which needs light, and Solgaleo.",
+        "brilliant-diamond-shining-pearl": "A machine to fuse Necrozma, which needs light, and Solgaleo.",
+        "legends-arceus": "A machine to fuse Necrozma, which needs light, and Solgaleo."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/n-solarizer--merge.png",
     "unverified_historical_fields": [

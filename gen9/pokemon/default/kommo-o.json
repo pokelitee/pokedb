@@ -1304,7 +1304,10 @@
     "egg_groups": [
         "dragon"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet": "It lets its arm hang, and then—quick as a flash— swings upward to land its specialty punch and send the opponent flying high into the sky.",
+        "violet": "It bashes its scales to test its opponents’ mettle. The sound of struck Kommo-o scales frightens weaker foes and sends them running."
+    },
     "genus": "Scaly Pokémon",
     "generation": "generation-vii",
     "evolution_chain": {

@@ -16,7 +16,10 @@
     "category": "gameplay",
     "effect": "Increases movement speed outside or in caves. Faster than the Acro Bike. Allows the trainer to ascend muddy slopes.",
     "short_effect": "Faster than the Acro Bike, and can ride up sandy slopes and across cracked floors.",
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "This folding bike more than doubles your movement speed.",
+        "legends-za": "This folding bike more than doubles your movement speed."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/mach-bike.png",
     "unverified_historical_fields": []
 }

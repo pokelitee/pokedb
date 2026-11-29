@@ -16,7 +16,9 @@
     "effect": "Used on a path of soil : Plant will regrow after dying 25% more times.",
     "short_effect": "Berries regrow from dead plants an increased number of times.",
     "flavor_text": {
-        "sword-shield": "A fertilizer for growing Berries. However, it appears to be unsuitable for the soil in the Hoenn region and has no effect."
+        "sword-shield": "A fertilizer for growing Berries. However, it appears to be unsuitable for the soil in the Hoenn region and has no effect.",
+        "brilliant-diamond-shining-pearl": "A fertilizer for growing Berries. However, it appears to be unsuitable for the soil in the Hoenn region and has no effect.",
+        "legends-arceus": "A fertilizer for growing Berries. However, it appears to be unsuitable for the soil in the Hoenn region and has no effect."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/gooey-mulch.png",
     "unverified_historical_fields": [

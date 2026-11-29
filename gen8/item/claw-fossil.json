@@ -18,7 +18,9 @@
     "effect": "Give to a scientist in the Mining Museum in Oreburgh City or the Museum of Science in Pewter City to receive an Anorith.",
     "short_effect": "Can be revived into an Anorith.",
     "flavor_text": {
-        "sword-shield": "A fossil from a prehistoric Pokémon that once lived in the sea. It appears to be a fragment of a claw."
+        "sword-shield": "A fossil from a prehistoric Pokémon that once lived in the sea. It appears to be a fragment of a claw.",
+        "brilliant-diamond-shining-pearl": "A fossil from a prehistoric Pokémon that once lived in the sea. It appears to be a fragment of a claw.",
+        "legends-arceus": "A fossil from a prehistoric Pokémon that once lived in the sea. It appears to be a fragment of a claw."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/claw-fossil.png",
     "unverified_historical_fields": [

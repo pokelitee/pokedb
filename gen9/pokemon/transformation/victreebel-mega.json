@@ -825,7 +825,11 @@
     "egg_groups": [
         "plant"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet": "It lures prey into its mouth with a nectar-like aroma. The helpless prey is melted with a dissolving fluid.",
+        "violet": "After dissolving many prey, this Pokémon’s acid becomes sweeter. This makes it even easier to attract more prey.",
+        "legends-za": "Once taken into Victreebel’s body, even the hardest object will be melted into nothing by the Pokémon’s acid."
+    },
     "genus": "Flycatcher Pokémon",
     "generation": "generation-i",
     "evolution_chain": {

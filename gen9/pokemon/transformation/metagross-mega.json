@@ -1028,7 +1028,11 @@
     "egg_groups": [
         "mineral"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet": "It folds its four legs when flying. Its four brains are said to be superior to a supercomputer.",
+        "violet": "It firmly pins its prey using its four claws and large body. Then Metagross uses the mouth on its stomach to chew its prey to bits.",
+        "legends-za": "Metang combined to form it. With four brains, it has the intelligence of a supercomputer."
+    },
     "genus": "Iron Leg Pokémon",
     "generation": "generation-iii",
     "evolution_chain": {

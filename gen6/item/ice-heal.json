@@ -19,7 +19,8 @@
     "effect": "Used on a party Pokémon : Cures freezing.",
     "short_effect": "Cures freezing.",
     "flavor_text": {
-        "x-y": "A spray-type medicine for freezing. It can be used once to defrost a Pokémon that has been frozen solid."
+        "x-y": "A spray-type medicine for freezing. It can be used once to defrost a Pokémon that has been frozen solid.",
+        "omega-ruby-alpha-sapphire": "A spray-type medicine for freezing. It can be used once to defrost a Pokémon that has been frozen solid."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/ice-heal.png",
     "unverified_historical_fields": [

@@ -16,7 +16,9 @@
     "effect": null,
     "short_effect": null,
     "flavor_text": {
-        "sword-shield": "The target is struck with an icy-cold beam of energy. This may also leave the target frozen."
+        "sword-shield": "The target is struck with an icy-cold beam of energy. This may also leave the target frozen.",
+        "brilliant-diamond-shining-pearl": "The target is struck with an icy-cold beam of energy. This may also leave the target frozen.",
+        "legends-arceus": "The target is struck with an icy-cold beam of energy. This may also leave the target frozen."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/tr05.png",
     "unverified_historical_fields": [

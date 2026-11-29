@@ -18,7 +18,9 @@
     "effect": "Used on a party Pokémon : Evolves an Exeggcute into Exeggutor, a Gloom into Vileplume, a Nuzleaf into Shiftry, a Pansage into Simisage, or a Weepinbell into Victreebel.",
     "short_effect": "Evolves an Exeggcute into Exeggutor, a Gloom into Vileplume, a Nuzleaf into Shiftry, a Pansage into Simisage, or a Weepinbell into Victreebel.",
     "flavor_text": {
-        "sword-shield": "A peculiar stone that can make certain species of Pokémon evolve. It has an unmistakable leaf pattern."
+        "sword-shield": "A peculiar stone that can make certain species of Pokémon evolve. It has an unmistakable leaf pattern.",
+        "brilliant-diamond-shining-pearl": "A peculiar stone that can make certain species of Pokémon evolve. It has an unmistakable leaf pattern.",
+        "legends-arceus": "A peculiar stone that can make certain species of Pokémon evolve. It has an unmistakable leaf pattern."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/leaf-stone.png",
     "unverified_historical_fields": [

@@ -1048,7 +1048,11 @@
     "egg_groups": [
         "indeterminate"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet": "To steal the life of its target, it slips into the prey’s shadow and silently waits for an opportunity.",
+        "violet": "Hiding in people’s shadows at night, it absorbs their heat. The chill it causes makes the victims shake.",
+        "legends-za": "It hides in shadows. It is said that in rooms where Gengar is hiding, the temperature drops by nearly 10 degrees Fahrenheit."
+    },
     "genus": "Shadow Pokémon",
     "generation": "generation-i",
     "evolution_chain": {

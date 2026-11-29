@@ -13,7 +13,8 @@
     "effect": "Used on a party Pokémon : Increases happiness by 10/5/2. Lowers Speed effort by 10.",
     "short_effect": "Drops Speed Effort Values by 10 and raises happiness.",
     "flavor_text": {
-        "x-y": "A Berry to be consumed by Pokémon. Using it on a Pokémon makes it more friendly but lowers its base Speed."
+        "x-y": "A Berry to be consumed by Pokémon. Using it on a Pokémon makes it more friendly but lowers its base Speed.",
+        "omega-ruby-alpha-sapphire": "A Berry to be consumed by Pokémon. Using it on a Pokémon makes it more friendly but lowers its base Speed."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/tamato-berry.png",
     "unverified_historical_fields": [

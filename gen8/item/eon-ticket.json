@@ -16,7 +16,9 @@
     "effect": "Provides access to Southern Island and either Latias or Latios, whichever is not available roaming around Hoenn.",
     "short_effect": "Provides access to Southern Island and Latias or Latios.",
     "flavor_text": {
-        "sword-shield": "The ticket required for sailing on a ferry to the Southern Island. Does Norman, the Petalburg Gym Leader, know a secret?!"
+        "sword-shield": "The ticket required for sailing on a ferry to the Southern Island. Does Norman, the Petalburg Gym Leader, know a secret?!",
+        "brilliant-diamond-shining-pearl": "The ticket required for sailing on a ferry to the Southern Island. Does Norman, the Petalburg Gym Leader, know a secret?!",
+        "legends-arceus": "The ticket required for sailing on a ferry to the Southern Island. Does Norman, the Petalburg Gym Leader, know a secret?!"
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/eon-ticket.png",
     "unverified_historical_fields": [

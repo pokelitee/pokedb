@@ -16,7 +16,9 @@
     "effect": "Allows the trainer to ride the Magnet Train between Goldenrod City and Saffron City.",
     "short_effect": "Grants access to ride the Magnet Train between Goldenrod City and Saffron City.",
     "flavor_text": {
-        "sword-shield": "A pass required for riding the Magnet Train. It allows you to ride whenever and however much you’d like."
+        "sword-shield": "A pass required for riding the Magnet Train. It allows you to ride whenever and however much you’d like.",
+        "brilliant-diamond-shining-pearl": "A pass required for riding the Magnet Train. It allows you to ride whenever and however much you’d like.",
+        "legends-arceus": "A pass required for riding the Magnet Train. It allows you to ride whenever and however much you’d like."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/pass.png",
     "unverified_historical_fields": [

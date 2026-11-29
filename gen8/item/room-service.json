@@ -16,7 +16,9 @@
     "effect": null,
     "short_effect": null,
     "flavor_text": {
-        "sword-shield": "An item to be held by a Pokémon. Lowers Speed when Trick Room takes effect."
+        "sword-shield": "An item to be held by a Pokémon. Lowers Speed when Trick Room takes effect.",
+        "brilliant-diamond-shining-pearl": "An item to be held by a Pokémon. Lowers Speed when Trick Room takes effect.",
+        "legends-arceus": "An item to be held by a Pokémon. Lowers Speed when Trick Room takes effect."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/room-service.png",
     "unverified_historical_fields": [

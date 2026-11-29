@@ -575,7 +575,10 @@
         "ground",
         "fairy"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "brilliant-diamond": "It is timid in spite of its looks. If it becomes enraged, however, it will strike with its huge fangs.",
+        "shining-pearl": "It is timid in spite of its looks. If it becomes enraged, however, it will strike with its huge fangs."
+    },
     "genus": "Fairy Pokémon",
     "generation": "generation-ii",
     "evolution_chain": {

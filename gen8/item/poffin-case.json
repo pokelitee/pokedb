@@ -16,7 +16,9 @@
     "effect": "Contains up to 100 Poffins.",
     "short_effect": "Holds Poffins.",
     "flavor_text": {
-        "sword-shield": "A case for storing Poffins cooked from Berries."
+        "sword-shield": "A case for storing Poffins cooked from Berries.",
+        "brilliant-diamond-shining-pearl": "A case for storing Poffins cooked from Berries.",
+        "legends-arceus": "A case for storing Poffins cooked from Berries."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/poffin-case.png",
     "unverified_historical_fields": [

@@ -580,7 +580,10 @@
     "egg_groups": [
         "mineral"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet": "The more energy it charges up, the faster it gets. But this also makes it more likely to explode.",
+        "violet": "It explodes in response to even minor stimuli. It is feared, with the nickname of the Bomb Ball."
+    },
     "genus": "Ball Pokémon",
     "generation": "generation-i",
     "evolution_chain": {

@@ -18,7 +18,10 @@
     "category": "medicine",
     "effect": "Held in battle : When the holder is asleep, it consumes this item to wake up. Used on a party Pokémon : Cures sleep.",
     "short_effect": "Held: Consumed when asleep to cure sleep.",
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "If a Pokémon holds one of these Berries, it will be able to wake itself from sleep.",
+        "legends-za": "If a Pokémon holds one of these Berries, it will be able to shake off its drowsiness."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/chesto-berry.png",
     "unverified_historical_fields": []
 }

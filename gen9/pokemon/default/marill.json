@@ -637,7 +637,10 @@
         "water1",
         "fairy"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet": "The fur on its body naturally repels water. It can stay dry even when it plays in the water.",
+        "violet": "The oil-filled tail functions as a buoy, so it’s fine even in rivers with strong currents."
+    },
     "genus": "Aqua Mouse Pokémon",
     "generation": "generation-ii",
     "evolution_chain": {

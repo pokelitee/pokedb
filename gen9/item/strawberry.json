@@ -16,7 +16,10 @@
     "category": "sandwich-ingredients",
     "effect": null,
     "short_effect": null,
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "A very tart and sweet ingredient, popular for its ability to make a sandwich visually striking.",
+        "legends-za": "A very tart and sweet ingredient, popular for its ability to make a sandwich visually striking."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/strawberry.png",
     "unverified_historical_fields": []
 }

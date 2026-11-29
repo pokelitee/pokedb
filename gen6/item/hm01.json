@@ -13,7 +13,8 @@
     "effect": "Teaches Cut to a compatible Pokémon.",
     "short_effect": "Teaches Cut to a compatible Pokémon.",
     "flavor_text": {
-        "x-y": "The target is cut with a scythe or claw. This can also be used to cut down thin trees."
+        "x-y": "The target is cut with a scythe or claw. This can also be used to cut down thin trees.",
+        "omega-ruby-alpha-sapphire": "The target is cut with a scythe or claw. This can also be used to cut down thin trees."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/hm-normal.png",
     "unverified_historical_fields": [

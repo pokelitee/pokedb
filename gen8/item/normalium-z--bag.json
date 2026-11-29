@@ -16,7 +16,9 @@
     "effect": "XXX new effect for normalium-z--bag",
     "short_effect": "XXX new effect for normalium-z--bag",
     "flavor_text": {
-        "sword-shield": "It converts Z-Power into crystals that upgrade Normal-type moves to Normal-type Z-Moves."
+        "sword-shield": "It converts Z-Power into crystals that upgrade Normal-type moves to Normal-type Z-Moves.",
+        "brilliant-diamond-shining-pearl": "It converts Z-Power into crystals that upgrade Normal-type moves to Normal-type Z-Moves.",
+        "legends-arceus": "It converts Z-Power into crystals that upgrade Normal-type moves to Normal-type Z-Moves."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/normalium-z--bag.png",
     "unverified_historical_fields": [

@@ -16,7 +16,10 @@
     "category": "gameplay",
     "effect": null,
     "short_effect": null,
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "This bike can be combined with the Pokémon Rotom to use a turbo boost.",
+        "legends-za": "This bike can be combined with the Pokémon Rotom to use a turbo boost."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/rotom-bike.png",
     "unverified_historical_fields": []
 }

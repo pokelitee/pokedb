@@ -21,7 +21,10 @@
     "category": "stat-boosts",
     "effect": "Used on a party Pokémon in battle : Raises the target’s Special Attack by one stage. Increases happiness by 1/1/0.",
     "short_effect": "Raises Special Attack by one stage in battle. Raises happiness.",
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "An item that sharply boosts the Sp. Atk stat of a Pokémon in battle. This effect disappears if the Pokémon leaves the battle.",
+        "legends-za": "An item that sharply boosts the Sp. Atk stat of a Pokémon in battle. This effect disappears if the Pokémon leaves the battle."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/x-sp-atk.png",
     "unverified_historical_fields": []
 }

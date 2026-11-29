@@ -18,7 +18,10 @@
     "category": "species-specific",
     "effect": "Held by Cubone or Marowak: Doubles the holder’s Attack.",
     "short_effect": "Doubles Cubone or Marowak’s Attack.",
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "An item to be held by Cubone or Marowak. This hard bone of unknown origin boosts their Attack stat.",
+        "legends-za": "An item to be held by Cubone or Marowak. This hard bone of unknown origin boosts their Attack stat."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/thick-club.png",
     "unverified_historical_fields": []
 }

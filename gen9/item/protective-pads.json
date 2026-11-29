@@ -16,7 +16,10 @@
     "category": "held-items",
     "effect": "Held: Prevents side effects of contact moves used on the holder.",
     "short_effect": "Held: Prevents side effects of contact moves used on the holder.",
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "An item to be held by a Pokémon. These pads protect the holder from effects triggered by making direct contact with another Pokémon.",
+        "legends-za": "An item to be held by a Pokémon. These pads protect the holder from effects triggered by making direct contact with another Pokémon."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/protective-pads.png",
     "unverified_historical_fields": []
 }

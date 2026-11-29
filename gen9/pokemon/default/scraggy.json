@@ -869,7 +869,11 @@
         "ground",
         "dragon"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet": "It stretches its saggy skin up to its neck to protect itself. Among Scraggy, individuals with saggier skin apparently garner more respect.",
+        "violet": "It will abruptly headbutt anyone that makes eye contact with it. Its skull is extremely hard.",
+        "legends-za": "Its skin has a rubbery elasticity, so it can reduce damage by defensively pulling its skin up to its neck."
+    },
     "genus": "Shedding Pokémon",
     "generation": "generation-v",
     "evolution_chain": {

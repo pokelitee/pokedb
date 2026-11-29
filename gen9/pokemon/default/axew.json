@@ -645,7 +645,10 @@
         "monster",
         "dragon"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet": "This Pokémon lives in nests that are made in the ground. People in ancient times used its tusks as cooking knives.",
+        "violet": "If you see peculiar teeth marks on boulders or trees, it means an Axew is likely living nearby."
+    },
     "genus": "Tusk Pokémon",
     "generation": "generation-v",
     "evolution_chain": {

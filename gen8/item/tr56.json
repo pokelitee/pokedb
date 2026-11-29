@@ -16,7 +16,9 @@
     "effect": null,
     "short_effect": null,
     "flavor_text": {
-        "sword-shield": "The user lets loose a blast of aura power from deep within its body at the target. This attack never misses."
+        "sword-shield": "The user lets loose a blast of aura power from deep within its body at the target. This attack never misses.",
+        "brilliant-diamond-shining-pearl": "The user lets loose a blast of aura power from deep within its body at the target. This attack never misses.",
+        "legends-arceus": "The user lets loose a blast of aura power from deep within its body at the target. This attack never misses."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/tr56.png",
     "unverified_historical_fields": [

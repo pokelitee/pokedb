@@ -13,7 +13,8 @@
     "effect": "Used outside of battle : Transports the trainer to the last-entered dungeon entrance. Cannot be used outside, in buildings, or in Distortion World, Hall Of Origin, Spear Pillar, or Turnback Cave.",
     "short_effect": "Transports user to the outside entrance of a cave.",
     "flavor_text": {
-        "x-y": "A long and durable rope. Use it to escape instantly from a cave or a dungeon."
+        "x-y": "A long and durable rope. Use it to escape instantly from a cave or a dungeon.",
+        "omega-ruby-alpha-sapphire": "A long and durable rope. Use it to escape instantly from a cave or a dungeon."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/escape-rope.png",
     "unverified_historical_fields": [

@@ -16,7 +16,9 @@
     "effect": null,
     "short_effect": null,
     "flavor_text": {
-        "sword-shield": "The user strikes with a simultaneous three-beam attack. This may also burn, freeze, or paralyze the target."
+        "sword-shield": "The user strikes with a simultaneous three-beam attack. This may also burn, freeze, or paralyze the target.",
+        "brilliant-diamond-shining-pearl": "The user strikes with a simultaneous three-beam attack. This may also burn, freeze, or paralyze the target.",
+        "legends-arceus": "The user strikes with a simultaneous three-beam attack. This may also burn, freeze, or paralyze the target."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/tr19.png",
     "unverified_historical_fields": [

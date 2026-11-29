@@ -13,7 +13,8 @@
     "effect": "Does nothing, but signifies becoming Champion.",
     "short_effect": "Does nothing, but signifies becoming Champion.",
     "flavor_text": {
-        "x-y": "A precious symbol that is awarded only to an individual who has done great things for the Kalos region."
+        "x-y": "A precious symbol that is awarded only to an individual who has done great things for the Kalos region.",
+        "omega-ruby-alpha-sapphire": "A precious symbol that is awarded only to an individual who has done great things for the Kalos region."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/honor-of-kalos.png",
     "unverified_historical_fields": [

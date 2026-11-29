@@ -564,7 +564,10 @@
         "water1",
         "bug"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet": "They usually live on ponds, but after an evening shower, they may appear on puddles in towns.",
+        "violet": "It secretes a thick, sweet-scented syrup from the tip of its head. It lives on weed-choked ponds."
+    },
     "genus": "Pond Skater Pokémon",
     "generation": "generation-iii",
     "evolution_chain": {

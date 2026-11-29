@@ -529,7 +529,10 @@
         "monster",
         "plant"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet": "Grotle live in the forest. Each is said to have its own secret place for getting clean springwater.",
+        "violet": "It knows where pure water wells up. It carries fellow Pokémon there on its back."
+    },
     "genus": "Grove Pokémon",
     "generation": "generation-iv",
     "evolution_chain": {

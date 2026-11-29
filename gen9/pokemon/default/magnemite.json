@@ -533,7 +533,10 @@
     "egg_groups": [
         "mineral"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet": "The electromagnetic waves emitted by the units at the sides of its head expel antigravity, which allows it to float.",
+        "violet": "It moves while constantly hovering. It discharges electromagnetic waves and so on from the units at its sides."
+    },
     "genus": "Magnet Pokémon",
     "generation": "generation-i",
     "evolution_chain": {

@@ -13,7 +13,8 @@
     "effect": null,
     "short_effect": "Required to progress in the Plasma Frigate.",
     "flavor_text": {
-        "x-y": "A card key needed to enter the password inside the Plasma Frigate."
+        "x-y": "A card key needed to enter the password inside the Plasma Frigate.",
+        "omega-ruby-alpha-sapphire": "A card key needed to enter the password inside the Plasma Frigate."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/plasma-card.png",
     "unverified_historical_fields": [

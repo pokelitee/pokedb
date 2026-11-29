@@ -1085,7 +1085,11 @@
     "egg_groups": [
         "humanshape"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet": "Through yoga training, it gained the psychic power to predict its foe’s next move.",
+        "violet": "It elegantly avoids attacks with dance-like steps, then launches a devastating blow in the same motion.",
+        "legends-za": "Through yoga training, it gained the psychic power to predict its foe’s movements."
+    },
     "genus": "Meditate Pokémon",
     "generation": "generation-iii",
     "evolution_chain": {

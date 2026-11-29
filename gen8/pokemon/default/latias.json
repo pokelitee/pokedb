@@ -822,7 +822,10 @@
     "egg_groups": [
         "no-eggs"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "brilliant-diamond": "Its body is covered with a down that can refract light in such a way that it becomes invisible.",
+        "shining-pearl": "Its body is covered with a down that can refract light in such a way that it becomes invisible."
+    },
     "genus": "Eon Pokémon",
     "generation": "generation-iii",
     "evolution_chain": {

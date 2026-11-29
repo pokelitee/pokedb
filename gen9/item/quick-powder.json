@@ -18,7 +18,10 @@
     "category": "species-specific",
     "effect": "Held by Ditto: Doubles the holder’s initial Speed.",
     "short_effect": "Doubles Ditto’s Speed when held. The boost is lost after transforming.",
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "An item to be held by Ditto. Extremely fine yet hard, this odd powder boosts Ditto’s Speed stat.",
+        "legends-za": "An item to be held by Ditto. Extremely fine yet hard, this odd powder boosts Ditto’s Speed stat."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/quick-powder.png",
     "unverified_historical_fields": []
 }

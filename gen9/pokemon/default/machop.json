@@ -480,7 +480,9 @@
     "egg_groups": [
         "humanshape"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "legends-za": "Its whole body is composed of muscles. Even though it’s the size of a human child, it can hurl 100 grown-ups."
+    },
     "genus": "Superpower Pokémon",
     "generation": "generation-i",
     "evolution_chain": {

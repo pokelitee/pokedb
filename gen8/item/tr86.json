@@ -16,7 +16,9 @@
     "effect": null,
     "short_effect": null,
     "flavor_text": {
-        "sword-shield": "The user shrouds itself in electricity and smashes into its target. This also damages the user a little."
+        "sword-shield": "The user shrouds itself in electricity and smashes into its target. This also damages the user a little.",
+        "brilliant-diamond-shining-pearl": "The user shrouds itself in electricity and smashes into its target. This also damages the user a little.",
+        "legends-arceus": "The user shrouds itself in electricity and smashes into its target. This also damages the user a little."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/tr86.png",
     "unverified_historical_fields": [

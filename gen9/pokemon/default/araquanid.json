@@ -871,7 +871,10 @@
         "water1",
         "bug"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet": "A caring Pokémon, Araquanid carries Dewpider around inside its water bubble to protect them as it walks. It protects its food in its bubble too.",
+        "violet": "It launches sticky water bubbles. Foes who lose consciousness while trapped inside these bubbles will get torn apart by Araquanid’s gnashing jaws."
+    },
     "genus": "Water Bubble Pokémon",
     "generation": "generation-vii",
     "evolution_chain": {

@@ -13,7 +13,8 @@
     "effect": "Teaches Toxic to a compatible Pokémon.",
     "short_effect": "Teaches Toxic to a compatible Pokémon.",
     "flavor_text": {
-        "x-y": "A move that leaves the target badly poisoned. Its poison damage worsens every turn."
+        "x-y": "A move that leaves the target badly poisoned. Its poison damage worsens every turn.",
+        "omega-ruby-alpha-sapphire": "A move that leaves the target badly poisoned. Its poison damage worsens every turn."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/tm-normal.png",
     "unverified_historical_fields": [

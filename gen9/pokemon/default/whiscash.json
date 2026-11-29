@@ -615,7 +615,10 @@
     "egg_groups": [
         "water2"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet": "It is extremely protective of its territory. If any foe approaches, it attacks using vicious tremors.",
+        "violet": "Sighting Whiscash leaping from the water is believed to herald an earthquake."
+    },
     "genus": "Whiskers Pokémon",
     "generation": "generation-iii",
     "evolution_chain": {

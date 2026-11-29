@@ -16,7 +16,10 @@
     "category": "plot-advancement",
     "effect": "Summons Reshiram for the final battle against N.",
     "short_effect": "Summons Reshiram for the final battle against N.",
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "Reshiram’s body was destroyed and changed into this stone. It is said to be waiting for the emergence of a hero.",
+        "legends-za": "Reshiram’s body was destroyed and changed into this stone. It is said to be waiting for the emergence of a hero."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/light-stone.png",
     "unverified_historical_fields": []
 }

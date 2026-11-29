@@ -744,7 +744,9 @@
     "egg_groups": [
         "ground"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "legends-za": "The energy made in its cheeks’ electric pouches is stored inside its patagial membranes and released while it is gliding."
+    },
     "genus": "Sky Squirrel Pokémon",
     "generation": "generation-v",
     "evolution_chain": {

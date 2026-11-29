@@ -13,7 +13,8 @@
     "effect": "Teaches Sunny Day to a compatible Pokémon.",
     "short_effect": "Teaches Sunny Day to a compatible Pokémon. (Gen I: BubbleBeam)",
     "flavor_text": {
-        "x-y": "The user intensifies the sun for five turns, powering up Fire-type moves."
+        "x-y": "The user intensifies the sun for five turns, powering up Fire-type moves.",
+        "omega-ruby-alpha-sapphire": "The user intensifies the sun for five turns, powering up Fire-type moves."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/tm-normal.png",
     "unverified_historical_fields": [

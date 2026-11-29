@@ -16,7 +16,9 @@
     "effect": "Unused.",
     "short_effect": "Used to bind Palkia and Dialga.",
     "flavor_text": {
-        "sword-shield": "A mythical chain that is said to link the Legendary Pokémon that created the Sinnoh region."
+        "sword-shield": "A mythical chain that is said to link the Legendary Pokémon that created the Sinnoh region.",
+        "brilliant-diamond-shining-pearl": "A mythical chain that is said to link the Legendary Pokémon that created the Sinnoh region.",
+        "legends-arceus": "A mythical chain that is said to bind the Legendary Pokémon that created the Hisui region."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/red-chain.png",
     "unverified_historical_fields": [

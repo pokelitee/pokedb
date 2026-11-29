@@ -16,7 +16,9 @@
     "effect": "Teaches Dream Eater to a compatible Pokémon.",
     "short_effect": "Teaches Dream Eater to a compatible Pokémon.",
     "flavor_text": {
-        "sword-shield": "The user yells as if it’s ranting about something, which lowers the Sp. Atk stats of opposing Pokémon."
+        "sword-shield": "The user yells as if it’s ranting about something, which lowers the Sp. Atk stats of opposing Pokémon.",
+        "brilliant-diamond-shining-pearl": "The user eats the dreams of a sleeping target. The user’s HP is restored by half the damage taken by the target.",
+        "legends-arceus": "The user yells as if it’s ranting about something, which lowers the Sp. Atk stats of opposing Pokémon."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/tm-normal.png",
     "unverified_historical_fields": [

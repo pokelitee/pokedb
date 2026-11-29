@@ -1119,7 +1119,10 @@
     "egg_groups": [
         "mineral"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet": "When the seal on its chest is removed, it rages indiscriminately. During such rampages, it can turn a whole town into a mountain of rubble.",
+        "violet": "Golurk were created by ancient people to protect both people and Pokémon. They run on a mysterious energy."
+    },
     "genus": "Automaton Pokémon",
     "generation": "generation-v",
     "evolution_chain": {

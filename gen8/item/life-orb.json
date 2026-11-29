@@ -19,7 +19,9 @@
     "effect": "Held: Damage from the holder’s moves is increased by 30%. On each turn the holder uses a damage-inflicting move, it takes 10% its max HP in damage.",
     "short_effect": "Held: Holder’s moves inflict 30% extra damage, but cost 10% max HP.",
     "flavor_text": {
-        "sword-shield": "An item to be held by a Pokémon. It boosts the power of moves but at the cost of some HP on each hit."
+        "sword-shield": "An item to be held by a Pokémon. It boosts the power of moves but at the cost of some HP on each hit.",
+        "brilliant-diamond-shining-pearl": "An item to be held by a Pokémon. It boosts the power of moves but at the cost of some HP on each hit.",
+        "legends-arceus": "An item to be held by a Pokémon. It boosts the power of moves but at the cost of some HP on each hit."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/life-orb.png",
     "unverified_historical_fields": [

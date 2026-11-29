@@ -620,7 +620,10 @@
     "egg_groups": [
         "ground"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "brilliant-diamond": "It can freely change its body’s color. The zigzag pattern on its belly doesn’t change, however.",
+        "shining-pearl": "It can freely change its body’s color. The zigzag pattern on its belly doesn’t change, however."
+    },
     "genus": "Color Swap Pokémon",
     "generation": "generation-iii",
     "evolution_chain": {

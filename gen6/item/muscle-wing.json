@@ -13,7 +13,8 @@
     "effect": "Used on a party Pokémon : Increases the target’s Attack effort by 1.",
     "short_effect": "Increases Attack effort by 1.",
     "flavor_text": {
-        "x-y": "An item for use on a Pokémon. It slightly increases the base Attack stat of a single Pokémon."
+        "x-y": "An item for use on a Pokémon. It slightly increases the base Attack stat of a single Pokémon.",
+        "omega-ruby-alpha-sapphire": "An item for use on a Pokémon. It slightly increases the base Attack stat of a single Pokémon."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/muscle-wing.png",
     "unverified_historical_fields": [

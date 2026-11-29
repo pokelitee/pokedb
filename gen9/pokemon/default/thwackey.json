@@ -511,7 +511,10 @@
         "ground",
         "plant"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet": "It skillfully uses its two sticks not only for drumming out rapid beats but also for pummeling opponents during battle.",
+        "violet": "It becomes intensely focused while it drums out vigorous beats—so much so that sometimes it won’t listen to its Trainer’s commands."
+    },
     "genus": "Beat Pokémon",
     "generation": "generation-viii",
     "evolution_chain": {

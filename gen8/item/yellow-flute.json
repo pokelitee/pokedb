@@ -21,7 +21,9 @@
     "effect": "Used on a party Pokémon in battle : Cures confusion.",
     "short_effect": "Cures confusion.",
     "flavor_text": {
-        "sword-shield": "A flute made from yellow glass. It snaps Pokémon out of confusion."
+        "sword-shield": "A flute made from yellow glass. It snaps Pokémon out of confusion.",
+        "brilliant-diamond-shining-pearl": "A flute made from yellow glass. It snaps Pokémon out of confusion.",
+        "legends-arceus": "A flute made from yellow glass. It snaps Pokémon out of confusion."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/yellow-flute.png",
     "unverified_historical_fields": [

@@ -16,7 +16,10 @@
     "category": "mega-stones",
     "effect": "Held: Allows Alakazam to Mega Evolve into Mega Alakazam.",
     "short_effect": "Held: Allows Alakazam to Mega Evolve into Mega Alakazam.",
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "One of a variety of mysterious Mega Stones. Have Alakazam hold it, and this stone will enable it to Mega Evolve during battle.",
+        "legends-za": "One of a variety of mysterious Mega Stones. An Alakazam holding this stone will be able to Mega Evolve during battle."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/alakazite.png",
     "unverified_historical_fields": []
 }

@@ -633,7 +633,11 @@
         "monster",
         "ground"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet": "If static electricity builds in its body, its fleece doubles in volume. Touching it will shock you.",
+        "violet": "Its fleece grows continually. In the summer, the fleece is fully shed, but it grows back in a week.",
+        "legends-za": "Its fluffy coat doubles in size when static electricity builds up. Touching it can be shocking."
+    },
     "genus": "Wool Pokémon",
     "generation": "generation-ii",
     "evolution_chain": {

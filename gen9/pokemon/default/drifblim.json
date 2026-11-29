@@ -629,7 +629,10 @@
     "egg_groups": [
         "indeterminate"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet": "It can generate and release gas within its body. That’s how it can control the altitude of its drift.",
+        "violet": "They carry people and Pokémon, but the wind can catch them, so there can’t be a fixed destination."
+    },
     "genus": "Blimp Pokémon",
     "generation": "generation-iv",
     "evolution_chain": {

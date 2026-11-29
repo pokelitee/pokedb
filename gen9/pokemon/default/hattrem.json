@@ -506,7 +506,10 @@
     "egg_groups": [
         "fairy"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet": "To this Pokémon, strong emotions apparently feel like incredibly loud noises—even if the emotions are happy ones.",
+        "violet": "The moment this Pokémon finds someone who’s emitting strong emotions, it will pummel them senseless with its braids to silence them."
+    },
     "genus": "Serene Pokémon",
     "generation": "generation-viii",
     "evolution_chain": {

@@ -162,7 +162,10 @@
         "bug",
         "fairy"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet": "Ribombee can sense when people or Pokémon are feeling down, and it will cheer them up with handmade pollen puffs.",
+        "violet": "Pollen puffs created by skilled Ribombee can relieve fatigue, making the puffs a popular commodity."
+    },
     "genus": "Bee Fly Pokémon",
     "generation": "generation-vii",
     "evolution_chain": {

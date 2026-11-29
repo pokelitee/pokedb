@@ -513,7 +513,10 @@
         "ground",
         "humanshape"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet": "Once its body has heated up, Scorbunny can use the full extent of its power. That’s why it does warm-up exercises.",
+        "violet": "Fire energy gathers in the pads of its feet, raising their temperature. Once hot, Scorbunny’s footpads can deal heavy damage to opponents."
+    },
     "genus": "Rabbit Pokémon",
     "generation": "generation-viii",
     "evolution_chain": {

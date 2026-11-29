@@ -13,7 +13,8 @@
     "effect": "Stores props for the Pokémon Musical.",
     "short_effect": "Stores props for the Pokémon Musical.",
     "flavor_text": {
-        "x-y": "A lovely case to store colorful Props for your Pokémon to wear in a musical."
+        "x-y": "A lovely case to store colorful Props for your Pokémon to wear in a musical.",
+        "omega-ruby-alpha-sapphire": "A lovely case to store colorful Props for your Pokémon to wear in a musical."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/prop-case.png",
     "unverified_historical_fields": [

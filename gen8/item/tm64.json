@@ -16,7 +16,9 @@
     "effect": "Teaches Explosion to a compatible Pokémon.",
     "short_effect": "Teaches Explosion to a compatible Pokémon.",
     "flavor_text": {
-        "sword-shield": "The power of this attack move is doubled if the user has been hurt by the target in the same turn."
+        "sword-shield": "The power of this attack move is doubled if the user has been hurt by the target in the same turn.",
+        "brilliant-diamond-shining-pearl": "The user attacks everything around it by causing a tremendous explosion. The user faints upon using this move.",
+        "legends-arceus": "The power of this attack move is doubled if the user has been hurt by the target in the same turn."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/tm-normal.png",
     "unverified_historical_fields": [

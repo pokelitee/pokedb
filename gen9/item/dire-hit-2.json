@@ -16,7 +16,10 @@
     "category": "miracle-shooter",
     "effect": "Used on a party Pokémon in battle : Raises the target’s critical hit rate by two stages. This item can only be obtained or used via the Wonder Launcher.",
     "short_effect": "Raises critical hit rate by two stages in battle. Wonder Launcher only.",
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "Can be used many times to boost a Pokémon’s critical- hit ratio. These effects disappear if the Pokémon leaves the battle.",
+        "legends-za": "Can be used many times to boost a Pokémon’s critical- hit ratio. These effects disappear if the Pokémon leaves the battle."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/dire-hit-2.png",
     "unverified_historical_fields": []
 }

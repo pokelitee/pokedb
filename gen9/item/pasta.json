@@ -16,7 +16,10 @@
     "category": "curry-ingredients",
     "effect": null,
     "short_effect": null,
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "One of the many ingredients that can be used for cooking at your camp. These flour noodles make for a surprisingly good match with curry.",
+        "legends-za": "One of the many ingredients that can be used for cooking at your camp. These flour noodles make for a surprisingly good match with curry."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/pasta.png",
     "unverified_historical_fields": []
 }

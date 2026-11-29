@@ -1106,7 +1106,10 @@
     "egg_groups": [
         "ground"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet": "Some legends claim that each of its nine tails has its own unique type of special mystical power.",
+        "violet": "It has nine long tails and fur that gleams gold. It is said to live for 1,000 years."
+    },
     "genus": "Fox Pokémon",
     "generation": "generation-i",
     "evolution_chain": {

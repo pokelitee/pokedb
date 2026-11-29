@@ -13,7 +13,8 @@
     "effect": "Vendor trash.",
     "short_effect": "Sell for 100 Pokédollars.",
     "flavor_text": {
-        "x-y": "Though this feather is beautiful, it’s just a regular feather and has no effect on Pokémon."
+        "x-y": "Though this feather is beautiful, it’s just a regular feather and has no effect on Pokémon.",
+        "omega-ruby-alpha-sapphire": "Though this feather is beautiful, it’s just a regular feather and has no effect on Pokémon."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/pretty-wing.png",
     "unverified_historical_fields": [

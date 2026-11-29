@@ -16,7 +16,10 @@
     "category": "catching-bonus",
     "effect": null,
     "short_effect": null,
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "A Berry that makes it easier to catch Pokémon when given to them.",
+        "legends-za": "A Berry that makes it easier to catch Pokémon when given to them."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/silver-razz-berry.png",
     "unverified_historical_fields": []
 }

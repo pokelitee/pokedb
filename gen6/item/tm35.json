@@ -13,7 +13,8 @@
     "effect": "Teaches Flamethrower to a compatible Pokémon.",
     "short_effect": "Teaches Flamethrower to a compatible Pokémon. (Gen II: Sleep Talk Gen I: Metronome)",
     "flavor_text": {
-        "x-y": "The target is scorched with an intense blast of fire. This may also leave the target with a burn."
+        "x-y": "The target is scorched with an intense blast of fire. This may also leave the target with a burn.",
+        "omega-ruby-alpha-sapphire": "The target is scorched with an intense blast of fire. This may also leave the target with a burn."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/tm-normal.png",
     "unverified_historical_fields": [

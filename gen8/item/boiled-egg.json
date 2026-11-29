@@ -16,7 +16,9 @@
     "effect": null,
     "short_effect": null,
     "flavor_text": {
-        "sword-shield": "One of the many ingredients that can be used for cooking at your camp. Even just one boiled egg can really enhance a dish."
+        "sword-shield": "One of the many ingredients that can be used for cooking at your camp. Even just one boiled egg can really enhance a dish.",
+        "brilliant-diamond-shining-pearl": "One of the many ingredients that can be used for cooking at your camp. Even just one boiled egg can really enhance a dish.",
+        "legends-arceus": "One of the many ingredients that can be used for cooking at your camp. Even just one boiled egg can really enhance a dish."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/boiled-egg.png",
     "unverified_historical_fields": [

@@ -16,7 +16,9 @@
     "effect": null,
     "short_effect": null,
     "flavor_text": {
-        "sword-shield": "A peculiar apple that can make a certain species of Pokémon evolve. It’s exceptionally sweet."
+        "sword-shield": "A peculiar apple that can make a certain species of Pokémon evolve. It’s exceptionally sweet.",
+        "brilliant-diamond-shining-pearl": "A peculiar apple that can make a certain species of Pokémon evolve. It’s exceptionally sweet.",
+        "legends-arceus": "A peculiar apple that can make a certain species of Pokémon evolve. It’s exceptionally sweet."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/sweet-apple.png",
     "unverified_historical_fields": [

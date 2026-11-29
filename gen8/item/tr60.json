@@ -16,7 +16,9 @@
     "effect": null,
     "short_effect": null,
     "flavor_text": {
-        "sword-shield": "The user slashes at the target by crossing its scythes or claws as if they were a pair of scissors."
+        "sword-shield": "The user slashes at the target by crossing its scythes or claws as if they were a pair of scissors.",
+        "brilliant-diamond-shining-pearl": "The user slashes at the target by crossing its scythes or claws as if they were a pair of scissors.",
+        "legends-arceus": "The user slashes at the target by crossing its scythes or claws as if they were a pair of scissors."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/tr60.png",
     "unverified_historical_fields": [

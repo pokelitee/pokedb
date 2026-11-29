@@ -1437,7 +1437,11 @@
     "egg_groups": [
         "ground"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet": "After clamping down with its powerful jaws, it twists its body around to rip its prey in half.",
+        "violet": "Its unique faculty of sight can detect small prey more than 30 miles away, even in the midst of a sandstorm.",
+        "legends-za": "They never allow prey to escape. Their jaws are so powerful, they can tear apart the body of an automobile."
+    },
     "genus": "Intimidation Pokémon",
     "generation": "generation-v",
     "evolution_chain": {

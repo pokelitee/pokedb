@@ -1022,7 +1022,9 @@
     "egg_groups": [
         "water3"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "legends-za": "At the center of its body is a red core that sends mysterious radio signals into the night sky."
+    },
     "genus": "Mysterious Pokémon",
     "generation": "generation-i",
     "evolution_chain": {

@@ -16,7 +16,10 @@
     "category": "all-machines",
     "effect": "Teaches Waterfall to a compatible Pokémon.",
     "short_effect": "Teaches a move to a compatible Pokémon. (Gen IV & III & II: Waterfall)",
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "Diving on the first turn, the user floats up and attacks on the next turn.",
+        "legends-za": "Diving on the first turn, the user floats up and attacks on the next turn."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/hm-normal.png",
     "unverified_historical_fields": []
 }

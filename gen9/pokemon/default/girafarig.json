@@ -768,7 +768,10 @@
     "egg_groups": [
         "ground"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet": "Though very small, the brain in its tail is still considered an important organ because it emits powerful psychic energy.",
+        "violet": "Girafarig’s tail has a small head. It instinctively bites at any foe that approaches the Pokémon from behind."
+    },
     "genus": "Long Neck Pokémon",
     "generation": "generation-ii",
     "evolution_chain": {

@@ -473,7 +473,10 @@
     "egg_groups": [
         "fairy"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "brilliant-diamond": "It cheers on friends with pom-poms made of sparks. It drains power from telephone poles.",
+        "shining-pearl": "It cheers on friends with pom-poms made of sparks. It drains power from telephone poles."
+    },
     "genus": "Cheering Pokémon",
     "generation": "generation-iii",
     "evolution_chain": {

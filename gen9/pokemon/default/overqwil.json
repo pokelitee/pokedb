@@ -1182,7 +1182,10 @@
     "egg_groups": [
         "water2"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet": "Overqwil’s poisonous spikes will reflexively react even while Overqwil sleeps, stabbing any moving thing that approaches.",
+        "violet": "It’s ferocious and has a short temper. The ends of its spikes are barbed, and they can’t be easily removed once they’ve punctured something."
+    },
     "genus": "Pin Cluster Pokémon",
     "generation": "generation-viii",
     "evolution_chain": {

@@ -619,7 +619,11 @@
         "monster",
         "plant"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet": "The more sunlight Ivysaur bathes in, the more strength wells up within it, allowing the bud on its back to grow larger.",
+        "violet": "The bulb on its back grows as it absorbs nutrients. The bulb gives off a pleasant aroma when it blooms.",
+        "legends-za": "There is a plant bulb on its back. When it absorbs nutrients, the bulb is said to blossom into a large flower."
+    },
     "genus": "Seed Pokémon",
     "generation": "generation-i",
     "evolution_chain": {

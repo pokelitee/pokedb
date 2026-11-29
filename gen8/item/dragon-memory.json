@@ -16,7 +16,9 @@
     "effect": "Held: Changes Silvally to its Dragon form. Changes Multi-Attack’s type to Dragon.",
     "short_effect": "Held: Changes Silvally to its Dragon form. Changes Multi-Attack’s type to Dragon.",
     "flavor_text": {
-        "sword-shield": "A memory disc that contains Dragon-type data. It changes the type of the holder if held by a certain species of Pokémon."
+        "sword-shield": "A memory disc that contains Dragon-type data. It changes the type of the holder if held by a certain species of Pokémon.",
+        "brilliant-diamond-shining-pearl": "A memory disc that contains Dragon-type data. It changes the type of the holder if held by a certain species of Pokémon.",
+        "legends-arceus": "A memory disc that contains Dragon-type data. It changes the type of the holder if held by a certain species of Pokémon."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/dragon-memory.png",
     "unverified_historical_fields": [

@@ -656,7 +656,11 @@
         "monster",
         "ground"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet": "As a result of storing too much electricity, it developed patches where even downy wool won’t grow.",
+        "violet": "Because of its rubbery, electricity-resistant skin, it can store lots of electricity in its fur.",
+        "legends-za": "If its coat becomes fully charged with electricity, its tail lights up. Flaaffy can fire wool that zaps on impact."
+    },
     "genus": "Wool Pokémon",
     "generation": "generation-ii",
     "evolution_chain": {

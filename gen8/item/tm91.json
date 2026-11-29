@@ -16,7 +16,9 @@
     "effect": "Teaches Flash Cannon to a compatible Pokémon.",
     "short_effect": "Teaches Flash Cannon to a compatible Pokémon.",
     "flavor_text": {
-        "sword-shield": "This protects Pokémon on the ground from priority moves and powers up Psychic-type moves for five turns."
+        "sword-shield": "This protects Pokémon on the ground from priority moves and powers up Psychic-type moves for five turns.",
+        "brilliant-diamond-shining-pearl": "The user gathers all its light energy and releases it all at once. This may also lower the target’s Sp. Def stat.",
+        "legends-arceus": "This protects Pokémon on the ground from priority moves and powers up Psychic-type moves for five turns."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/tm-normal.png",
     "unverified_historical_fields": [

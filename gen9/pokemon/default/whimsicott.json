@@ -925,7 +925,10 @@
         "fairy",
         "plant"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet": "Like the wind, it can slip through any gap, no matter how small. It leaves balls of white fluff behind.",
+        "violet": "It rides on the wind and slips into people’s homes. After it has turned a room into a cotton- filled mess, it giggles to itself and takes off."
+    },
     "genus": "Windveiled Pokémon",
     "generation": "generation-v",
     "evolution_chain": {

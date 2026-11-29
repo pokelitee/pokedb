@@ -504,7 +504,10 @@
     "egg_groups": [
         "flying"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet": "It flies around using a hundred different cries in various ways to declare its territory to others.",
+        "violet": "When it encounters foes, it launches the many seeds stored in its beak in a radial burst."
+    },
     "genus": "Bugle Beak Pokémon",
     "generation": "generation-vii",
     "evolution_chain": {

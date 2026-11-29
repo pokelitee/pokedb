@@ -586,7 +586,11 @@
     "egg_groups": [
         "indeterminate"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet": "They coil around foes and shock them with electricity-generating organs that seem simply to be circular patterns.",
+        "violet": "These Pokémon have a big appetite. When they spot their prey, they attack it and paralyze it with electricity.",
+        "legends-za": "It wraps itself around its prey and paralyzes them with electricity from the round spots on its sides. Then it chomps."
+    },
     "genus": "EleFish Pokémon",
     "generation": "generation-v",
     "evolution_chain": {

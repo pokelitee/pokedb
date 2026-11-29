@@ -16,7 +16,10 @@
     "category": "held-items",
     "effect": "Held by a Pokémon that is not fully evolved : Holder has 1.5× Defense and Special Defense.",
     "short_effect": "Held: Holder has 1.5× Defense and Special Defense, as long as it’s not fully evolved.",
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "An item to be held by a Pokémon. This mysterious evolutionary lump boosts the Defense and Sp. Def stats when held by a Pokémon that can still evolve.",
+        "legends-za": "An item to be held by a Pokémon. This mysterious evolutionary lump boosts the Defense and Sp. Def stats when held by a Pokémon that can still evolve."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/eviolite.png",
     "unverified_historical_fields": []
 }

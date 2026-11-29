@@ -485,7 +485,10 @@
     "egg_groups": [
         "bug"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet": "Protected by a sturdy shell, Charjabug eats large quantities of fresh and decomposing leaf litter in order to evolve.",
+        "violet": "As it digests fallen leaves, it generates and stores electricity, which it can discharge from the tips of its jaws."
+    },
     "genus": "Battery Pokémon",
     "generation": "generation-vii",
     "evolution_chain": {

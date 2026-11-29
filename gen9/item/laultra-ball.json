@@ -16,7 +16,10 @@
     "category": "standard-balls",
     "effect": null,
     "short_effect": null,
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "A mysterious ball that provides an even higher success rate for catching Pokémon than a Great Ball does.",
+        "legends-za": "A mysterious ball that provides an even higher success rate for catching Pokémon than a Great Ball does."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/laultra-ball.png",
     "unverified_historical_fields": []
 }

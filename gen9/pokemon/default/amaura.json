@@ -462,7 +462,9 @@
     "egg_groups": [
         "monster"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "legends-za": "This ancient Pokémon was restored from a part of its body that had been frozen in ice for 100 million years."
+    },
     "genus": "Tundra Pokémon",
     "generation": "generation-vi",
     "evolution_chain": {

@@ -19,7 +19,9 @@
     "effect": "Held: Increases the power of the holder’s Dark moves by 20%.",
     "short_effect": "Held: Dark-Type moves from holder do 20% more damage.",
     "flavor_text": {
-        "sword-shield": "An item to be held by a Pokémon. It’s a pair of shady-looking glasses that boost the power of Dark-type moves."
+        "sword-shield": "An item to be held by a Pokémon. It’s a pair of shady-looking glasses that boost the power of Dark-type moves.",
+        "brilliant-diamond-shining-pearl": "An item to be held by a Pokémon. It’s a pair of shady-looking glasses that boost the power of Dark-type moves.",
+        "legends-arceus": "An item to be held by a Pokémon. It’s a pair of shady-looking glasses that boost the power of Dark-type moves."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/black-glasses.png",
     "unverified_historical_fields": [

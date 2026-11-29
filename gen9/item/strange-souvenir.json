@@ -16,7 +16,10 @@
     "category": "loot",
     "effect": "Vendor trash.",
     "short_effect": "Vendor trash.",
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "An ornament depicting a mysterious Pokémon that has been venerated as a guardian deity for an extremely long time in the Alola region.",
+        "legends-za": "An ornament depicting a mysterious Pokémon that has been venerated as a guardian deity for an extremely long time in the Alola region."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/strange-souvenir.png",
     "unverified_historical_fields": []
 }

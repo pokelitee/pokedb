@@ -16,7 +16,10 @@
     "category": "all-machines",
     "effect": null,
     "short_effect": null,
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "The target is blasted by a huge volume of water launched under great pressure.",
+        "legends-za": "The target is blasted by a huge volume of water launched under great pressure."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/tr03.png",
     "unverified_historical_fields": []
 }

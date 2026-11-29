@@ -16,7 +16,10 @@
     "category": "all-machines",
     "effect": null,
     "short_effect": null,
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "The user attacks by shooting muddy water at opposing Pokémon. This may also lower their accuracy.",
+        "legends-za": "The user attacks by shooting muddy water at opposing Pokémon. This may also lower their accuracy."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/tr45.png",
     "unverified_historical_fields": []
 }

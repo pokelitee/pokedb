@@ -306,7 +306,9 @@
     "egg_groups": [
         "no-eggs"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "legends-za": "When it feels the sun’s warm touch, it opens its bud to release pollen. It lives alongside clear pools."
+    },
     "genus": "Bud Pokémon",
     "generation": "generation-iv",
     "evolution_chain": {

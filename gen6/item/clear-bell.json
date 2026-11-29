@@ -13,7 +13,8 @@
     "effect": "May be given to the Kimono Girls to summon Ho-Oh to the top of the Bell Tower.",
     "short_effect": "HS: Allows Kimono-girls to summon Ho-oh. C: Summons Suicune to the Tin Tower.",
     "flavor_text": {
-        "x-y": "A very old-fashioned bell that makes a gentle ringing sound."
+        "x-y": "A very old-fashioned bell that makes a gentle ringing sound.",
+        "omega-ruby-alpha-sapphire": "A very old-fashioned bell that makes a gentle ringing sound."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/clear-bell.png",
     "unverified_historical_fields": [

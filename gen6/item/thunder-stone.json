@@ -15,7 +15,8 @@
     "effect": "Used on a party Pokémon : Evolves an Eelektrik into Eelektross, an Eevee into Jolteon, or a Pikachu into Raichu.",
     "short_effect": "Evolves an Eelektrik into Eelektross, an Eevee into Jolteon, or a Pikachu into Raichu.",
     "flavor_text": {
-        "x-y": "A peculiar stone that can make certain species of Pokémon evolve. It has a distinct thunderbolt pattern."
+        "x-y": "A peculiar stone that can make certain species of Pokémon evolve. It has a distinct thunderbolt pattern.",
+        "omega-ruby-alpha-sapphire": "A peculiar stone that can make certain species of Pokémon evolve. It has a distinct thunderbolt pattern."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/thunder-stone.png",
     "unverified_historical_fields": [

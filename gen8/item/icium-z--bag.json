@@ -16,7 +16,9 @@
     "effect": "XXX new effect for icium-z--bag",
     "short_effect": "XXX new effect for icium-z--bag",
     "flavor_text": {
-        "sword-shield": "It converts Z-Power into crystals that upgrade Ice-type moves to Ice-type Z-Moves."
+        "sword-shield": "It converts Z-Power into crystals that upgrade Ice-type moves to Ice-type Z-Moves.",
+        "brilliant-diamond-shining-pearl": "It converts Z-Power into crystals that upgrade Ice-type moves to Ice-type Z-Moves.",
+        "legends-arceus": "It converts Z-Power into crystals that upgrade Ice-type moves to Ice-type Z-Moves."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/icium-z--bag.png",
     "unverified_historical_fields": [

@@ -16,7 +16,9 @@
     "effect": null,
     "short_effect": null,
     "flavor_text": {
-        "sword-shield": "The user slams the target with its steel-hard head. This may also make the target flinch."
+        "sword-shield": "The user slams the target with its steel-hard head. This may also make the target flinch.",
+        "brilliant-diamond-shining-pearl": "The user slams the target with its steel-hard head. This may also make the target flinch.",
+        "legends-arceus": "The user slams the target with its steel-hard head. This may also make the target flinch."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/tr74.png",
     "unverified_historical_fields": [

@@ -391,7 +391,10 @@
     "egg_groups": [
         "water1"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "brilliant-diamond": "It lives deep in the sea. With a tail shaped like a small fish, it attracts unsuspecting prey.",
+        "shining-pearl": "It lives deep in the sea. With a tail shaped like a small fish, it attracts unsuspecting prey."
+    },
     "genus": "Deep Sea Pokémon",
     "generation": "generation-iii",
     "evolution_chain": {

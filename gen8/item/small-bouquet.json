@@ -16,7 +16,9 @@
     "effect": null,
     "short_effect": null,
     "flavor_text": {
-        "sword-shield": "A small bouquet that was made with heart and soul for a single Trainer."
+        "sword-shield": "A small bouquet that was made with heart and soul for a single Trainer.",
+        "brilliant-diamond-shining-pearl": "A small bouquet that was made with heart and soul for a single Trainer.",
+        "legends-arceus": "A small bouquet that was made with heart and soul for a single Trainer."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/small-bouquet.png",
     "unverified_historical_fields": [

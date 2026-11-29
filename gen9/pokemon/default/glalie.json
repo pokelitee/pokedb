@@ -1097,7 +1097,11 @@
         "fairy",
         "mineral"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet": "Its prey is instantaneously frozen stiff by the cold air it exhales from its huge mouth. While they’re in that frozen state, it gobbles them up.",
+        "violet": "It prevents prey from escaping by instantaneously freezing moisture in the air.",
+        "legends-za": "To protect itself, it clad its body in an armor of ice, made by freezing moisture in the air."
+    },
     "genus": "Face Pokémon",
     "generation": "generation-iii",
     "evolution_chain": {

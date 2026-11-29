@@ -512,7 +512,10 @@
         "water1",
         "flying"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet": "It’s not very good at flying yet. It watches the dances of its Swanna parents to learn how to move its wings.",
+        "violet": "It strengthens its body by diving into the depths of ponds, swimming around while looking for bog moss to eat."
+    },
     "genus": "Water Bird Pokémon",
     "generation": "generation-v",
     "evolution_chain": {

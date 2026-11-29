@@ -537,7 +537,10 @@
     "egg_groups": [
         "flying"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet": "This Pokémon is incredibly popular, possibly because its passionate dancing is a great match with the temperament of Paldean people.",
+        "violet": "This form of Oricorio has sipped red nectar. It whips up blazing flames as it moves to the steps of its passionate dance."
+    },
     "genus": "Dancing Pokémon",
     "generation": "generation-vii",
     "evolution_chain": {

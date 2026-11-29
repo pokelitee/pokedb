@@ -16,7 +16,10 @@
     "category": "held-items",
     "effect": null,
     "short_effect": null,
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "An item to be held by a Pokémon. This loaded dice always rolls a good number, and holding one can ensure that the holder’s multistrike moves hit more times.",
+        "legends-za": "An item to be held by a Pokémon. This loaded dice always rolls a good number, and holding one can ensure that the holder’s multistrike moves hit more times."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/loaded-dice.png",
     "unverified_historical_fields": []
 }

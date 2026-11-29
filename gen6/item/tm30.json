@@ -13,7 +13,8 @@
     "effect": "Teaches Shadow Ball to a compatible Pokémon.",
     "short_effect": "Teaches Shadow Ball to a compatible Pokémon. (Gen I: Teleport)",
     "flavor_text": {
-        "x-y": "The user hurls a shadowy blob at the target. This may also lower the target’s Sp. Def stat."
+        "x-y": "The user hurls a shadowy blob at the target. This may also lower the target’s Sp. Def stat.",
+        "omega-ruby-alpha-sapphire": "The user hurls a shadowy blob at the target. This may also lower the target’s Sp. Def stat."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/tm-normal.png",
     "unverified_historical_fields": [

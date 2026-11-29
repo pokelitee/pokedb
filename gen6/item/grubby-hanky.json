@@ -13,7 +13,8 @@
     "effect": null,
     "short_effect": "Appears in the Café Warehouse on Sunday; return to the customer with a Patrat on Thursday.",
     "flavor_text": {
-        "x-y": "A handkerchief dropped by a regular at Café Warehouse. It smells faintly like a Pokémon."
+        "x-y": "A handkerchief dropped by a regular at Café Warehouse. It smells faintly like a Pokémon.",
+        "omega-ruby-alpha-sapphire": "A handkerchief dropped by a regular at Café Warehouse. It smells faintly like a Pokémon."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/grubby-hanky.png",
     "unverified_historical_fields": [

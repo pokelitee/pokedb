@@ -13,7 +13,8 @@
     "effect": "Records some of the trainer’s activities for the day.",
     "short_effect": "Records prior significant activities the player took.",
     "flavor_text": {
-        "x-y": "A notebook that keeps a day-to-day record of your adventure so far."
+        "x-y": "A notebook that keeps a day-to-day record of your adventure so far.",
+        "omega-ruby-alpha-sapphire": "A notebook that keeps a day-to-day record of your adventure so far."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/journal.png",
     "unverified_historical_fields": [

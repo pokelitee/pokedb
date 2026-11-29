@@ -804,7 +804,10 @@
     "egg_groups": [
         "water2"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet": "Be cautious if this Pokémon starts sucking in water—it will soon attack by scattering the toxic spikes that grow all over its body.",
+        "violet": "Experienced fishers say they try to catch Qwilfish in the brief moment that these Pokémon become defenseless just after launching poisonous spikes."
+    },
     "genus": "Balloon Pokémon",
     "generation": "generation-ii",
     "evolution_chain": {

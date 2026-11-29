@@ -493,7 +493,10 @@
     "egg_groups": [
         "ground"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "brilliant-diamond": "Its humped back stores intensely hot magma. In rain, the magma cools, slowing Numel down.",
+        "shining-pearl": "Its humped back stores intensely hot magma. In rain, the magma cools, slowing Numel down."
+    },
     "genus": "Numb Pokémon",
     "generation": "generation-iii",
     "evolution_chain": {

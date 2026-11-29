@@ -11,39 +11,7 @@
             "variant"
         ],
         "resource_provenance": {
-            "pokemon": {
-                "version": "2.0.0",
-                "commit": "209329c4fab81432104d2c293442d5fd7a819a06",
-                "dependencies": {
-                    "requests": "2.34.2",
-                    "tqdm": "4.70.1"
-                }
-            },
-            "cosmetic": {
-                "version": "2.0.0",
-                "commit": "209329c4fab81432104d2c293442d5fd7a819a06",
-                "dependencies": {
-                    "requests": "2.34.2",
-                    "tqdm": "4.70.1"
-                }
-            },
-            "transformation": {
-                "version": "2.0.0",
-                "commit": "209329c4fab81432104d2c293442d5fd7a819a06",
-                "dependencies": {
-                    "requests": "2.34.2",
-                    "tqdm": "4.70.1"
-                }
-            },
             "variant": {
-                "version": "2.0.0",
-                "commit": "209329c4fab81432104d2c293442d5fd7a819a06",
-                "dependencies": {
-                    "requests": "2.34.2",
-                    "tqdm": "4.70.1"
-                }
-            },
-            "move": {
                 "version": "2.0.0",
                 "commit": "209329c4fab81432104d2c293442d5fd7a819a06",
                 "dependencies": {
@@ -59,7 +27,39 @@
                     "tqdm": "4.70.1"
                 }
             },
+            "pokemon": {
+                "version": "2.0.0",
+                "commit": "209329c4fab81432104d2c293442d5fd7a819a06",
+                "dependencies": {
+                    "requests": "2.34.2",
+                    "tqdm": "4.70.1"
+                }
+            },
             "item": {
+                "version": "2.0.0",
+                "commit": "209329c4fab81432104d2c293442d5fd7a819a06",
+                "dependencies": {
+                    "requests": "2.34.2",
+                    "tqdm": "4.70.1"
+                }
+            },
+            "transformation": {
+                "version": "2.0.0",
+                "commit": "209329c4fab81432104d2c293442d5fd7a819a06",
+                "dependencies": {
+                    "requests": "2.34.2",
+                    "tqdm": "4.70.1"
+                }
+            },
+            "cosmetic": {
+                "version": "2.0.0",
+                "commit": "209329c4fab81432104d2c293442d5fd7a819a06",
+                "dependencies": {
+                    "requests": "2.34.2",
+                    "tqdm": "4.70.1"
+                }
+            },
+            "move": {
                 "version": "2.0.0",
                 "commit": "209329c4fab81432104d2c293442d5fd7a819a06",
                 "dependencies": {
@@ -68,7 +68,7 @@
                 }
             }
         },
-        "content_sha256": "0184f997bfd88d41f6a46504a5cccebfc376b0b7cf566809c78fab159f7a6376",
+        "content_sha256": "840f9a2b85412a694d172ddaf971572eb9b5b056c533523a66d9e7704a570011",
         "source": "pokeapi",
         "api_base_url": "https://pokeapi.co/api/v2/",
         "is_historical": true,
@@ -83,7 +83,7 @@
             "x",
             "y"
         ],
-        "created_at": "2026-10-18T04:09:47.749194+00:00",
+        "created_at": "2026-11-29T06:57:05.626043+00:00",
         "counts": {
             "ability": 251,
             "move": 639,

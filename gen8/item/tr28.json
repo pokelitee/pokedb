@@ -16,7 +16,9 @@
     "effect": null,
     "short_effect": null,
     "flavor_text": {
-        "sword-shield": "Using its tough and impressive horn, the user rams into the target with no letup."
+        "sword-shield": "Using its tough and impressive horn, the user rams into the target with no letup.",
+        "brilliant-diamond-shining-pearl": "Using its tough and impressive horn, the user rams into the target with no letup.",
+        "legends-arceus": "Using its tough and impressive horn, the user rams into the target with no letup."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/tr28.png",
     "unverified_historical_fields": [

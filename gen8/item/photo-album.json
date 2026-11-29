@@ -16,7 +16,9 @@
     "effect": "Does nothing.",
     "short_effect": "Stores photos from your adventure.",
     "flavor_text": {
-        "sword-shield": "A nice photo album for storing all the photos taken along your adventure."
+        "sword-shield": "A nice photo album for storing all the photos taken along your adventure.",
+        "brilliant-diamond-shining-pearl": "A nice photo album for storing all the photos taken along your adventure.",
+        "legends-arceus": "A nice photo album for storing all the photos taken along your adventure."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/photo-album.png",
     "unverified_historical_fields": [

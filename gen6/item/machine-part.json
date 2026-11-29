@@ -13,7 +13,8 @@
     "effect": "Must be replaced in the Kanto Power Plant to power the Magnet Train.",
     "short_effect": "Must be replaced in the Power Plant to power the Magnet Train.",
     "flavor_text": {
-        "x-y": "An important part of a machine that was stolen from the Power Plant."
+        "x-y": "An important part of a machine that was stolen from the Power Plant.",
+        "omega-ruby-alpha-sapphire": "An important part of a machine that was stolen from the Power Plant."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/machine-part.png",
     "unverified_historical_fields": [

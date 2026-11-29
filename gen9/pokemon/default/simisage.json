@@ -841,7 +841,9 @@
     "egg_groups": [
         "ground"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "legends-za": "Ill-tempered, it fights by swinging its barbed tail around wildly. The leaves growing on its head are very bitter."
+    },
     "genus": "Thorn Monkey Pokémon",
     "generation": "generation-v",
     "evolution_chain": {

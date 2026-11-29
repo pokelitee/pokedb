@@ -648,7 +648,11 @@
         "monster",
         "dragon"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet": "When it swings its burning tail, the temperature around it rises higher and higher, tormenting its opponents.",
+        "violet": "It is very hotheaded by nature, so it constantly seeks opponents to battle against. Its aggression will not be quelled if it doesn’t win.",
+        "legends-za": "It lashes about with its tail to knock down its foe. It then tears up the fallen opponent with sharp claws."
+    },
     "genus": "Flame Pokémon",
     "generation": "generation-i",
     "evolution_chain": {

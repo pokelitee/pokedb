@@ -12,7 +12,9 @@
     "category": "gameplay",
     "effect": "Allows the trainer to enter the desert on Route 111.",
     "short_effect": "Allows passage through windy deserts.",
-    "flavor_text": {},
+    "flavor_text": {
+        "omega-ruby-alpha-sapphire": "Nifty goggles to protect eyes from desert sandstorms."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/go-goggles.png",
     "unverified_historical_fields": [
         "fling_power",

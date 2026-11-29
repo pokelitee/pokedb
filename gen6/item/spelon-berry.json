@@ -13,7 +13,8 @@
     "effect": "No effect; only useful for planting and cooking.",
     "short_effect": "Used for creating PokéBlocks and Poffins.",
     "flavor_text": {
-        "x-y": "A Berry to be used in cooking. This Berry is very rare and hard to obtain in the Unova region."
+        "x-y": "A Berry to be used in cooking. This Berry is very rare and hard to obtain in the Unova region.",
+        "omega-ruby-alpha-sapphire": "Used to make Pokéblocks that will enhance your Cuteness, this Berry is rare in other regions."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/spelon-berry.png",
     "unverified_historical_fields": [

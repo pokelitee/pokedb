@@ -16,7 +16,9 @@
     "effect": "Used by trainer in battle : Attempts to catch a wild Pokémon. If used in a trainer battle, nothing happens and the ball is lost. If the wild Pokémon is a Clefairy, Nidoran♂, Nidoran♀, Jigglypuff, Skitty, or any evolution thereof, the wild Pokémon has 4× its catch rate.",
     "short_effect": "4× effectiveness on familes of Pokémon with a Moon Stone evolution. Made from Ylw Apricorn.",
     "flavor_text": {
-        "sword-shield": "A Poké Ball that will make it easier to catch Pokémon that can evolve using a Moon Stone."
+        "sword-shield": "A Poké Ball that will make it easier to catch Pokémon that can evolve using a Moon Stone.",
+        "brilliant-diamond-shining-pearl": "A Poké Ball that will make it easier to catch Pokémon that can evolve using a Moon Stone.",
+        "legends-arceus": "A Poké Ball that will make it easier to catch Pokémon that can evolve using a Moon Stone."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/moon-ball.png",
     "unverified_historical_fields": [

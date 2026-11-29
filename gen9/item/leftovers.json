@@ -19,7 +19,10 @@
     "category": "held-items",
     "effect": "Held: Heals the holder by 1/16 its max HP at the end of each turn.",
     "short_effect": "Held: Restores 1/16 (6.25%) holder’s max HP at the end of each turn.",
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "An item to be held by a Pokémon. The holder’s HP is slowly but steadily restored throughout a battle.",
+        "legends-za": "An item to be held by a Pokémon. It slowly but steadily restores the holder’s HP."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/leftovers.png",
     "unverified_historical_fields": []
 }

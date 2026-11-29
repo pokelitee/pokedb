@@ -16,7 +16,9 @@
     "effect": "Used on a party Pokémon in battle : Raises the target’s critical hit rate by two stages. This item can only be obtained or used via the Wonder Launcher.",
     "short_effect": "Raises critical hit rate by two stages in battle. Wonder Launcher only.",
     "flavor_text": {
-        "sword-shield": "It can be used many times to raise the critical-hit ratio of one Pokémon. It wears off if the Pokémon is withdrawn."
+        "sword-shield": "It can be used many times to raise the critical-hit ratio of one Pokémon. It wears off if the Pokémon is withdrawn.",
+        "brilliant-diamond-shining-pearl": "It can be used many times to raise the critical-hit ratio of one Pokémon. It wears off if the Pokémon is withdrawn.",
+        "legends-arceus": "It can be used many times to raise the critical-hit ratio of one Pokémon. It wears off if the Pokémon is withdrawn."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/dire-hit-2.png",
     "unverified_historical_fields": [

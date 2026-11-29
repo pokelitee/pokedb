@@ -13,7 +13,8 @@
     "effect": "Held : When the holder uses a damaging Rock-type move, the move has 1.5× power and this item is consumed.",
     "short_effect": "Held: When the holder uses a damaging Rock-type move, the move has 1.5× power and this item is consumed.",
     "flavor_text": {
-        "x-y": "A gem with an essence of rock. When held, it strengthens the power of a Rock-type move one time."
+        "x-y": "A gem with an essence of rock. When held, it strengthens the power of a Rock-type move one time.",
+        "omega-ruby-alpha-sapphire": "A gem with an essence of rock. When held, it strengthens the power of a Rock-type move one time."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/rock-gem.png",
     "unverified_historical_fields": [

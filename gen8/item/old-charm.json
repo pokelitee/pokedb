@@ -16,7 +16,9 @@
     "effect": "Given to Cynthia’s grandmother to get the Surf HM.",
     "short_effect": "Trade to Cynthia’s grandmother in Celestic Town for HM04 (Surf).",
     "flavor_text": {
-        "sword-shield": "An ancient good-luck charm made of Pokémon bones to be taken to the elder of Celestic Town."
+        "sword-shield": "An ancient good-luck charm made of Pokémon bones to be taken to the elder of Celestic Town.",
+        "brilliant-diamond-shining-pearl": "An ancient good-luck charm made of Pokémon bones to be taken to the elder of Celestic Town.",
+        "legends-arceus": "An ancient good-luck charm made of Pokémon bones to be taken to the elder of Celestic Town."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/old-charm.png",
     "unverified_historical_fields": [

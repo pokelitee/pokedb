@@ -16,7 +16,10 @@
     "category": "unused",
     "effect": null,
     "short_effect": null,
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "Toss a number of them into a Pokémon Den for the chance to attract a wild Dynamax Pokémon.",
+        "legends-za": "Toss a number of them into a Pokémon Den for the chance to attract a wild Dynamax Pokémon."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/wishing-chip.png",
     "unverified_historical_fields": []
 }

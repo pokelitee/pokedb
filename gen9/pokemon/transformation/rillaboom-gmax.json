@@ -156,7 +156,10 @@
         "ground",
         "plant"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet": "Though it has a calm disposition, it won’t tolerate those who drum up discord. It strictly disciplines offenders until they learn their lesson.",
+        "violet": "When one Rillaboom challenges another who leads a troop, a drumming battle commences. The victor becomes the troop’s new boss."
+    },
     "genus": "Drummer Pokémon",
     "generation": "generation-viii",
     "evolution_chain": {

@@ -705,7 +705,10 @@
         "ground",
         "humanshape"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet": "It skillfully controls the intensity of the fire on its tail to keep its foes at an ideal distance.",
+        "violet": "A bigger fire on its tail and a brighter blue pattern on its face means it holds a higher rank in its troop."
+    },
     "genus": "Playful Pokémon",
     "generation": "generation-iv",
     "evolution_chain": {

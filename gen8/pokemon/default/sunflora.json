@@ -427,7 +427,10 @@
     "egg_groups": [
         "plant"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "brilliant-diamond": "It gets energy from warm sunlight and is known for its habit of moving in pursuit of it.",
+        "shining-pearl": "It gets energy from warm sunlight and is known for its habit of moving in pursuit of it."
+    },
     "genus": "Sun Pokémon",
     "generation": "generation-ii",
     "evolution_chain": {

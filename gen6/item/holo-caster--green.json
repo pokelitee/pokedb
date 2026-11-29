@@ -12,7 +12,9 @@
     "category": "unused",
     "effect": "XXX new effect for holo-caster--green",
     "short_effect": "XXX new effect for holo-caster--green",
-    "flavor_text": {},
+    "flavor_text": {
+        "omega-ruby-alpha-sapphire": "A device that allows users to receive and view hologram clips at any time. It is also used to chat with others."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/holo-caster--green.png",
     "unverified_historical_fields": [
         "fling_power",

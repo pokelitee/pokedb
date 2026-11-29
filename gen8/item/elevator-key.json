@@ -16,7 +16,9 @@
     "effect": "Unlocks the elevator in Lysandre Labs.",
     "short_effect": "Unlocks the elevator in Lysandre Labs.",
     "flavor_text": {
-        "sword-shield": "A card key that activates the elevator in Lysandre Labs. It is emblazoned with Team Flare’s logo."
+        "sword-shield": "A card key that activates the elevator in Lysandre Labs. It is emblazoned with Team Flare’s logo.",
+        "brilliant-diamond-shining-pearl": "A card key that activates the elevator in Lysandre Labs. It is emblazoned with Team Flare’s logo.",
+        "legends-arceus": "A card key that activates the elevator in Lysandre Labs. It is emblazoned with Team Flare’s logo."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/elevator-key.png",
     "unverified_historical_fields": [

@@ -16,7 +16,10 @@
     "category": "gameplay",
     "effect": "Stores TMs and HMs.",
     "short_effect": "Holds TMs.",
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "- - -",
+        "legends-za": "- - -"
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/tm-case.png",
     "unverified_historical_fields": []
 }

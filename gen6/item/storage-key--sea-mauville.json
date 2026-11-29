@@ -12,7 +12,9 @@
     "category": "unused",
     "effect": "XXX new effect for storage-key--sea-mauville",
     "short_effect": "XXX new effect for storage-key--sea-mauville",
-    "flavor_text": {},
+    "flavor_text": {
+        "omega-ruby-alpha-sapphire": "A key that opens the storage hold inside Sea Mauville."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/storage-key--sea-mauville.png",
     "unverified_historical_fields": [
         "fling_power",

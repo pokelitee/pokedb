@@ -16,7 +16,10 @@
     "category": "evolution",
     "effect": null,
     "short_effect": null,
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "A peculiar metal that can make certain species of Pokémon evolve. It is composed of many layers.",
+        "legends-za": "A peculiar metal that can make certain species of Pokémon evolve. It is composed of many layers."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/metal-alloy.png",
     "unverified_historical_fields": []
 }

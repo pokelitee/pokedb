@@ -16,7 +16,10 @@
     "category": "unused",
     "effect": "XXX new effect for roto-catch",
     "short_effect": "XXX new effect for roto-catch",
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "One of the Rotom Powers. When used, it makes you far likelier to succeed at catching the wild Pokémon in the immediate area.",
+        "legends-za": "One of the Rotom Powers. When used, it makes you far likelier to succeed at catching the wild Pokémon in the immediate area."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/roto-catch.png",
     "unverified_historical_fields": []
 }

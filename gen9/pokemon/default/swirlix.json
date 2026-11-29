@@ -356,7 +356,9 @@
     "egg_groups": [
         "fairy"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "legends-za": "To entangle and immobilize its opponents in battle, it extrudes white threads as sweet and sticky as cotton candy."
+    },
     "genus": "Cotton Candy Pokémon",
     "generation": "generation-vi",
     "evolution_chain": {

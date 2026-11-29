@@ -483,7 +483,10 @@
         "ground",
         "plant"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet": "It runs low to the ground, weaving through the grass, then mercilessly pummels its target by whipping them with its vines.",
+        "violet": "Servine’s one weakness is its inflated sense of pride. It takes a while for Servine to be able to cooperate with other Pokémon."
+    },
     "genus": "Grass Snake Pokémon",
     "generation": "generation-v",
     "evolution_chain": {

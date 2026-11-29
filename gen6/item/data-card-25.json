@@ -13,7 +13,8 @@
     "effect": "Records the number of times the trainer’s Pokémon received prizes in the Pokéathlon.",
     "short_effect": "Records the number of times the trainer’s Pokémon received prizes in the Pokéathlon.",
     "flavor_text": {
-        "x-y": "It holds Pokéathlon records. It is a card that shows how many times your Pokémon won individual prizes."
+        "x-y": "It holds Pokéathlon records. It is a card that shows how many times your Pokémon won individual prizes.",
+        "omega-ruby-alpha-sapphire": "It holds Pokéathlon records. It is a card that shows how many times your Pokémon won individual prizes."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/data-card.png",
     "unverified_historical_fields": [

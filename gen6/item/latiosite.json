@@ -12,7 +12,9 @@
     "category": "mega-stones",
     "effect": "Held: Allows Latios to Mega Evolve into Mega Latios.",
     "short_effect": "Held: Allows Latios to Mega Evolve into Mega Latios.",
-    "flavor_text": {},
+    "flavor_text": {
+        "omega-ruby-alpha-sapphire": "One of a variety of mysterious Mega Stones. Have Latios hold it, and this stone will enable it to Mega Evolve during battle."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/latiosite.png",
     "unverified_historical_fields": [
         "fling_power",

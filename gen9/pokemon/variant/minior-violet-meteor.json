@@ -538,7 +538,10 @@
     "egg_groups": [
         "mineral"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet": "This Pokémon is born in the ozone layer. It falls to the ground once the outer shell enclosing its core grows heavy.",
+        "violet": "It will react when touched or called to, but it’s unknown whether such responses indicate consciousness."
+    },
     "genus": "Meteor Pokémon",
     "generation": "generation-vii",
     "evolution_chain": {

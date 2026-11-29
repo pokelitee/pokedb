@@ -16,7 +16,10 @@
     "category": "unused",
     "effect": "Unused. This appears as the girlplayer’s Mega Bracelet in Pokémon Contests, but it cannot actually be obtained.",
     "short_effect": "Unused Key Stone.",
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "This charm contains an unknown power that somehow enables a Pokémon carrying a Mega Stone to Mega Evolve in battle.",
+        "legends-za": "This charm contains an unknown power that somehow enables a Pokémon carrying a Mega Stone to Mega Evolve in battle."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/mega-charm.png",
     "unverified_historical_fields": []
 }

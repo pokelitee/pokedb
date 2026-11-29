@@ -16,7 +16,9 @@
     "effect": "Teaches Rock Tomb to a compatible Pokémon.",
     "short_effect": "Teaches Rock Tomb to a compatible Pokémon. (Gen II & I: Swift)",
     "flavor_text": {
-        "sword-shield": "This attack move doubles its power if the user is poisoned, burned, or paralyzed."
+        "sword-shield": "This attack move doubles its power if the user is poisoned, burned, or paralyzed.",
+        "brilliant-diamond-shining-pearl": "Boulders are hurled at the target. This also lowers the target’s Speed stat by preventing its movement.",
+        "legends-arceus": "This attack move doubles its power if the user is poisoned, burned, or paralyzed."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/tm-normal.png",
     "unverified_historical_fields": [

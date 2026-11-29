@@ -16,7 +16,10 @@
     "category": "loot",
     "effect": "Cult vendor trash.",
     "short_effect": "Sell to Villa Owner for 300000 Pokédollars.",
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "A crown made by an ancient civilization about three thousand years ago.",
+        "legends-za": "A crown made by an ancient civilization about three thousand years ago."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/relic-crown.png",
     "unverified_historical_fields": []
 }

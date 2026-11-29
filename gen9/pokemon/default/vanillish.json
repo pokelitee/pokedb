@@ -354,7 +354,9 @@
     "egg_groups": [
         "mineral"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "legends-za": "They cool down the surrounding air and create ice particles, which they use to freeze their foes."
+    },
     "genus": "Icy Snow Pokémon",
     "generation": "generation-v",
     "evolution_chain": {

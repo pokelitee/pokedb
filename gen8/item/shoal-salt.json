@@ -18,7 +18,9 @@
     "effect": "No effect.",
     "short_effect": "No effect. Gen III: Trade four and four Shoal Shells for a Shell Bell.",
     "flavor_text": {
-        "sword-shield": "Salt that you found inside Shoal Cave."
+        "sword-shield": "Salt that you found inside Shoal Cave.",
+        "brilliant-diamond-shining-pearl": "Salt that you found inside Shoal Cave.",
+        "legends-arceus": "Salt that you found inside Shoal Cave."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/shoal-salt.png",
     "unverified_historical_fields": [

@@ -23,7 +23,8 @@
     "effect": "Used by trainer in battle : Attempts to catch a wild Pokémon. If used in a trainer battle, nothing happens and the ball is lost. If the wild Pokémon was encountered by fishing, the wild Pokémon’s catch rate is 3× normal.",
     "short_effect": "3× effectiveness while fishing. Made from Blu Apricorn.",
     "flavor_text": {
-        "x-y": "A Poké Ball that is good for catching Pokémon that you reel in with a Rod while out fishing."
+        "x-y": "A Poké Ball that is good for catching Pokémon that you reel in with a Rod while out fishing.",
+        "omega-ruby-alpha-sapphire": "A Poké Ball that is good for catching Pokémon that you reel in with a Rod while out fishing."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/lure-ball.png",
     "unverified_historical_fields": [

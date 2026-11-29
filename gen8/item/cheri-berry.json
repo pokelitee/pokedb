@@ -18,7 +18,9 @@
     "effect": "Held in battle : When the holder is paralyzed, it consumes this item to cure the paralysis. Used on a party Pokémon : Cures paralysis.",
     "short_effect": "Held: Consumed when paralyzed to cure paralysis.",
     "flavor_text": {
-        "sword-shield": "A Berry to be consumed by Pokémon. If a Pokémon holds one, it can recover from paralysis on its own in battle."
+        "sword-shield": "A Berry to be consumed by Pokémon. If a Pokémon holds one, it can recover from paralysis on its own in battle.",
+        "brilliant-diamond-shining-pearl": "A Berry to be consumed by Pokémon. If a Pokémon holds one, it can recover from paralysis on its own in battle.",
+        "legends-arceus": "A Berry that can be fed to a Pokémon to cure its paralysis. You can also throw this Berry near wild Pokémon to draw their attention."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/cheri-berry.png",
     "unverified_historical_fields": [

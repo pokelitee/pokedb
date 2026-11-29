@@ -19,7 +19,9 @@
     "effect": "Held : Experience is split across two groups: Pokémon who participated in battle, and Pokémon holding this item. Each Pokémon earns experience as though it had battled alone, divided by the number of Pokémon in its group, then divided by the number of groups. Pokémon holding this item who also participated in battle effectively earn experience twice. Fainted Pokémon never earn experience, and empty groups are ignored; thus, if a single Pokémon is holding this item and the only Pokémon who battled faints from Explosion, the holder will gain full experience.",
     "short_effect": "Held: Half the experience from a battle is split between Pokémon holding this item.",
     "flavor_text": {
-        "sword-shield": "Turning on this special device will allow all the Pokémon on your team to receive Exp. Points from battles."
+        "sword-shield": "Turning on this special device will allow all the Pokémon on your team to receive Exp. Points from battles.",
+        "brilliant-diamond-shining-pearl": "Turning on this special device will allow all the Pokémon on your team to receive Exp. Points from battles.",
+        "legends-arceus": "Turning on this special device will allow all the Pokémon on your team to receive Exp. Points from battles."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/exp-share.png",
     "unverified_historical_fields": [

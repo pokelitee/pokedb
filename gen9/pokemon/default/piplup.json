@@ -562,7 +562,10 @@
         "water1",
         "ground"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet": "A poor walker, it often falls down. However, its strong pride makes it puff up its chest without a care.",
+        "violet": "It doesn’t like to be taken care of. It’s difficult to bond with since it won’t listen to its Trainer."
+    },
     "genus": "Penguin Pokémon",
     "generation": "generation-iv",
     "evolution_chain": {

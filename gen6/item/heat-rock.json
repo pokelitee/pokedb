@@ -17,7 +17,8 @@
     "effect": "Held: The holder’s Sunny Day will create sunshine lasting for eight turns rather than five. As this item affects the move rather than the weather itself, the effect is not lost if the holder leaves battle or drops this item.",
     "short_effect": "Held: Sunny Day by the holder lasts 8 rounds instead of 5.",
     "flavor_text": {
-        "x-y": "An item to be held by a Pokémon. It extends the duration of the move Sunny Day when used by the holder."
+        "x-y": "An item to be held by a Pokémon. It extends the duration of the move Sunny Day when used by the holder.",
+        "omega-ruby-alpha-sapphire": "An item to be held by a Pokémon. It extends the duration of the move Sunny Day when used by the holder."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/heat-rock.png",
     "unverified_historical_fields": [

@@ -16,7 +16,9 @@
     "effect": "Teaches Sunny Day to a compatible Pokémon.",
     "short_effect": "Teaches Sunny Day to a compatible Pokémon. (Gen I: BubbleBeam)",
     "flavor_text": {
-        "sword-shield": "In this two-turn attack, the user gathers light, then blasts a bundled beam on the next turn."
+        "sword-shield": "In this two-turn attack, the user gathers light, then blasts a bundled beam on the next turn.",
+        "brilliant-diamond-shining-pearl": "The user intensifies the sun for five turns, powering up Fire-type moves. It lowers the power of Water-type moves.",
+        "legends-arceus": "In this two-turn attack, the user gathers light, then blasts a bundled beam on the next turn."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/tm-normal.png",
     "unverified_historical_fields": [

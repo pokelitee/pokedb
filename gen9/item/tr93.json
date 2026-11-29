@@ -16,7 +16,10 @@
     "category": "all-machines",
     "effect": null,
     "short_effect": null,
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "The user swings both arms and hits the target. The target’s stat changes don’t affect this attack’s damage.",
+        "legends-za": "The user swings both arms and hits the target. The target’s stat changes don’t affect this attack’s damage."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/tr93.png",
     "unverified_historical_fields": []
 }

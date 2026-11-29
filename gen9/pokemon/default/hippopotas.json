@@ -617,7 +617,11 @@
     "egg_groups": [
         "ground"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet": "It shuts its nostrils tight, then travels through sand as if walking. They form colonies of around 10.",
+        "violet": "It shrouds itself in sand to ward off germs. It travels easily through the sands of the desert.",
+        "legends-za": "It enshrouds itself with sand to protect itself from germs. It does not enjoy getting wet."
+    },
     "genus": "Hippo Pokémon",
     "generation": "generation-iv",
     "evolution_chain": {

@@ -13,7 +13,8 @@
     "effect": "Grants access to Flower Paradise and Shaymin.",
     "short_effect": "Allows access to Seabreak path, Flower Paradise, and Shaymin.",
     "flavor_text": {
-        "x-y": "A letter from Professor Oak. Written in it is a request for you to go to Route 224."
+        "x-y": "A letter from Professor Oak. Written in it is a request for you to go to Route 224.",
+        "omega-ruby-alpha-sapphire": "A letter from Professor Oak. Written in it is a request for you to go to Route 224."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/oaks-letter.png",
     "unverified_historical_fields": [

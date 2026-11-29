@@ -16,7 +16,9 @@
     "effect": "Teaches Captivate to a compatible Pokémon.",
     "short_effect": "Teaches Bulldoze to a compatible Pokémon. (Gen IV: Captivate)",
     "flavor_text": {
-        "sword-shield": "The user nimbly strikes the target. If the user is not holding an item, this attack inflicts massive damage."
+        "sword-shield": "The user nimbly strikes the target. If the user is not holding an item, this attack inflicts massive damage.",
+        "brilliant-diamond-shining-pearl": "The user yells as if it’s ranting about something, which lowers the Sp. Atk stats of opposing Pokémon.",
+        "legends-arceus": "The user nimbly strikes the target. If the user is not holding an item, this attack inflicts massive damage."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/tm-normal.png",
     "unverified_historical_fields": [

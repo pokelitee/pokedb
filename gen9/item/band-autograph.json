@@ -16,7 +16,10 @@
     "category": "unused",
     "effect": null,
     "short_effect": null,
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "It’s signed by all members of the Galar region’s most charismatic band, the Maximizers.",
+        "legends-za": "It’s signed by all members of the Galar region’s most charismatic band, the Maximizers."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/band-autograph.png",
     "unverified_historical_fields": []
 }

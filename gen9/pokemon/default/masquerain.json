@@ -629,7 +629,10 @@
         "water1",
         "bug"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet": "It flaps its four wings to hover and fly freely in any direction—to and fro and sideways.",
+        "violet": "The antennae have distinctive patterns that look like eyes. When it rains, they grow heavy, making flight impossible."
+    },
     "genus": "Eyeball Pokémon",
     "generation": "generation-iii",
     "evolution_chain": {

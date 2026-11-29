@@ -354,7 +354,9 @@
     "egg_groups": [
         "humanshape"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "legends-za": "It sleeps for 18 hours a day. It uses a variety of extrasensory powers even while asleep."
+    },
     "genus": "Psi Pokémon",
     "generation": "generation-i",
     "evolution_chain": {

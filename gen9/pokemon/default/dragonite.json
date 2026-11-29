@@ -1591,7 +1591,11 @@
         "water1",
         "dragon"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet": "It is said that somewhere in the ocean lies an island where these gather. Only they live there.",
+        "violet": "It can fly in spite of its big and bulky physique. It circles the globe in just 16 hours.",
+        "legends-za": "It is said to make its home somewhere in the sea. It guides wrecked ships to shore."
+    },
     "genus": "Dragon Pokémon",
     "generation": "generation-i",
     "evolution_chain": {

@@ -988,7 +988,11 @@
         "monster",
         "ground"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet": "The bright light on its tail can be seen far away. It has been treasured since ancient times as a beacon.",
+        "violet": "When it gets dark, the light from its bright, shiny tail can be seen from far away on the ocean’s surface.",
+        "legends-za": "The tail’s tip shines brightly and can be seen from far away. It acts as a beacon for lost people."
+    },
     "genus": "Light Pokémon",
     "generation": "generation-ii",
     "evolution_chain": {

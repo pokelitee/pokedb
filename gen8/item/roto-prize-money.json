@@ -16,7 +16,9 @@
     "effect": "XXX new effect for roto-prize-money",
     "short_effect": "XXX new effect for roto-prize-money",
     "flavor_text": {
-        "sword-shield": "One of the Rotom Powers. It triples the prize money you receive after battle."
+        "sword-shield": "One of the Rotom Powers. It triples the prize money you receive after battle.",
+        "brilliant-diamond-shining-pearl": "One of the Rotom Powers. It triples the prize money you receive after battle.",
+        "legends-arceus": "One of the Rotom Powers. It triples the prize money you receive after battle."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/roto-prize-money.png",
     "unverified_historical_fields": [

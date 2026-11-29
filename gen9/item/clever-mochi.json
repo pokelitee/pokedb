@@ -16,7 +16,10 @@
     "category": "vitamins",
     "effect": null,
     "short_effect": null,
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "A mochi cake with Berries kneaded into its dough. It increases base points for a Pokémon’s Sp. Def stat.",
+        "legends-za": "A mochi cake with Berries kneaded into its dough. It increases base points for a Pokémon’s Sp. Def stat."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/clever-mochi.png",
     "unverified_historical_fields": []
 }

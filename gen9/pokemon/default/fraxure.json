@@ -608,7 +608,10 @@
         "monster",
         "dragon"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet": "Because its tusks don’t grow back once they break, this Pokémon apparently won’t use them unless truly necessary.",
+        "violet": "Fraxure uses its thick tusks to neatly cut prey into two portions—one to eat now and one to save for later."
+    },
     "genus": "Axe Jaw Pokémon",
     "generation": "generation-v",
     "evolution_chain": {

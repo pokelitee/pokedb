@@ -13,7 +13,8 @@
     "effect": "Teaches Earthquake to a compatible Pokémon.",
     "short_effect": "Teaches Earthquake to a compatible Pokémon.",
     "flavor_text": {
-        "x-y": "The user sets off an earthquake that strikes every Pokémon around it."
+        "x-y": "The user sets off an earthquake that strikes every Pokémon around it.",
+        "omega-ruby-alpha-sapphire": "The user sets off an earthquake that strikes every Pokémon around it."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/tm-normal.png",
     "unverified_historical_fields": [

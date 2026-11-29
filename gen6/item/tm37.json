@@ -13,7 +13,8 @@
     "effect": "Teaches Sandstorm to a compatible Pokémon.",
     "short_effect": "Teaches Sandstorm to a compatible Pokémon. (Gen I: Egg Bomb)",
     "flavor_text": {
-        "x-y": "A five-turn sandstorm is summoned to hurt all combatants except for Rock, Ground, and Steel types."
+        "x-y": "A five-turn sandstorm is summoned to hurt all combatants except for Rock, Ground, and Steel types.",
+        "omega-ruby-alpha-sapphire": "A five-turn sandstorm is summoned to hurt all combatants except for Rock, Ground, and Steel types."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/tm-normal.png",
     "unverified_historical_fields": [

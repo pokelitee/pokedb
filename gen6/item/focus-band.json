@@ -16,7 +16,8 @@
     "effect": "Held: If the holder is attacked for regular damage that would faint it, this item has a 10% chance to prevent the holder’s HP from lowering below 1.",
     "short_effect": "Held: Holder has 10% chance to survive attacks or self-inflicted damage at 1 HP.",
     "flavor_text": {
-        "x-y": "An item to be held by a Pokémon. The holder may endure a potential KO attack, leaving it with just 1 HP."
+        "x-y": "An item to be held by a Pokémon. The holder may endure a potential KO attack, leaving it with just 1 HP.",
+        "omega-ruby-alpha-sapphire": "An item to be held by a Pokémon. The holder may endure a potential KO attack, leaving it with just 1 HP."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/focus-band.png",
     "unverified_historical_fields": [

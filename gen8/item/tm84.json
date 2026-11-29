@@ -16,7 +16,9 @@
     "effect": "Teaches Poison Jab to a compatible Pokémon.",
     "short_effect": "Teaches Poison Jab to a compatible Pokémon.",
     "flavor_text": {
-        "sword-shield": "The user attacks by striking the target with its hard tail. It hits the target two to five times in a row."
+        "sword-shield": "The user attacks by striking the target with its hard tail. It hits the target two to five times in a row.",
+        "brilliant-diamond-shining-pearl": "The target is stabbed with a tentacle, arm, or the like steeped in poison. This may also poison the target.",
+        "legends-arceus": "The user attacks by striking the target with its hard tail. It hits the target two to five times in a row."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/tm-normal.png",
     "unverified_historical_fields": [

@@ -1000,7 +1000,9 @@
     "egg_groups": [
         "mineral"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "legends-za": "It chews its way through boulders with its sturdy jaws. Its eyes can see in the darkness underground."
+    },
     "genus": "Iron Snake Pokémon",
     "generation": "generation-ii",
     "evolution_chain": {

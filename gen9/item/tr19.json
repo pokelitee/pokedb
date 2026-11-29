@@ -16,7 +16,10 @@
     "category": "all-machines",
     "effect": null,
     "short_effect": null,
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "The user strikes with a simultaneous three-beam attack. This may also burn, freeze, or paralyze the target.",
+        "legends-za": "The user strikes with a simultaneous three-beam attack. This may also burn, freeze, or paralyze the target."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/tr19.png",
     "unverified_historical_fields": []
 }

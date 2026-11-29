@@ -22,7 +22,10 @@
     "category": "revival",
     "effect": "Used on a party Pokémon : Revives a fainted Pokémon and restores its HP to full. Decreases happiness by 10/10/15.",
     "short_effect": "Revives with full HP, but lowers happiness.",
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "A very bitter medicinal herb. It can be used to revive a Pokémon that has fainted. It also fully restores the Pokémon’s max HP.",
+        "legends-za": "A very bitter medicinal herb. It can be used to revive a Pokémon that has fainted. It also fully restores the Pokémon’s max HP."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/revival-herb.png",
     "unverified_historical_fields": []
 }

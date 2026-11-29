@@ -21,7 +21,10 @@
     "category": "stat-boosts",
     "effect": "Used on a party Pokémon in battle : Increases the target’s critical hit chance by one stage until it leaves the field. Increases happiness by 1/1/0.",
     "short_effect": "Increases the chance of a critical hit in battle. Raises happiness.",
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "An item that can be used once to sharply boost the critical-hit ratio of a Pokémon in battle. This effect disappears if the Pokémon leaves the battle.",
+        "legends-za": "An item that can be used once to sharply boost the critical-hit ratio of a Pokémon in battle. This effect disappears if the Pokémon leaves the battle."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/dire-hit.png",
     "unverified_historical_fields": []
 }

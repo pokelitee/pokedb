@@ -16,7 +16,9 @@
     "effect": "Held: Allows Tapu Koko, Tapu Lele, Tapu Bulu, and Tapu Fini to upgrade Nature’s Madness into Guardian of Alola.",
     "short_effect": "Held: Allows the Tapus to upgrade Nature’s Madness into Guardian of Alola.",
     "flavor_text": {
-        "sword-shield": "This is a crystallized form of Z-Power. It upgrades the tapu’s Nature’s Madness to a Z-Move."
+        "sword-shield": "This is a crystallized form of Z-Power. It upgrades the tapu’s Nature’s Madness to a Z-Move.",
+        "brilliant-diamond-shining-pearl": "This is a crystallized form of Z-Power. It upgrades the tapu’s Nature’s Madness to a Z-Move.",
+        "legends-arceus": "This is a crystallized form of Z-Power. It upgrades the tapu’s Nature’s Madness to a Z-Move."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/tapunium-z--held.png",
     "unverified_historical_fields": [

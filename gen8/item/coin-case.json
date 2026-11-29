@@ -16,7 +16,9 @@
     "effect": "Contains the Coins used by the Game Corner, to a maximum of 50,000.",
     "short_effect": "Holds coins for the Game Corner.",
     "flavor_text": {
-        "sword-shield": "A case for holding coins obtained at the Game Corner. It can hold up to 50,000 coins."
+        "sword-shield": "A case for holding coins obtained at the Game Corner. It can hold up to 50,000 coins.",
+        "brilliant-diamond-shining-pearl": "A case for holding coins obtained at the Game Corner. It can hold up to 50,000 coins.",
+        "legends-arceus": "A case for holding coins obtained at the Game Corner. It can hold up to 50,000 coins."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/coin-case.png",
     "unverified_historical_fields": [

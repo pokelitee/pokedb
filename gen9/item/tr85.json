@@ -16,7 +16,10 @@
     "category": "all-machines",
     "effect": null,
     "short_effect": null,
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "The user is roused, and its Attack and Sp. Atk stats increase.",
+        "legends-za": "The user is roused, and its Attack and Sp. Atk stats increase."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/tr85.png",
     "unverified_historical_fields": []
 }

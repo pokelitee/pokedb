@@ -16,7 +16,9 @@
     "effect": "Used by trainer outside of battle : Changes the background music to the equivalent 8-bit music.",
     "short_effect": "Use to listen to GameBoy era audio.",
     "flavor_text": {
-        "sword-shield": "A music player that allows you to listen to nostalgic songs. It’s operated with the flip of a single switch."
+        "sword-shield": "A music player that allows you to listen to nostalgic songs. It’s operated with the flip of a single switch.",
+        "brilliant-diamond-shining-pearl": "A music player that allows you to listen to nostalgic songs. It’s operated with the flip of a single switch.",
+        "legends-arceus": "A music player that allows you to listen to nostalgic songs. It’s operated with the flip of a single switch."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/gb-sounds.png",
     "unverified_historical_fields": [

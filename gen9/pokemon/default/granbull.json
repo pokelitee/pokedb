@@ -789,7 +789,10 @@
         "ground",
         "fairy"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet": "It is actually timid and easily spooked. If attacked, it desperately flails its limbs about in an attempt to repel its opponent.",
+        "violet": "It can make most any Pokémon run away by opening its big mouth to reveal its thick fangs."
+    },
     "genus": "Fairy Pokémon",
     "generation": "generation-ii",
     "evolution_chain": {

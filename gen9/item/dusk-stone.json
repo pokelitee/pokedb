@@ -16,7 +16,10 @@
     "category": "evolution",
     "effect": "Used on a party Pokémon : Evolves a Lampent into Chandelure, a Misdreavus into Mismagius, or a Murkrow into Honchkrow.",
     "short_effect": "Evolves a Lampent into Chandelure, a Misdreavus into Mismagius, or a Murkrow into Honchkrow.",
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "A peculiar stone that can make certain species of Pokémon evolve. It holds dark shadows within it.",
+        "legends-za": "A peculiar stone that can make certain species of Pokémon evolve. It holds dark shadows within it."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/dusk-stone.png",
     "unverified_historical_fields": []
 }

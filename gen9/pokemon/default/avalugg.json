@@ -1016,7 +1016,11 @@
         "monster",
         "mineral"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet": "As Avalugg walks along with Bergmite on its back, it comes across pods of Cetitan. It lets them pass to avoid conflict.",
+        "violet": "This Pokémon uses its massive icy body to flatten anything that gets in its way. When it’s floating out on the ocean, it looks exactly like drift ice.",
+        "legends-za": "Its ice-covered body is as hard as steel. Its enormous frame crushes anything that stands in its way."
+    },
     "genus": "Iceberg Pokémon",
     "generation": "generation-vi",
     "evolution_chain": {

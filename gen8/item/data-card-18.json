@@ -16,7 +16,9 @@
     "effect": "Records the number of times the trainer has come in first in the Pokéathlon Circle Push.",
     "short_effect": "Records the number of times the trainer has come in first in the Pokéathlon Circle Push.",
     "flavor_text": {
-        "sword-shield": "It holds Pokéathlon records. It is a card that shows how many times you won the Pokéathlon’s Circle Push."
+        "sword-shield": "It holds Pokéathlon records. It is a card that shows how many times you won the Pokéathlon’s Circle Push.",
+        "brilliant-diamond-shining-pearl": "It holds Pokéathlon records. It is a card that shows how many times you won the Pokéathlon’s Circle Push.",
+        "legends-arceus": "It holds Pokéathlon records. It is a card that shows how many times you won the Pokéathlon’s Circle Push."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/data-card.png",
     "unverified_historical_fields": [

@@ -22,7 +22,9 @@
     "effect": "Used on a party Pokémon : Increases level by 1. Increases happiness by 5/3/2.",
     "short_effect": "Causes a level-up and raises happiness.",
     "flavor_text": {
-        "sword-shield": "A candy that is packed with energy. When consumed, it will instantly raise the level of a single Pokémon by one."
+        "sword-shield": "A candy that is packed with energy. When consumed, it will instantly raise the level of a single Pokémon by one.",
+        "brilliant-diamond-shining-pearl": "A candy that is packed with energy. When consumed, it will instantly raise the level of a single Pokémon by one.",
+        "legends-arceus": "A candy that is packed with energy. When consumed, it will instantly raise the level of a single Pokémon by one."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/rare-candy.png",
     "unverified_historical_fields": [

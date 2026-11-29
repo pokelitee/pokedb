@@ -105,7 +105,10 @@
     "egg_groups": [
         "flying"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "brilliant-diamond": "By flapping its wings with all its might, Pidgeot can make a gust of wind capable of bending tall trees.",
+        "shining-pearl": "By flapping its wings with all its might, Pidgeot can make a gust of wind capable of bending tall trees."
+    },
     "genus": "Bird Pokémon",
     "generation": "generation-i",
     "evolution_chain": {

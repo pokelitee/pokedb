@@ -31,7 +31,10 @@
     "category": "standard-balls",
     "effect": "Used in battle : Attempts to catch a wild Pokémon, using a catch rate of 2×. If used in a trainer battle, nothing happens and the ball is lost.",
     "short_effect": "Tries to catch a wild Pokémon. Success rate is 2×.",
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "An ultra-high-performance Poké Ball that provides a higher success rate for catching Pokémon than a Great Ball.",
+        "legends-za": "An ultra-high-performance Poké Ball that provides a higher success rate for catching Pokémon than a Great Ball."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/ultra-ball.png",
     "unverified_historical_fields": []
 }

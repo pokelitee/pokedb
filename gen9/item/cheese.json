@@ -16,7 +16,10 @@
     "category": "sandwich-ingredients",
     "effect": null,
     "short_effect": null,
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "A very salty ingredient. This thinly sliced cheese is perfect for adding to a sandwich.",
+        "legends-za": "A very salty ingredient. This thinly sliced cheese is perfect for adding to a sandwich."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/cheese.png",
     "unverified_historical_fields": []
 }

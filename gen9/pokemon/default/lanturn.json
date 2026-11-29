@@ -579,7 +579,10 @@
     "egg_groups": [
         "water2"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet": "Portions of its dorsal fin mutated, becoming the parts that glow brightly to lure prey.",
+        "violet": "It blinds prey with an intense burst of light. With the prey incapacitated, the Pokémon swallows it in a single gulp."
+    },
     "genus": "Light Pokémon",
     "generation": "generation-ii",
     "evolution_chain": {

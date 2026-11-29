@@ -16,7 +16,9 @@
     "effect": null,
     "short_effect": null,
     "flavor_text": {
-        "sword-shield": "The user strikes everything around it by swamping the area with a giant sludge wave. This may also poison those hit."
+        "sword-shield": "The user strikes everything around it by swamping the area with a giant sludge wave. This may also poison those hit.",
+        "brilliant-diamond-shining-pearl": "The user strikes everything around it by swamping the area with a giant sludge wave. This may also poison those hit.",
+        "legends-arceus": "The user strikes everything around it by swamping the area with a giant sludge wave. This may also poison those hit."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/tr78.png",
     "unverified_historical_fields": [

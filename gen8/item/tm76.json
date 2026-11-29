@@ -16,7 +16,9 @@
     "effect": "Teaches Stealth Rock to a compatible Pokémon.",
     "short_effect": "Teaches Struggle Bug to a compatible Pokémon. (Gen IV: Stealth Rock)",
     "flavor_text": {
-        "sword-shield": "The user attacks the target with a song. Others can join in the Round to increase the power of the attack."
+        "sword-shield": "The user attacks the target with a song. Others can join in the Round to increase the power of the attack.",
+        "brilliant-diamond-shining-pearl": "The user lays a trap of levitating stones around the opposing team. The trap hurts opposing Pokémon that switch into battle.",
+        "legends-arceus": "The user attacks the target with a song. Others can join in the Round to increase the power of the attack."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/tm-normal.png",
     "unverified_historical_fields": [

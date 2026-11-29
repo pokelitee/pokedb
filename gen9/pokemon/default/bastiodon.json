@@ -1124,7 +1124,10 @@
     "egg_groups": [
         "monster"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet": "While it can guard against any sort of attack from the front, it is left without recourse when attacked from behind.",
+        "violet": "Bastiodon live in herds. When assaulted by enemies, they line up side by side and use their hard faces to block attacks."
+    },
     "genus": "Shield Pokémon",
     "generation": "generation-iv",
     "evolution_chain": {

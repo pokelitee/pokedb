@@ -16,7 +16,9 @@
     "effect": "Teaches Brick Break to a compatible Pokémon.",
     "short_effect": "Teaches Brick Break to a compatible Pokémon. (Gen II: Mud-Slap Gen I: Mimic)",
     "flavor_text": {
-        "sword-shield": "If it is the opposite gender of the user, the target becomes infatuated and less likely to attack."
+        "sword-shield": "If it is the opposite gender of the user, the target becomes infatuated and less likely to attack.",
+        "brilliant-diamond-shining-pearl": "The user attacks with a swift chop. It can also break barriers, such as Light Screen and Reflect.",
+        "legends-arceus": "If it is the opposite gender of the user, the target becomes infatuated and less likely to attack."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/tm-normal.png",
     "unverified_historical_fields": [

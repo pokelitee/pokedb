@@ -622,7 +622,10 @@
     "egg_groups": [
         "plant"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet": "It uses its vine to pick flowers. The flowers that Comfey attaches to itself develop healing properties.",
+        "violet": "It prefers areas with lots of flowers. A Comfey adorned with flowers is a happy Comfey, and the flowers gain healing effects."
+    },
     "genus": "Posy Picker Pokémon",
     "generation": "generation-vii",
     "evolution_chain": {

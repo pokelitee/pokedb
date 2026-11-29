@@ -16,7 +16,9 @@
     "effect": null,
     "short_effect": null,
     "flavor_text": {
-        "sword-shield": "A glass bottle of perfume that makes rare Pokémon more likely to appear. It lasts longer than a Lure."
+        "sword-shield": "A glass bottle of perfume that makes rare Pokémon more likely to appear. It lasts longer than a Lure.",
+        "brilliant-diamond-shining-pearl": "A glass bottle of perfume that makes rare Pokémon more likely to appear. It lasts longer than a Lure.",
+        "legends-arceus": "A glass bottle of perfume that makes rare Pokémon more likely to appear. It lasts longer than a Lure."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/super-lure.png",
     "unverified_historical_fields": [

@@ -16,7 +16,10 @@
     "category": "unused",
     "effect": null,
     "short_effect": null,
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "This bike can do a turbo boost and run on the water using Rotom’s power. It’s a sparkling white that shines brilliantly.",
+        "legends-za": "This bike can do a turbo boost and run on the water using Rotom’s power. It’s a sparkling white that shines brilliantly."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/rotom-bike--sparkling-white.png",
     "unverified_historical_fields": []
 }

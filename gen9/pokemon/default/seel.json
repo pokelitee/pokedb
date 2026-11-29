@@ -623,7 +623,10 @@
         "water1",
         "ground"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet": "The protrusion on its head is very hard. It is used for bashing through thick ice.",
+        "violet": "The colder it gets, the better it feels. It joyfully swims around oceans so cold that they are filled with floating ice."
+    },
     "genus": "Sea Lion Pokémon",
     "generation": "generation-i",
     "evolution_chain": {

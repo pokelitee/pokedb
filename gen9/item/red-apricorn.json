@@ -16,7 +16,10 @@
     "category": "apricorn-box",
     "effect": "May be given to Kurt in Azalea Town to produce a Level Ball.",
     "short_effect": "Used to make a Level Ball.",
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "A red Apricorn. It has a pungent scent that assails the nostrils.",
+        "legends-za": "A red Apricorn. It has a pungent scent that assails the nostrils."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/red-apricorn.png",
     "unverified_historical_fields": []
 }

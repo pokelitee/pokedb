@@ -630,7 +630,10 @@
     "egg_groups": [
         "ground"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet": "Many of this species can be found along the shorelines of cold regions. If a Cubchoo lacks dangling snot, there’s a chance it is sick.",
+        "violet": "When Cubchoo starts sneezing, watch out! If it spatters you with its frosty snot, you’ll get frostbite."
+    },
     "genus": "Chill Pokémon",
     "generation": "generation-v",
     "evolution_chain": {

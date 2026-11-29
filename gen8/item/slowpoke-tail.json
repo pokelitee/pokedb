@@ -16,7 +16,9 @@
     "effect": "Does nothing.",
     "short_effect": "A tasty tail that sells for a high price.",
     "flavor_text": {
-        "sword-shield": "A very tasty tail of something. It can be sold at a high price to shops."
+        "sword-shield": "A very tasty tail of something. It can be sold at a high price to shops.",
+        "brilliant-diamond-shining-pearl": "A very tasty tail of something. It can be sold at a high price to shops.",
+        "legends-arceus": "A very tasty tail of something. It can be sold at a high price to shops."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/slowpoke-tail.png",
     "unverified_historical_fields": [

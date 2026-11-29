@@ -28,7 +28,8 @@
     "effect": "Used in battle : Attempts to catch a wild Pokémon. If the wild Pokémon’s species is marked as caught in the trainer’s Pokédex, this ball has a catch rate of 3×. Otherwise, it has a catch rate of 1×. If used in a trainer battle, nothing happens and the ball is lost.",
     "short_effect": "Tries to catch a wild Pokémon. Success rate is 3× for previously-caught Pokémon.",
     "flavor_text": {
-        "x-y": "A somewhat different Poké Ball that works especially well on a Pokémon species that has been caught before."
+        "x-y": "A somewhat different Poké Ball that works especially well on a Pokémon species that has been caught before.",
+        "omega-ruby-alpha-sapphire": "A somewhat different Poké Ball that works especially well on a Pokémon species that has been caught before."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/repeat-ball.png",
     "unverified_historical_fields": [

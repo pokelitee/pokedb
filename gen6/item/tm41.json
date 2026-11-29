@@ -13,7 +13,8 @@
     "effect": "Teaches Torment to a compatible Pokémon.",
     "short_effect": "Teaches Torment to a compatible Pokémon. (Gen II: ThunderPunch Gen I: Softboiled)",
     "flavor_text": {
-        "x-y": "The user torments and enrages the target, making it incapable of using the same move twice in a row."
+        "x-y": "The user torments and enrages the target, making it incapable of using the same move twice in a row.",
+        "omega-ruby-alpha-sapphire": "The user torments and enrages the target, making it incapable of using the same move twice in a row."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/tm-normal.png",
     "unverified_historical_fields": [

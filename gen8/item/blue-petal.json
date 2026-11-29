@@ -16,7 +16,9 @@
     "effect": "XXX new effect for blue-petal",
     "short_effect": "XXX new effect for blue-petal",
     "flavor_text": {
-        "sword-shield": "A pressed flower petal you receive from Lana during Mina’s trial. The goal is to collect seven different kinds of petals."
+        "sword-shield": "A pressed flower petal you receive from Lana during Mina’s trial. The goal is to collect seven different kinds of petals.",
+        "brilliant-diamond-shining-pearl": "A pressed flower petal you receive from Lana during Mina’s trial. The goal is to collect seven different kinds of petals.",
+        "legends-arceus": "A pressed flower petal you receive from Lana during Mina’s trial. The goal is to collect seven different kinds of petals."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/blue-petal.png",
     "unverified_historical_fields": [

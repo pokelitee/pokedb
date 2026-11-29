@@ -13,7 +13,8 @@
     "effect": "Teaches Avalanche to a compatible Pokémon.",
     "short_effect": "Teaches Volt Switch to a compatible Pokémon. (Gen IV: Avalanche)",
     "flavor_text": {
-        "x-y": "After making its attack, the user rushes back to switch places with a party Pokémon in waiting."
+        "x-y": "After making its attack, the user rushes back to switch places with a party Pokémon in waiting.",
+        "omega-ruby-alpha-sapphire": "After making its attack, the user rushes back to switch places with a party Pokémon in waiting."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/tm-normal.png",
     "unverified_historical_fields": [

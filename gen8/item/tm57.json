@@ -16,7 +16,9 @@
     "effect": "Teaches Charge Beam to a compatible Pokémon.",
     "short_effect": "Teaches Charge Beam to a compatible Pokémon.",
     "flavor_text": {
-        "sword-shield": "The user stores power, then attacks. If the user moves after the target, this attack’s power will be doubled."
+        "sword-shield": "The user stores power, then attacks. If the user moves after the target, this attack’s power will be doubled.",
+        "brilliant-diamond-shining-pearl": "The user attacks the target with an electric charge. The user may use any remaining electricity to raise its Sp. Atk stat.",
+        "legends-arceus": "The user stores power, then attacks. If the user moves after the target, this attack’s power will be doubled."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/tm-normal.png",
     "unverified_historical_fields": [

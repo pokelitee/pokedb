@@ -16,7 +16,9 @@
     "effect": null,
     "short_effect": null,
     "flavor_text": {
-        "sword-shield": "The target is stabbed with a tentacle, arm, or the like steeped in poison. This may also poison the target."
+        "sword-shield": "The target is stabbed with a tentacle, arm, or the like steeped in poison. This may also poison the target.",
+        "brilliant-diamond-shining-pearl": "The target is stabbed with a tentacle, arm, or the like steeped in poison. This may also poison the target.",
+        "legends-arceus": "The target is stabbed with a tentacle, arm, or the like steeped in poison. This may also poison the target."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/tr57.png",
     "unverified_historical_fields": [

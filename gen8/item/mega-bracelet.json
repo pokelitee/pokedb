@@ -16,7 +16,9 @@
     "effect": "Allows the player’s Pokémon to Mega Evolve.",
     "short_effect": "Allows the player’s Pokémon to Mega Evolve.",
     "flavor_text": {
-        "sword-shield": "This cuff contains an untold power that somehow enables Pokémon carrying a Mega Stone to Mega Evolve in battle."
+        "sword-shield": "This cuff contains an untold power that somehow enables Pokémon carrying a Mega Stone to Mega Evolve in battle.",
+        "brilliant-diamond-shining-pearl": "This cuff contains an untold power that somehow enables Pokémon carrying a Mega Stone to Mega Evolve in battle.",
+        "legends-arceus": "This cuff contains an untold power that somehow enables Pokémon carrying a Mega Stone to Mega Evolve in battle."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/mega-bracelet.png",
     "unverified_historical_fields": [

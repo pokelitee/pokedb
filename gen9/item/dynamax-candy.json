@@ -16,7 +16,10 @@
     "category": "vitamins",
     "effect": null,
     "short_effect": null,
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "A candy that is packed with energy. If consumed, it raises the Dynamax Level of a Pokémon by one. A higher level means higher HP when Dynamaxed.",
+        "legends-za": "A candy that is packed with energy. If consumed, it raises the Dynamax Level of a Pokémon by one. A higher level means higher HP when Dynamaxed."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/dynamax-candy.png",
     "unverified_historical_fields": []
 }

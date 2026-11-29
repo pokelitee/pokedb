@@ -935,7 +935,10 @@
     "egg_groups": [
         "ground"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet": "It becomes wildly furious if it even senses someone looking at it. It chases anyone that meets its glare.",
+        "violet": "Some researchers theorize that Primeape remains angry even when inside a Poké Ball."
+    },
     "genus": "Pig Monkey Pokémon",
     "generation": "generation-i",
     "evolution_chain": {

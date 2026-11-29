@@ -16,7 +16,9 @@
     "effect": null,
     "short_effect": null,
     "flavor_text": {
-        "sword-shield": "An item to be held by a Pokémon. When the holder’s stats are lowered, it will be switched out of battle."
+        "sword-shield": "An item to be held by a Pokémon. When the holder’s stats are lowered, it will be switched out of battle.",
+        "brilliant-diamond-shining-pearl": "An item to be held by a Pokémon. When the holder’s stats are lowered, it will be switched out of battle.",
+        "legends-arceus": "An item to be held by a Pokémon. When the holder’s stats are lowered, it will be switched out of battle."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/eject-pack.png",
     "unverified_historical_fields": [

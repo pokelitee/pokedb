@@ -12,7 +12,9 @@
     "category": "plot-advancement",
     "effect": "Unlocks the door to Room 2 in Sea Mauville.",
     "short_effect": "Unlocks the door to Room 2 in Sea Mauville.",
-    "flavor_text": {},
+    "flavor_text": {
+        "omega-ruby-alpha-sapphire": "A key that opens a door inside Sea Mauville."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/key-to-room-2.png",
     "unverified_historical_fields": [
         "fling_power",

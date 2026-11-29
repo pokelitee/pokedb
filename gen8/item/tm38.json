@@ -16,7 +16,9 @@
     "effect": "Teaches Fire Blast to a compatible Pokémon.",
     "short_effect": "Teaches Fire Blast to a compatible Pokémon.",
     "flavor_text": {
-        "sword-shield": "The user shoots a sinister flame at the target to inflict a burn."
+        "sword-shield": "The user shoots a sinister flame at the target to inflict a burn.",
+        "brilliant-diamond-shining-pearl": "The target is attacked with an intense blast of all-consuming fire. This may also leave the target with a burn.",
+        "legends-arceus": "The user shoots a sinister flame at the target to inflict a burn."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/tm-normal.png",
     "unverified_historical_fields": [

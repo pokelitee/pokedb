@@ -668,7 +668,10 @@
         "ground",
         "plant"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet": "It leads a quiet life deep in the forest. If anything wanders into its territory, Nuzleaf will warn the intruder by sounding its grass flute.",
+        "violet": "Its sensory functions are concentrated in its pointed nose, which it uses to sense its surroundings. The nose is also its weak point."
+    },
     "genus": "Wily Pokémon",
     "generation": "generation-iii",
     "evolution_chain": {

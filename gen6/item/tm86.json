@@ -13,7 +13,8 @@
     "effect": "Teaches Grass Knot to a compatible Pokémon.",
     "short_effect": "Teaches Grass Knot to a compatible Pokémon.",
     "flavor_text": {
-        "x-y": "The user snares the target with grass and trips it. The heavier the target, the greater the move’s power."
+        "x-y": "The user snares the target with grass and trips it. The heavier the target, the greater the move’s power.",
+        "omega-ruby-alpha-sapphire": "The user snares the target with grass and trips it. The heavier the target, the greater the move’s power."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/tm-normal.png",
     "unverified_historical_fields": [

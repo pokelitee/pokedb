@@ -16,7 +16,9 @@
     "effect": "Teaches Frustration to a compatible Pokémon.",
     "short_effect": "Teaches Frustration to a compatible Pokémon. (Gen I: Mega Drain)",
     "flavor_text": {
-        "sword-shield": "The user goes to sleep for two turns. This fully restores the user’s HP and heals any status conditions."
+        "sword-shield": "The user goes to sleep for two turns. This fully restores the user’s HP and heals any status conditions.",
+        "brilliant-diamond-shining-pearl": "The user damages opposing Pokémon by emitting a powerful flash.",
+        "legends-arceus": "The user goes to sleep for two turns. This fully restores the user’s HP and heals any status conditions."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/tm-normal.png",
     "unverified_historical_fields": [

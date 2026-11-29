@@ -15,7 +15,8 @@
     "effect": "Held by Cubone or Marowak: Doubles the holder’s Attack.",
     "short_effect": "Doubles Cubone or Marowak’s Attack.",
     "flavor_text": {
-        "x-y": "An item to be held by Cubone or Marowak. It is a hard bone of some sort that boosts the Attack stat."
+        "x-y": "An item to be held by Cubone or Marowak. It is a hard bone of some sort that boosts the Attack stat.",
+        "omega-ruby-alpha-sapphire": "An item to be held by Cubone or Marowak. It is a hard bone of some sort that boosts the Attack stat."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/thick-club.png",
     "unverified_historical_fields": [

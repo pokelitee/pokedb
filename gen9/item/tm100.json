@@ -16,7 +16,10 @@
     "category": "all-machines",
     "effect": "Teaches a Pokémon TM100.",
     "short_effect": "Teaches a Pokémon TM100.",
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "The user tells the target a secret, and the target loses its ability to concentrate. This lowers the target’s Sp. Atk stat.",
+        "legends-za": "The user tells the target a secret, and the target loses its ability to concentrate. This lowers the target’s Sp. Atk stat."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/tm-normal.png",
     "unverified_historical_fields": []
 }

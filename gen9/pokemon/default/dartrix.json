@@ -546,7 +546,10 @@
     "egg_groups": [
         "flying"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet": "This narcissistic Pokémon is a clean freak. If you don’t groom it diligently, it may stop listening to you.",
+        "violet": "It throws sharp feathers called blade quills at enemies or prey. It seldom misses."
+    },
     "genus": "Blade Quill Pokémon",
     "generation": "generation-vii",
     "evolution_chain": {

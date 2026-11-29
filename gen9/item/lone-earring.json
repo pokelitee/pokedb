@@ -16,7 +16,10 @@
     "category": "loot",
     "effect": null,
     "short_effect": null,
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "A single earring that somebody dropped.",
+        "legends-za": "A single earring that somebody dropped."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/lone-earring.png",
     "unverified_historical_fields": []
 }

@@ -16,7 +16,9 @@
     "effect": "Held: Allows Charizard to Mega Evolve into Mega Charizard X.",
     "short_effect": "Held: Allows Charizard to Mega Evolve into Mega Charizard X.",
     "flavor_text": {
-        "sword-shield": "One of a variety of mysterious Mega Stones. Have Charizard hold it, and this stone will enable it to Mega Evolve during battle."
+        "sword-shield": "One of a variety of mysterious Mega Stones. Have Charizard hold it, and this stone will enable it to Mega Evolve during battle.",
+        "brilliant-diamond-shining-pearl": "One of a variety of mysterious Mega Stones. Have Charizard hold it, and this stone will enable it to Mega Evolve during battle.",
+        "legends-arceus": "One of a variety of mysterious Mega Stones. Have Charizard hold it, and this stone will enable it to Mega Evolve during battle."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/charizardite-x.png",
     "unverified_historical_fields": [

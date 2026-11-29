@@ -13,7 +13,8 @@
     "effect": "Can only be used in Entree Forest, to catch Pokémon encountered in the Dream World. Used in battle : Catches a wild Pokémon without fail.",
     "short_effect": "Catches Pokémon found in the Dream World.",
     "flavor_text": {
-        "x-y": "A special Poké Ball that appears in your Bag out of nowhere in the Entree Forest. It can catch any Pokémon."
+        "x-y": "A special Poké Ball that appears in your Bag out of nowhere in the Entree Forest. It can catch any Pokémon.",
+        "omega-ruby-alpha-sapphire": "A special Poké Ball that appears in your Bag out of nowhere in the Entree Forest. It can catch any Pokémon."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/dream-ball.png",
     "unverified_historical_fields": [

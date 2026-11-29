@@ -16,7 +16,9 @@
     "effect": "Teaches Aerial Ace to a compatible Pokémon.",
     "short_effect": "Teaches Aerial Ace to a compatible Pokémon. (Gen II: Defense Curl Gen I: Skull Bash)",
     "flavor_text": {
-        "sword-shield": "Star-shaped rays are shot at opposing Pokémon. This attack never misses."
+        "sword-shield": "Star-shaped rays are shot at opposing Pokémon. This attack never misses.",
+        "brilliant-diamond-shining-pearl": "The user confounds the target with speed, then slashes. This attack never misses.",
+        "legends-arceus": "Star-shaped rays are shot at opposing Pokémon. This attack never misses."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/tm-normal.png",
     "unverified_historical_fields": [

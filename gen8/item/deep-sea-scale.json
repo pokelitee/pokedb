@@ -18,7 +18,9 @@
     "effect": "Held by Clamperl: Doubles the holder’s Special Defense. Evolves the holder into Gorebyss when traded.",
     "short_effect": "Doubles Clamperl’s Special Defense. Traded on a Clamperl: Holder evolves into Gorebyss.",
     "flavor_text": {
-        "sword-shield": "An item to be held by Clamperl. This scale shines with a faint pink and raises the holder’s Sp. Def stat."
+        "sword-shield": "An item to be held by Clamperl. This scale shines with a faint pink and raises the holder’s Sp. Def stat.",
+        "brilliant-diamond-shining-pearl": "An item to be held by Clamperl. This scale shines with a faint pink and raises the holder’s Sp. Def stat.",
+        "legends-arceus": "An item to be held by Clamperl. This scale shines with a faint pink and raises the holder’s Sp. Def stat."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/deep-sea-scale.png",
     "unverified_historical_fields": [

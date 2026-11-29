@@ -19,7 +19,10 @@
     "category": "held-items",
     "effect": "Held: Each time the holder uses the same move consecutively, its power is increased by another 10% of its original, to a maximum of 100%.",
     "short_effect": "Held: Consectutive uses of the same attack have a cumulative damage boost of 10%. Maximum 100% boost.",
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "An item to be held by a Pokémon. It boosts the power of a move that’s used repeatedly. Once the chain is broken, the move’s power returns to normal.",
+        "legends-za": "An item to be held by a Pokémon. It boosts the power of a move that’s used repeatedly. Once the chain is broken, the move’s power returns to normal."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/metronome.png",
     "unverified_historical_fields": []
 }

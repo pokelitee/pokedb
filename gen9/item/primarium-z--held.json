@@ -16,7 +16,10 @@
     "category": "z-crystals",
     "effect": "Held: Allows Primarina to upgrade Sparkling Aria into Oceanic Operetta.",
     "short_effect": "Held: Allows Primarina to upgrade Sparkling Aria into Oceanic Operetta.",
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "This is a crystallized form of Z-Power. It upgrades Primarina’s Sparkling Aria to a Z-Move.",
+        "legends-za": "This is a crystallized form of Z-Power. It upgrades Primarina’s Sparkling Aria to a Z-Move."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/primarium-z--held.png",
     "unverified_historical_fields": []
 }

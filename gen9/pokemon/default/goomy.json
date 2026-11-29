@@ -514,7 +514,11 @@
     "egg_groups": [
         "dragon"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet": "Most of a Goomy’s body is water. A membrane covers the whole Pokémon to prevent it from shriveling up in dry weather.",
+        "violet": "Goomy’s horns are excellent sensory organs that cover all five of Goomy’s senses. Goomy picks up on danger from the movement of the air.",
+        "legends-za": "Thanks to the slimy membrane covering its body, punches or kicks from its enemies slide right off it."
+    },
     "genus": "Soft Tissue Pokémon",
     "generation": "generation-vi",
     "evolution_chain": {

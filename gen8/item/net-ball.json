@@ -31,7 +31,9 @@
     "effect": "Used in battle : Attempts to catch a wild Pokémon. If the wild Pokémon is Water- or Bug-type, this ball has a catch rate of 3×. Otherwise, it has a catch rate of 1×. If used in a trainer battle, nothing happens and the ball is lost.",
     "short_effect": "Tries to catch a wild Pokémon. Success rate is 3× for water and bug Pokémon.",
     "flavor_text": {
-        "sword-shield": "A somewhat different Poké Ball that is more effective when attempting to catch Water- or Bug-type Pokémon."
+        "sword-shield": "A somewhat different Poké Ball that is more effective when attempting to catch Water- or Bug-type Pokémon.",
+        "brilliant-diamond-shining-pearl": "A somewhat different Poké Ball that is more effective when attempting to catch Water- or Bug-type Pokémon.",
+        "legends-arceus": "A somewhat different Poké Ball that is more effective when attempting to catch Water- or Bug-type Pokémon."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/net-ball.png",
     "unverified_historical_fields": [

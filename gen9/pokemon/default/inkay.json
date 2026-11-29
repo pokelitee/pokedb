@@ -697,7 +697,11 @@
         "water1",
         "water2"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet": "It protects itself from tough foes by flashing its luminescent spots to discourage them.",
+        "violet": "Being upside-down improves its blood flow and clears its mind, causing the power of its psychic moves to increase dramatically.",
+        "legends-za": "It drains foes’ will to fight by flashing light at them. It then takes the opportunity to hide itself away."
+    },
     "genus": "Revolving Pokémon",
     "generation": "generation-vi",
     "evolution_chain": {

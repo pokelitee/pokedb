@@ -508,7 +508,10 @@
     "egg_groups": [
         "bug"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet": "By allowing its cry to resonate in the hollow of its belly, it produces a captivating sound.",
+        "violet": "There is a village that hosts a contest based on the amazingly variable cries of this Pokémon."
+    },
     "genus": "Cricket Pokémon",
     "generation": "generation-iv",
     "evolution_chain": {

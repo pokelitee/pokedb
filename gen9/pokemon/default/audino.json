@@ -993,7 +993,9 @@
     "egg_groups": [
         "fairy"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "legends-za": "It touches others with the feelers on its ears, using the sound of their heartbeats to check their emotions and physical health."
+    },
     "genus": "Hearing Pokémon",
     "generation": "generation-v",
     "evolution_chain": {

@@ -1212,7 +1212,10 @@
         "monster",
         "dragon"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet": "Salazzle makes its opponents light-headed with poisonous gas, then captivates them with alluring movements to turn them into loyal servants.",
+        "violet": "When two Salazzle meet, they will use their pheromone gas to fight over the males in each other’s group."
+    },
     "genus": "Toxic Lizard Pokémon",
     "generation": "generation-vii",
     "evolution_chain": {

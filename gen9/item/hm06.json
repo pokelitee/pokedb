@@ -16,7 +16,10 @@
     "category": "all-machines",
     "effect": "Teaches Rock Smash to a compatible Pokémon.",
     "short_effect": "Teaches Dive to a compatible Pokémon. (Gen IV & III: Rock Smash Gen II: Whirlpool)",
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "- - -",
+        "legends-za": "- - -"
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/hm-normal.png",
     "unverified_historical_fields": []
 }

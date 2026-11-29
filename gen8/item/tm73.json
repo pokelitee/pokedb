@@ -16,7 +16,9 @@
     "effect": "Teaches Thunder Wave to a compatible Pokémon.",
     "short_effect": "Teaches Thunder Wave to a compatible Pokémon.",
     "flavor_text": {
-        "sword-shield": "A slashing attack with a poisonous blade that may also poison the target. Critical hits land more easily."
+        "sword-shield": "A slashing attack with a poisonous blade that may also poison the target. Critical hits land more easily.",
+        "brilliant-diamond-shining-pearl": "The user launches a weak jolt of electricity that paralyzes the target.",
+        "legends-arceus": "A slashing attack with a poisonous blade that may also poison the target. Critical hits land more easily."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/tm-normal.png",
     "unverified_historical_fields": [

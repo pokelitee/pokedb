@@ -16,7 +16,9 @@
     "effect": "Teaches Shock Wave to a compatible Pokémon.",
     "short_effect": "Teaches Sludge Wave to a compatible Pokémon. (Gen IV & III: Shock Wave Gen II: Swagger Gen I: Bide)",
     "flavor_text": {
-        "sword-shield": "The user intensifies the sun for five turns, powering up Fire-type moves. It lowers the power of Water-type moves."
+        "sword-shield": "The user intensifies the sun for five turns, powering up Fire-type moves. It lowers the power of Water-type moves.",
+        "brilliant-diamond-shining-pearl": "The user strikes the target with a quick jolt of electricity. This attack never misses.",
+        "legends-arceus": "The user intensifies the sun for five turns, powering up Fire-type moves. It lowers the power of Water-type moves."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/tm-normal.png",
     "unverified_historical_fields": [

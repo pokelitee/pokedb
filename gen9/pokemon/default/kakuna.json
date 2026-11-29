@@ -198,7 +198,9 @@
     "egg_groups": [
         "bug"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "legends-za": "Almost incapable of moving, this Pokémon can only harden its shell to protect itself when it is in danger."
+    },
     "genus": "Cocoon Pokémon",
     "generation": "generation-i",
     "evolution_chain": {

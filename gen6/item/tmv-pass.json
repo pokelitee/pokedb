@@ -13,7 +13,8 @@
     "effect": "Permits access to Kiloude City.",
     "short_effect": "Permits access to Kiloude City.",
     "flavor_text": {
-        "x-y": "A commuter pass that allows the holder to ride the TMV between Lumiose City and Kiloude City at any time."
+        "x-y": "A commuter pass that allows the holder to ride the TMV between Lumiose City and Kiloude City at any time.",
+        "omega-ruby-alpha-sapphire": "A commuter pass that allows the holder to ride the TMV between Lumiose City and Kiloude City at any time."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/tmv-pass.png",
     "unverified_historical_fields": [

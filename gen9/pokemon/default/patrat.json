@@ -361,7 +361,9 @@
     "egg_groups": [
         "ground"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "legends-za": "Using food stored in cheek pouches, they can keep watch for days. They use their tails to communicate with others."
+    },
     "genus": "Scout Pokémon",
     "generation": "generation-v",
     "evolution_chain": {

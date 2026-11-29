@@ -693,7 +693,11 @@
     "egg_groups": [
         "ground"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet": "It ignites the twig from its tail and waves the twig around to signal its allies. To indicate danger, it draws circles in the air with the twig’s flame.",
+        "violet": "Braixen’s branch ignites as it’s pulled from the Pokémon’s tail. Braixen then uses the flame to spark powerful attacks.",
+        "legends-za": "It keeps a twig in its tail. Using friction from its tail fur, it sets the twig on fire and launches into battle."
+    },
     "genus": "Fox Pokémon",
     "generation": "generation-vi",
     "evolution_chain": {

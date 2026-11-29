@@ -22,7 +22,9 @@
     "effect": "Used on a party Pokémon : Cures any status ailment and confusion.",
     "short_effect": "Cures any status ailment and confusion.",
     "flavor_text": {
-        "sword-shield": "A spray-type medicine that is broadly effective. It can be used to heal all the status conditions of a single Pokémon."
+        "sword-shield": "A spray-type medicine that is broadly effective. It can be used to heal all the status conditions of a single Pokémon.",
+        "brilliant-diamond-shining-pearl": "A spray-type medicine that is broadly effective. It can be used to heal all the status conditions of a single Pokémon.",
+        "legends-arceus": "A topical medicine meant to be applied to Pokémon. It can be used to heal any status condition a Pokémon may have."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/full-heal.png",
     "unverified_historical_fields": [

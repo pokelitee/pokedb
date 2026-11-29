@@ -16,7 +16,10 @@
     "category": "gameplay",
     "effect": "Used to find Pokémon on the Super Rod list for an area, which are generally the best available there.",
     "short_effect": "Used to catch Pokémon in bodies of water.",
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "An awesome, high-spec fishing rod. Use it at bodies of water to fish for Pokémon.",
+        "legends-za": "An awesome, high-spec fishing rod. Use it at bodies of water to fish for Pokémon."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/super-rod.png",
     "unverified_historical_fields": []
 }

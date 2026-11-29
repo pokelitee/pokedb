@@ -19,7 +19,10 @@
     "category": "held-items",
     "effect": "Held: Increases the holder’s Evasion by 5%.",
     "short_effect": "Held: Holder’s evasion is increased by 5%. Breeding: Wobbuffet begets a Wynaut Egg.",
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "An item to be held by a Pokémon. The curious aroma of this incense may cause moves to miss its holder.",
+        "legends-za": "An item to be held by a Pokémon. The curious aroma of this incense may cause moves to miss its holder."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/lax-incense.png",
     "unverified_historical_fields": []
 }

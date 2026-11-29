@@ -22,7 +22,9 @@
     "effect": "Used on a party Pokémon : Restores 200 HP. Decreases happiness by 10/10/15.",
     "short_effect": "Restores 200 HP, but lowers happiness.",
     "flavor_text": {
-        "sword-shield": "An extremely bitter medicinal root. It can be used to restore 120 HP to a single Pokémon."
+        "sword-shield": "An extremely bitter medicinal root. It can be used to restore 120 HP to a single Pokémon.",
+        "brilliant-diamond-shining-pearl": "An extremely bitter medicinal root. It can be used to restore 120 HP to a single Pokémon.",
+        "legends-arceus": "An extremely bitter medicinal root. It can be used to restore 120 HP to a single Pokémon."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/energy-root.png",
     "unverified_historical_fields": [

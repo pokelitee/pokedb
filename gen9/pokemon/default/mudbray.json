@@ -525,7 +525,10 @@
     "egg_groups": [
         "ground"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet": "This Pokémon covers itself in mud that it has regurgitated. The mud won’t dry out even if it’s exposed to the sun for a long time.",
+        "violet": "Though a slow walker, Mudbray is plenty strong. Its pace doesn’t change even when it’s loaded with 50 times its own body weight."
+    },
     "genus": "Donkey Pokémon",
     "generation": "generation-vii",
     "evolution_chain": {

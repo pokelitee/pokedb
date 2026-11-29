@@ -20,7 +20,8 @@
     "effect": "Used on a party Pokémon : Revives the Pokémon and restores its HP to full.",
     "short_effect": "Revives with full HP.",
     "flavor_text": {
-        "x-y": "A medicine that can revive fainted Pokémon. It also fully restores a fainted Pokémon’s maximum HP."
+        "x-y": "A medicine that can revive fainted Pokémon. It also fully restores a fainted Pokémon’s maximum HP.",
+        "omega-ruby-alpha-sapphire": "A medicine that can revive fainted Pokémon. It also fully restores a fainted Pokémon’s maximum HP."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/max-revive.png",
     "unverified_historical_fields": [

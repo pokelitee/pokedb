@@ -13,7 +13,8 @@
     "effect": "Traded to the player’s mom for the Town Map and a Potion.",
     "short_effect": "Traded to the player’s mom for the Town Map and a Potion.",
     "flavor_text": {
-        "x-y": "A letter that Professor Sycamore wrote to your mother. A faint but pleasant perfume seems to cling to the paper."
+        "x-y": "A letter that Professor Sycamore wrote to your mother. A faint but pleasant perfume seems to cling to the paper.",
+        "omega-ruby-alpha-sapphire": "A letter that Professor Sycamore wrote to your mother. A faint but pleasant perfume seems to cling to the paper."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/profs-letter.png",
     "unverified_historical_fields": [

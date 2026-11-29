@@ -16,7 +16,10 @@
     "category": "plot-advancement",
     "effect": "Required to obtain a Z-Ring.",
     "short_effect": "Required to obtain a Z-Ring.",
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "A stone entrusted to you by a Pokémon that has been venerated as a guardian deity in the Alola region. There is said to be some secret in how it sparkles.",
+        "legends-za": "A stone entrusted to you by a Pokémon that has been venerated as a guardian deity in the Alola region. There is said to be some secret in how it sparkles."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/sparkling-stone.png",
     "unverified_historical_fields": []
 }

@@ -22,7 +22,10 @@
     "category": "vitamins",
     "effect": "Used on a party Pokémon : Increases a selected move’s max PP to 1.6× its original max PP. Increases happiness by 5/3/2.",
     "short_effect": "Raises a move’s max PP by 60%.",
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "A medicine that can be used to raise the max PP of a single move that a Pokémon knows as high as it can possibly go.",
+        "legends-za": "A medicine that can be used to raise the max PP of a single move that a Pokémon knows as high as it can possibly go."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/pp-max.png",
     "unverified_historical_fields": []
 }

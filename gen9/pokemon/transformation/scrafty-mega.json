@@ -1155,7 +1155,11 @@
         "ground",
         "dragon"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet": "Groups of them beat up anything that enters their territory. Each can spit acidic liquid from its mouth.",
+        "violet": "This Pokémon may be rude, but it takes very good care of its family, its friends, and its turf.",
+        "legends-za": "It pulls up its shed skin to protect itself while it kicks. The bigger the crest, the more arrogantly it behaves."
+    },
     "genus": "Hoodlum Pokémon",
     "generation": "generation-v",
     "evolution_chain": {

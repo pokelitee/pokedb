@@ -16,7 +16,10 @@
     "category": "mulch",
     "effect": "Increases the total number of Berries by 2, increases the chance of Berry mutation, and causes soil to dry out in 4 hours.",
     "short_effect": "Increases the total number of Berries by 2, increases the chance of Berry mutation, and causes soil to dry out in 4 hours.",
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "A fertilizer for growing Berries. However, it appears to be unsuitable for the soil in the Hoenn region and has no effect.",
+        "legends-za": "A fertilizer for growing Berries. However, it appears to be unsuitable for the soil in the Hoenn region and has no effect."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/amaze-mulch.png",
     "unverified_historical_fields": []
 }

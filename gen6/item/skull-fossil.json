@@ -15,7 +15,8 @@
     "effect": "Give to a scientist in the Mining Museum in Oreburgh City or the Museum of Science in Pewter City to receive a Cranidos.",
     "short_effect": "Can be revived into a Cranidos.",
     "flavor_text": {
-        "x-y": "A fossil from a prehistoric Pokémon that once lived on the land. It appears as though it’s part of a head."
+        "x-y": "A fossil from a prehistoric Pokémon that once lived on the land. It appears as though it’s part of a head.",
+        "omega-ruby-alpha-sapphire": "A fossil from a prehistoric Pokémon that once lived on the land. It appears as though it’s part of a head."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/skull-fossil.png",
     "unverified_historical_fields": [

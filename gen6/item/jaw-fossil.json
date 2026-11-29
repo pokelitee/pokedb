@@ -13,7 +13,8 @@
     "effect": "Can be revived into a Tyrunt.",
     "short_effect": "Can be revived into a Tyrunt.",
     "flavor_text": {
-        "x-y": "A fossil from a prehistoric Pokémon that once lived on the land. It looks as if it could be a piece of a large jaw."
+        "x-y": "A fossil from a prehistoric Pokémon that once lived on the land. It looks as if it could be a piece of a large jaw.",
+        "omega-ruby-alpha-sapphire": "A fossil from a prehistoric Pokémon that once lived on the land. It looks as if it could be a piece of a large jaw."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/jaw-fossil.png",
     "unverified_historical_fields": [

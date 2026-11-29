@@ -635,7 +635,11 @@
         "fairy",
         "mineral"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet": "It is said that several Snorunt gather under giant leaves and live together in harmony.",
+        "violet": "It is said that a home visited by a Snorunt will prosper. It can withstand cold of −150 degrees Fahrenheit.",
+        "legends-za": "In some snowy lands, certain folklore says a house will prosper if a Snorunt lives there."
+    },
     "genus": "Snow Hat Pokémon",
     "generation": "generation-iii",
     "evolution_chain": {

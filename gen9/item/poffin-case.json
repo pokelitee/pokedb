@@ -16,7 +16,10 @@
     "category": "gameplay",
     "effect": "Contains up to 100 Poffins.",
     "short_effect": "Holds Poffins.",
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "A case for storing Poffins cooked from Berries.",
+        "legends-za": "A case for storing Poffins cooked from Berries."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/poffin-case.png",
     "unverified_historical_fields": []
 }

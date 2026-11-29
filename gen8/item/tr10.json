@@ -16,7 +16,9 @@
     "effect": null,
     "short_effect": null,
     "flavor_text": {
-        "sword-shield": "The user sets off an earthquake that strikes every Pokémon around it."
+        "sword-shield": "The user sets off an earthquake that strikes every Pokémon around it.",
+        "brilliant-diamond-shining-pearl": "The user sets off an earthquake that strikes every Pokémon around it.",
+        "legends-arceus": "The user sets off an earthquake that strikes every Pokémon around it."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/tr10.png",
     "unverified_historical_fields": [

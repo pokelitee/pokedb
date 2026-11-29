@@ -16,7 +16,9 @@
     "effect": null,
     "short_effect": null,
     "flavor_text": {
-        "sword-shield": "A candy that is packed with energy. When given to certain Pokémon, it will increase all their stats at once."
+        "sword-shield": "A candy that is packed with energy. When given to certain Pokémon, it will increase all their stats at once.",
+        "brilliant-diamond-shining-pearl": "A candy that is packed with energy. When given to certain Pokémon, it will increase all their stats at once.",
+        "legends-arceus": "A candy that is packed with energy. When given to certain Pokémon, it will increase all their stats at once."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/meowth-candy.png",
     "unverified_historical_fields": [

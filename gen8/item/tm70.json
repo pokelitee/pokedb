@@ -16,7 +16,9 @@
     "effect": "Teaches Flash to a compatible Pokémon.",
     "short_effect": "Teaches Flash to a compatible Pokémon.",
     "flavor_text": {
-        "sword-shield": "The user creates a bizarre area in which slower Pokémon get to move first for five turns."
+        "sword-shield": "The user creates a bizarre area in which slower Pokémon get to move first for five turns.",
+        "brilliant-diamond-shining-pearl": "The user flashes a light that lowers the target’s accuracy. It can also be used to illuminate caves.",
+        "legends-arceus": "The user creates a bizarre area in which slower Pokémon get to move first for five turns."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/tm-normal.png",
     "unverified_historical_fields": [

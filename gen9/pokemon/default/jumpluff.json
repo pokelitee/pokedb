@@ -574,7 +574,10 @@
         "fairy",
         "plant"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet": "Jumpluff travels on seasonal winds. Once its cotton spores run out, its journey ends, as does its life.",
+        "violet": "Beware its cotton spores. If you accidentally breathe them in, you’ll be racked with coughs and itchiness."
+    },
     "genus": "Cottonweed Pokémon",
     "generation": "generation-ii",
     "evolution_chain": {

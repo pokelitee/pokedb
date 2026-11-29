@@ -13,7 +13,8 @@
     "effect": "Contains up to 100 Poffins.",
     "short_effect": "Holds Poffins.",
     "flavor_text": {
-        "x-y": "A case for storing Poffins cooked from Berries."
+        "x-y": "A case for storing Poffins cooked from Berries.",
+        "omega-ruby-alpha-sapphire": "A case for storing Poffins cooked from Berries."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/poffin-case.png",
     "unverified_historical_fields": [

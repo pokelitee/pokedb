@@ -13,7 +13,8 @@
     "effect": "Teaches False Swipe to a compatible Pokémon.",
     "short_effect": "Teaches False Swipe to a compatible Pokémon.",
     "flavor_text": {
-        "x-y": "A restrained attack that prevents the target from fainting. The target is left with at least 1 HP."
+        "x-y": "A restrained attack that prevents the target from fainting. The target is left with at least 1 HP.",
+        "omega-ruby-alpha-sapphire": "A restrained attack that prevents the target from fainting. The target is left with at least 1 HP."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/tm-normal.png",
     "unverified_historical_fields": [

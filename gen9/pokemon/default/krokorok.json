@@ -735,7 +735,11 @@
     "egg_groups": [
         "ground"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet": "Protected by thin membranes, their eyes can see even in the dead of night. They live in groups of a few individuals.",
+        "violet": "Thanks to the special membrane covering its eyes, it can see its surroundings clearly, even in the middle of the night.",
+        "legends-za": "The special membrane covering its eyes can sense the heat of objects, so it can see its surroundings even in darkness."
+    },
     "genus": "Desert Croc Pokémon",
     "generation": "generation-v",
     "evolution_chain": {

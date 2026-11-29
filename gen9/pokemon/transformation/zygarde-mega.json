@@ -493,7 +493,9 @@
     "egg_groups": [
         "no-eggs"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "legends-za": "It’s hypothesized that it’s monitoring those who destroy the ecosystem from deep in the cave where it lives."
+    },
     "genus": "Order Pokémon",
     "generation": "generation-vi",
     "evolution_chain": {

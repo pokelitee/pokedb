@@ -13,7 +13,8 @@
     "effect": "Teaches Swords Dance to a compatible Pokémon.",
     "short_effect": "Teaches Swords Dance to a compatible Pokémon.",
     "flavor_text": {
-        "x-y": "A frenetic dance to uplift the fighting spirit. This sharply raises the user’s Attack stat."
+        "x-y": "A frenetic dance to uplift the fighting spirit. This sharply raises the user’s Attack stat.",
+        "omega-ruby-alpha-sapphire": "A frenetic dance to uplift the fighting spirit. This sharply raises the user’s Attack stat."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/tm-normal.png",
     "unverified_historical_fields": [

@@ -16,7 +16,10 @@
     "category": "miracle-shooter",
     "effect": "Used on a party Pokémon in battle : Raises the target’s Speed by three stages. This item can only be obtained or used via the Wonder Launcher.",
     "short_effect": "Raises Speed by three stages in battle. Wonder Launcher only.",
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "Drastically boosts the Speed stat of a Pokémon in battle. This effect disappears if the Pokémon leaves the battle.",
+        "legends-za": "Drastically boosts the Speed stat of a Pokémon in battle. This effect disappears if the Pokémon leaves the battle."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/x-speed-3.png",
     "unverified_historical_fields": []
 }

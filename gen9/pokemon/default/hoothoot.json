@@ -602,7 +602,10 @@
     "egg_groups": [
         "flying"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet": "Hoothoot’s internal clock is precise at all times. It tilts its head in a fixed rhythm.",
+        "violet": "Since it tells time precisely, some countries consider it to be a deity of wisdom, versed in the ways of the world."
+    },
     "genus": "Owl Pokémon",
     "generation": "generation-ii",
     "evolution_chain": {

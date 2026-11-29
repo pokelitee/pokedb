@@ -16,7 +16,9 @@
     "effect": "Operates the elevator in the Celadon Rocket Hideout.",
     "short_effect": "Operates the elevator in Team Rocket’s Celadon Hideout.",
     "flavor_text": {
-        "sword-shield": "A key that operates the elevator in the Team Rocket Hideout. It bears the Team Rocket logo."
+        "sword-shield": "A key that operates the elevator in the Team Rocket Hideout. It bears the Team Rocket logo.",
+        "brilliant-diamond-shining-pearl": "A key that operates the elevator in the Team Rocket Hideout. It bears the Team Rocket logo.",
+        "legends-arceus": "A key that operates the elevator in the Team Rocket Hideout. It bears the Team Rocket logo."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/lift-key.png",
     "unverified_historical_fields": [

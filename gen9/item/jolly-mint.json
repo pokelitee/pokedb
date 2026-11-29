@@ -16,7 +16,10 @@
     "category": "nature-mints",
     "effect": null,
     "short_effect": null,
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "Having a Pokémon smell this mint can make its Speed stat grow stronger. However, its Sp. Atk stat may suffer.",
+        "legends-za": "Having a Pokémon smell this mint can make its Speed stat grow stronger. However, its Sp. Atk stat may suffer."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/jolly-mint.png",
     "unverified_historical_fields": []
 }

@@ -601,7 +601,10 @@
         "water1",
         "ground"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet": "It sleeps under shallow ocean waters during the day, then looks for food at night when it’s colder.",
+        "violet": "It stores thermal energy in its body to fend off the cold. It swims at eight knots even in frigid waters."
+    },
     "genus": "Sea Lion Pokémon",
     "generation": "generation-i",
     "evolution_chain": {

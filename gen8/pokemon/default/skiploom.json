@@ -429,7 +429,10 @@
         "fairy",
         "plant"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "brilliant-diamond": "It blooms when the weather warms. It floats in the sky to soak up as much sunlight as possible.",
+        "shining-pearl": "It blooms when the weather warms. It floats in the sky to soak up as much sunlight as possible."
+    },
     "genus": "Cottonweed Pokémon",
     "generation": "generation-ii",
     "evolution_chain": {

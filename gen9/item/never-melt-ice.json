@@ -19,7 +19,10 @@
     "category": "type-enhancement",
     "effect": "Held: Increases the power of the holder’s Ice moves by 20%.",
     "short_effect": "Held: Ice-Type moves from holder do 20% more damage.",
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "An item to be held by a Pokémon. It’s a heat-repelling piece of ice that boosts the power of the holder’s Ice- type moves.",
+        "legends-za": "An item to be held by a Pokémon. It’s a heat-repelling piece of ice that boosts the power of the holder’s Ice- type moves."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/never-melt-ice.png",
     "unverified_historical_fields": []
 }

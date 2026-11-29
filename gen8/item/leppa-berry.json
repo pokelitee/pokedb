@@ -18,7 +18,9 @@
     "effect": "Held in battle : When the holder is out of PP for one of its moves, it consumes this item to restore 10 of that move’s PP. Used on a party Pokémon : Restores 10 PP for a selected move.",
     "short_effect": "Held: Consumed when a move runs out of PP to restore its PP by 10.",
     "flavor_text": {
-        "sword-shield": "A Berry to be consumed by Pokémon. If a Pokémon holds one, it can restore 10 PP to a depleted move during battle."
+        "sword-shield": "A Berry to be consumed by Pokémon. If a Pokémon holds one, it can restore 10 PP to a depleted move during battle.",
+        "brilliant-diamond-shining-pearl": "A Berry to be consumed by Pokémon. If a Pokémon holds one, it can restore 10 PP to a depleted move during battle.",
+        "legends-arceus": "A Berry that can be fed to a Pokémon to restore 10 PP to one of its moves. You can also throw this Berry near wild Pokémon to draw their attention."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/leppa-berry.png",
     "unverified_historical_fields": [

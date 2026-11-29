@@ -811,7 +811,11 @@
         "humanshape",
         "indeterminate"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet": "The horns on its head provide a strong power that enables it to sense people’s emotions.",
+        "violet": "It is highly attuned to the emotions of people and Pokémon. It hides if it senses hostility.",
+        "legends-za": "If its red horns capture the warm feelings of people or Pokémon, its body warms up slightly."
+    },
     "genus": "Feeling Pokémon",
     "generation": "generation-iii",
     "evolution_chain": {

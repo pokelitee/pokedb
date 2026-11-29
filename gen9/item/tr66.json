@@ -16,7 +16,10 @@
     "category": "all-machines",
     "effect": null,
     "short_effect": null,
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "The user tucks in its wings and charges from a low altitude. This also damages the user quite a lot.",
+        "legends-za": "The user tucks in its wings and charges from a low altitude. This also damages the user quite a lot."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/tr66.png",
     "unverified_historical_fields": []
 }

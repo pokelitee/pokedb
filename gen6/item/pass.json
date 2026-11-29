@@ -13,7 +13,8 @@
     "effect": "Allows the trainer to ride the Magnet Train between Goldenrod City and Saffron City.",
     "short_effect": "Grants access to ride the Magnet Train between Goldenrod City and Saffron City.",
     "flavor_text": {
-        "x-y": "A pass required for riding the Magnet Train. It allows you to ride whenever and however much you’d like."
+        "x-y": "A pass required for riding the Magnet Train. It allows you to ride whenever and however much you’d like.",
+        "omega-ruby-alpha-sapphire": "A pass required for riding the Magnet Train. It allows you to ride whenever and however much you’d like."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/pass.png",
     "unverified_historical_fields": [

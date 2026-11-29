@@ -16,7 +16,9 @@
     "effect": null,
     "short_effect": null,
     "flavor_text": {
-        "sword-shield": "The user attacks with a ray of light that sparkles as if it were made of gemstones."
+        "sword-shield": "The user attacks with a ray of light that sparkles as if it were made of gemstones.",
+        "brilliant-diamond-shining-pearl": "The user attacks with a ray of light that sparkles as if it were made of gemstones.",
+        "legends-arceus": "The user attacks with a ray of light that sparkles as if it were made of gemstones."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/tr63.png",
     "unverified_historical_fields": [

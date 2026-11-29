@@ -13,7 +13,8 @@
     "effect": "Teaches Thunder Wave to a compatible Pokémon.",
     "short_effect": "Teaches Thunder Wave to a compatible Pokémon.",
     "flavor_text": {
-        "x-y": "The user launches a weak jolt of electricity that paralyzes the target."
+        "x-y": "The user launches a weak jolt of electricity that paralyzes the target.",
+        "omega-ruby-alpha-sapphire": "The user launches a weak jolt of electricity that paralyzes the target."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/tm-normal.png",
     "unverified_historical_fields": [

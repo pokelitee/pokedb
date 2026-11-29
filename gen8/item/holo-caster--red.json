@@ -16,7 +16,9 @@
     "effect": "XXX new effect for holo-caster--red",
     "short_effect": "XXX new effect for holo-caster--red",
     "flavor_text": {
-        "sword-shield": "A device that allows users to receive and view hologram clips at any time. It’s also used to chat with others."
+        "sword-shield": "A device that allows users to receive and view hologram clips at any time. It’s also used to chat with others.",
+        "brilliant-diamond-shining-pearl": "A device that allows users to receive and view hologram clips at any time. It’s also used to chat with others.",
+        "legends-arceus": "A device that allows users to receive and view hologram clips at any time. It’s also used to chat with others."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/holo-caster--red.png",
     "unverified_historical_fields": [

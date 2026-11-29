@@ -16,7 +16,9 @@
     "effect": "Unused. This is Korrina’s Key Stone in X and Y, but it cannot be obtained by the player.",
     "short_effect": "Unused NPC Key Stone.",
     "flavor_text": {
-        "sword-shield": "This glove contains an untold power that somehow enables Pokémon carrying Mega Stones to Mega Evolve in battle."
+        "sword-shield": "This glove contains an untold power that somehow enables Pokémon carrying Mega Stones to Mega Evolve in battle.",
+        "brilliant-diamond-shining-pearl": "This glove contains an untold power that somehow enables Pokémon carrying Mega Stones to Mega Evolve in battle.",
+        "legends-arceus": "This glove contains an untold power that somehow enables Pokémon carrying Mega Stones to Mega Evolve in battle."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/mega-glove.png",
     "unverified_historical_fields": [

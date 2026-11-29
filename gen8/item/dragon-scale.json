@@ -16,7 +16,9 @@
     "effect": "Held by Seadra: Evolves the holder into Kingdra when traded.",
     "short_effect": "Traded on a Seadra: Holder evolves into Kingdra.",
     "flavor_text": {
-        "sword-shield": "A very tough and inflexible scale. Dragon-type Pokémon may be holding this item when caught."
+        "sword-shield": "A very tough and inflexible scale. Dragon-type Pokémon may be holding this item when caught.",
+        "brilliant-diamond-shining-pearl": "A very tough and inflexible scale. Dragon-type Pokémon may be holding this item when caught.",
+        "legends-arceus": "A very tough and inflexible scale. Dragon-type Pokémon may be holding this item when caught."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/dragon-scale.png",
     "unverified_historical_fields": [

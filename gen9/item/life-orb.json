@@ -19,7 +19,10 @@
     "category": "held-items",
     "effect": "Held: Damage from the holder’s moves is increased by 30%. On each turn the holder uses a damage-inflicting move, it takes 10% its max HP in damage.",
     "short_effect": "Held: Holder’s moves inflict 30% extra damage, but cost 10% max HP.",
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "An item to be held by a Pokémon. It boosts the power of the holder’s moves, but the holder also loses a small amount of HP with each attack it lands.",
+        "legends-za": "An item to be held by a Pokémon. It boosts the power of the holder’s moves, but the holder also loses a small amount of HP upon landing an attack."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/life-orb.png",
     "unverified_historical_fields": []
 }

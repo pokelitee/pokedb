@@ -13,7 +13,8 @@
     "effect": "Used on a party Pokémon in battle : Selects another friendly Pokémon at random. If that Pokémon is holding an item normally activated by some condition—i.e., not continuous and passive—its effect is forcibly activated. This item can only be obtained or used via the Wonder Launcher.",
     "short_effect": "Forcibly activates a friendly Pokémon’s held item.",
     "flavor_text": {
-        "x-y": "When used, it causes an ally Pokémon to use its held item."
+        "x-y": "When used, it causes an ally Pokémon to use its held item.",
+        "omega-ruby-alpha-sapphire": "When used, it causes an ally Pokémon to use its held item."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/item-urge.png",
     "unverified_historical_fields": [

@@ -459,7 +459,10 @@
     "egg_groups": [
         "plant"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet": "The fluid that oozes from its mouth isn’t drool. It is a nectar that is used to attract prey.",
+        "violet": "It secretes a sticky, drool-like nectar. Though sweet, it smells too repulsive to get very close."
+    },
     "genus": "Weed Pokémon",
     "generation": "generation-i",
     "evolution_chain": {

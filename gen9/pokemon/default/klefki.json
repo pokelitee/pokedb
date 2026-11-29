@@ -918,7 +918,11 @@
     "egg_groups": [
         "mineral"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet": "Once it absorbs a key’s metal ions, it discards the key without a second thought. However, it will hang on to keys it favors for decades.",
+        "violet": "In the past, noble families entrusted their vault keys to a Klefki. They passed the Klefki down through the generations, taking good care of it.",
+        "legends-za": "It never lets go of a key that it likes, so people give it the keys to vaults and safes as a way to prevent crime."
+    },
     "genus": "Key Ring Pokémon",
     "generation": "generation-vi",
     "evolution_chain": {

@@ -16,7 +16,10 @@
     "category": "type-protection",
     "effect": "Held: Consumed when struck by a super-effective Fairy-type attack to halve the damage.",
     "short_effect": "Held: Consumed when struck by a super-effective Fairy-type attack to halve the damage.",
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "If a Pokémon holding this Berry is hit with a supereffective Fairy-type move, the power of that move will be weakened.",
+        "legends-za": "If a Pokémon holding this Berry is hit with a supereffective Fairy-type move, the power of that move will be weakened."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/roseli-berry.png",
     "unverified_historical_fields": []
 }

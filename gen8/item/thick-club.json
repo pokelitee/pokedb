@@ -18,7 +18,9 @@
     "effect": "Held by Cubone or Marowak: Doubles the holder’s Attack.",
     "short_effect": "Doubles Cubone or Marowak’s Attack.",
     "flavor_text": {
-        "sword-shield": "An item to be held by Cubone or Marowak. It’s a hard bone of some sort that boosts the Attack stat."
+        "sword-shield": "An item to be held by Cubone or Marowak. It’s a hard bone of some sort that boosts the Attack stat.",
+        "brilliant-diamond-shining-pearl": "An item to be held by Cubone or Marowak. It’s a hard bone of some sort that boosts the Attack stat.",
+        "legends-arceus": "An item to be held by Cubone or Marowak. It’s a hard bone of some sort that boosts the Attack stat."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/thick-club.png",
     "unverified_historical_fields": [

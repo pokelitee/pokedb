@@ -448,7 +448,10 @@
     "egg_groups": [
         "bug"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "brilliant-diamond": "Its best attack involves flying around at high speed, striking with poison needles, then flying off.",
+        "shining-pearl": "Its best attack involves flying around at high speed, striking with poison needles, then flying off."
+    },
     "genus": "Poison Bee Pokémon",
     "generation": "generation-i",
     "evolution_chain": {

@@ -19,7 +19,10 @@
     "category": "choice",
     "effect": "Held in battle : Holder has 1.5× its Attack. When the holder attempts to use a move, all its other moves are disabled until it leaves battle or loses this item. The restriction ends even if this item is swapped for another Choice item via Trick or Switcheroo.",
     "short_effect": "Held: Increases Attack by 50%, but restricts the holder to only one move.",
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "An item to be held by a Pokémon. This curious headband boosts the holder’s Attack stat but only allows the use of a single move.",
+        "legends-za": "An item to be held by a Pokémon. This curious headband boosts the holder’s Attack stat but only allows the use of a single move."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/choice-band.png",
     "unverified_historical_fields": []
 }

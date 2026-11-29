@@ -16,7 +16,9 @@
     "effect": null,
     "short_effect": null,
     "flavor_text": {
-        "sword-shield": "Two turns after this move is used, a hunk of psychic energy attacks the target."
+        "sword-shield": "Two turns after this move is used, a hunk of psychic energy attacks the target.",
+        "brilliant-diamond-shining-pearl": "Two turns after this move is used, a hunk of psychic energy attacks the target.",
+        "legends-arceus": "Two turns after this move is used, a hunk of psychic energy attacks the target."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/tr34.png",
     "unverified_historical_fields": [

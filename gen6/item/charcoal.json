@@ -16,7 +16,8 @@
     "effect": "Held: Increases the power of the holder’s Fire moves by 20%.",
     "short_effect": "Held: Fire-Type moves from holder do 20% more damage.",
     "flavor_text": {
-        "x-y": "An item to be held by a Pokémon. It is a combustible fuel that boosts the power of Fire-type moves."
+        "x-y": "An item to be held by a Pokémon. It is a combustible fuel that boosts the power of Fire-type moves.",
+        "omega-ruby-alpha-sapphire": "An item to be held by a Pokémon. It is a combustible fuel that boosts the power of Fire-type moves."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/charcoal.png",
     "unverified_historical_fields": [

@@ -16,7 +16,9 @@
     "effect": "Unlocks the door to Room 1 in Sea Mauville.",
     "short_effect": "Unlocks the door to Room 1 in Sea Mauville.",
     "flavor_text": {
-        "sword-shield": "A key that opens a door inside Sea Mauville."
+        "sword-shield": "A key that opens a door inside Sea Mauville.",
+        "brilliant-diamond-shining-pearl": "A key that opens a door inside Sea Mauville.",
+        "legends-arceus": "A key that opens a door inside Sea Mauville."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/key-to-room-1.png",
     "unverified_historical_fields": [

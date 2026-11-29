@@ -13,7 +13,8 @@
     "effect": "Vendor trash.",
     "short_effect": "Vendor trash.",
     "flavor_text": {
-        "x-y": "An ornament depicting a Pokémon that is venerated as a protector in some region far from Kalos."
+        "x-y": "An ornament depicting a Pokémon that is venerated as a protector in some region far from Kalos.",
+        "omega-ruby-alpha-sapphire": "An ornament depicting a Pokémon that is venerated as a protector in some region far from Kalos."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/strange-souvenir.png",
     "unverified_historical_fields": [

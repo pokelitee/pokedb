@@ -567,7 +567,10 @@
         "water1",
         "flying"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet": "Cramorant instinctively swallow everything whole. They’re at their most formidable when they’re struggling to swallow overly large prey.",
+        "violet": "It’s an incredibly poor learner because it uses the bare minimum amount of energy for its brain. It focuses on battling instead."
+    },
     "genus": "Gulp Pokémon",
     "generation": "generation-viii",
     "evolution_chain": {

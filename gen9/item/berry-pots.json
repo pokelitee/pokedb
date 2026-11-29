@@ -16,7 +16,10 @@
     "category": "gameplay",
     "effect": "Contains four portable pots of soil suitable for growing berries.",
     "short_effect": "Allows portable berry growing.",
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "Portable containers that allow you to easily cultivate Berries anywhere and anytime.",
+        "legends-za": "Portable containers that allow you to easily cultivate Berries anywhere and anytime."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/berry-pots.png",
     "unverified_historical_fields": []
 }

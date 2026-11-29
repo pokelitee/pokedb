@@ -16,7 +16,10 @@
     "category": "all-machines",
     "effect": null,
     "short_effect": null,
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "The user generates a damaging sound wave by vibration. This may also lower the target’s Sp. Def stat.",
+        "legends-za": "The user generates a damaging sound wave by vibration. This may also lower the target’s Sp. Def stat."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/tr61.png",
     "unverified_historical_fields": []
 }

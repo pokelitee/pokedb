@@ -863,7 +863,10 @@
         "plant",
         "dragon"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet": "It flutters around while seeking an opening in the opponent’s guard, then attacks by spitting acidic liquid strong enough to melt metal.",
+        "violet": "It uses its own body fluid to repair its apple. Strong Flapple that have won many battles have apples that are clay colored all over."
+    },
     "genus": "Apple Wing Pokémon",
     "generation": "generation-viii",
     "evolution_chain": {

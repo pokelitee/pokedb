@@ -16,7 +16,10 @@
     "category": "all-machines",
     "effect": null,
     "short_effect": null,
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "The user attacks the target at full power. The attack’s recoil harshly lowers the user’s Sp. Atk stat.",
+        "legends-za": "The user attacks the target at full power. The attack’s recoil harshly lowers the user’s Sp. Atk stat."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/tr43.png",
     "unverified_historical_fields": []
 }

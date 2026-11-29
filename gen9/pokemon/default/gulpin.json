@@ -752,7 +752,10 @@
     "egg_groups": [
         "indeterminate"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet": "There is nothing its stomach can’t digest. While it is digesting, vile, overpowering gases are expelled.",
+        "violet": "It has a small heart and brain. Its stomach comprises most of its body, with enzymes to dissolve anything."
+    },
     "genus": "Stomach Pokémon",
     "generation": "generation-iii",
     "evolution_chain": {

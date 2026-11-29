@@ -13,7 +13,8 @@
     "effect": "Held by Porygon2: Evolves the holder into Porygon-Z when traded.",
     "short_effect": "Traded on a Porygon2: Holder evolves into Porygon-Z.",
     "flavor_text": {
-        "x-y": "A transparent device overflowing with dubious data. Its producer is unknown."
+        "x-y": "A transparent device overflowing with dubious data. Its producer is unknown.",
+        "omega-ruby-alpha-sapphire": "A transparent device overflowing with dubious data. Its producer is unknown."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/dubious-disc.png",
     "unverified_historical_fields": [

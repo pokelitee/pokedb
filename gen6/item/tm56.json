@@ -13,7 +13,8 @@
     "effect": "Teaches Fling to a compatible Pokémon.",
     "short_effect": "Teaches Fling to a compatible Pokémon.",
     "flavor_text": {
-        "x-y": "The user flings its held item at the target to attack. This move’s power and effects depend on the item."
+        "x-y": "The user flings its held item at the target to attack. This move’s power and effects depend on the item.",
+        "omega-ruby-alpha-sapphire": "The user flings its held item at the target to attack. This move’s power and effects depend on the item."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/tm-normal.png",
     "unverified_historical_fields": [

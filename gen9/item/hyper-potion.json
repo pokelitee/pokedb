@@ -22,7 +22,10 @@
     "category": "healing",
     "effect": "Used on a party Pokémon : Restores 200 HP.",
     "short_effect": "Restores 200 HP.",
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "A spray-type medicine for treating wounds. It can be used to restore 120 HP to a Pokémon.",
+        "legends-za": "A spray-type medicine for treating wounds. It can be used to restore 120 HP to a Pokémon."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/hyper-potion.png",
     "unverified_historical_fields": []
 }

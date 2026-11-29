@@ -16,7 +16,8 @@
     "effect": "Held: When the holder hits with a super-effective move, its power is raised by 20%.",
     "short_effect": "Held: Holder’s Super Effective moves do 20% extra damage.",
     "flavor_text": {
-        "x-y": "An item to be held by a Pokémon. It’s a well-worn belt that slightly boosts the power of supereffective moves."
+        "x-y": "An item to be held by a Pokémon. It’s a well-worn belt that slightly boosts the power of supereffective moves.",
+        "omega-ruby-alpha-sapphire": "An item to be held by a Pokémon. It’s a well-worn belt that slightly boosts the power of supereffective moves."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/expert-belt.png",
     "unverified_historical_fields": [

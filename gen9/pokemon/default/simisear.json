@@ -890,7 +890,9 @@
     "egg_groups": [
         "ground"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "legends-za": "When it gets excited, embers rise from its head and tail and it gets hot. For some reason, it loves sweets."
+    },
     "genus": "Ember Pokémon",
     "generation": "generation-v",
     "evolution_chain": {

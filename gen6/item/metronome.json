@@ -16,7 +16,8 @@
     "effect": "Held: Each time the holder uses the same move consecutively, its power is increased by another 10% of its original, to a maximum of 100%.",
     "short_effect": "Held: Consectutive uses of the same attack have a cumulative damage boost of 10%. Maximum 100% boost.",
     "flavor_text": {
-        "x-y": "An item to be held by a Pokémon. It boosts moves used consecutively, but only until a different move is used."
+        "x-y": "An item to be held by a Pokémon. It boosts moves used consecutively, but only until a different move is used.",
+        "omega-ruby-alpha-sapphire": "An item to be held by a Pokémon. It boosts moves used consecutively, but only until a different move is used."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/metronome.png",
     "unverified_historical_fields": [

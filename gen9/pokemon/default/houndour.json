@@ -736,7 +736,11 @@
     "egg_groups": [
         "ground"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet": "It is smart enough to hunt in packs. It uses a variety of cries for communicating with others.",
+        "violet": "It uses different kinds of cries for communicating with others of its kind and for pursuing its prey.",
+        "legends-za": "Around dawn, their ominous howls echo through the area to announce their territory."
+    },
     "genus": "Dark Pokémon",
     "generation": "generation-ii",
     "evolution_chain": {

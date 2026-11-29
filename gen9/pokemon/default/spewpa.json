@@ -270,7 +270,11 @@
     "egg_groups": [
         "bug"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet": "If Rufflet attacks this Pokémon by pecking at it, it will retaliate with its sharp fur and poisonous black powder.",
+        "violet": "Spewpa doesn’t live in a fixed location. It roams where it pleases across the fields and mountains, building up the energy it needs to evolve.",
+        "legends-za": "It lives hidden within thicket shadows. When predators attack, it bristles the fur covering its body in an effort to threaten them."
+    },
     "genus": "Scatterdust Pokémon",
     "generation": "generation-vi",
     "evolution_chain": {

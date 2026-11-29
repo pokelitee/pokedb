@@ -16,7 +16,10 @@
     "category": "gameplay",
     "effect": null,
     "short_effect": "Grants access to the Nature Preserve.",
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "A permit that is needed to enter the Nature Preserve, a place that not many people know about.",
+        "legends-za": "A permit that is needed to enter the Nature Preserve, a place that not many people know about."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/permit.png",
     "unverified_historical_fields": []
 }

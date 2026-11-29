@@ -13,7 +13,8 @@
     "effect": "Used outside of battle : Trainer will skip encounters with wild Pokémon of a lower level than the lead party Pokémon. This effect wears off after the trainer takes 100 steps.",
     "short_effect": "For 100 steps, prevents wild encounters of level lower than your party’s lead Pokémon.",
     "flavor_text": {
-        "x-y": "An item that prevents any low-level wild Pokémon from jumping out at you for 100 steps after its use."
+        "x-y": "An item that prevents any low-level wild Pokémon from jumping out at you for 100 steps after its use.",
+        "omega-ruby-alpha-sapphire": "An item that prevents any low-level wild Pokémon from jumping out at you for 100 steps after its use."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/repel.png",
     "unverified_historical_fields": [

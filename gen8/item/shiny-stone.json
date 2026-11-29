@@ -16,7 +16,9 @@
     "effect": "Used on a party Pokémon : Evolves a Minccino into Cinccino, a Roselia into Roserade, or a Togetic into Togekiss.",
     "short_effect": "Evolves a Minccino into Cinccino, a Roselia into Roserade, or a Togetic into Togekiss.",
     "flavor_text": {
-        "sword-shield": "A peculiar stone that can make certain species of Pokémon evolve. It shines with a dazzling light."
+        "sword-shield": "A peculiar stone that can make certain species of Pokémon evolve. It shines with a dazzling light.",
+        "brilliant-diamond-shining-pearl": "A peculiar stone that can make certain species of Pokémon evolve. It shines with a dazzling light.",
+        "legends-arceus": "A peculiar stone that can make certain species of Pokémon evolve. It shines with a dazzling light."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/shiny-stone.png",
     "unverified_historical_fields": [

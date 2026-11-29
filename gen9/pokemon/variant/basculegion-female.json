@@ -945,7 +945,10 @@
     "egg_groups": [
         "water2"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet": "This Pokémon is cloaked in the souls of its comrades who perished during a punishing journey to the river of their birth.",
+        "violet": "It can jump with incredible power. Parts of its body are tinged red by the rage of its fallen friends."
+    },
     "genus": "Big Fish Pokémon",
     "generation": "generation-viii",
     "evolution_chain": {

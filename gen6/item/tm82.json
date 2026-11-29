@@ -13,7 +13,8 @@
     "effect": "Teaches Sleep Talk to a compatible Pokémon.",
     "short_effect": "Teaches Dragon Tail to a compatible Pokémon. (Gen IV: Sleep Talk)",
     "flavor_text": {
-        "x-y": "The target is knocked away, and a different Pokémon is dragged out. In the wild, this ends a battle against a single Pokémon."
+        "x-y": "The target is knocked away, and a different Pokémon is dragged out. In the wild, this ends a battle against a single Pokémon.",
+        "omega-ruby-alpha-sapphire": "The target is knocked away, and a different Pokémon is dragged out. In the wild, this ends a battle against a single Pokémon."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/tm-normal.png",
     "unverified_historical_fields": [

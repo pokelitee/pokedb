@@ -13,7 +13,8 @@
     "effect": "Teaches SolarBeam to a compatible Pokémon.",
     "short_effect": "Teaches SolarBeam to a compatible Pokémon.",
     "flavor_text": {
-        "x-y": "A two-turn attack. The user gathers light, then blasts a bundled beam on the next turn."
+        "x-y": "A two-turn attack. The user gathers light, then blasts a bundled beam on the next turn.",
+        "omega-ruby-alpha-sapphire": "A two-turn attack. The user gathers light, then blasts a bundled beam on the next turn."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/tm-normal.png",
     "unverified_historical_fields": [

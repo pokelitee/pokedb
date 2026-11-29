@@ -16,7 +16,9 @@
     "effect": "Give to the Wingull on Route 13, along with Gram 2 and Gram 3, to receive TM89.",
     "short_effect": "Part of a sidequest to obtain TM89.",
     "flavor_text": {
-        "sword-shield": "An important letter that Wingull delivers."
+        "sword-shield": "An important letter that Wingull delivers.",
+        "brilliant-diamond-shining-pearl": "An important letter that Wingull delivers.",
+        "legends-arceus": "An important letter that Wingull delivers."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/gram-1.png",
     "unverified_historical_fields": [

@@ -28,7 +28,8 @@
     "effect": "Used in battle : Attempts to catch a wild Pokémon, using a catch rate of 1×. Whenever the caught Pokémon’s happiness increases, it increases by one extra point. If used in a trainer battle, nothing happens and the ball is lost.",
     "short_effect": "Tries to catch a wild Pokémon. Caught Pokémon start with 200 happiness.",
     "flavor_text": {
-        "x-y": "A particularly comfortable Poké Ball that makes a wild Pokémon quickly grow friendlier after being caught."
+        "x-y": "A particularly comfortable Poké Ball that makes a wild Pokémon quickly grow friendlier after being caught.",
+        "omega-ruby-alpha-sapphire": "A particularly comfortable Poké Ball that makes a wild Pokémon quickly grow friendlier after being caught."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/luxury-ball.png",
     "unverified_historical_fields": [

@@ -16,7 +16,10 @@
     "category": "all-machines",
     "effect": null,
     "short_effect": null,
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "The user compels the target to keep using the move it encored for three turns.",
+        "legends-za": "The user compels the target to keep using the move it encored for three turns."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/tr30.png",
     "unverified_historical_fields": []
 }

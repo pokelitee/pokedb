@@ -1029,7 +1029,9 @@
         "monster",
         "dragon"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "legends-za": "It has a compassionate personality, but if it is angered, it completely destroys its surroundings with its intense breath."
+    },
     "genus": "Placid Pokémon",
     "generation": "generation-vii",
     "evolution_chain": {

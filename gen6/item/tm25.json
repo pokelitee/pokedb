@@ -13,7 +13,8 @@
     "effect": "Teaches Thunder to a compatible Pokémon.",
     "short_effect": "Teaches Thunder to a compatible Pokémon.",
     "flavor_text": {
-        "x-y": "A wicked thunderbolt is dropped on the target to inflict damage. This may also leave the target with paralysis."
+        "x-y": "A wicked thunderbolt is dropped on the target to inflict damage. This may also leave the target with paralysis.",
+        "omega-ruby-alpha-sapphire": "A wicked thunderbolt is dropped on the target to inflict damage. This may also leave the target with paralysis."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/tm-normal.png",
     "unverified_historical_fields": [

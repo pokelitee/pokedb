@@ -532,7 +532,10 @@
     "egg_groups": [
         "ground"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "brilliant-diamond": "It uses black pearls to amplify its psychic power. It does an odd dance to gain control over foes.",
+        "shining-pearl": "It uses black pearls to amplify its psychic power. It does an odd dance to gain control over foes."
+    },
     "genus": "Manipulate Pokémon",
     "generation": "generation-iii",
     "evolution_chain": {

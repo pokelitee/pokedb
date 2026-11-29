@@ -19,7 +19,9 @@
     "effect": "Held: Increases the power of the holder’s Normal moves by 20%.",
     "short_effect": "Held: Normal-Type moves from holder do 20% more damage.",
     "flavor_text": {
-        "sword-shield": "An item to be held by a Pokémon. It’s a sumptuous scarf that boosts the power of Normal-type moves."
+        "sword-shield": "An item to be held by a Pokémon. It’s a sumptuous scarf that boosts the power of Normal-type moves.",
+        "brilliant-diamond-shining-pearl": "An item to be held by a Pokémon. It’s a sumptuous scarf that boosts the power of Normal-type moves.",
+        "legends-arceus": "An item to be held by a Pokémon. It’s a sumptuous scarf that boosts the power of Normal-type moves."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/silk-scarf.png",
     "unverified_historical_fields": [

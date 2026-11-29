@@ -16,7 +16,10 @@
     "category": "standard-balls",
     "effect": "Used by a trainer in battle : Catches a wild Pokémon. This item can only be used in Pal Park.",
     "short_effect": "Catches Pokémon in the Pal Park every time.",
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "A special Poké Ball used in the Pal Park.",
+        "legends-za": "A special Poké Ball used in the Pal Park."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/park-ball.png",
     "unverified_historical_fields": []
 }

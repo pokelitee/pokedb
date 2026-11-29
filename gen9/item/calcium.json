@@ -22,7 +22,10 @@
     "category": "vitamins",
     "effect": "Used on a party Pokémon : Increases Special Attack effort by 10, but won’t increase it beyond 100. Increases happiness by 5/3/2.",
     "short_effect": "Raises Special Attack effort and happiness.",
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "A nutritious drink for Pokémon. This drink increases base points for a Pokémon’s Sp. Atk stat.",
+        "legends-za": "A nutritious drink for Pokémon. This drink increases base points for a Pokémon’s Sp. Atk stat."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/calcium.png",
     "unverified_historical_fields": []
 }

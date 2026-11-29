@@ -673,7 +673,10 @@
     "egg_groups": [
         "ground"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet": "It digs deep burrows to live in. When in danger, it rolls up its body to withstand attacks.",
+        "violet": "No matter how high a place it falls from, this Pokémon can save itself by rolling into a ball and bouncing."
+    },
     "genus": "Mouse Pokémon",
     "generation": "generation-i",
     "evolution_chain": {

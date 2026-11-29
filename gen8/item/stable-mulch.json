@@ -16,7 +16,9 @@
     "effect": "Used on a patch of soil : Fully-grown plant will last 25% longer before dying and possibly regrowing.",
     "short_effect": "Berries stay on the plant for longer than their usual time.",
     "flavor_text": {
-        "sword-shield": "A fertilizer for growing Berries. However, it appears to be unsuitable for the soil in the Hoenn region and has no effect."
+        "sword-shield": "A fertilizer for growing Berries. However, it appears to be unsuitable for the soil in the Hoenn region and has no effect.",
+        "brilliant-diamond-shining-pearl": "A fertilizer for growing Berries. However, it appears to be unsuitable for the soil in the Hoenn region and has no effect.",
+        "legends-arceus": "A fertilizer for growing Berries. However, it appears to be unsuitable for the soil in the Hoenn region and has no effect."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/stable-mulch.png",
     "unverified_historical_fields": [

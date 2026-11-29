@@ -16,7 +16,10 @@
     "category": "plot-advancement",
     "effect": "Grants access to Galactic HQ in Veilstone City.",
     "short_effect": "Grants access to Galactic HQ in Veilstone City.",
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "A card key for disengaging the security systems in the Galactic HQ. Losing it can result in punishment, apparently.",
+        "legends-za": "A card key for disengaging the security systems in the Galactic HQ. Losing it can result in punishment, apparently."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/galactic-key.png",
     "unverified_historical_fields": []
 }

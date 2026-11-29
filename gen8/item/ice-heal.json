@@ -22,7 +22,9 @@
     "effect": "Used on a party Pokémon : Cures freezing.",
     "short_effect": "Cures freezing.",
     "flavor_text": {
-        "sword-shield": "A spray-type medicine for treating freezing. It can be used to thaw out a single Pokémon that has been frozen solid."
+        "sword-shield": "A spray-type medicine for treating freezing. It can be used to thaw out a single Pokémon that has been frozen solid.",
+        "brilliant-diamond-shining-pearl": "A spray-type medicine for treating freezing. It can be used to thaw out a single Pokémon that has been frozen solid.",
+        "legends-arceus": "A spray-type medicine for treating freezing. It can be used to thaw out a single Pokémon that has been frozen solid."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/ice-heal.png",
     "unverified_historical_fields": [

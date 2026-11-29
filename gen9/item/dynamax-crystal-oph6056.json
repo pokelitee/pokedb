@@ -16,7 +16,10 @@
     "category": "dynamax-crystals",
     "effect": null,
     "short_effect": null,
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "An item that causes [VAR]\u0002ā",
+        "legends-za": "An item that causes [VAR]\u0002ā"
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/dynamax-crystal-oph6056.png",
     "unverified_historical_fields": []
 }

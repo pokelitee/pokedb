@@ -16,7 +16,10 @@
     "category": "tm-materials",
     "effect": null,
     "short_effect": null,
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "Material accidentally dropped by a Pokémon. It can be used to make TMs.",
+        "legends-za": "Material accidentally dropped by a Pokémon. It can be used to make TMs."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/basculin-fang.png",
     "unverified_historical_fields": []
 }

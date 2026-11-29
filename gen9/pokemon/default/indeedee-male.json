@@ -697,7 +697,10 @@
     "egg_groups": [
         "fairy"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet": "This Pokémon picks up on the positive emotions of other creatures via its horns and uses those emotions to fuel itself.",
+        "violet": "This Pokémon never leaves its Trainer’s side. It predicts their actions with its psychic power and takes care of their day-to-day needs."
+    },
     "genus": "Emotion Pokémon",
     "generation": "generation-viii",
     "evolution_chain": {

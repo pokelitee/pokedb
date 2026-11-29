@@ -631,7 +631,11 @@
         "ground",
         "fairy"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet": "When it is angered, it immediately discharges the energy stored in the pouches in its cheeks.",
+        "violet": "When several of these Pokémon gather, their electricity can build and cause lightning storms.",
+        "legends-za": "It has small electric sacs on both its cheeks. When in a tough spot, this Pokémon discharges electricity."
+    },
     "genus": "Mouse Pokémon",
     "generation": "generation-i",
     "evolution_chain": {

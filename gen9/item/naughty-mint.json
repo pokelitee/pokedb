@@ -16,7 +16,10 @@
     "category": "nature-mints",
     "effect": null,
     "short_effect": null,
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "Having a Pokémon smell this mint can make its Attack stat grow stronger. However, its Sp. Def stat may suffer.",
+        "legends-za": "Having a Pokémon smell this mint can make its Attack stat grow stronger. However, its Sp. Def stat may suffer."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/naughty-mint.png",
     "unverified_historical_fields": []
 }

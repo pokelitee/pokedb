@@ -477,7 +477,10 @@
     "egg_groups": [
         "indeterminate"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "brilliant-diamond": "Its body temperature is roughly 18,000 degrees Fahrenheit. Flames burst from gaps in its shell made of hardened magma.",
+        "shining-pearl": "Its body temperature is roughly 18,000 degrees Fahrenheit. Flames burst from gaps in its shell made of hardened magma."
+    },
     "genus": "Lava Pokémon",
     "generation": "generation-ii",
     "evolution_chain": {

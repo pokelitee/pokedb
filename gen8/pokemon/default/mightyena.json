@@ -483,7 +483,10 @@
     "egg_groups": [
         "ground"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "brilliant-diamond": "It chases down prey in a pack. It will never disobey the commands of a skilled Trainer.",
+        "shining-pearl": "It chases down prey in a pack. It will never disobey the commands of a skilled Trainer."
+    },
     "genus": "Bite Pokémon",
     "generation": "generation-iii",
     "evolution_chain": {

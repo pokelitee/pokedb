@@ -611,7 +611,10 @@
         "fairy",
         "plant"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet": "This Pokémon is blown across vast distances by the wind. It is unclear where the Hoppip of Paldea originally came from.",
+        "violet": "Outside of cold regions, Hoppip can be found practically everywhere. This is because the wind carries this species all over the world."
+    },
     "genus": "Cottonweed Pokémon",
     "generation": "generation-ii",
     "evolution_chain": {

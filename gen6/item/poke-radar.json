@@ -13,7 +13,8 @@
     "effect": "Designates several nearby patches of grass as containing Pokémon, some of which may be special radar-only Pokémon. Successive uses in a certain way create chains of encounters with the same species; longer chains increase the chance that a shiny Pokémon of that species will appear.",
     "short_effect": "Use to track down rare or shiny Pokémon. 50 steps to recharge.",
     "flavor_text": {
-        "x-y": "A tool that can search out Pokémon that are hiding in the tall grass. Its battery is recharged as you walk."
+        "x-y": "A tool that can search out Pokémon that are hiding in the tall grass. Its battery is recharged as you walk.",
+        "omega-ruby-alpha-sapphire": "A tool that can search out Pokémon that are hiding in the tall grass. Its battery is recharged as you walk."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/poke-radar.png",
     "unverified_historical_fields": [

@@ -19,7 +19,8 @@
     "effect": "Used on a friendly Pokémon : Restores 20 HP.",
     "short_effect": "Restores 20 HP.",
     "flavor_text": {
-        "x-y": "A spray-type medicine for treating wounds. It can be used to restore 20 HP to an injured Pokémon."
+        "x-y": "A spray-type medicine for treating wounds. It can be used to restore 20 HP to an injured Pokémon.",
+        "omega-ruby-alpha-sapphire": "A spray-type medicine for treating wounds. It can be used to restore 20 HP to an injured Pokémon."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/potion.png",
     "unverified_historical_fields": [

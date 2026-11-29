@@ -19,7 +19,10 @@
     "category": "training",
     "effect": "Held: Doubles the money the trainer receives after an in-game trainer battle. This effect cannot apply more than once to the same battle.",
     "short_effect": "Held: Doubles the money earned from a battle. Does not stack with Amulet Coin. Breeding: Chansey and Blissey beget a Happiny Egg.",
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "An item to be held by a Pokémon. It doubles any prize money received as long as the holder joins the battle at least once.",
+        "legends-za": "An item to be held by a Pokémon. It doubles any prize money received as long as the holder joins the battle at least once."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/luck-incense.png",
     "unverified_historical_fields": []
 }

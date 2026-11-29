@@ -16,7 +16,10 @@
     "category": "unused",
     "effect": "XXX new effect for z-power-ring",
     "short_effect": "XXX new effect for z-power-ring",
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "A mysterious ring that enables Pokémon to use Z-Power. It requires both the willpower and the physical power of the Trainer wearing it.",
+        "legends-za": "A mysterious ring that enables Pokémon to use Z-Power. It requires both the willpower and the physical power of the Trainer wearing it."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/z-power-ring.png",
     "unverified_historical_fields": []
 }

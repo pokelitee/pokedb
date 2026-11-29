@@ -20,7 +20,9 @@
     "effect": "Held: Increases the power of the holder’s Ice moves by 20%. Held by a Multitype Pokémon: Holder’s type becomes Ice.",
     "short_effect": "Held: Ice-Type moves from holder do 20% more damage. Changes Arceus’s and Judgment’s type to Ice.",
     "flavor_text": {
-        "sword-shield": "An item to be held by a Pokémon. It’s a stone tablet that boosts the power of Ice-type moves."
+        "sword-shield": "An item to be held by a Pokémon. It’s a stone tablet that boosts the power of Ice-type moves.",
+        "brilliant-diamond-shining-pearl": "An item to be held by a Pokémon. It’s a stone tablet that boosts the power of Ice-type moves.",
+        "legends-arceus": "A stone tablet imbued with the essence of ice. When used on a certain Pokémon, it allows that Pokémon to gain the power of the Ice type."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/icicle-plate.png",
     "unverified_historical_fields": [

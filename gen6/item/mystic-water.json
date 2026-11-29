@@ -16,7 +16,8 @@
     "effect": "Held: Increases the power of the holder’s Water moves by 20%.",
     "short_effect": "Held: Water-Type moves from holder do 20% more damage.",
     "flavor_text": {
-        "x-y": "An item to be held by a Pokémon. This teardrop-shaped gem boosts the power of Water-type moves."
+        "x-y": "An item to be held by a Pokémon. This teardrop-shaped gem boosts the power of Water-type moves.",
+        "omega-ruby-alpha-sapphire": "An item to be held by a Pokémon. This teardrop-shaped gem boosts the power of Water-type moves."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/mystic-water.png",
     "unverified_historical_fields": [

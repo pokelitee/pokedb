@@ -625,7 +625,11 @@
     "egg_groups": [
         "plant"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet": "Even though it is filled with acid, it does not melt because it also oozes a protective fluid.",
+        "violet": "The leafy parts act as cutters for slashing foes. It spits a fluid that dissolves everything.",
+        "legends-za": "It spits out Poison Powder to immobilize the enemy and then finishes it with a spray of acid."
+    },
     "genus": "Flycatcher Pokémon",
     "generation": "generation-i",
     "evolution_chain": {

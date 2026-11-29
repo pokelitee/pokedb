@@ -1080,7 +1080,10 @@
         "fairy",
         "humanshape"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet": "This Pokémon has complete control over its hair. Grimmsnarl normally keeps its hair wrapped around its body to support its muscles.",
+        "violet": "It lives deep within the forest. Even after evolving into this splendid form, it hasn’t given up on its petty misdeeds and pranks."
+    },
     "genus": "Bulk Up Pokémon",
     "generation": "generation-viii",
     "evolution_chain": {

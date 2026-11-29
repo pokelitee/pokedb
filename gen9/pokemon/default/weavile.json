@@ -1222,7 +1222,10 @@
     "egg_groups": [
         "ground"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet": "Evolution made it even more devious. It communicates by clawing signs in boulders.",
+        "violet": "They travel in groups of four or five, leaving signs for one another on trees and rocks. They bring down their prey with coordinated attacks."
+    },
     "genus": "Sharp Claw Pokémon",
     "generation": "generation-iv",
     "evolution_chain": {

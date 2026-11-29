@@ -21,7 +21,10 @@
     "category": "flutes",
     "effect": "Used on a party Pokémon in battle : Cures attraction.",
     "short_effect": "Cures attraction.",
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "A flute made from red glass. It snaps Pokémon out of infatuation.",
+        "legends-za": "A flute made from red glass. It snaps Pokémon out of infatuation."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/red-flute.png",
     "unverified_historical_fields": []
 }

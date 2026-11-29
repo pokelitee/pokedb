@@ -13,7 +13,8 @@
     "effect": "Causes Rayquaza to appear in the Embedded Tower.",
     "short_effect": "Summons Rayquaza to the Embedded Tower.",
     "flavor_text": {
-        "x-y": "A shiny green orb that is said to have a legend tied to it. It’s known to have a deep connection with the Hoenn region."
+        "x-y": "A shiny green orb that is said to have a legend tied to it. It’s known to have a deep connection with the Hoenn region.",
+        "omega-ruby-alpha-sapphire": "A shiny green orb that is said to have a legend tied to it. It’s known to have a deep connection with the Hoenn region."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/jade-orb.png",
     "unverified_historical_fields": [

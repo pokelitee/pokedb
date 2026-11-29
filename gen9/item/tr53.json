@@ -16,7 +16,10 @@
     "category": "all-machines",
     "effect": null,
     "short_effect": null,
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "The user fights the target up close without guarding itself. This also lowers the user’s Defense and Sp. Def stats.",
+        "legends-za": "The user fights the target up close without guarding itself. This also lowers the user’s Defense and Sp. Def stats."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/tr53.png",
     "unverified_historical_fields": []
 }

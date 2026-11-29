@@ -18,7 +18,10 @@
     "category": "scarves",
     "effect": "Held: Increases the holder’s Coolness during a Super Contest’s Visual Competition.",
     "short_effect": "Raises the holder’s Coolness while in a contest.",
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "When a Pokémon holds this during a contest, it looks even cooler than usual.",
+        "legends-za": "When a Pokémon holds this during a contest, it looks even cooler than usual."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/red-scarf.png",
     "unverified_historical_fields": []
 }

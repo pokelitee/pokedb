@@ -13,7 +13,8 @@
     "effect": "Records the number of times the trainer has come in last place overall in the Pokéathlon.",
     "short_effect": "Records the number of times the trainer has come in last place overall in the Pokéathlon.",
     "flavor_text": {
-        "x-y": "It holds Pokéathlon records. It is a card that shows how many losses you have had in the Pokéathlon."
+        "x-y": "It holds Pokéathlon records. It is a card that shows how many losses you have had in the Pokéathlon.",
+        "omega-ruby-alpha-sapphire": "It holds Pokéathlon records. It is a card that shows how many losses you have had in the Pokéathlon."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/data-card.png",
     "unverified_historical_fields": [

@@ -16,7 +16,9 @@
     "effect": null,
     "short_effect": null,
     "flavor_text": {
-        "sword-shield": "The user catches the target off guard and swaps its held item with its own."
+        "sword-shield": "The user catches the target off guard and swaps its held item with its own.",
+        "brilliant-diamond-shining-pearl": "The user catches the target off guard and swaps its held item with its own.",
+        "legends-arceus": "The user catches the target off guard and swaps its held item with its own."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/tr38.png",
     "unverified_historical_fields": [

@@ -16,7 +16,10 @@
     "category": "unused",
     "effect": "XXX new effect for n-solarizer--merge",
     "short_effect": "XXX new effect for n-solarizer--merge",
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "A machine to fuse Necrozma, which needs light, and Solgaleo.",
+        "legends-za": "A machine to fuse Necrozma, which needs light, and Solgaleo."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/n-solarizer--merge.png",
     "unverified_historical_fields": []
 }

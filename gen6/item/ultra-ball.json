@@ -28,7 +28,8 @@
     "effect": "Used in battle : Attempts to catch a wild Pokémon, using a catch rate of 2×. If used in a trainer battle, nothing happens and the ball is lost.",
     "short_effect": "Tries to catch a wild Pokémon. Success rate is 2×.",
     "flavor_text": {
-        "x-y": "An ultra-high-performance Poké Ball that provides a higher success rate for catching Pokémon than a Great Ball."
+        "x-y": "An ultra-high-performance Poké Ball that provides a higher success rate for catching Pokémon than a Great Ball.",
+        "omega-ruby-alpha-sapphire": "An ultra-high-performance Poké Ball that provides a higher success rate for catching Pokémon than a Great Ball."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/ultra-ball.png",
     "unverified_historical_fields": [

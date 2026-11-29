@@ -13,7 +13,8 @@
     "effect": "Teaches Fly to a compatible Pokémon.",
     "short_effect": "Teaches Fly to a compatible Pokémon.",
     "flavor_text": {
-        "x-y": "The user soars and then strikes its target on the next turn. This can also be used to fly to any familiar town."
+        "x-y": "The user soars and then strikes its target on the next turn. This can also be used to fly to any familiar town.",
+        "omega-ruby-alpha-sapphire": "The user soars and then strikes its target on the next turn. This can also be used to fly to any familiar town."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/hm-normal.png",
     "unverified_historical_fields": [

@@ -595,7 +595,10 @@
     "egg_groups": [
         "ground"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet": "It has a brave and trustworthy nature. It fearlessly stands up to bigger and stronger foes.",
+        "violet": "It’s very friendly and faithful to people. It will try to repel enemies by barking and biting."
+    },
     "genus": "Puppy Pokémon",
     "generation": "generation-i",
     "evolution_chain": {

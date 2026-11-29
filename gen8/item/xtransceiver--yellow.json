@@ -16,7 +16,9 @@
     "effect": "XXX new effect for xtranceiver--yellow",
     "short_effect": "XXX new effect for xtranceiver--yellow",
     "flavor_text": {
-        "sword-shield": "A high-tech transceiver with a camera function. It allows up to four-way calls."
+        "sword-shield": "A high-tech transceiver with a camera function. It allows up to four-way calls.",
+        "brilliant-diamond-shining-pearl": "A high-tech transceiver with a camera function. It allows up to four-way calls.",
+        "legends-arceus": "A high-tech transceiver with a camera function. It allows up to four-way calls."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/xtransceiver--yellow.png",
     "unverified_historical_fields": [

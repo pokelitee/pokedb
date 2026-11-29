@@ -1029,7 +1029,10 @@
     "egg_groups": [
         "ground"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet": "An ancient picture scroll shows that people were captivated by its movement as it ran through prairies.",
+        "violet": "Its magnificent bark conveys a sense of majesty. Anyone hearing it can’t help but grovel before it."
+    },
     "genus": "Legendary Pokémon",
     "generation": "generation-i",
     "evolution_chain": {

@@ -16,7 +16,10 @@
     "category": "unused",
     "effect": "Unknown.",
     "short_effect": "Unknown.",
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "A perfectly normal stone that might appear to be valuable to some. It’s all in the eye of the beholder.",
+        "legends-za": "A perfectly normal stone that might appear to be valuable to some. It’s all in the eye of the beholder."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/common-stone.png",
     "unverified_historical_fields": []
 }

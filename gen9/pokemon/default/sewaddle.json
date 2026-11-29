@@ -469,7 +469,10 @@
     "egg_groups": [
         "bug"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet": "Sewaddle chews on leaves to make its clothing. It’s trying to mimic the leafy garment Leavanny first dressed it in.",
+        "violet": "The bumps on their heads are sensory organs. When Sewaddle meet, they greet each other by rubbing these bumps together."
+    },
     "genus": "Sewing Pokémon",
     "generation": "generation-v",
     "evolution_chain": {

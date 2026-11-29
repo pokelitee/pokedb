@@ -16,7 +16,10 @@
     "category": "catching-bonus",
     "effect": null,
     "short_effect": null,
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "A Berry that drastically calms Pokémon you’re trying to catch when given to them.",
+        "legends-za": "A Berry that drastically calms Pokémon you’re trying to catch when given to them."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/golden-nanab-berry.png",
     "unverified_historical_fields": []
 }

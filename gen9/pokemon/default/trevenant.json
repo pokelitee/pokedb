@@ -1308,7 +1308,11 @@
         "plant",
         "indeterminate"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet": "Using its roots, Trevenant connects itself to trees and monitors every corner of its forest. It uses curses to drive intruders away.",
+        "violet": "Trevenant is very kind to Pokémon living in the forest. It doesn’t even care if these Pokémon take up residence in the greenery on its head.",
+        "legends-za": "Using its roots as a nervous system, it controls the trees in the forest. It’s kind to the Pokémon that reside in its body."
+    },
     "genus": "Elder Tree Pokémon",
     "generation": "generation-vi",
     "evolution_chain": {

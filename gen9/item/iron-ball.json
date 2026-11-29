@@ -20,7 +20,10 @@
     "category": "bad-held-items",
     "effect": "Held: Decreases the holder’s Speed by 50%. If the holder is Flying or has Levitate, it takes regular damage from Ground attacks and is suspectible to Spikes and Toxic Spikes.",
     "short_effect": "Held: Holder’s Speed is halved. Negates all Ground-type immunities, and makes Flying-types take neutral damage from Ground-type moves. Arena Trap. Spikes, and Toxic Spikes affect the holder.",
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "An item to be held by a Pokémon. It lowers the holder’s Speed stat and makes the holder vulnerable to Ground- type moves even if it is a Flying type or is levitating.",
+        "legends-za": "An item to be held by a Pokémon. It lowers the holder’s Speed stat and makes the holder vulnerable to Ground- type moves even if it is a Flying type or is levitating."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/iron-ball.png",
     "unverified_historical_fields": []
 }

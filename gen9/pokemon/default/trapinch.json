@@ -504,7 +504,10 @@
         "bug",
         "dragon"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet": "This Pokémon lives in arid deserts. It patiently awaits prey inside its funnel- shaped nest.",
+        "violet": "As it digs through the sand, its giant jaws crush any rocks that obstruct its path. It builds a funnel-shaped nest."
+    },
     "genus": "Ant Pit Pokémon",
     "generation": "generation-iii",
     "evolution_chain": {

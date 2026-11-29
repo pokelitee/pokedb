@@ -594,7 +594,10 @@
     "egg_groups": [
         "flying"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet": "It is merciless by nature. It is said that it never forgives the mistakes of its Murkrow followers.",
+        "violet": "A single cry from this nocturnal Pokémon, and more than 100 of its Murkrow cronies will assemble."
+    },
     "genus": "Big Boss Pokémon",
     "generation": "generation-iv",
     "evolution_chain": {

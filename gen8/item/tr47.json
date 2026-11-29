@@ -16,7 +16,9 @@
     "effect": null,
     "short_effect": null,
     "flavor_text": {
-        "sword-shield": "The user slashes the target with huge sharp claws."
+        "sword-shield": "The user slashes the target with huge sharp claws.",
+        "brilliant-diamond-shining-pearl": "The user slashes the target with huge sharp claws.",
+        "legends-arceus": "The user slashes the target with huge sharp claws."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/tr47.png",
     "unverified_historical_fields": [

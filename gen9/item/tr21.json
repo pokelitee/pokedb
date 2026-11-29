@@ -16,7 +16,10 @@
     "category": "all-machines",
     "effect": null,
     "short_effect": null,
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "An all-out attack that becomes more powerful the less HP the user has.",
+        "legends-za": "An all-out attack that becomes more powerful the less HP the user has."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/tr21.png",
     "unverified_historical_fields": []
 }

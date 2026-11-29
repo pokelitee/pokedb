@@ -902,7 +902,10 @@
     "egg_groups": [
         "plant"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet": "The bud bursts into bloom with a bang. It then starts scattering allergenic, poisonous pollen.",
+        "violet": "It fiendishly scatters allergenic pollen from its petals, which are the largest in the world."
+    },
     "genus": "Flower Pokémon",
     "generation": "generation-i",
     "evolution_chain": {

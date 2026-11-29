@@ -605,7 +605,11 @@
     "egg_groups": [
         "dragon"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet": "Its steel-hard head can shatter boulders. It longingly hopes for wings to grow so it can fly.",
+        "violet": "Its belief that it will be able to fly one day is apparently the influence of information carried in its genes.",
+        "legends-za": "Its well-developed neck muscles and ironlike head can smash boulders into pieces."
+    },
     "genus": "Rock Head Pokémon",
     "generation": "generation-iii",
     "evolution_chain": {

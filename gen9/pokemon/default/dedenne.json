@@ -1064,7 +1064,11 @@
         "ground",
         "fairy"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet": "It’s small and its electricity-generating organ is not fully developed, so it uses its tail to absorb electricity from people’s homes and charge itself.",
+        "violet": "Dedenne emit electrical waves from the whiskers on their cheeks to communicate with each other. When low on electricity, they curl up and sleep.",
+        "legends-za": "Its whiskers serve as antennas. By sending and receiving electrical waves, it can communicate with others over vast distances."
+    },
     "genus": "Antenna Pokémon",
     "generation": "generation-vi",
     "evolution_chain": {

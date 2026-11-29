@@ -18,7 +18,10 @@
     "category": "species-specific",
     "effect": "Held by Ditto: Increases the holder’s initial Defense and Special Defense by 50%.",
     "short_effect": "Raises Ditto’s Defense and Special Defense by 50%. The boost is lost after transforming.",
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "An item to be held by Ditto. Extremely fine yet hard, this odd powder boosts Ditto’s Defense stat.",
+        "legends-za": "An item to be held by Ditto. Extremely fine yet hard, this odd powder boosts Ditto’s Defense stat."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/metal-powder.png",
     "unverified_historical_fields": []
 }

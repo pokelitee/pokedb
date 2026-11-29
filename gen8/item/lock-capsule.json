@@ -16,7 +16,9 @@
     "effect": "Does nothing.",
     "short_effect": "Contains TM95 (Snarl).",
     "flavor_text": {
-        "sword-shield": "A sturdy Capsule that can only be opened with a special key."
+        "sword-shield": "A sturdy Capsule that can only be opened with a special key.",
+        "brilliant-diamond-shining-pearl": "A sturdy capsule that can only be opened with a special key.",
+        "legends-arceus": "A sturdy Capsule that can only be opened with a special key."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/lock-capsule.png",
     "unverified_historical_fields": [

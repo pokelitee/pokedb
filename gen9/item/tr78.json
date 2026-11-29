@@ -16,7 +16,10 @@
     "category": "all-machines",
     "effect": null,
     "short_effect": null,
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "The user strikes everything around it by swamping the area with a giant sludge wave. This may also poison those hit.",
+        "legends-za": "The user strikes everything around it by swamping the area with a giant sludge wave. This may also poison those hit."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/tr78.png",
     "unverified_historical_fields": []
 }

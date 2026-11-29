@@ -13,7 +13,8 @@
     "effect": "Teaches Rock Polish to a compatible Pokémon.",
     "short_effect": "Teaches Rock Polish to a compatible Pokémon.",
     "flavor_text": {
-        "x-y": "The user polishes its body to reduce drag. This can sharply raise the Speed stat."
+        "x-y": "The user polishes its body to reduce drag. This can sharply raise the Speed stat.",
+        "omega-ruby-alpha-sapphire": "The user polishes its body to reduce drag. This can sharply raise the Speed stat."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/tm-normal.png",
     "unverified_historical_fields": [

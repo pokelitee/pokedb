@@ -16,7 +16,10 @@
     "category": "picnic",
     "effect": null,
     "short_effect": null,
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "A tablecloth designed by the Pewter Museum of Science. The academic air of the pattern is a big hit with kids and adults alike.",
+        "legends-za": "A tablecloth designed by the Pewter Museum of Science. The academic air of the pattern is a big hit with kids and adults alike."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/monstrous-tablecloth.png",
     "unverified_historical_fields": []
 }

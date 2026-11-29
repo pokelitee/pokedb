@@ -1064,7 +1064,9 @@
         "ground",
         "humanshape"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "legends-za": "This Pokémon’s ears are apparently very delicate. They must be handled gently and with care, or else Lopunny will kick you with its graceful legs."
+    },
     "genus": "Rabbit Pokémon",
     "generation": "generation-iv",
     "evolution_chain": {

@@ -115,7 +115,10 @@
     "egg_groups": [
         "ground"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "brilliant-diamond": "It whittles down its constantly growing fangs by gnawing on hard things. It can chew apart cinder block walls.",
+        "shining-pearl": "It whittles down its constantly growing fangs by gnawing on hard things. It can chew apart cinder block walls."
+    },
     "genus": "Mouse Pokémon",
     "generation": "generation-i",
     "evolution_chain": {

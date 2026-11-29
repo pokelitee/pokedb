@@ -453,7 +453,10 @@
     "egg_groups": [
         "plant"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "brilliant-diamond": "It prefers hot and humid environments. It is quick at capturing prey with its vines.",
+        "shining-pearl": "It prefers hot and humid environments. It is quick at capturing prey with its vines."
+    },
     "genus": "Flower Pokémon",
     "generation": "generation-i",
     "evolution_chain": {

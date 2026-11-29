@@ -16,7 +16,10 @@
     "category": "event-items",
     "effect": null,
     "short_effect": null,
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "A Poké Ball that can hold the mysterious Pokémon known as Koraidon. A boy named Arven gave it to you.",
+        "legends-za": "A Poké Ball that can hold the mysterious Pokémon known as Koraidon. A boy named Arven gave it to you."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/koraidons-poke-ball.png",
     "unverified_historical_fields": []
 }

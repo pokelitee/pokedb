@@ -406,7 +406,10 @@
         "monster",
         "plant"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "brilliant-diamond": "The buds that ring its neck give off a spicy aroma that perks people up.",
+        "shining-pearl": "The buds that ring its neck give off a spicy aroma that perks people up."
+    },
     "genus": "Leaf Pokémon",
     "generation": "generation-ii",
     "evolution_chain": {

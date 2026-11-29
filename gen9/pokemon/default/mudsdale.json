@@ -854,7 +854,10 @@
     "egg_groups": [
         "ground"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet": "This Pokémon has been treasured not just for its physical labor but also because it produces high-quality mud used for making pottery.",
+        "violet": "Its legs are fortified with mud and harder than stone, and they can reduce a large truck to scrap with one kick."
+    },
     "genus": "Draft Horse Pokémon",
     "generation": "generation-vii",
     "evolution_chain": {

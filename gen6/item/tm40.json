@@ -13,7 +13,8 @@
     "effect": "Teaches Aerial Ace to a compatible Pokémon.",
     "short_effect": "Teaches Aerial Ace to a compatible Pokémon. (Gen II: Defense Curl Gen I: Skull Bash)",
     "flavor_text": {
-        "x-y": "The user confounds the target with speed, then slashes. This attack never misses."
+        "x-y": "The user confounds the target with speed, then slashes. This attack never misses.",
+        "omega-ruby-alpha-sapphire": "The user confounds the target with speed, then slashes. This attack never misses."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/tm-normal.png",
     "unverified_historical_fields": [

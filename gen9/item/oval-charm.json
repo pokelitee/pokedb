@@ -16,7 +16,10 @@
     "category": "gameplay",
     "effect": null,
     "short_effect": "Doubles the chance of two Pokémon producing an egg at the daycare every 255 steps.",
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "Having one of these mysterious oval charms makes it more likely Pokémon Eggs might be found during picnics.",
+        "legends-za": "Having one of these mysterious oval charms makes it more likely Pokémon Eggs might be found during picnics."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/oval-charm.png",
     "unverified_historical_fields": []
 }

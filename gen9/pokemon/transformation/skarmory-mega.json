@@ -848,7 +848,11 @@
     "egg_groups": [
         "flying"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet": "Its sturdy, heavy-looking iron body is actually thin and light, so it can fly at speeds over 180 mph.",
+        "violet": "Since the feathers that it sheds are thin and sharp, people apparently once used them as swords.",
+        "legends-za": "Because it nests in bramble bushes, the feathers of its chicks grow hard from being scratched by thorns."
+    },
     "genus": "Armor Bird Pokémon",
     "generation": "generation-ii",
     "evolution_chain": {

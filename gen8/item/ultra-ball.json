@@ -36,7 +36,9 @@
     "effect": "Used in battle : Attempts to catch a wild Pokémon, using a catch rate of 2×. If used in a trainer battle, nothing happens and the ball is lost.",
     "short_effect": "Tries to catch a wild Pokémon. Success rate is 2×.",
     "flavor_text": {
-        "sword-shield": "An ultra-high-performance Poké Ball that provides a higher success rate for catching Pokémon than a Great Ball."
+        "sword-shield": "An ultra-high-performance Poké Ball that provides a higher success rate for catching Pokémon than a Great Ball.",
+        "brilliant-diamond-shining-pearl": "An ultra-high-performance Poké Ball that provides a higher success rate for catching Pokémon than a Great Ball.",
+        "legends-arceus": "An ultra-high-performance Poké Ball that provides a higher success rate for catching Pokémon than a Great Ball."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/ultra-ball.png",
     "unverified_historical_fields": [

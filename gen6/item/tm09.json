@@ -13,7 +13,8 @@
     "effect": "Teaches Bullet Seed to a compatible Pokémon.",
     "short_effect": "Teaches Venoshock to a compatible Pokémon. (Gen IV & III: Bullet Seed Gen II: Psych Up Gen I: Take Down)",
     "flavor_text": {
-        "x-y": "The user drenches the target in a special poisonous liquid. This move’s power is doubled if the target is poisoned."
+        "x-y": "The user drenches the target in a special poisonous liquid. This move’s power is doubled if the target is poisoned.",
+        "omega-ruby-alpha-sapphire": "The user drenches the target in a special poisonous liquid. This move’s power is doubled if the target is poisoned."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/tm-normal.png",
     "unverified_historical_fields": [

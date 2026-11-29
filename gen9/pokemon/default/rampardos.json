@@ -1198,7 +1198,10 @@
     "egg_groups": [
         "monster"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet": "Stifled by a thick skull that can withstand any impact, this Pokémon’s brain never got very big.",
+        "violet": "If two were to smash their heads together, their foot-thick skulls would keep them from fainting."
+    },
     "genus": "Head Butt Pokémon",
     "generation": "generation-iv",
     "evolution_chain": {

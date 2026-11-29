@@ -368,7 +368,9 @@
     "egg_groups": [
         "mineral"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "legends-za": "Apparently Honedge was born when a departed spirit began inhabiting an ancient sword. It attaches itself to people and drinks their life force."
+    },
     "genus": "Sword Pokémon",
     "generation": "generation-vi",
     "evolution_chain": {

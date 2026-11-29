@@ -22,7 +22,9 @@
     "effect": "Used on a party Pokémon : Revives a fainted Pokémon and restores its HP to full. Decreases happiness by 10/10/15.",
     "short_effect": "Revives with full HP, but lowers happiness.",
     "flavor_text": {
-        "sword-shield": "A terribly bitter medicinal herb. It revives a fainted Pokémon and fully restores its max HP."
+        "sword-shield": "A terribly bitter medicinal herb. It revives a fainted Pokémon and fully restores its max HP.",
+        "brilliant-diamond-shining-pearl": "A terribly bitter medicinal herb. It revives a fainted Pokémon and fully restores its max HP.",
+        "legends-arceus": "A terribly bitter medicinal herb. It revives a fainted Pokémon and fully restores its max HP."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/revival-herb.png",
     "unverified_historical_fields": [

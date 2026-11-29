@@ -13,7 +13,8 @@
     "effect": "Causes Kyogre to appear in the Embedded Tower.",
     "short_effect": "Summons Kyogre to the Embedded Tower.",
     "flavor_text": {
-        "x-y": "A shiny blue orb that is said to have a legend tied to it. It’s known to have a deep connection with the Hoenn region."
+        "x-y": "A shiny blue orb that is said to have a legend tied to it. It’s known to have a deep connection with the Hoenn region.",
+        "omega-ruby-alpha-sapphire": "A shiny blue orb that is said to have a legend tied to it. It’s known to have a deep connection with the Hoenn region."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/blue-orb.png",
     "unverified_historical_fields": [

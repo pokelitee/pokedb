@@ -16,7 +16,10 @@
     "category": "gameplay",
     "effect": "Displays a map of the region including the trainer’s position, location names, visited towns, gym locations, and where the trainer has been walking recently.",
     "short_effect": "Use to see the overworld map.",
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "A very convenient map that can be viewed anytime. It even shows you your present location in the region.",
+        "legends-za": "A very convenient map that can be viewed anytime. It even shows you your present location in the region."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/town-map.png",
     "unverified_historical_fields": []
 }

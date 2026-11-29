@@ -19,7 +19,10 @@
     "category": "held-items",
     "effect": "Held in battle : Holder’s damaging moves have a 10% chance to make their target flinch. This chance applies independently to each hit of a multi-hit move. This item’s chance is rolled independently of any other move effects; e.g., a move with a 30% chance to flinch normally will have a 37% total chance to flinch when used with this item, because 3% of the time, both effects activate. Held by Poliwhirl or Slowbro : Holder evolves into Politoed or Slowking, respectively, when traded.",
     "short_effect": "Held: Damaging moves gain a 10% chance to make their target flinch. Traded on a Poliwhirl: Holder evolves into Politoed. Traded on a Slowpoke: Holder evolves into Slowking.",
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "An item to be held by a Pokémon. It may cause the target to flinch whenever the holder successfully inflicts damage on them with an attack.",
+        "legends-za": "An item to be held by a Pokémon. It may cause the target to flinch whenever the holder successfully inflicts damage on them with an attack."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/kings-rock.png",
     "unverified_historical_fields": []
 }

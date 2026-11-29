@@ -16,7 +16,10 @@
     "category": "sandwich-ingredients",
     "effect": null,
     "short_effect": null,
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "A very tart ingredient. Some varieties are also very sweet, and these are prized above all others by the people of Paldea.",
+        "legends-za": "A very tart ingredient. Some varieties are also very sweet, and these are prized above all others by the people of Paldea."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/cherry-tomatoes.png",
     "unverified_historical_fields": []
 }

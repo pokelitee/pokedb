@@ -650,7 +650,10 @@
         "water1",
         "water3"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet": "Loving to battle, this Pokémon pinches all Pokémon that enter its territory with its pincers and throws them out.",
+        "violet": "A rough customer that wildly flails its giant claws. It is said to be extremely hard to raise."
+    },
     "genus": "Rogue Pokémon",
     "generation": "generation-iii",
     "evolution_chain": {

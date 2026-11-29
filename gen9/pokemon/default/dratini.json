@@ -680,7 +680,11 @@
         "water1",
         "dragon"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet": "It sheds many layers of skin as it grows larger. During this process, it is protected by a rapid waterfall.",
+        "violet": "It is born large to start with. It repeatedly sheds its skin as it steadily grows longer.",
+        "legends-za": "This Pokémon is full of life energy. It continually sheds its skin and grows steadily larger."
+    },
     "genus": "Dragon Pokémon",
     "generation": "generation-i",
     "evolution_chain": {

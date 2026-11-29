@@ -463,7 +463,10 @@
     "egg_groups": [
         "no-eggs"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet": "Its tail bounces like a rubber ball. It flings that tail around to fight opponents bigger than itself.",
+        "violet": "Its tail is packed full of the nutrients it needs to grow."
+    },
     "genus": "Polka Dot Pokémon",
     "generation": "generation-iii",
     "evolution_chain": {

@@ -18,7 +18,10 @@
     "category": "collectibles",
     "effect": "No effect. In Diamond and Pearl, trade ten for a Sandstorm TM in the house midway along the southern section of Route 212. In Platinum, trade to move tutors on Route 212, in Snowpoint City, and in the Survival Area. Eight shards total are required per tutelage, but the particular combination of colors varies by move. In HeartGold and SoulSilver, trade one for an Aspear Berry, a Iapapa Berry, and a Sitrus Berry with the Juggler near the Pokémon Center in Violet City. In HeartGold and SoulSilver, trade one for a Grepa Berry, a Nomel Berry, and a Pinap Berry with the Juggler near the Pal Park entrance in Fuchsia City.",
     "short_effect": "No effect. Can be traded for items or moves.",
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "A small yellow shard. It appears to be a fragment of some sort of implement made long ago.",
+        "legends-za": "A small yellow shard. It appears to be a fragment of some sort of implement made long ago."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/yellow-shard.png",
     "unverified_historical_fields": []
 }

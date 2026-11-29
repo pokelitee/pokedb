@@ -693,7 +693,10 @@
     "egg_groups": [
         "ground"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet": "This Pokémon apparently used to live in much harsher environments, and thus it once had stronger psychic powers than it does now.",
+        "violet": "It’s said that this Pokémon used to be stronger long ago when it had many enemies, and that it was even able to evolve under its own power."
+    },
     "genus": "Big Horn Pokémon",
     "generation": "generation-ii",
     "evolution_chain": {

@@ -16,7 +16,10 @@
     "category": "plot-advancement",
     "effect": "Summons Zekrom for the final battle against N.",
     "short_effect": "Summons Zekrom for the final battle against N.",
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "Zekrom’s body was destroyed and changed into this stone. It is said to be waiting for the emergence of a hero.",
+        "legends-za": "Zekrom’s body was destroyed and changed into this stone. It is said to be waiting for the emergence of a hero."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/dark-stone.png",
     "unverified_historical_fields": []
 }

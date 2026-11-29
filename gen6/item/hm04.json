@@ -13,7 +13,8 @@
     "effect": "Teaches Strength to a compatible Pokémon.",
     "short_effect": "Teaches Strength to a compatible Pokémon.",
     "flavor_text": {
-        "x-y": "The target is slugged with a punch thrown at maximum power. This can also be used to move heavy boulders."
+        "x-y": "The target is slugged with a punch thrown at maximum power. This can also be used to move heavy boulders.",
+        "omega-ruby-alpha-sapphire": "The target is slugged with a punch thrown at maximum power. This can also be used to move heavy boulders."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/hm-normal.png",
     "unverified_historical_fields": [

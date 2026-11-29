@@ -1234,7 +1234,11 @@
         "flying",
         "dragon"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet": "Ultrasonic waves emitted by a Noivern can pulverize a large boulder. This Pokémon has a cruel disposition.",
+        "violet": "In the dark, even Hydreigon are terrified of this Pokémon. But in the light, Noivern is the one that avoids battle.",
+        "legends-za": "They fly around on moonless nights and attack careless prey. Nothing can beat them in a battle in the dark."
+    },
     "genus": "Sound Wave Pokémon",
     "generation": "generation-vi",
     "evolution_chain": {

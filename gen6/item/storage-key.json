@@ -13,7 +13,8 @@
     "effect": "Grants access to the Team Galactic warehouse in Veilstone City.",
     "short_effect": "Grants access to the Team Galactic warehouse in Veilstone City.",
     "flavor_text": {
-        "x-y": "The key to Team Galactic’s sinister warehouse located at the edge of Veilstone City."
+        "x-y": "The key to Team Galactic’s sinister warehouse located at the edge of Veilstone City.",
+        "omega-ruby-alpha-sapphire": "The key to Team Galactic’s sinister warehouse located at the edge of Veilstone City."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/storage-key.png",
     "unverified_historical_fields": [

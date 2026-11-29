@@ -16,7 +16,9 @@
     "effect": "Teaches Psychic to a compatible Pokémon.",
     "short_effect": "Teaches Psychic to a compatible Pokémon.",
     "flavor_text": {
-        "sword-shield": "The user gazes at the target rather charmingly, making it less wary. This harshly lowers the target’s Attack stat."
+        "sword-shield": "The user gazes at the target rather charmingly, making it less wary. This harshly lowers the target’s Attack stat.",
+        "brilliant-diamond-shining-pearl": "The target is hit by a strong telekinetic force. This may also lower the target’s Sp. Def stat.",
+        "legends-arceus": "The user gazes at the target rather charmingly, making it less wary. This harshly lowers the target’s Attack stat."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/tm-normal.png",
     "unverified_historical_fields": [

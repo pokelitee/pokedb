@@ -521,7 +521,10 @@
     "egg_groups": [
         "ground"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet": "Before battle, it turns its back on its opponent to demonstrate how ferociously its fire blazes.",
+        "violet": "The fur covering this Pokémon’s body never burns, no matter what. It can shrug off any kind of fire attack."
+    },
     "genus": "Volcano Pokémon",
     "generation": "generation-ii",
     "evolution_chain": {

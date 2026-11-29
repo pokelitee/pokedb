@@ -13,7 +13,8 @@
     "effect": "Teaches Protect to a compatible Pokémon.",
     "short_effect": "Teaches Protect to a compatible Pokémon. (Gen I: Submission)",
     "flavor_text": {
-        "x-y": "Enables the user to evade all attacks. Its chance of failing rises if it is used in succession."
+        "x-y": "Enables the user to evade all attacks. Its chance of failing rises if it is used in succession.",
+        "omega-ruby-alpha-sapphire": "Enables the user to evade all attacks. Its chance of failing rises if it is used in succession."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/tm-normal.png",
     "unverified_historical_fields": [

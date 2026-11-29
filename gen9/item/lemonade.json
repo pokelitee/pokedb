@@ -22,7 +22,10 @@
     "category": "healing",
     "effect": "Used on a party Pokémon : Restores 80 HP.",
     "short_effect": "Restores 80 HP.",
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "A very sweet and refreshing drink. It can be used to restore 70 HP to a Pokémon.",
+        "legends-za": "A very sweet and refreshing drink. It can be used to restore 70 HP to a Pokémon."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/lemonade.png",
     "unverified_historical_fields": []
 }

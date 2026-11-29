@@ -495,7 +495,10 @@
         "ground",
         "fairy"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "brilliant-diamond": "It is highly popular among Trainers for its sublime fur. It does not keep a nest.",
+        "shining-pearl": "It is highly popular among Trainers for its sublime fur. It does not keep a nest."
+    },
     "genus": "Prim Pokémon",
     "generation": "generation-iii",
     "evolution_chain": {

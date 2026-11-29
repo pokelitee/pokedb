@@ -16,7 +16,9 @@
     "effect": "Contains Pokémon Accessories.",
     "short_effect": "Holds Pokémon Accessories for use in Contests.",
     "flavor_text": {
-        "sword-shield": "A lovely case to store colorful Props for your Pokémon to wear in a musical."
+        "sword-shield": "A lovely case to store colorful Props for your Pokémon to wear in a musical.",
+        "brilliant-diamond-shining-pearl": "A lovely case to store colorful Props for your Pokémon to wear in a musical.",
+        "legends-arceus": "A lovely case to store colorful Props for your Pokémon to wear in a musical."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/fashion-case.png",
     "unverified_historical_fields": [

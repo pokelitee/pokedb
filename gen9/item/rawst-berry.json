@@ -18,7 +18,10 @@
     "category": "medicine",
     "effect": "Held in battle : When the holder is burned, it consumes this item to cure the burn. Used on a party Pokémon : Cures a burn.",
     "short_effect": "Held: Consumed when burned to cure a burn.",
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "If a Pokémon holds one of these Berries, it will be able to cure itself of a burn.",
+        "legends-za": "If a Pokémon holds one of these Berries, it will be able to cure itself of a burn."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/rawst-berry.png",
     "unverified_historical_fields": []
 }

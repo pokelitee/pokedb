@@ -16,7 +16,10 @@
     "category": "all-machines",
     "effect": null,
     "short_effect": null,
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "The target is struck with an icy-cold beam of energy. This may also leave the target frozen.",
+        "legends-za": "The target is struck with an icy-cold beam of energy. This may also leave the target frozen."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/tr05.png",
     "unverified_historical_fields": []
 }

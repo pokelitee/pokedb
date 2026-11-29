@@ -1311,7 +1311,11 @@
     "egg_groups": [
         "ground"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet": "The tip of its forked tail quivers when it is predicting its opponent’s next move.",
+        "violet": "It uses the fine hair that covers its body to sense air currents and predict its enemy’s actions.",
+        "legends-za": "It uses the fine fur on its body to sense movement in the air and predict the weather...as well as its foes’ thoughts."
+    },
     "genus": "Sun Pokémon",
     "generation": "generation-ii",
     "evolution_chain": {

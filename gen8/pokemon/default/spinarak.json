@@ -437,7 +437,10 @@
     "egg_groups": [
         "bug"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "brilliant-diamond": "It sets a trap by spinning a web with thin but strong thread. It waits motionlessly for prey to arrive.",
+        "shining-pearl": "It sets a trap by spinning a web with thin but strong thread. It waits motionlessly for prey to arrive."
+    },
     "genus": "String Spit Pokémon",
     "generation": "generation-ii",
     "evolution_chain": {

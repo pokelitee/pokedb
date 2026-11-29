@@ -574,7 +574,10 @@
     "egg_groups": [
         "water2"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet": "It lives in ocean depths beyond the reach of sunlight. It flashes lights on its antennae to communicate with others of its kind.",
+        "violet": "It shoots positively and negatively charged electricity from the tips of its two antennae and stuns its opponents."
+    },
     "genus": "Angler Pokémon",
     "generation": "generation-ii",
     "evolution_chain": {

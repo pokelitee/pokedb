@@ -12,7 +12,9 @@
     "category": "gameplay",
     "effect": "Allows the player’s Pokémon to Mega Evolve.",
     "short_effect": "Allows the player’s Pokémon to Mega Evolve.",
-    "flavor_text": {},
+    "flavor_text": {
+        "omega-ruby-alpha-sapphire": "A stone of unexplained power that makes Pokémon Mega Evolve."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/key-stone.png",
     "unverified_historical_fields": [
         "fling_power",

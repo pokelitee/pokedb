@@ -16,7 +16,10 @@
     "category": "effort-drop",
     "effect": "Used on a party Pokémon : Increases happiness by 10/5/2. Lowers Special Defense effort by 10.",
     "short_effect": "Drops Special Defense Effort Values by 10 and raises happiness.",
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "If a Pokémon is fed this Berry, it will grow more friendly, but it will lose base points for its Sp. Def stat.",
+        "legends-za": "If a Pokémon is fed this Berry, it will grow more friendly, but it will lose base points for its Sp. Def stat."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/grepa-berry.png",
     "unverified_historical_fields": []
 }

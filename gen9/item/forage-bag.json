@@ -16,7 +16,10 @@
     "category": "gameplay",
     "effect": "Holds ingredients during Mallow’s trial.",
     "short_effect": "Holds ingredients during Mallow’s trial.",
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "A bag to carry ingredients gathered during Mallow’s trial in the jungle.",
+        "legends-za": "A bag to carry ingredients gathered during Mallow’s trial in the jungle."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/forage-bag.png",
     "unverified_historical_fields": []
 }

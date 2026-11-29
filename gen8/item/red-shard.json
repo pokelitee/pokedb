@@ -18,7 +18,9 @@
     "effect": "No effect. In Diamond and Pearl, trade ten for a Sunny Day TM in the house midway along the southern section of Route 212. In Platinum, trade to move tutors on Route 212, in Snowpoint City, and in the Survival Area. Eight shards total are required per tutelage, but the particular combination of colors varies by move. In HeartGold and SoulSilver, trade one for a Cheri Berry, a Leppa Berry, and a Pecha Berry with the Juggler near the Pokémon Center in Violet City. In HeartGold and SoulSilver, trade one for a Persim Berry, a Pomeg Berry, and a Razz Berry with the Juggler near the Pal Park entrance in Fuchsia City.",
     "short_effect": "No effect. Can be traded for items or moves.",
     "flavor_text": {
-        "sword-shield": "A small red shard. It appears to be a fragment of some sort of implement made long ago."
+        "sword-shield": "A small red shard. It appears to be a fragment of some sort of implement made long ago.",
+        "brilliant-diamond-shining-pearl": "A small red shard. It appears to be a fragment of some sort of implement made long ago.",
+        "legends-arceus": "A small red shard. It appears to be a fragment of some sort of implement made long ago."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/red-shard.png",
     "unverified_historical_fields": [

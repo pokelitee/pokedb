@@ -1255,7 +1255,11 @@
     "egg_groups": [
         "bug"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet": "This Pokémon’s pincers, which contain steel, can crush any hard object they get ahold of into bits.",
+        "violet": "It swings its eye-patterned pincers up to scare its foes. This makes it look like it has three heads.",
+        "legends-za": "It has a steel-hard body. It intimidates foes by upraising its eye-patterned pincers."
+    },
     "genus": "Pincer Pokémon",
     "generation": "generation-ii",
     "evolution_chain": {

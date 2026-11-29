@@ -573,7 +573,10 @@
     "egg_groups": [
         "ground"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet": "When its tail has gotten dirty from self-cleaning or from cleaning its nest, Minccino spends a whole day washing its tail in clean springwater.",
+        "violet": "These Pokémon like things neat and tidy. They are always sweeping and dusting their habitat, using their tails as brooms."
+    },
     "genus": "Chinchilla Pokémon",
     "generation": "generation-v",
     "evolution_chain": {

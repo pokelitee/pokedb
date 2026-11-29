@@ -13,7 +13,8 @@
     "effect": "Used on a party Pokémon in battle : Raises the target’s Attack by three stages. This item can only be obtained or used via the Wonder Launcher.",
     "short_effect": "Raises Attack by three stages in battle. Wonder Launcher only.",
     "flavor_text": {
-        "x-y": "It drastically raises the Attack stat of a Pokémon in battle. It wears off if the Pokémon is withdrawn."
+        "x-y": "It drastically raises the Attack stat of a Pokémon in battle. It wears off if the Pokémon is withdrawn.",
+        "omega-ruby-alpha-sapphire": "It drastically raises the Attack stat of a Pokémon in battle. It wears off if the Pokémon is withdrawn."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/x-attack-3.png",
     "unverified_historical_fields": [

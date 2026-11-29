@@ -16,7 +16,10 @@
     "category": "gameplay",
     "effect": "Allows the player to change their eye color.",
     "short_effect": "Allows the player to change their eye color.",
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "A rather chic-looking case for carrying contact lenses.",
+        "legends-za": "A rather chic-looking case for carrying contact lenses."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/lens-case.png",
     "unverified_historical_fields": []
 }

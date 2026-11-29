@@ -16,7 +16,9 @@
     "effect": "Used on a party Pokémon : Increases happiness by 10/5/2. Lowers Attack effort by 10.",
     "short_effect": "Drops Attack Effort Values by 10 and raises happiness.",
     "flavor_text": {
-        "sword-shield": "A Berry to be consumed by Pokémon. Using it on a Pokémon makes it more friendly but lowers its Attack base points."
+        "sword-shield": "A Berry to be consumed by Pokémon. Using it on a Pokémon makes it more friendly but lowers its Attack base points.",
+        "brilliant-diamond-shining-pearl": "A Berry to be consumed by Pokémon. Using it on a Pokémon makes it more friendly but lowers its Attack base points.",
+        "legends-arceus": "A Berry to be consumed by Pokémon. Using it on a Pokémon makes it more friendly but lowers its Attack base points."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/kelpsy-berry.png",
     "unverified_historical_fields": [

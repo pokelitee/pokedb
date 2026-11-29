@@ -545,7 +545,10 @@
     "egg_groups": [
         "flying"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet": "The more scars they have, the more respect these brave soldiers of the sky get from their peers.",
+        "violet": "For the sake of its friends, this brave warrior of the sky will not stop battling, even if injured."
+    },
     "genus": "Valiant Pokémon",
     "generation": "generation-v",
     "evolution_chain": {

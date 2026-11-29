@@ -13,7 +13,8 @@
     "effect": "Held: Allows Kangaskhan to Mega Evolve into Mega Kangaskhan.",
     "short_effect": "Held: Allows Kangaskhan to Mega Evolve into Mega Kangaskhan.",
     "flavor_text": {
-        "x-y": "One variety of the mysterious Mega Stones. Have Kangaskhan hold it, and this stone will enable it to Mega Evolve during battle."
+        "x-y": "One variety of the mysterious Mega Stones. Have Kangaskhan hold it, and this stone will enable it to Mega Evolve during battle.",
+        "omega-ruby-alpha-sapphire": "One of a variety of mysterious Mega Stones. Have Kangaskhan hold it, and this stone will enable it to Mega Evolve during battle."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/kangaskhanite.png",
     "unverified_historical_fields": [

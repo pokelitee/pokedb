@@ -975,7 +975,11 @@
         "water1",
         "water2"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet": "Its hypnotic powers are dangerously strong. Anyone who falls under Malamar’s control loses their memories surrounding the event.",
+        "violet": "It flashes the luminescent spots on its body to hypnotize its opponents, gaining total control over them.",
+        "legends-za": "It wields the most compelling hypnotic powers of any Pokémon, and it forces others to do whatever it wants."
+    },
     "genus": "Overturning Pokémon",
     "generation": "generation-vi",
     "evolution_chain": {

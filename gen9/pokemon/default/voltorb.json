@@ -511,7 +511,10 @@
     "egg_groups": [
         "mineral"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet": "It rolls to move. If the ground is uneven, a sudden jolt from hitting a bump can cause it to explode.",
+        "violet": "It’s usually found in power plants. Easily mistaken for a Poké Ball, it has zapped many people."
+    },
     "genus": "Ball Pokémon",
     "generation": "generation-i",
     "evolution_chain": {

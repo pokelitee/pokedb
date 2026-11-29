@@ -591,7 +591,10 @@
         "ground",
         "fairy"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "brilliant-diamond": "Small Pokémon flee from its scary face. It is, however, considered by many people to be cute.",
+        "shining-pearl": "Small Pokémon flee from its scary face. It is, however, considered by many people to be cute."
+    },
     "genus": "Fairy Pokémon",
     "generation": "generation-ii",
     "evolution_chain": {

@@ -764,7 +764,9 @@
         "water1",
         "indeterminate"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "legends-za": "It conceals itself in the mud of the seashore. Then it waits. When prey touch it, it delivers a jolt of electricity."
+    },
     "genus": "Trap Pokémon",
     "generation": "generation-v",
     "evolution_chain": {

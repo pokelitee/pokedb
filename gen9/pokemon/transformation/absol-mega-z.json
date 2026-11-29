@@ -545,7 +545,9 @@
     "egg_groups": [
         "ground"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "legends-za": "It senses coming disasters and appears before people only to warn them of impending danger."
+    },
     "genus": "Disaster Pokémon",
     "generation": "generation-iii",
     "evolution_chain": {

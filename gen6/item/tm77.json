@@ -13,7 +13,8 @@
     "effect": "Teaches Psych Up to a compatible Pokémon.",
     "short_effect": "Teaches Psych Up to a compatible Pokémon.",
     "flavor_text": {
-        "x-y": "The user hypnotizes itself into copying any stat change made by the target."
+        "x-y": "The user hypnotizes itself into copying any stat change made by the target.",
+        "omega-ruby-alpha-sapphire": "The user hypnotizes itself into copying any stat change made by the target."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/tm-normal.png",
     "unverified_historical_fields": [

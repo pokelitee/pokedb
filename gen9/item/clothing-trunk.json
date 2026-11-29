@@ -16,7 +16,10 @@
     "category": "unused",
     "effect": null,
     "short_effect": null,
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "A very light trunk that can carry clothing for you and your Pokémon.",
+        "legends-za": "A very light trunk that can carry clothing for you and your Pokémon."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/clothing-trunk.png",
     "unverified_historical_fields": []
 }

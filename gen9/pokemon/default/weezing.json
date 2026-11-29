@@ -543,7 +543,10 @@
     "egg_groups": [
         "indeterminate"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet": "Top-grade perfume is made using its internal poison gases by diluting them to the highest level.",
+        "violet": "When it inhales poisonous gases from garbage, its body expands, and its insides smell much worse."
+    },
     "genus": "Poison Gas Pokémon",
     "generation": "generation-i",
     "evolution_chain": {

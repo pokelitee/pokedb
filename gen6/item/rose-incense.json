@@ -16,7 +16,8 @@
     "effect": "Held: Increases the power of the holder’s Grass moves by 20%.",
     "short_effect": "Held: Grass-Type moves from holder do 20% more damage. Breeding: Roselia or Roserade beget a Budew Egg.",
     "flavor_text": {
-        "x-y": "An item to be held by a Pokémon. This exotic-smelling incense boosts the power of Grass-type moves."
+        "x-y": "An item to be held by a Pokémon. This exotic-smelling incense boosts the power of Grass-type moves.",
+        "omega-ruby-alpha-sapphire": "An item to be held by a Pokémon. This exotic-smelling incense boosts the power of Grass-type moves."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/rose-incense.png",
     "unverified_historical_fields": [

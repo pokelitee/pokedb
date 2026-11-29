@@ -615,7 +615,10 @@
     "egg_groups": [
         "mineral"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet": "The magnet in Nosepass’s nose provides an unerring compass, making this Pokémon an excellent partner for Trainers going on a journey.",
+        "violet": "When endangered, it may protect itself by increasing its magnetism and drawing nearby iron objects to its body."
+    },
     "genus": "Compass Pokémon",
     "generation": "generation-iii",
     "evolution_chain": {

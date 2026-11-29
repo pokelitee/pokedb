@@ -506,7 +506,10 @@
     "egg_groups": [
         "ground"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "brilliant-diamond": "It has a very nervous nature. It stands up high on its tail so it can scan wide areas.",
+        "shining-pearl": "It has a very nervous nature. It stands up high on its tail so it can scan wide areas."
+    },
     "genus": "Scout Pokémon",
     "generation": "generation-ii",
     "evolution_chain": {

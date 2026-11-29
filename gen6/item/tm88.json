@@ -13,7 +13,8 @@
     "effect": "Teaches Pluck to a compatible Pokémon.",
     "short_effect": "Teaches Pluck to a compatible Pokémon.",
     "flavor_text": {
-        "x-y": "While it is asleep, the user randomly uses one of the moves it knows."
+        "x-y": "While it is asleep, the user randomly uses one of the moves it knows.",
+        "omega-ruby-alpha-sapphire": "While it is asleep, the user randomly uses one of the moves it knows."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/tm-normal.png",
     "unverified_historical_fields": [

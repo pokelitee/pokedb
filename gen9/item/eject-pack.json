@@ -16,7 +16,10 @@
     "category": "held-items",
     "effect": null,
     "short_effect": null,
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "An item to be held by a Pokémon. If the holder’s stats are lowered, it will be switched out of battle.",
+        "legends-za": "An item to be held by a Pokémon. If the holder’s stats are lowered, it will be switched out of battle."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/eject-pack.png",
     "unverified_historical_fields": []
 }

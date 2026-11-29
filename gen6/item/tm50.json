@@ -13,7 +13,8 @@
     "effect": "Teaches Overheat to a compatible Pokémon.",
     "short_effect": "Teaches Overheat to a compatible Pokémon. (Gen II: Nightmare Gen I: Substitute)",
     "flavor_text": {
-        "x-y": "The user attacks the target at full power. The attack’s recoil harshly lowers the user’s Sp. Atk stat."
+        "x-y": "The user attacks the target at full power. The attack’s recoil harshly lowers the user’s Sp. Atk stat.",
+        "omega-ruby-alpha-sapphire": "The user attacks the target at full power. The attack’s recoil harshly lowers the user’s Sp. Atk stat."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/tm-normal.png",
     "unverified_historical_fields": [

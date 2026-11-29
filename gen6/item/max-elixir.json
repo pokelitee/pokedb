@@ -19,7 +19,8 @@
     "effect": "Used on a party Pokémon : Restores PP to full for each move.",
     "short_effect": "Restores PP to full for each move.",
     "flavor_text": {
-        "x-y": "This medicine can fully restore the PP of all of the moves that have been learned by a Pokémon."
+        "x-y": "This medicine can fully restore the PP of all of the moves that have been learned by a Pokémon.",
+        "omega-ruby-alpha-sapphire": "This medicine can fully restore the PP of all of the moves that have been learned by a Pokémon."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/max-elixir.png",
     "unverified_historical_fields": [

@@ -736,7 +736,11 @@
         "ground",
         "dragon"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet": "It can freely detach its jaw to swallow large prey whole. It can become too heavy to move, however.",
+        "violet": "A very common sight in grasslands and such. It flicks its tongue in and out to sense danger in its surroundings.",
+        "legends-za": "As it matures, it grows longer. At night, it wraps its long body around tree branches to rest."
+    },
     "genus": "Snake Pokémon",
     "generation": "generation-i",
     "evolution_chain": {

@@ -469,7 +469,10 @@
     "egg_groups": [
         "indeterminate"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "brilliant-diamond": "It swallows anything whole. It sweats toxic fluids from its follicles to douse foes.",
+        "shining-pearl": "It swallows anything whole. It sweats toxic fluids from its follicles to douse foes."
+    },
     "genus": "Poison Bag Pokémon",
     "generation": "generation-iii",
     "evolution_chain": {

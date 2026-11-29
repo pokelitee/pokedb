@@ -719,7 +719,11 @@
     "egg_groups": [
         "no-eggs"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet": "They communicate with one another using their auras. They are able to run all through the night.",
+        "violet": "It has the peculiar power of being able to see emotions, such as joy and rage, in the form of waves.",
+        "legends-za": "The aura that emanates from its body intensifies to alert others if it is afraid or sad."
+    },
     "genus": "Emanation Pokémon",
     "generation": "generation-iv",
     "evolution_chain": {

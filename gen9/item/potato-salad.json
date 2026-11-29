@@ -16,7 +16,10 @@
     "category": "sandwich-ingredients",
     "effect": null,
     "short_effect": null,
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "This very tart ingredient—a soft salad that’s all about potatoes—pairs tremendously well with bread.",
+        "legends-za": "This very tart ingredient—a soft salad that’s all about potatoes—pairs tremendously well with bread."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/potato-salad.png",
     "unverified_historical_fields": []
 }

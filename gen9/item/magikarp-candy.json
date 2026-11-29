@@ -16,7 +16,10 @@
     "category": "species-candies",
     "effect": null,
     "short_effect": null,
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "A candy that is packed with energy. When given to certain Pokémon, it will increase all their stats at once.",
+        "legends-za": "A candy that is packed with energy. When given to certain Pokémon, it will increase all their stats at once."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/magikarp-candy.png",
     "unverified_historical_fields": []
 }

@@ -504,7 +504,10 @@
     "egg_groups": [
         "flying"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet": "Using its beak to strike 16 times per second, it opens holes in even the hardest of trees.",
+        "violet": "Pikipek has strong muscles in its neck, so it won’t hurt itself even if it violently shakes its head."
+    },
     "genus": "Woodpecker Pokémon",
     "generation": "generation-vii",
     "evolution_chain": {

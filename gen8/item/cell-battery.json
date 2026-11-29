@@ -16,7 +16,9 @@
     "effect": "Held : When the holder takes Electric-type damage from a move, its Attack rises by one stage and this item is consumed.",
     "short_effect": "Held: Raises the holder’s Attack by one stage when it takes Electric-type damage.",
     "flavor_text": {
-        "sword-shield": "An item to be held by a Pokémon. It boosts Attack if the holder is hit with an Electric-type attack. It can only be used once."
+        "sword-shield": "An item to be held by a Pokémon. It boosts Attack if the holder is hit with an Electric-type attack. It can only be used once.",
+        "brilliant-diamond-shining-pearl": "An item to be held by a Pokémon. It boosts Attack if the holder is hit with an Electric-type attack. It can only be used once.",
+        "legends-arceus": "An item to be held by a Pokémon. It boosts Attack if the holder is hit with an Electric-type attack. It can only be used once."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/cell-battery.png",
     "unverified_historical_fields": [

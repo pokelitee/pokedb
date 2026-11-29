@@ -19,7 +19,9 @@
     "effect": "Held in battle : Holder’s Bug-type moves have 1.2× their power.",
     "short_effect": "Held: Bug-Type moves from holder do 20% more damage.",
     "flavor_text": {
-        "sword-shield": "An item to be held by a Pokémon. It’s a shiny silver powder that will boost the power of Bug-type moves."
+        "sword-shield": "An item to be held by a Pokémon. It’s a shiny silver powder that will boost the power of Bug-type moves.",
+        "brilliant-diamond-shining-pearl": "An item to be held by a Pokémon. It’s a shiny silver powder that will boost the power of Bug-type moves.",
+        "legends-arceus": "An item to be held by a Pokémon. It’s a shiny silver powder that will boost the power of Bug-type moves."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/silver-powder.png",
     "unverified_historical_fields": [

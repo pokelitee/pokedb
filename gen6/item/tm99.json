@@ -13,7 +13,8 @@
     "effect": "Teaches a Pokémon TM99.",
     "short_effect": "Teaches a Pokémon TM99.",
     "flavor_text": {
-        "x-y": "The user damages opposing Pokémon by emitting a powerful flash."
+        "x-y": "The user damages opposing Pokémon by emitting a powerful flash.",
+        "omega-ruby-alpha-sapphire": "The user damages opposing Pokémon by emitting a powerful flash."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/tm-normal.png",
     "unverified_historical_fields": [

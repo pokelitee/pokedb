@@ -19,7 +19,10 @@
     "category": "held-items",
     "effect": "Held in battle : Moves targeting the holder have 0.9× chance to hit.",
     "short_effect": "Held: Increases the holder’s evasion by 1/9 (11 1/9%).",
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "An item to be held by a Pokémon. This glittery powder casts a tricky glare that lowers the accuracy of opposing Pokémon’s moves.",
+        "legends-za": "An item to be held by a Pokémon. This glittery powder casts a tricky glare that lowers the accuracy of opposing Pokémon’s moves."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/bright-powder.png",
     "unverified_historical_fields": []
 }

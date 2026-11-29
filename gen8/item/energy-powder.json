@@ -22,7 +22,9 @@
     "effect": "Used on a party Pokémon : Restores 50 HP. Decreases happiness by 5/5/10.",
     "short_effect": "Restores 50 HP, but lowers happiness.",
     "flavor_text": {
-        "sword-shield": "A very bitter medicinal powder. It can be used to restore 60 HP to a single Pokémon."
+        "sword-shield": "A very bitter medicinal powder. It can be used to restore 60 HP to a single Pokémon.",
+        "brilliant-diamond-shining-pearl": "A very bitter medicinal powder. It can be used to restore 60 HP to a single Pokémon.",
+        "legends-arceus": "A very bitter medicinal powder. It can be used to restore 60 HP to a single Pokémon."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/energy-powder.png",
     "unverified_historical_fields": [

@@ -16,7 +16,9 @@
     "effect": "Teaches Psych Up to a compatible Pokémon.",
     "short_effect": "Teaches Psych Up to a compatible Pokémon.",
     "flavor_text": {
-        "sword-shield": "This relentless attack does massive damage to a target affected by status conditions."
+        "sword-shield": "This relentless attack does massive damage to a target affected by status conditions.",
+        "brilliant-diamond-shining-pearl": "The user hypnotizes itself into copying any stat change made by the target.",
+        "legends-arceus": "This relentless attack does massive damage to a target affected by status conditions."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/tm-normal.png",
     "unverified_historical_fields": [

@@ -16,7 +16,9 @@
     "effect": "Only used as a plot point; this item is given to the player and taken away in the same cutscene.",
     "short_effect": "Return to the museum in Nacrene City.",
     "flavor_text": {
-        "sword-shield": "A skull of a Pokémon that was said to have braved the angry waters to fly around the world."
+        "sword-shield": "A skull of a Pokémon that was said to have braved the angry waters to fly around the world.",
+        "brilliant-diamond-shining-pearl": "A skull of a Pokémon that was said to have braved the angry waters to fly around the world.",
+        "legends-arceus": "A skull of a Pokémon that was said to have braved the angry waters to fly around the world."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/dragon-skull.png",
     "unverified_historical_fields": [

@@ -494,7 +494,10 @@
         "fairy",
         "plant"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "brilliant-diamond": "They are blown adrift by winds. It is said that when Hoppip gather in fields and mountains, spring is on the way.",
+        "shining-pearl": "They are blown adrift by winds. It is said that when Hoppip gather in fields and mountains, spring is on the way."
+    },
     "genus": "Cottonweed Pokémon",
     "generation": "generation-ii",
     "evolution_chain": {

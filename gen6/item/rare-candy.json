@@ -19,7 +19,8 @@
     "effect": "Used on a party Pokémon : Increases level by 1. Increases happiness by 5/3/2.",
     "short_effect": "Causes a level-up and raises happiness.",
     "flavor_text": {
-        "x-y": "A candy that is packed with energy. When consumed, it will instantly raise the level of a single Pokémon by one."
+        "x-y": "A candy that is packed with energy. When consumed, it will instantly raise the level of a single Pokémon by one.",
+        "omega-ruby-alpha-sapphire": "A candy that is packed with energy. When consumed, it will instantly raise the level of a single Pokémon by one."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/rare-candy.png",
     "unverified_historical_fields": [

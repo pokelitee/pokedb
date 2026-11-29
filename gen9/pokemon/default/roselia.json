@@ -430,7 +430,9 @@
         "fairy",
         "plant"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "legends-za": "It uses the different poisons in each hand separately when it attacks. The stronger its aroma, the healthier it is."
+    },
     "genus": "Thorn Pokémon",
     "generation": "generation-iii",
     "evolution_chain": {

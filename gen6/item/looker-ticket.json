@@ -13,7 +13,8 @@
     "effect": "Advances the Looker postgame plot.",
     "short_effect": "Advances the Looker postgame plot.",
     "flavor_text": {
-        "x-y": "A ticket that was handmade by Looker. It’s decorated with a liberal amount of glittery paint."
+        "x-y": "A ticket that was handmade by Looker. It’s decorated with a liberal amount of glittery paint.",
+        "omega-ruby-alpha-sapphire": "A ticket that was handmade by Looker. It’s decorated with a liberal amount of glittery paint."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/looker-ticket.png",
     "unverified_historical_fields": [

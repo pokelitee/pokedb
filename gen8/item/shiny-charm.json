@@ -16,7 +16,9 @@
     "effect": null,
     "short_effect": "Raises the chance of finding a shiny Pokémon.",
     "flavor_text": {
-        "sword-shield": "A shiny charm said to increase the chance of finding a Shiny Pokémon in the wild."
+        "sword-shield": "A shiny charm said to increase the chance of finding a Shiny Pokémon in the wild.",
+        "brilliant-diamond-shining-pearl": "A shiny charm said to increase the chance of finding a Shiny Pokémon in the wild.",
+        "legends-arceus": "A charm that shines with a mysterious light. It is said to increase the chance of finding a Shiny Pokémon in the wild."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/shiny-charm.png",
     "unverified_historical_fields": [

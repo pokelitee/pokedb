@@ -16,7 +16,9 @@
     "effect": "XXX new effect for rainbow-flower",
     "short_effect": "XXX new effect for rainbow-flower",
     "flavor_text": {
-        "sword-shield": "A flower made of the petals you received from captains. It’s proof that your growth has been recognized by them."
+        "sword-shield": "A flower made of the petals you received from captains. It’s proof that your growth has been recognized by them.",
+        "brilliant-diamond-shining-pearl": "A flower made of the petals you received from captains. It’s proof that your growth has been recognized by them.",
+        "legends-arceus": "A flower made of the petals you received from captains. It’s proof that your growth has been recognized by them."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/rainbow-flower.png",
     "unverified_historical_fields": [

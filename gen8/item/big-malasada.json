@@ -16,7 +16,9 @@
     "effect": "Cures major status ailments and confusion.",
     "short_effect": "Cures major status ailments and confusion.",
     "flavor_text": {
-        "sword-shield": "The Alola region’s local specialty—fried bread. It can be used once to heal all the status conditions of a Pokémon."
+        "sword-shield": "The Alola region’s local specialty—fried bread. It can be used once to heal all the status conditions of a Pokémon.",
+        "brilliant-diamond-shining-pearl": "The Alola region’s local specialty—fried bread. It can be used once to heal all the status conditions of a Pokémon.",
+        "legends-arceus": "The Alola region’s local specialty—fried bread. It can be used once to heal all the status conditions of a Pokémon."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/big-malasada.png",
     "unverified_historical_fields": [

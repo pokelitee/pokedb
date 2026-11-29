@@ -16,7 +16,10 @@
     "category": "species-specific",
     "effect": null,
     "short_effect": null,
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "It is said that a hero used this shield to halt a terrible disaster in ancient times. But it’s grown rusty and worn.",
+        "legends-za": "It is said that a hero used this shield to halt a terrible disaster in ancient times. But it’s grown rusty and worn."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/rusted-shield.png",
     "unverified_historical_fields": []
 }

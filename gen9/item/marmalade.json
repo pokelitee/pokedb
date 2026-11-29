@@ -16,7 +16,10 @@
     "category": "sandwich-ingredients",
     "effect": null,
     "short_effect": null,
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "A condiment with sour and bitter notes. It’s surprisingly useful, as it makes a nice counterpoint to oilier foods.",
+        "legends-za": "A condiment with sour and bitter notes. It’s surprisingly useful, as it makes a nice counterpoint to oilier foods."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/marmalade.png",
     "unverified_historical_fields": []
 }

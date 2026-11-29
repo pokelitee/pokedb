@@ -507,7 +507,10 @@
     "egg_groups": [
         "bug"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "brilliant-diamond": "It is encased in a steel shell. Forretress’s eyes peer out, but what lies within this Pokémon’s shell is unknown.",
+        "shining-pearl": "It is encased in a steel shell. Forretress’s eyes peer out, but what lies within this Pokémon’s shell is unknown."
+    },
     "genus": "Bagworm Pokémon",
     "generation": "generation-ii",
     "evolution_chain": {

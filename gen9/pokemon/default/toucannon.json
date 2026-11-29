@@ -959,7 +959,10 @@
     "egg_groups": [
         "flying"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet": "The compressed gas in Toucannon’s beak launches seeds with such force that they can shatter large boulders.",
+        "violet": "Pairs of Toucannon are considered symbols of companionship, as these Pokémon will raise the temperature of their beaks to warm each other."
+    },
     "genus": "Cannon Pokémon",
     "generation": "generation-vii",
     "evolution_chain": {

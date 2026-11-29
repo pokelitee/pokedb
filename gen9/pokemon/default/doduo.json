@@ -501,7 +501,10 @@
     "egg_groups": [
         "flying"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet": "Its twin heads have exactly the same genes and battle in perfect sync with each other.",
+        "violet": "Its heads never sleep at the same time—each one takes a turn keeping watch while the other sleeps, switching every hour or so."
+    },
     "genus": "Twin Bird Pokémon",
     "generation": "generation-i",
     "evolution_chain": {

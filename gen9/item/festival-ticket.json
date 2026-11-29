@@ -16,7 +16,10 @@
     "category": "gameplay",
     "effect": "Hosts a mission in Festival Plaza.",
     "short_effect": "Hosts a mission in Festival Plaza.",
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "A ticket that allows you to host a mission in Festival Plaza.",
+        "legends-za": "A ticket that allows you to host a mission in Festival Plaza."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/festival-ticket.png",
     "unverified_historical_fields": []
 }

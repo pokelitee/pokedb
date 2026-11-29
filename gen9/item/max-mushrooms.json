@@ -16,7 +16,10 @@
     "category": "stat-boosts",
     "effect": null,
     "short_effect": null,
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "Mushrooms that have the power of changing Dynamax forms. They boost all stats of a Pokémon during battle.",
+        "legends-za": "Mushrooms that have the power of changing Dynamax forms. They boost all stats of a Pokémon during battle."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/max-mushrooms.png",
     "unverified_historical_fields": []
 }

@@ -680,7 +680,10 @@
         "monster",
         "dragon"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "brilliant-diamond": "It lives in dense jungles. While closing in on its prey, it leaps from branch to branch.",
+        "shining-pearl": "It lives in dense jungles. While closing in on its prey, it leaps from branch to branch."
+    },
     "genus": "Wood Gecko Pokémon",
     "generation": "generation-iii",
     "evolution_chain": {

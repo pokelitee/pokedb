@@ -16,7 +16,10 @@
     "category": "unused",
     "effect": "Does nothing.",
     "short_effect": "Contains TM95 (Snarl).",
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "A sturdy Capsule that can only be opened with a special key.",
+        "legends-za": "A sturdy Capsule that can only be opened with a special key."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/lock-capsule.png",
     "unverified_historical_fields": []
 }

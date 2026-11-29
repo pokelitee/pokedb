@@ -13,7 +13,8 @@
     "effect": "May be traded to Mr. Pokémon for an Exp. Share.",
     "short_effect": "Trade to Mr. Pokémon for an Exp. Share.",
     "flavor_text": {
-        "x-y": "A scale from a red Gyarados. It glows red like a flame."
+        "x-y": "A scale from a red Gyarados. It glows red like a flame.",
+        "omega-ruby-alpha-sapphire": "A scale from a red Gyarados. It glows red like a flame."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/red-scale.png",
     "unverified_historical_fields": [

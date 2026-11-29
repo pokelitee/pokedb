@@ -617,7 +617,10 @@
     "egg_groups": [
         "flying"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet": "They flock around mountains and fields, chasing after bug Pokémon. Their singing is noisy and annoying.",
+        "violet": "Because they are weak individually, they form groups. However, they bicker if the group grows too big."
+    },
     "genus": "Starling Pokémon",
     "generation": "generation-iv",
     "evolution_chain": {

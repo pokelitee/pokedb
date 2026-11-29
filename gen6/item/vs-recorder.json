@@ -13,7 +13,8 @@
     "effect": "Optionally records wireless, Wi-Fi, and Battle Frontier battles. Tracks Battle Points earned in the Battle Frontier, and stores commemorative prints.",
     "short_effect": "Records wireless, Wi-Fi, or Battle Frontier battles, and stores points.",
     "flavor_text": {
-        "x-y": "An amazing device that can record a battle between friends or the battles at certain special battle facilities."
+        "x-y": "An amazing device that can record a battle between friends or the battles at certain special battle facilities.",
+        "omega-ruby-alpha-sapphire": "An amazing device that can record a battle between friends or the battles at certain special battle facilities."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/vs-recorder.png",
     "unverified_historical_fields": [

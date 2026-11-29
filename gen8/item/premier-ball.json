@@ -31,7 +31,9 @@
     "effect": "Used in battle : Attempts to catch a wild Pokémon, using a catch rate of 1×. If used in a trainer battle, nothing happens and the ball is lost.",
     "short_effect": "Tries to catch a wild Pokémon.",
     "flavor_text": {
-        "sword-shield": "A somewhat rare Poké Ball that was made as a commemorative item used to celebrate an event of some sort."
+        "sword-shield": "A somewhat rare Poké Ball that was made as a commemorative item used to celebrate an event of some sort.",
+        "brilliant-diamond-shining-pearl": "A somewhat rare Poké Ball that was made as a commemorative item used to celebrate an event of some sort.",
+        "legends-arceus": "A somewhat rare Poké Ball that was made as a commemorative item used to celebrate an event of some sort."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/premier-ball.png",
     "unverified_historical_fields": [

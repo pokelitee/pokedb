@@ -18,7 +18,9 @@
     "effect": "Held in battle : When the holder would take super-effective Flying-type damage, it consumes this item to halve the amount of damage taken.",
     "short_effect": "Held: Consumed when struck by a super-effective Flying-type attack to halve the damage.",
     "flavor_text": {
-        "sword-shield": "If held by a Pokémon, this Berry will lessen the damage taken from one supereffective Flying-type attack."
+        "sword-shield": "If held by a Pokémon, this Berry will lessen the damage taken from one supereffective Flying-type attack.",
+        "brilliant-diamond-shining-pearl": "If held by a Pokémon, this Berry will lessen the damage taken from one supereffective Flying-type attack.",
+        "legends-arceus": "If held by a Pokémon, this Berry will lessen the damage taken from one supereffective Flying-type attack."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/coba-berry.png",
     "unverified_historical_fields": [

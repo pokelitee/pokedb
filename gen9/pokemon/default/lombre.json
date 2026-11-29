@@ -629,7 +629,10 @@
         "water1",
         "plant"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet": "Old folklore in Kitakami tells of a mischievous child who was reborn as a Pokémon.",
+        "violet": "It prefers waterfronts with plentiful food. It became nocturnal so it wouldn’t have to compete for food with bird Pokémon."
+    },
     "genus": "Jolly Pokémon",
     "generation": "generation-iii",
     "evolution_chain": {

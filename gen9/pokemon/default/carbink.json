@@ -698,7 +698,11 @@
         "fairy",
         "mineral"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet": "It has slept underground for hundreds of millions of years since its birth. It’s occasionally found during the excavation of caves.",
+        "violet": "Born from the high temperatures and pressures deep underground, it defends itself by firing beams from the jewel part of its body.",
+        "legends-za": "Born from the high temperatures and pressures deep underground, it releases energy from the stone in its head."
+    },
     "genus": "Jewel Pokémon",
     "generation": "generation-vi",
     "evolution_chain": {

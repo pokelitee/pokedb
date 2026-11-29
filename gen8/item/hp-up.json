@@ -22,7 +22,9 @@
     "effect": "Used on a party Pokémon : Increases HP effort by 10, but won’t increase it beyond 100. Increases happiness by 5/3/2.",
     "short_effect": "Raises HP effort and happiness.",
     "flavor_text": {
-        "sword-shield": "A nutritious drink for Pokémon. When consumed, it raises the HP base points of a single Pokémon."
+        "sword-shield": "A nutritious drink for Pokémon. When consumed, it raises the HP base points of a single Pokémon.",
+        "brilliant-diamond-shining-pearl": "A nutritious drink for Pokémon. When consumed, it raises the HP base points of a single Pokémon.",
+        "legends-arceus": "A nutritious drink for Pokémon. When consumed, it raises the HP base points of a single Pokémon."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/hp-up.png",
     "unverified_historical_fields": [

@@ -621,7 +621,10 @@
         "water1",
         "ground"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet": "With its flotation sac inflated, it can carry people on its back. It deflates the sac before it dives.",
+        "violet": "It is a common sight around fishing ports. It is known to rescue people and help fishers carry what they caught."
+    },
     "genus": "Sea Weasel Pokémon",
     "generation": "generation-iv",
     "evolution_chain": {

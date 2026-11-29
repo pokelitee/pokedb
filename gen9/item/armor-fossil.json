@@ -18,7 +18,10 @@
     "category": "dex-completion",
     "effect": "Give to a scientist in the Mining Museum in Oreburgh City or the Museum of Science in Pewter City to receive a Shieldon.",
     "short_effect": "Can be revived into a Shieldon.",
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "A fossil from a prehistoric Pokémon that once lived on the land. It looks to be from some kind of protective collar.",
+        "legends-za": "A fossil from a prehistoric Pokémon that once lived on the land. It looks to be from some kind of protective collar."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/armor-fossil.png",
     "unverified_historical_fields": []
 }

@@ -28,7 +28,8 @@
     "effect": "Used in battle : Attempts to catch a wild Pokémon, using a catch rate of 1×. If used in a trainer battle, nothing happens and the ball is lost.",
     "short_effect": "Tries to catch a wild Pokémon.",
     "flavor_text": {
-        "x-y": "A somewhat rare Poké Ball that was made as a commemorative item used to celebrate an event of some sort."
+        "x-y": "A somewhat rare Poké Ball that was made as a commemorative item used to celebrate an event of some sort.",
+        "omega-ruby-alpha-sapphire": "A somewhat rare Poké Ball that was made as a commemorative item used to celebrate an event of some sort."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/premier-ball.png",
     "unverified_historical_fields": [

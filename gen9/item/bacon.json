@@ -16,7 +16,10 @@
     "category": "sandwich-ingredients",
     "effect": null,
     "short_effect": null,
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "This very salty ingredient has been cooked just shy of charred, making it burst with fragrance and tasty flavor.",
+        "legends-za": "This very salty ingredient has been cooked just shy of charred, making it burst with fragrance and tasty flavor."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/bacon.png",
     "unverified_historical_fields": []
 }

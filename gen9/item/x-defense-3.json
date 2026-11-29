@@ -16,7 +16,10 @@
     "category": "miracle-shooter",
     "effect": "Used on a party Pokémon in battle : Raises the target’s Defense by three stages. This item can only be obtained or used via the Wonder Launcher.",
     "short_effect": "Raises Defense by three stages in battle. Wonder Launcher only.",
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "Drastically boosts the Defense stat of a Pokémon in battle. This effect disappears if the Pokémon leaves the battle.",
+        "legends-za": "Drastically boosts the Defense stat of a Pokémon in battle. This effect disappears if the Pokémon leaves the battle."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/x-defense-3.png",
     "unverified_historical_fields": []
 }

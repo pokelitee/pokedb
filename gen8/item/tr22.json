@@ -16,7 +16,9 @@
     "effect": null,
     "short_effect": null,
     "flavor_text": {
-        "sword-shield": "Unsanitary sludge is hurled at the target. This may also poison the target."
+        "sword-shield": "Unsanitary sludge is hurled at the target. This may also poison the target.",
+        "brilliant-diamond-shining-pearl": "Unsanitary sludge is hurled at the target. This may also poison the target.",
+        "legends-arceus": "Unsanitary sludge is hurled at the target. This may also poison the target."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/tr22.png",
     "unverified_historical_fields": [

@@ -549,7 +549,10 @@
         "ground",
         "fairy"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "brilliant-diamond": "It can’t stop itself from chasing moving things, and it runs in circles, chasing its own tail.",
+        "shining-pearl": "It can’t stop itself from chasing moving things, and it runs in circles, chasing its own tail."
+    },
     "genus": "Kitten Pokémon",
     "generation": "generation-iii",
     "evolution_chain": {

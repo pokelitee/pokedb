@@ -15,7 +15,8 @@
     "effect": "Held in battle : When the holder would take super-effective Dark-type damage, it consumes this item to halve the amount of damage taken.",
     "short_effect": "Held: Consumed when struck by a super-effective Dark-type attack to halve the damage.",
     "flavor_text": {
-        "x-y": "If held by a Pokémon, this Berry will lessen the damage taken from one supereffective Dark-type attack."
+        "x-y": "If held by a Pokémon, this Berry will lessen the damage taken from one supereffective Dark-type attack.",
+        "omega-ruby-alpha-sapphire": "If held by a Pokémon, this Berry will lessen the damage taken from one supereffective Dark-type attack."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/colbur-berry.png",
     "unverified_historical_fields": [

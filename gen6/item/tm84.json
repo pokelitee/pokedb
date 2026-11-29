@@ -13,7 +13,8 @@
     "effect": "Teaches Poison Jab to a compatible Pokémon.",
     "short_effect": "Teaches Poison Jab to a compatible Pokémon.",
     "flavor_text": {
-        "x-y": "The target is stabbed with a tentacle or arm steeped in poison. This may also poison the target."
+        "x-y": "The target is stabbed with a tentacle or arm steeped in poison. This may also poison the target.",
+        "omega-ruby-alpha-sapphire": "The target is stabbed with a tentacle or arm steeped in poison. This may also poison the target."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/tm-normal.png",
     "unverified_historical_fields": [

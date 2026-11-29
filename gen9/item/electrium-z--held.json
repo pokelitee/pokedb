@@ -16,7 +16,10 @@
     "category": "z-crystals",
     "effect": "Held: Allows a Pokémon to use the Z-move equivalents of its Electric moves.",
     "short_effect": "Held: Allows a Pokémon to use the Z-move equivalents of its Electric moves.",
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "This is a crystallized form of Z-Power. It upgrades Electric-type moves to Z-Moves.",
+        "legends-za": "This is a crystallized form of Z-Power. It upgrades Electric-type moves to Z-Moves."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/electrium-z--held.png",
     "unverified_historical_fields": []
 }

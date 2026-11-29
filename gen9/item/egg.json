@@ -16,7 +16,10 @@
     "category": "sandwich-ingredients",
     "effect": null,
     "short_effect": null,
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "An ingredient with a touch of saltiness. It’s full of nutrients and can be enjoyed with all sorts of seasonings.",
+        "legends-za": "An ingredient with a touch of saltiness. It’s full of nutrients and can be enjoyed with all sorts of seasonings."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/egg.png",
     "unverified_historical_fields": []
 }

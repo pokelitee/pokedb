@@ -729,7 +729,10 @@
     "egg_groups": [
         "mineral"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet": "An additional program was installed to create a more advanced Pokémon, but it was apparently flawed. Porygon-Z moves oddly as a result.",
+        "violet": "Its programming was modified to enable it to operate in other dimensions. This did not work as planned."
+    },
     "genus": "Virtual Pokémon",
     "generation": "generation-iv",
     "evolution_chain": {

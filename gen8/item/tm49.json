@@ -16,7 +16,9 @@
     "effect": "Teaches Snatch to a compatible Pokémon.",
     "short_effect": "Teaches Echoed Voice to a compatible Pokémon. (Gen IV & III: Snatch Gen II: Fury Cutter Gen I: Tri Attack)",
     "flavor_text": {
-        "sword-shield": "The user traps the target inside a harshly raging sandstorm for four to five turns."
+        "sword-shield": "The user traps the target inside a harshly raging sandstorm for four to five turns.",
+        "brilliant-diamond-shining-pearl": "The user shoots boiling hot water at its target. This may also leave the target with a burn.",
+        "legends-arceus": "The user traps the target inside a harshly raging sandstorm for four to five turns."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/tm-normal.png",
     "unverified_historical_fields": [

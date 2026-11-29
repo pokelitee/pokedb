@@ -1284,7 +1284,11 @@
     "egg_groups": [
         "water1"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet": "The movement of air against the long tongue Greninja keeps wrapped around its neck allows it to sense enemies it can’t see.",
+        "violet": "It makes shuriken out of mucus excreted from its thighs. These shuriken can cut cleanly through steel cables.",
+        "legends-za": "It creates throwing stars out of compressed water. When it spins them and throws them at high speed, these stars can split metal in two."
+    },
     "genus": "Ninja Pokémon",
     "generation": "generation-vi",
     "evolution_chain": {

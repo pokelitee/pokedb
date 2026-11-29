@@ -16,7 +16,9 @@
     "effect": "Used on a party Pokémon : Increases the target’s Special Defense effort by 1.",
     "short_effect": "Increases Special Defense effort by 1.",
     "flavor_text": {
-        "sword-shield": "An item for use on a Pokémon. It slightly increases the Sp. Def base points of a single Pokémon."
+        "sword-shield": "An item for use on a Pokémon. It slightly increases the Sp. Def base points of a single Pokémon.",
+        "brilliant-diamond-shining-pearl": "An item for use on a Pokémon. It slightly increases the Sp. Def base points of a single Pokémon.",
+        "legends-arceus": "An item for use on a Pokémon. It slightly increases the Sp. Def base points of a single Pokémon."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/clever-wing.png",
     "unverified_historical_fields": [

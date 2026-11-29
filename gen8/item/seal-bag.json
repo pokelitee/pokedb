@@ -16,7 +16,9 @@
     "effect": "Unused.",
     "short_effect": "Holds ten Seals for Poké Balls.",
     "flavor_text": {
-        "sword-shield": "A tiny bag that can hold 10 Seals for decorating Poké Balls."
+        "sword-shield": "A tiny bag that can hold 10 Seals for decorating Poké Balls.",
+        "brilliant-diamond-shining-pearl": "A tiny bag that can hold 10 Stickers for decorating Poké Balls.",
+        "legends-arceus": "A tiny bag that can hold 10 Seals for decorating Poké Balls."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/seal-bag.png",
     "unverified_historical_fields": [

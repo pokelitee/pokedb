@@ -13,7 +13,8 @@
     "effect": "Teaches Silver Wind to a compatible Pokémon.",
     "short_effect": "Teaches Acrobatics to a compatible Pokémon. (Gen IV: Silver Wind)",
     "flavor_text": {
-        "x-y": "The user nimbly strikes the target. If the user is not holding an item, this attack inflicts massive damage."
+        "x-y": "The user nimbly strikes the target. If the user is not holding an item, this attack inflicts massive damage.",
+        "omega-ruby-alpha-sapphire": "The user nimbly strikes the target. If the user is not holding an item, this attack inflicts massive damage."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/tm-normal.png",
     "unverified_historical_fields": [

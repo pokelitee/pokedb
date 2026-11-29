@@ -563,7 +563,10 @@
     "egg_groups": [
         "ground"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "brilliant-diamond": "Its tail has a separate small brain. The tail bites to repel any foe trying to sneak up on the Pokémon from behind.",
+        "shining-pearl": "While it sleeps, the head on its tail keeps watch. The tail doesn’t need to sleep."
+    },
     "genus": "Long Neck Pokémon",
     "generation": "generation-ii",
     "evolution_chain": {

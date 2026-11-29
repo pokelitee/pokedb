@@ -308,7 +308,10 @@
     "egg_groups": [
         "no-eggs"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet": "It has no problem drinking dirty water. An organ inside Toxel’s body filters such water into a poisonous liquid that is harmless to Toxel.",
+        "violet": "This selfish, attention-seeking Pokémon stores poison and electricity in two different sacs inside its body."
+    },
     "genus": "Baby Pokémon",
     "generation": "generation-viii",
     "evolution_chain": {

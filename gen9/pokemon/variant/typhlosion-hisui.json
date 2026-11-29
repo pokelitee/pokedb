@@ -1150,7 +1150,10 @@
     "egg_groups": [
         "ground"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet": "It has a secret, devastating move. It rubs its blazing fur to cause huge explosions.",
+        "violet": "If its rage peaks, it becomes so hot that anything that touches it will instantly go up in flames."
+    },
     "genus": "Volcano Pokémon",
     "generation": "generation-ii",
     "evolution_chain": {

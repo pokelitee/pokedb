@@ -536,7 +536,11 @@
         "monster",
         "mineral"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet": "They live in mountainous regions of frigid cold. On rare occasions, they ride on the back of an Avalugg to cross seas and move to new habitats.",
+        "violet": "Bergmite protects itself by coating its body in ice formed by frigid air of −148 degrees Fahrenheit. It fights with Frigibax whenever they meet.",
+        "legends-za": "It blocks opponents’ attacks with the ice that shields its body. If the ice breaks, this Pokémon uses cold air to quickly create new ice."
+    },
     "genus": "Ice Chunk Pokémon",
     "generation": "generation-vi",
     "evolution_chain": {

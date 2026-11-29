@@ -539,7 +539,10 @@
     "egg_groups": [
         "humanshape"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "brilliant-diamond": "Seeing its swinging pendulum can induce sleep in three seconds, even in someone who just woke up.",
+        "shining-pearl": "Seeing its swinging pendulum can induce sleep in three seconds, even in someone who just woke up."
+    },
     "genus": "Hypnosis Pokémon",
     "generation": "generation-i",
     "evolution_chain": {

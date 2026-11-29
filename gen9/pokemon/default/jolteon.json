@@ -1208,7 +1208,11 @@
     "egg_groups": [
         "ground"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet": "It concentrates the weak electric charges emitted by its cells and launches wicked lightning bolts.",
+        "violet": "If agitated, it uses electricity to straighten out its fur and launch it in small bunches.",
+        "legends-za": "It absorbs negative ions from the atmosphere to spit out 10,000 volts of electricity."
+    },
     "genus": "Lightning Pokémon",
     "generation": "generation-i",
     "evolution_chain": {

@@ -13,7 +13,8 @@
     "effect": "Used by trainer outside of battle : Searches for hidden items.",
     "short_effect": "Use to find hidden items on the field. AKA Itemfinder.",
     "flavor_text": {
-        "x-y": "It searches for hidden items in the area and emits different lights and sounds when it detects something."
+        "x-y": "It searches for hidden items in the area and emits different lights and sounds when it detects something.",
+        "omega-ruby-alpha-sapphire": "This high-tech machine shows the location of invisible items. It’s attached to the head when in use."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/dowsing-machine.png",
     "unverified_historical_fields": [

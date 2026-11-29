@@ -12,7 +12,9 @@
     "category": "unused",
     "effect": "Unused. This is Korrina’s Key Stone in X and Y, but it cannot be obtained by the player.",
     "short_effect": "Unused NPC Key Stone.",
-    "flavor_text": {},
+    "flavor_text": {
+        "omega-ruby-alpha-sapphire": "This glove contains an untold power that somehow enables Pokémon carrying Mega Stones to Mega Evolve in battle."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/mega-glove.png",
     "unverified_historical_fields": [
         "fling_power",

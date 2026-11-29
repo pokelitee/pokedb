@@ -765,7 +765,10 @@
         "bug",
         "dragon"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet": "Known as the Desert Spirit, this Pokémon hides in the sandstorms it causes by beating its wings.",
+        "violet": "The sound of its wings flapping resembles singing. Those entranced by this sound get lured into a sandstorm and become Flygon’s prey."
+    },
     "genus": "Mystic Pokémon",
     "generation": "generation-iii",
     "evolution_chain": {

@@ -16,7 +16,10 @@
     "category": "vitamins",
     "effect": null,
     "short_effect": null,
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "A candy that is packed with energy. When given to a Pokémon, it will increase that Pokémon’s Speed stat.",
+        "legends-za": "A candy that is packed with energy. When given to a Pokémon, it will increase that Pokémon’s Speed stat."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/quick-candy.png",
     "unverified_historical_fields": []
 }

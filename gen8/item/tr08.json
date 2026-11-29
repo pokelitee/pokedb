@@ -16,7 +16,9 @@
     "effect": null,
     "short_effect": null,
     "flavor_text": {
-        "sword-shield": "A strong electric blast crashes down on the target. This may also leave the target with paralysis."
+        "sword-shield": "A strong electric blast crashes down on the target. This may also leave the target with paralysis.",
+        "brilliant-diamond-shining-pearl": "A strong electric blast crashes down on the target. This may also leave the target with paralysis.",
+        "legends-arceus": "A strong electric blast crashes down on the target. This may also leave the target with paralysis."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/tr08.png",
     "unverified_historical_fields": [

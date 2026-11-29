@@ -16,7 +16,10 @@
     "category": "picnic",
     "effect": null,
     "short_effect": null,
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "A shard of what appears to be an old blade of some sort. It is held only by Bisharp that head up a group of Pawniard.",
+        "legends-za": "A shard of what appears to be an old blade of some sort. It is held only by Bisharp that head up a group of Pawniard."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/leaders-crest.png",
     "unverified_historical_fields": []
 }

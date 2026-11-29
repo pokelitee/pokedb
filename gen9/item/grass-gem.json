@@ -16,7 +16,10 @@
     "category": "jewels",
     "effect": "Held : When the holder uses a damaging Grass-type move, the move has 1.5× power and this item is consumed.",
     "short_effect": "Held: When the holder uses a damaging Grass-type move, the move has 1.5× power and this item is consumed.",
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "An item to be held by a Pokémon. This gem is imbued with the essence of plants and will boost the power of a Grass-type move—but only once.",
+        "legends-za": "An item to be held by a Pokémon. This gem is imbued with the essence of plants and will boost the power of a Grass-type move—but only once."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/grass-gem.png",
     "unverified_historical_fields": []
 }

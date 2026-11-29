@@ -16,7 +16,9 @@
     "effect": "Teaches Torment to a compatible Pokémon.",
     "short_effect": "Teaches Torment to a compatible Pokémon. (Gen II: ThunderPunch Gen I: Softboiled)",
     "flavor_text": {
-        "sword-shield": "The user assists an ally by boosting the power of that ally’s attack."
+        "sword-shield": "The user assists an ally by boosting the power of that ally’s attack.",
+        "brilliant-diamond-shining-pearl": "The user torments and enrages the target, making it incapable of using the same move twice in a row.",
+        "legends-arceus": "The user assists an ally by boosting the power of that ally’s attack."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/tm-normal.png",
     "unverified_historical_fields": [

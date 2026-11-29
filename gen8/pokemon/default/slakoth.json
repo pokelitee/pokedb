@@ -482,7 +482,10 @@
     "egg_groups": [
         "ground"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "brilliant-diamond": "It spends nearly all its time in a day sprawled out. Just seeing it makes one drowsy.",
+        "shining-pearl": "It spends nearly all its time in a day sprawled out. Just seeing it makes one drowsy."
+    },
     "genus": "Slacker Pokémon",
     "generation": "generation-iii",
     "evolution_chain": {

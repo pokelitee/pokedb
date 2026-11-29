@@ -16,7 +16,10 @@
     "category": "all-machines",
     "effect": null,
     "short_effect": null,
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "The user catches the target off guard and swaps its held item with its own.",
+        "legends-za": "The user catches the target off guard and swaps its held item with its own."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/tr38.png",
     "unverified_historical_fields": []
 }

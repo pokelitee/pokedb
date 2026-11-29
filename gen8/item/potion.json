@@ -22,7 +22,9 @@
     "effect": "Used on a friendly Pokémon : Restores 20 HP.",
     "short_effect": "Restores 20 HP.",
     "flavor_text": {
-        "sword-shield": "A spray-type medicine for treating wounds. It can be used to restore 20 HP to a single Pokémon."
+        "sword-shield": "A spray-type medicine for treating wounds. It can be used to restore 20 HP to a single Pokémon.",
+        "brilliant-diamond-shining-pearl": "A spray-type medicine for treating wounds. It can be used to restore 20 HP to a single Pokémon.",
+        "legends-arceus": "A topical medicine meant to be applied to Pokémon. It can be used to restore 60 HP to a single Pokémon."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/potion.png",
     "unverified_historical_fields": [

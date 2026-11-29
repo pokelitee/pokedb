@@ -13,7 +13,8 @@
     "effect": "Held by Magmar: Evolves the holder into Magmortar when traded.",
     "short_effect": "Traded on a Magmar: Holder evolves into Magmortar.",
     "flavor_text": {
-        "x-y": "A box packed with a tremendous amount of magma energy. It’s loved by a certain Pokémon."
+        "x-y": "A box packed with a tremendous amount of magma energy. It’s loved by a certain Pokémon.",
+        "omega-ruby-alpha-sapphire": "A box packed with a tremendous amount of magma energy. It’s loved by a certain Pokémon."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/magmarizer.png",
     "unverified_historical_fields": [

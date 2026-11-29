@@ -13,7 +13,8 @@
     "effect": null,
     "short_effect": "Allows entry into the Hall of Origin. Unreleased.",
     "flavor_text": {
-        "x-y": "A flute that puts out echoing sounds that do not seem to be of this world. No one knows who made it."
+        "x-y": "A flute that puts out echoing sounds that do not seem to be of this world. No one knows who made it.",
+        "omega-ruby-alpha-sapphire": "A flute that puts out echoing sounds that do not seem to be of this world. No one knows who made it."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/azure-flute.png",
     "unverified_historical_fields": [

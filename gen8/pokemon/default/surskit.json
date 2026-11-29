@@ -405,7 +405,10 @@
         "water1",
         "bug"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "brilliant-diamond": "It appears as if it is skating on water. It draws prey in with a sweet scent released from the tip of its head.",
+        "shining-pearl": "It appears as if it is skating on water. It draws prey in with a sweet scent released from the tip of its head."
+    },
     "genus": "Pond Skater Pokémon",
     "generation": "generation-iii",
     "evolution_chain": {

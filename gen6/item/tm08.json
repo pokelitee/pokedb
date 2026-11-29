@@ -13,7 +13,8 @@
     "effect": "Teaches Bulk Up to a compatible Pokémon.",
     "short_effect": "Teaches Bulk Up to a compatible Pokémon. (Gen II: Rock Smash Gen I: Body Slam)",
     "flavor_text": {
-        "x-y": "The user tenses its muscles to bulk up its body, raising both its Attack and Defense stats."
+        "x-y": "The user tenses its muscles to bulk up its body, raising both its Attack and Defense stats.",
+        "omega-ruby-alpha-sapphire": "The user tenses its muscles to bulk up its body, raising both its Attack and Defense stats."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/tm-normal.png",
     "unverified_historical_fields": [

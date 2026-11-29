@@ -15,7 +15,9 @@
     "category": "evolution",
     "effect": null,
     "short_effect": null,
-    "flavor_text": {},
+    "flavor_text": {
+        "legends-arceus": "A block of muddy material that can be used as fuel for burning when it is dried. It’s loved by a certain Pokémon."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/peat-block.png",
     "unverified_historical_fields": [
         "fling_power",

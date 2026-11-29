@@ -16,7 +16,9 @@
     "effect": "Held by Rhydon: Evolves the holder into Rhyperior when traded.",
     "short_effect": "Traded on a Rhydon: Holder evolves into Rhyperior.",
     "flavor_text": {
-        "sword-shield": "A protective item of some sort. It is extremely stiff and heavy. It’s loved by a certain Pokémon."
+        "sword-shield": "A protective item of some sort. It is extremely stiff and heavy. It’s loved by a certain Pokémon.",
+        "brilliant-diamond-shining-pearl": "A protective item of some sort. It is extremely stiff and heavy. It’s loved by a certain Pokémon.",
+        "legends-arceus": "A protective item of some sort. It is extremely stiff and heavy. It’s loved by a certain Pokémon."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/protector.png",
     "unverified_historical_fields": [

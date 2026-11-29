@@ -516,7 +516,10 @@
         "monster",
         "water1"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "brilliant-diamond": "It has a habit of biting everything with its well-developed jaws. Even its Trainer needs to be careful.",
+        "shining-pearl": "It has a habit of biting everything with its well-developed jaws. Even its Trainer needs to be careful."
+    },
     "genus": "Big Jaw Pokémon",
     "generation": "generation-ii",
     "evolution_chain": {

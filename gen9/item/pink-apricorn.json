@@ -16,7 +16,10 @@
     "category": "apricorn-box",
     "effect": "May be given to Kurt in Azalea Town to produce a Love Ball.",
     "short_effect": "Used to make a Love Ball.",
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "A pink Apricorn. It has a pleasantly sweet scent.",
+        "legends-za": "A pink Apricorn. It has a pleasantly sweet scent."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/pink-apricorn.png",
     "unverified_historical_fields": []
 }

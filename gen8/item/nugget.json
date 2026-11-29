@@ -16,7 +16,9 @@
     "effect": "Vendor trash.",
     "short_effect": "Sell for 5000 Pokédollars, or to Ore Collector for 10000 Pokédollars.",
     "flavor_text": {
-        "sword-shield": "A nugget of the purest gold that gives off a lustrous gleam in direct light. It can be sold at a high price to shops."
+        "sword-shield": "A nugget of the purest gold that gives off a lustrous gleam in direct light. It can be sold at a high price to shops.",
+        "brilliant-diamond-shining-pearl": "A nugget of the purest gold that gives off a lustrous gleam in direct light. It can be sold at a high price to shops.",
+        "legends-arceus": "A nugget of the purest gold that gives off a lustrous gleam in direct light. It can be sold at a high price to the general store."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/nugget.png",
     "unverified_historical_fields": [

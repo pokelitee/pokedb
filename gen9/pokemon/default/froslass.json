@@ -1366,7 +1366,11 @@
         "fairy",
         "mineral"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet": "When it finds humans or Pokémon it likes, it freezes them and takes them to its chilly den, where they become decorations.",
+        "violet": "It freezes prey by blowing its −58 degree Fahrenheit breath. It is said to then secretly display its prey.",
+        "legends-za": "It freezes foes with an icy breath that is nearly −60 degrees Fahrenheit. What seems to be its body is actually hollow."
+    },
     "genus": "Snow Land Pokémon",
     "generation": "generation-iv",
     "evolution_chain": {

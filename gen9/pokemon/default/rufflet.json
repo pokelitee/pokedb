@@ -519,7 +519,10 @@
     "egg_groups": [
         "flying"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet": "They pick fights indiscriminately. They grow stronger and more powerful each time they faint or are injured.",
+        "violet": "With its sharp claws, this Pokémon pierces its prey, and then it pecks at them. Although it also consumes berries, it’s a carnivore at heart."
+    },
     "genus": "Eaglet Pokémon",
     "generation": "generation-v",
     "evolution_chain": {

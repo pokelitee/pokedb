@@ -16,7 +16,10 @@
     "category": "gameplay",
     "effect": null,
     "short_effect": null,
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "Use it by the water to fish up various kinds of Pokémon.",
+        "legends-za": "Use it by the water to fish up various kinds of Pokémon."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/fishing-rod--galar.png",
     "unverified_historical_fields": []
 }

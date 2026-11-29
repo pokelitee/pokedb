@@ -16,7 +16,10 @@
     "category": "all-machines",
     "effect": null,
     "short_effect": null,
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "The user slams a barrage of hard-shelled seeds down on the target from above.",
+        "legends-za": "The user slams a barrage of hard-shelled seeds down on the target from above."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/tr59.png",
     "unverified_historical_fields": []
 }

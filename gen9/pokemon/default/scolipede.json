@@ -863,7 +863,9 @@
     "egg_groups": [
         "bug"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "legends-za": "It clasps its prey with the claws on its neck until they stop moving. Then it finishes them off with deadly venom."
+    },
     "genus": "Megapede Pokémon",
     "generation": "generation-v",
     "evolution_chain": {

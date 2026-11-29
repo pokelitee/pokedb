@@ -405,7 +405,10 @@
     "egg_groups": [
         "no-eggs"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet": "This earnest Pokémon battles all sorts of opponents, searching for the fighting style that suits it best.",
+        "violet": "Its intense desire to become stronger and stronger drives it to recklessly train its body and challenge any opponent it can find to battle."
+    },
     "genus": "Scuffle Pokémon",
     "generation": "generation-ii",
     "evolution_chain": {

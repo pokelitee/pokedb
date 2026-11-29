@@ -16,7 +16,9 @@
     "effect": null,
     "short_effect": "Holds medals recieved in the medal rally.",
     "flavor_text": {
-        "sword-shield": "A box-shaped machine that stores Medals and Medal information."
+        "sword-shield": "A box-shaped machine that stores Medals and Medal information.",
+        "brilliant-diamond-shining-pearl": "A box-shaped machine that stores Medals and Medal information.",
+        "legends-arceus": "A box-shaped machine that stores Medals and Medal information."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/medal-box.png",
     "unverified_historical_fields": [

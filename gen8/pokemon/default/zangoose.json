@@ -634,7 +634,10 @@
     "egg_groups": [
         "ground"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "brilliant-diamond": "It has feuded with Seviper for many generations. Its sharp claws are its greatest weapons.",
+        "shining-pearl": "It has feuded with Seviper for many generations. Its sharp claws are its greatest weapons."
+    },
     "genus": "Cat Ferret Pokémon",
     "generation": "generation-iii",
     "evolution_chain": {

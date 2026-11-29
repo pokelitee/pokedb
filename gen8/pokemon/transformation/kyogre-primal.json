@@ -104,7 +104,10 @@
     "egg_groups": [
         "no-eggs"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "brilliant-diamond": "It is said to have widened the seas by causing downpours. It had been asleep in a marine trench.",
+        "shining-pearl": "It is said to have widened the seas by causing downpours. It had been asleep in a marine trench."
+    },
     "genus": "Sea Basin Pokémon",
     "generation": "generation-iii",
     "evolution_chain": {

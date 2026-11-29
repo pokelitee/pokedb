@@ -511,7 +511,10 @@
         "fairy",
         "humanshape"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet": "Morgrem prefers dirty tactics, like ambushing, because it doesn’t have confidence in its brawn.",
+        "violet": "This Pokémon absorbs negative emotions and turns them into energy. It’s popular with people who tend to think gloomy thoughts."
+    },
     "genus": "Devious Pokémon",
     "generation": "generation-viii",
     "evolution_chain": {

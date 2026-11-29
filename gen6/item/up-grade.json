@@ -13,7 +13,8 @@
     "effect": "Held by Porygon: Evolves the holder into Porygon2 when traded.",
     "short_effect": "Traded on a Porygon: Holder evolves into Porygon2.",
     "flavor_text": {
-        "x-y": "A transparent device somehow filled with all sorts of data. It was produced by Silph Co."
+        "x-y": "A transparent device somehow filled with all sorts of data. It was produced by Silph Co.",
+        "omega-ruby-alpha-sapphire": "A transparent device somehow filled with all sorts of data. It was produced by Silph Co."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/up-grade.png",
     "unverified_historical_fields": [

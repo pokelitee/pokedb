@@ -16,7 +16,9 @@
     "effect": "Holds ingredients during Mallow’s trial.",
     "short_effect": "Holds ingredients during Mallow’s trial.",
     "flavor_text": {
-        "sword-shield": "A bag to carry ingredients gathered during Mallow’s trial in the jungle."
+        "sword-shield": "A bag to carry ingredients gathered during Mallow’s trial in the jungle.",
+        "brilliant-diamond-shining-pearl": "A bag to carry ingredients gathered during Mallow’s trial in the jungle.",
+        "legends-arceus": "A bag to carry ingredients gathered during Mallow’s trial in the jungle."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/forage-bag.png",
     "unverified_historical_fields": [

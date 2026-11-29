@@ -650,7 +650,11 @@
     "egg_groups": [
         "dragon"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet": "The swirly protrusion on its back is filled with all its vital organs, such as its brain and heart.",
+        "violet": "When Sliggoo senses danger, the mucus coating its entire body becomes more concentrated— it’ll dissolve anything.",
+        "legends-za": "Its four horns are a high-performance radar system. It uses them to sense sounds and smells, rather than using ears or a nose."
+    },
     "genus": "Soft Tissue Pokémon",
     "generation": "generation-vi",
     "evolution_chain": {

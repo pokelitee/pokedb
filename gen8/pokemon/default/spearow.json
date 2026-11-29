@@ -404,7 +404,10 @@
     "egg_groups": [
         "flying"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "brilliant-diamond": "It flaps its small wings busily to fly. Using its beak, it searches in grass for prey.",
+        "shining-pearl": "It flaps its small wings busily to fly. Using its beak, it searches in grass for prey."
+    },
     "genus": "Tiny Bird Pokémon",
     "generation": "generation-i",
     "evolution_chain": {

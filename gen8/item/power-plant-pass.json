@@ -16,7 +16,9 @@
     "effect": "Permits entry to the Kalos Power Plant.",
     "short_effect": "Permits entry to the Kalos Power Plant.",
     "flavor_text": {
-        "sword-shield": "This pass serves as an ID card for gaining access to the Power Plant that lies along Route 13."
+        "sword-shield": "This pass serves as an ID card for gaining access to the Power Plant that lies along Route 13.",
+        "brilliant-diamond-shining-pearl": "This pass serves as an ID card for gaining access to the Power Plant that lies along Route 13.",
+        "legends-arceus": "This pass serves as an ID card for gaining access to the Power Plant that lies along Route 13."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/power-plant-pass.png",
     "unverified_historical_fields": [

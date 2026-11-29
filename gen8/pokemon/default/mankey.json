@@ -555,7 +555,10 @@
     "egg_groups": [
         "ground"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "brilliant-diamond": "It lives in treetop colonies. If one member of the group becomes enraged, the whole colony rampages for no reason.",
+        "shining-pearl": "It lives in treetop colonies. If one member of the group becomes enraged, the whole colony rampages for no reason."
+    },
     "genus": "Pig Monkey Pokémon",
     "generation": "generation-i",
     "evolution_chain": {

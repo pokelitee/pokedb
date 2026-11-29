@@ -715,7 +715,11 @@
         "monster",
         "water1"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet": "After birth, its back swells and hardens into a shell. It sprays a potent foam from its mouth.",
+        "violet": "Its shell is soft immediately after it is born. In no time at all, the shell becomes so resilient that a prodding finger will bounce right off it.",
+        "legends-za": "It hides in its shell to protect itself, then strikes back with spouts of water at every opportunity."
+    },
     "genus": "Tiny Turtle Pokémon",
     "generation": "generation-i",
     "evolution_chain": {

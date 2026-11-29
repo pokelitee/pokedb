@@ -105,7 +105,10 @@
     "egg_groups": [
         "no-eggs"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "brilliant-diamond": "It had been asleep in underground magma ever since it fiercely fought Kyogre long ago.",
+        "shining-pearl": "It had been asleep in underground magma ever since it fiercely fought Kyogre long ago."
+    },
     "genus": "Continent Pokémon",
     "generation": "generation-iii",
     "evolution_chain": {

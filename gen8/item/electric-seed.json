@@ -16,7 +16,9 @@
     "effect": "Held: If the holder enters battle during Electric Terrain, or if Electric Terrain is activated while the holder is in battle, this item is consumed and the holder’s Defense raises by one stage.",
     "short_effect": "Held: Consumed on Electric Terrain and raises the holder’s Defense by one stage.",
     "flavor_text": {
-        "sword-shield": "An item to be held by a Pokémon. It boosts Defense on Electric Terrain. It can only be used once."
+        "sword-shield": "An item to be held by a Pokémon. It boosts Defense on Electric Terrain. It can only be used once.",
+        "brilliant-diamond-shining-pearl": "An item to be held by a Pokémon. It boosts Defense on Electric Terrain. It can only be used once.",
+        "legends-arceus": "An item to be held by a Pokémon. It boosts Defense on Electric Terrain. It can only be used once."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/electric-seed.png",
     "unverified_historical_fields": [

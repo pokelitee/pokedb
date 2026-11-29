@@ -22,7 +22,10 @@
     "category": "healing",
     "effect": "Used on a party Pokémon : Restores 50 HP.",
     "short_effect": "Restores 50 HP.",
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "A spray-type medicine for treating wounds. It can be used to restore 60 HP to a Pokémon.",
+        "legends-za": "A spray-type medicine for treating wounds. It can be used to restore 60 HP to a Pokémon."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/super-potion.png",
     "unverified_historical_fields": []
 }

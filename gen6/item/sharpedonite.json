@@ -12,7 +12,9 @@
     "category": "mega-stones",
     "effect": "Held: Allows Sharpedo to Mega Evolve into Mega Sharpedo.",
     "short_effect": "Held: Allows Sharpedo to Mega Evolve into Mega Sharpedo.",
-    "flavor_text": {},
+    "flavor_text": {
+        "omega-ruby-alpha-sapphire": "One of a variety of mysterious Mega Stones. Have Sharpedo hold it, and this stone will enable it to Mega Evolve during battle."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/sharpedonite.png",
     "unverified_historical_fields": [
         "fling_power",

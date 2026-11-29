@@ -16,7 +16,10 @@
     "category": "all-machines",
     "effect": null,
     "short_effect": null,
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "The user rampages and attacks for two to three turns. The user then becomes confused.",
+        "legends-za": "The user rampages and attacks for two to three turns. The user then becomes confused."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/tr24.png",
     "unverified_historical_fields": []
 }

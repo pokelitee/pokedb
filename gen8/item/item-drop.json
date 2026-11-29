@@ -16,7 +16,9 @@
     "effect": "Used on a party Pokémon in battle : Selects another friendly Pokémon at random. If that Pokémon is holding an item, that item is removed for the duration of the battle. This item can only be obtained or used via the Wonder Launcher.",
     "short_effect": "Forces a friendly Pokémon to drop its held item.",
     "flavor_text": {
-        "sword-shield": "When used, it causes an ally Pokémon to drop a held item."
+        "sword-shield": "When used, it causes an ally Pokémon to drop a held item.",
+        "brilliant-diamond-shining-pearl": "When used, it causes an ally Pokémon to drop a held item.",
+        "legends-arceus": "When used, it causes an ally Pokémon to drop a held item."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/item-drop.png",
     "unverified_historical_fields": [

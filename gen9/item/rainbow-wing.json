@@ -16,7 +16,10 @@
     "category": "plot-advancement",
     "effect": "Causes Ho-Oh to appear at the top of Bell Tower.",
     "short_effect": "Summons Ho-Oh at the top of the Bell Tower.",
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "A strange feather that gleams in rainbow colors.",
+        "legends-za": "A strange feather that gleams in rainbow colors."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/rainbow-wing.png",
     "unverified_historical_fields": []
 }

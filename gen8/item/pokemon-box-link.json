@@ -16,7 +16,9 @@
     "effect": null,
     "short_effect": null,
     "flavor_text": {
-        "sword-shield": "A device that allows you to access the Pokémon storage system. There are some places where it won’t work."
+        "sword-shield": "A device that allows you to access the Pokémon storage system. There are some places where it won’t work.",
+        "brilliant-diamond-shining-pearl": "A device that allows you to access the Pokémon storage system. There are some places where it won’t work.",
+        "legends-arceus": "A device that allows you to access the Pokémon storage system. There are some places where it won’t work."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/pokemon-box-link.png",
     "unverified_historical_fields": [

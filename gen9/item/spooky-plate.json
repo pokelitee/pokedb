@@ -20,7 +20,10 @@
     "category": "plates",
     "effect": "Held: Increases the power of the holder’s Ghost moves by 20%. Held by a Multitype Pokémon: Holder’s type becomes Ghost.",
     "short_effect": "Held: Ghost-Type moves from holder do 20% more damage. Changes Arceus’s and Judgment’s type to Ghost.",
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "An item to be held by a Pokémon. This stone tablet is imbued with the essence of ghosts and boosts the power of the holder’s Ghost-type moves.",
+        "legends-za": "An item to be held by a Pokémon. This stone tablet is imbued with the essence of ghosts and boosts the power of the holder’s Ghost-type moves."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/spooky-plate.png",
     "unverified_historical_fields": []
 }

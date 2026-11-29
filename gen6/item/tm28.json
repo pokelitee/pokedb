@@ -13,7 +13,8 @@
     "effect": "Teaches Dig to a compatible Pokémon.",
     "short_effect": "Teaches Dig to a compatible Pokémon.",
     "flavor_text": {
-        "x-y": "The user burrows, then attacks on the next turn. It can also be used to exit dungeons."
+        "x-y": "The user burrows, then attacks on the next turn. It can also be used to exit dungeons.",
+        "omega-ruby-alpha-sapphire": "The user burrows, then attacks on the next turn. It can also be used to exit dungeons."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/tm-normal.png",
     "unverified_historical_fields": [

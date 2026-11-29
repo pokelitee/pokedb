@@ -466,7 +466,10 @@
     "egg_groups": [
         "fairy"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "brilliant-diamond": "It cheers on friends. If its friends are losing, its body lets off more and more sparks.",
+        "shining-pearl": "It cheers on friends. If its friends are losing, its body lets off more and more sparks."
+    },
     "genus": "Cheering Pokémon",
     "generation": "generation-iii",
     "evolution_chain": {

@@ -13,7 +13,8 @@
     "effect": "Teaches Rock Smash to a compatible Pokémon.",
     "short_effect": "Teaches Rock Smash to a compatible Pokémon.",
     "flavor_text": {
-        "x-y": "The user attacks with a punch. This may also lower the target’s Defense stat. This move can also shatter rocks in the field."
+        "x-y": "The user attacks with a punch. This may also lower the target’s Defense stat. This move can also shatter rocks in the field.",
+        "omega-ruby-alpha-sapphire": "An attack whose additional effects depend upon where it was used. Can also be used to make a Secret Base."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/tm-normal.png",
     "unverified_historical_fields": [

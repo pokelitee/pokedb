@@ -16,7 +16,10 @@
     "category": "held-items",
     "effect": "Held : When the holder is hit by a contact move, the attacking Pokémon takes 1/6 its max HP in damage.",
     "short_effect": "Held: When the holder is hit by a contact move, the attacking Pokémon takes 1/6 its max HP in damage.",
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "An item to be held by a Pokémon. If another Pokémon makes direct contact with the holder, that Pokémon will be damaged.",
+        "legends-za": "An item to be held by a Pokémon. This helmet damages any attacker that makes direct contact with the holder."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/rocky-helmet.png",
     "unverified_historical_fields": []
 }

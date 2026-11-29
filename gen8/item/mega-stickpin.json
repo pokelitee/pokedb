@@ -16,7 +16,9 @@
     "effect": "Unused. This is Steven’s Key Stone in Omega Ruby and Alpha Sapphire, but it cannot be obtained by the player.",
     "short_effect": "Unused NPC Key Stone.",
     "flavor_text": {
-        "sword-shield": "This stickpin contains an untold power that somehow enables Pokémon carrying a Mega Stone to Mega Evolve in battle."
+        "sword-shield": "This stickpin contains an untold power that somehow enables Pokémon carrying a Mega Stone to Mega Evolve in battle.",
+        "brilliant-diamond-shining-pearl": "This stickpin contains an untold power that somehow enables Pokémon carrying a Mega Stone to Mega Evolve in battle.",
+        "legends-arceus": "This stickpin contains an untold power that somehow enables Pokémon carrying a Mega Stone to Mega Evolve in battle."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/mega-stickpin.png",
     "unverified_historical_fields": [

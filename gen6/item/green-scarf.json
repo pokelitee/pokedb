@@ -15,7 +15,8 @@
     "effect": "Held: Increases the holder’s Smartness during a Super Contest’s Visual Competition.",
     "short_effect": "Raises the holder’s Smartness while in a contest.",
     "flavor_text": {
-        "x-y": "An item to be held by a Pokémon. During a Contest, it raises the Smart aspect of the Pokémon holding it."
+        "x-y": "An item to be held by a Pokémon. During a Contest, it raises the Smart aspect of the Pokémon holding it.",
+        "omega-ruby-alpha-sapphire": "An item to be held by a Pokémon. During a contest, it raises the Clever aspect of the Pokémon holding it."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/green-scarf.png",
     "unverified_historical_fields": [

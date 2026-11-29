@@ -524,7 +524,10 @@
     "egg_groups": [
         "ground"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet": "Its heartbeat generates electricity. When Blitzle is surprised and its heart rate goes up, the voltage of its electricity also rises.",
+        "violet": "This Pokémon prefers places with lots of lightning strikes. It catches lightning with its mane and stores the electricity within its body."
+    },
     "genus": "Electrified Pokémon",
     "generation": "generation-v",
     "evolution_chain": {

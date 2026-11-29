@@ -22,7 +22,10 @@
     "category": "status-cures",
     "effect": "Used on a party Pokémon : Cures any status ailment. Decreases happiness by 5/5/10.",
     "short_effect": "Cures any status ailment, but lowers happiness.",
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "A very bitter medicinal powder. It can be used to cure any status condition a Pokémon may have.",
+        "legends-za": "A very bitter medicinal powder. It can be used to cure any status condition a Pokémon may have."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/heal-powder.png",
     "unverified_historical_fields": []
 }

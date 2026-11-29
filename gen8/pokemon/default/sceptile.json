@@ -823,7 +823,10 @@
         "monster",
         "dragon"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "brilliant-diamond": "The leaves that grow on its arms can slice down thick trees. It is without peer in jungle combat.",
+        "shining-pearl": "The leaves that grow on its arms can slice down thick trees. It is without peer in jungle combat."
+    },
     "genus": "Forest Pokémon",
     "generation": "generation-iii",
     "evolution_chain": {

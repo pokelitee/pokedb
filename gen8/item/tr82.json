@@ -16,7 +16,9 @@
     "effect": null,
     "short_effect": null,
     "flavor_text": {
-        "sword-shield": "The user attacks the target with stored power. The more the user’s stats are raised, the greater the move’s power."
+        "sword-shield": "The user attacks the target with stored power. The more the user’s stats are raised, the greater the move’s power.",
+        "brilliant-diamond-shining-pearl": "The user attacks the target with stored power. The more the user’s stats are raised, the greater the move’s power.",
+        "legends-arceus": "The user attacks the target with stored power. The more the user’s stats are raised, the greater the move’s power."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/tr82.png",
     "unverified_historical_fields": [

@@ -16,7 +16,9 @@
     "effect": "XXX new effect for roto-hatch",
     "short_effect": "XXX new effect for roto-hatch",
     "flavor_text": {
-        "sword-shield": "One of the Rotom Powers. It helps Eggs hatch faster."
+        "sword-shield": "One of the Rotom Powers. It helps Eggs hatch faster.",
+        "brilliant-diamond-shining-pearl": "One of the Rotom Powers. It helps Eggs hatch faster.",
+        "legends-arceus": "One of the Rotom Powers. It helps Eggs hatch faster."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/roto-hatch.png",
     "unverified_historical_fields": [

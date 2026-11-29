@@ -850,7 +850,10 @@
         "mineral",
         "indeterminate"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet": "The tea that composes Polteageist’s body has a distinct and enjoyable flavor. Drinking too much, however, can be fatal.",
+        "violet": "These Pokémon multiply by creeping into teapots and pouring themselves into leftover tea."
+    },
     "genus": "Black Tea Pokémon",
     "generation": "generation-viii",
     "evolution_chain": {

@@ -18,7 +18,10 @@
     "category": "loot",
     "effect": "Vendor trash.",
     "short_effect": "Sell for 5000 Pokédollars, or to Bone Man for 10000 Pokédollars.",
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "A rare bone that is extremely valuable for the study of Pokémon archeology. It can be sold at a high price to shops.",
+        "legends-za": "A rare bone that is extremely valuable for the study of Pokémon archeology. It can be sold at a high price to shops."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/rare-bone.png",
     "unverified_historical_fields": []
 }

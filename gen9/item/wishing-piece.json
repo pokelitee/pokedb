@@ -16,7 +16,10 @@
     "category": "collectibles",
     "effect": null,
     "short_effect": null,
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "Throw one into a Pokémon Den to attract a wild Dynamax Pokémon.",
+        "legends-za": "Throw one into a Pokémon Den to attract a wild Dynamax Pokémon."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/wishing-piece.png",
     "unverified_historical_fields": []
 }

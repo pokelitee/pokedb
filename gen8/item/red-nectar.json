@@ -16,7 +16,9 @@
     "effect": "Changes Oricorio to Baile Style. Single-use and cannot be used in battle.",
     "short_effect": "Changes Oricorio to Baile Style.",
     "flavor_text": {
-        "sword-shield": "A flower nectar obtained at Ula’ula Meadow. It changes the form of certain species of Pokémon."
+        "sword-shield": "A flower nectar obtained at Ula’ula Meadow. It changes the form of certain species of Pokémon.",
+        "brilliant-diamond-shining-pearl": "A flower nectar obtained at Ula’ula Meadow. It changes the form of certain species of Pokémon.",
+        "legends-arceus": "A flower nectar obtained at Ula’ula Meadow. It changes the form of certain species of Pokémon."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/red-nectar.png",
     "unverified_historical_fields": [

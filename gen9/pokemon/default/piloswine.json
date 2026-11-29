@@ -594,7 +594,10 @@
     "egg_groups": [
         "ground"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet": "Covered by a shaggy coat, it is resistant to the cold. Its tusks of ice thicken when it snows.",
+        "violet": "Because the long hair all over its body obscures its sight, it just keeps charging repeatedly."
+    },
     "genus": "Swine Pokémon",
     "generation": "generation-ii",
     "evolution_chain": {

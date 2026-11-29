@@ -16,7 +16,10 @@
     "category": "all-machines",
     "effect": null,
     "short_effect": null,
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "The user handles a sharp leaf like a sword and attacks by cutting its target. Critical hits land more easily.",
+        "legends-za": "The user handles a sharp leaf like a sword and attacks by cutting its target. Critical hits land more easily."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/tr50.png",
     "unverified_historical_fields": []
 }

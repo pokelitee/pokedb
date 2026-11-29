@@ -22,7 +22,10 @@
     "category": "healing",
     "effect": "Used on a party Pokémon : Restores HP to full and cures any status ailment and confusion.",
     "short_effect": "Restores HP to full and cures any status ailment and confusion.",
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "A medicine that can be used to fully restore the max HP of a Pokémon and cure any status condition it may have.",
+        "legends-za": "A medicine that can be used to fully restore the max HP of a Pokémon and cure any status condition it may have."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/full-restore.png",
     "unverified_historical_fields": []
 }

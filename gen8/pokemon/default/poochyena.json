@@ -464,7 +464,10 @@
     "egg_groups": [
         "ground"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "brilliant-diamond": "A Pokémon with a persistent nature, it chases its chosen prey until the prey becomes exhausted.",
+        "shining-pearl": "A Pokémon with a persistent nature, it chases its chosen prey until the prey becomes exhausted."
+    },
     "genus": "Bite Pokémon",
     "generation": "generation-iii",
     "evolution_chain": {

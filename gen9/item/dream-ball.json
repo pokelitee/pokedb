@@ -16,7 +16,10 @@
     "category": "special-balls",
     "effect": "Can only be used in Entree Forest, to catch Pokémon encountered in the Dream World. Used in battle : Catches a wild Pokémon without fail.",
     "short_effect": "Catches Pokémon found in the Dream World.",
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "A somewhat different Poké Ball that is more effective when catching Pokémon that are asleep.",
+        "legends-za": "A somewhat different Poké Ball that is more effective when catching Pokémon that are drowsy."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/dream-ball.png",
     "unverified_historical_fields": []
 }

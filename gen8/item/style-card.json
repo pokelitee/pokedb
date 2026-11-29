@@ -16,7 +16,9 @@
     "effect": null,
     "short_effect": null,
     "flavor_text": {
-        "sword-shield": "A card that increases the selection in boutiques and hair salons."
+        "sword-shield": "A card that increases the selection in boutiques and hair salons.",
+        "brilliant-diamond-shining-pearl": "A card that increases the selection in boutiques and hair salons.",
+        "legends-arceus": "A card that increases the selection in boutiques and hair salons."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/style-card.png",
     "unverified_historical_fields": [

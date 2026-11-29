@@ -16,7 +16,10 @@
     "category": "held-items",
     "effect": "Held : When the holder takes damage directly from a move and does not faint, it switches out for another random, non-fainted Pokémon in its party. This effect does not activate if another effect prevents the holder from switching out.",
     "short_effect": "Held: When the holder takes damage from a move, the opponent switches out for another random party Pokémon. Consumed after use.",
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "An item to be held by a Pokémon. If the holder is damaged by an attack, the mysterious power of this card can remove the attacker from the battle.",
+        "legends-za": "An item to be held by a Pokémon. If the holder is damaged by an attack, the mysterious power of this card can remove the attacker from the battle."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/red-card.png",
     "unverified_historical_fields": []
 }

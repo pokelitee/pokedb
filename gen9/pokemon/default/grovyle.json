@@ -814,7 +814,10 @@
         "monster",
         "dragon"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet": "Its strongly developed thigh muscles give it astounding agility and jumping performance.",
+        "violet": "Grovyle leaps from branch to branch in large trees, moving with ease. It propels itself with astounding speed and force."
+    },
     "genus": "Wood Gecko Pokémon",
     "generation": "generation-iii",
     "evolution_chain": {

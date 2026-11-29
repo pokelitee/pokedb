@@ -592,7 +592,10 @@
     "egg_groups": [
         "ground"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet": "Komala spends its entire life sleeping. It feeds on leaves that contain a potent poison only Komala can break down.",
+        "violet": "A potent anesthetic can be made by diluting Komala’s drool. This anesthetic was used for surgeries in the past."
+    },
     "genus": "Drowsing Pokémon",
     "generation": "generation-vii",
     "evolution_chain": {

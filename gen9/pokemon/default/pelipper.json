@@ -982,7 +982,10 @@
         "water1",
         "flying"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet": "It is a flying transporter that carries small Pokémon in its beak. It bobs on the waves to rest its wings.",
+        "violet": "It protects its young in its beak. It bobs on waves, resting on them on days when the waters are calm."
+    },
     "genus": "Water Bird Pokémon",
     "generation": "generation-iii",
     "evolution_chain": {

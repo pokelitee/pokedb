@@ -1053,7 +1053,11 @@
         "water1",
         "water3"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet": "Clawitzer can move through the water at a speed of 60 knots by using gas inside its body to expel water from the back of its claw.",
+        "violet": "The cannonballs of seawater that Clawitzer launches from its claw are powerful enough to punch through tanker hulls.",
+        "legends-za": "By expelling water from the nozzle in the back of its claw, it can move at a speed of 60 knots."
+    },
     "genus": "Howitzer Pokémon",
     "generation": "generation-vi",
     "evolution_chain": {

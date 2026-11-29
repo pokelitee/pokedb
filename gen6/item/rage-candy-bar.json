@@ -13,7 +13,8 @@
     "effect": "May be traded for a TM64 in the vertical Underground Path.",
     "short_effect": "HS: Traded for TM64. Gen II & Gen V: Acts as a Potion.",
     "flavor_text": {
-        "x-y": "Mahogany Town’s famous candy. When consumed, it restores 20 HP to an injured Pokémon."
+        "x-y": "Mahogany Town’s famous candy. When consumed, it restores 20 HP to an injured Pokémon.",
+        "omega-ruby-alpha-sapphire": "Mahogany Town’s famous candy. When consumed, it restores 20 HP to an injured Pokémon."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/rage-candy-bar.png",
     "unverified_historical_fields": [

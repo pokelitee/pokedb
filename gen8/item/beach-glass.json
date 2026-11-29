@@ -16,7 +16,9 @@
     "effect": null,
     "short_effect": null,
     "flavor_text": {
-        "sword-shield": "A piece of colored glass. Waves have rounded its edges. It’s slightly rough to the touch."
+        "sword-shield": "A piece of colored glass. Waves have rounded its edges. It’s slightly rough to the touch.",
+        "brilliant-diamond-shining-pearl": "A piece of colored glass. Waves have rounded its edges. It’s slightly rough to the touch.",
+        "legends-arceus": "A piece of colored glass. Waves have rounded its edges. It’s slightly rough to the touch."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/beach-glass.png",
     "unverified_historical_fields": [

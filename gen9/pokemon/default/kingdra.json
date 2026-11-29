@@ -567,7 +567,10 @@
         "water1",
         "dragon"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet": "It sleeps deep on the ocean floor to build its energy. It is said to cause tornadoes as it wakes.",
+        "violet": "This Pokémon is said to sleep at the bottom of the sea—deeper than any other life-form can descend—building its energy."
+    },
     "genus": "Dragon Pokémon",
     "generation": "generation-ii",
     "evolution_chain": {

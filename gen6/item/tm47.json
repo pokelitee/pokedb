@@ -13,7 +13,8 @@
     "effect": "Teaches Steel Wing to a compatible Pokémon.",
     "short_effect": "Teaches Low Sweep to a compatible Pokémon. (Gen IV & III & II: Steel Wing Gen I: Explosion)",
     "flavor_text": {
-        "x-y": "The user makes a swift attack on the target’s legs, which lowers the target’s Speed stat."
+        "x-y": "The user makes a swift attack on the target’s legs, which lowers the target’s Speed stat.",
+        "omega-ruby-alpha-sapphire": "The user makes a swift attack on the target’s legs, which lowers the target’s Speed stat."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/tm-normal.png",
     "unverified_historical_fields": [

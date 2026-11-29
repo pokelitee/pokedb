@@ -12,7 +12,9 @@
     "category": "gameplay",
     "effect": "Allows the player’s Pokémon to Mega Evolve.",
     "short_effect": "Allows the player’s Pokémon to Mega Evolve.",
-    "flavor_text": {},
+    "flavor_text": {
+        "omega-ruby-alpha-sapphire": "This cuff contains an untold power that somehow enables Pokémon carrying a Mega Stone to Mega Evolve in battle."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/mega-bracelet.png",
     "unverified_historical_fields": [
         "fling_power",

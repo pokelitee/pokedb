@@ -585,7 +585,10 @@
     "egg_groups": [
         "ground"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet": "The extension and contraction of its muscles generates electricity. It glows when in trouble.",
+        "violet": "The extension and contraction of its muscles generates electricity. Its fur glows when it’s in trouble."
+    },
     "genus": "Flash Pokémon",
     "generation": "generation-iv",
     "evolution_chain": {

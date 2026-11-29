@@ -16,7 +16,10 @@
     "category": "all-machines",
     "effect": null,
     "short_effect": null,
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "Using its tough and impressive horn, the user rams into the target with no letup.",
+        "legends-za": "Using its tough and impressive horn, the user rams into the target with no letup."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/tr28.png",
     "unverified_historical_fields": []
 }

@@ -16,7 +16,10 @@
     "category": "all-machines",
     "effect": null,
     "short_effect": null,
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "The user hurls an electric orb at the target. The faster the user is than the target, the greater the move’s power.",
+        "legends-za": "The user hurls an electric orb at the target. The faster the user is than the target, the greater the move’s power."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/tr80.png",
     "unverified_historical_fields": []
 }

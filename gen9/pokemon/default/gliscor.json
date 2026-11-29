@@ -1239,7 +1239,10 @@
     "egg_groups": [
         "bug"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet": "If it succeeds in catching even a faint breeze properly, it can circle the globe without flapping once.",
+        "violet": "It flies soundlessly through the sky. It catches prey with its long tail, then lunges at the prey’s vulnerable spots with its fangs."
+    },
     "genus": "Fang Scorpion Pokémon",
     "generation": "generation-iv",
     "evolution_chain": {

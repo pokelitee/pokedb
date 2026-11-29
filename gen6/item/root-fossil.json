@@ -15,7 +15,8 @@
     "effect": "Give to a scientist in the Mining Museum in Oreburgh City or the Museum of Science in Pewter City to receive a Lileep.",
     "short_effect": "Can be revived into a Lileep.",
     "flavor_text": {
-        "x-y": "A fossil from a prehistoric Pokémon that once lived in the sea. It looks as if it could be part of a plant’s root."
+        "x-y": "A fossil from a prehistoric Pokémon that once lived in the sea. It looks as if it could be part of a plant’s root.",
+        "omega-ruby-alpha-sapphire": "A fossil from a prehistoric Pokémon that once lived in the sea. It looks as if it could be part of a plant’s root."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/root-fossil.png",
     "unverified_historical_fields": [

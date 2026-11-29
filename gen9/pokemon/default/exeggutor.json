@@ -653,7 +653,10 @@
     "egg_groups": [
         "plant"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet": "It is called the Walking Jungle. Each of the nuts has a face and a will of its own.",
+        "violet": "It is said that on rare occasions, one of its heads will drop off and continue on as an Exeggcute."
+    },
     "genus": "Coconut Pokémon",
     "generation": "generation-i",
     "evolution_chain": {

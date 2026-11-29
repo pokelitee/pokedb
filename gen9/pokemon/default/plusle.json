@@ -605,7 +605,10 @@
     "egg_groups": [
         "fairy"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet": "It cheers on partners while scattering sparks from its body. It climbs telephone poles to absorb electricity.",
+        "violet": "This Pokémon absorbs electricity from telephone poles. It shorts out the electricity stored inside its body to create noises."
+    },
     "genus": "Cheering Pokémon",
     "generation": "generation-iii",
     "evolution_chain": {

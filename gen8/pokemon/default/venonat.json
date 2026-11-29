@@ -388,7 +388,10 @@
     "egg_groups": [
         "bug"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "brilliant-diamond": "Its big eyes are actually clusters of tiny eyes. At night, its kind is drawn by light.",
+        "shining-pearl": "Its big eyes are actually clusters of tiny eyes. At night, its kind is drawn by light."
+    },
     "genus": "Insect Pokémon",
     "generation": "generation-i",
     "evolution_chain": {

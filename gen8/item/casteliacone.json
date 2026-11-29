@@ -16,7 +16,9 @@
     "effect": "Used on a party Pokémon : Cures any status ailment and confusion.",
     "short_effect": "Cures any status ailment and confusion.",
     "flavor_text": {
-        "sword-shield": "Castelia City’s specialty, soft-serve ice cream. It can be used once to heal all the status conditions of a Pokémon."
+        "sword-shield": "Castelia City’s specialty, soft-serve ice cream. It can be used once to heal all the status conditions of a Pokémon.",
+        "brilliant-diamond-shining-pearl": "Castelia City’s specialty, soft-serve ice cream. It can be used once to heal all the status conditions of a Pokémon.",
+        "legends-arceus": "Castelia City’s specialty, soft-serve ice cream. It can be used once to heal all the status conditions of a Pokémon."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/casteliacone.png",
     "unverified_historical_fields": [

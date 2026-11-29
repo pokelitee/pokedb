@@ -16,7 +16,9 @@
     "effect": null,
     "short_effect": null,
     "flavor_text": {
-        "sword-shield": "Everything you need to set up a tent and get cooking in a Wild Area or at a camping spot."
+        "sword-shield": "Everything you need to set up a tent and get cooking in a Wild Area or at a camping spot.",
+        "brilliant-diamond-shining-pearl": "Everything you need to set up a tent and get cooking in a Wild Area or at a camping spot.",
+        "legends-arceus": "Everything you need to set up a tent and get cooking in a Wild Area or at a camping spot."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/camping-gear.png",
     "unverified_historical_fields": [

@@ -122,7 +122,10 @@
     "egg_groups": [
         "bug"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "brilliant-diamond": "While awaiting evolution, it hides from predators under leaves and in nooks of branches.",
+        "shining-pearl": "While awaiting evolution, it hides from predators under leaves and in nooks of branches."
+    },
     "genus": "Cocoon Pokémon",
     "generation": "generation-i",
     "evolution_chain": {

@@ -16,7 +16,9 @@
     "effect": "Records the number of times the trainer has come in last across all Pokéathlon events.",
     "short_effect": "Records the number of times the trainer has come in last across all Pokéathlon events.",
     "flavor_text": {
-        "sword-shield": "It holds Pokéathlon records. It is a card that shows how many times you have lost a Pokéathlon event."
+        "sword-shield": "It holds Pokéathlon records. It is a card that shows how many times you have lost a Pokéathlon event.",
+        "brilliant-diamond-shining-pearl": "It holds Pokéathlon records. It is a card that shows how many times you have lost a Pokéathlon event.",
+        "legends-arceus": "It holds Pokéathlon records. It is a card that shows how many times you have lost a Pokéathlon event."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/data-card.png",
     "unverified_historical_fields": [

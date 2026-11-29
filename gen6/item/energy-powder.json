@@ -19,7 +19,8 @@
     "effect": "Used on a party Pokémon : Restores 50 HP. Decreases happiness by 5/5/10.",
     "short_effect": "Restores 50 HP, but lowers happiness.",
     "flavor_text": {
-        "x-y": "A bitter medicine powder. When consumed, it restores 50 HP to an injured Pokémon."
+        "x-y": "A bitter medicine powder. When consumed, it restores 50 HP to an injured Pokémon.",
+        "omega-ruby-alpha-sapphire": "A bitter medicine powder. When consumed, it restores 50 HP to an injured Pokémon."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/energy-powder.png",
     "unverified_historical_fields": [

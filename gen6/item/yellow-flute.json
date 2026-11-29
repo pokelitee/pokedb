@@ -18,7 +18,8 @@
     "effect": "Used on a party Pokémon in battle : Cures confusion.",
     "short_effect": "Cures confusion.",
     "flavor_text": {
-        "x-y": "A lovely toy flute to admire. It’s made from yellow glass."
+        "x-y": "A lovely toy flute to admire. It’s made from yellow glass.",
+        "omega-ruby-alpha-sapphire": "A flute made from yellow glass that snaps Pokémon out of confusion."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/yellow-flute.png",
     "unverified_historical_fields": [

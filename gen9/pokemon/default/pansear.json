@@ -461,7 +461,9 @@
     "egg_groups": [
         "ground"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "legends-za": "Very intelligent, it roasts berries before eating them. It likes to help people."
+    },
     "genus": "High Temp Pokémon",
     "generation": "generation-v",
     "evolution_chain": {

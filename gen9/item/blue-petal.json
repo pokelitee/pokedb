@@ -16,7 +16,10 @@
     "category": "unused",
     "effect": "XXX new effect for blue-petal",
     "short_effect": "XXX new effect for blue-petal",
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "A pressed flower petal you receive from Lana during Mina’s trial. The goal is to collect seven different kinds of petals.",
+        "legends-za": "A pressed flower petal you receive from Lana during Mina’s trial. The goal is to collect seven different kinds of petals."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/blue-petal.png",
     "unverified_historical_fields": []
 }

@@ -16,7 +16,9 @@
     "effect": "Teaches Iron Tail to a compatible Pokémon.",
     "short_effect": "Teaches Smack Down to a compatible Pokémon. (Gen IV & III & II: Iron Tail Gen I: Dragon Rage)",
     "flavor_text": {
-        "sword-shield": "The user attacks and steals the target’s held item simultaneously. The user can’t steal anything if it already holds an item."
+        "sword-shield": "The user attacks and steals the target’s held item simultaneously. The user can’t steal anything if it already holds an item.",
+        "brilliant-diamond-shining-pearl": "The target is slammed with a steel-hard tail. This may also lower the target’s Defense stat.",
+        "legends-arceus": "The user attacks and steals the target’s held item simultaneously. The user can’t steal anything if it already holds an item."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/tm-normal.png",
     "unverified_historical_fields": [

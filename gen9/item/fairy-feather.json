@@ -16,7 +16,10 @@
     "category": "held-items",
     "effect": null,
     "short_effect": null,
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "An item to be held by a Pokémon. This feather, which gleams faintly when hit by light, boosts the power of the holder’s Fairy-type moves.",
+        "legends-za": "An item to be held by a Pokémon. This feather, which gleams faintly when hit by light, boosts the power of the holder’s Fairy-type moves."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/fairy-feather.png",
     "unverified_historical_fields": []
 }

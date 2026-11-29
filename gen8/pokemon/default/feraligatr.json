@@ -548,7 +548,10 @@
         "monster",
         "water1"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "brilliant-diamond": "It usually moves slowly, but it goes at blinding speed when it attacks and bites prey.",
+        "shining-pearl": "It usually moves slowly, but it goes at blinding speed when it attacks and bites prey."
+    },
     "genus": "Big Jaw Pokémon",
     "generation": "generation-ii",
     "evolution_chain": {

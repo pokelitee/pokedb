@@ -727,7 +727,11 @@
         "water1",
         "ground"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet": "It carries food all day long. There are tales about lost people who were saved by the food it had.",
+        "violet": "It always carries its food with it, wherever it goes. If attacked, it throws its food at the opponent.",
+        "legends-za": "It carries food rolled up in its tail. It has a habit of sharing food with people lost in the mountains."
+    },
     "genus": "Delivery Pokémon",
     "generation": "generation-ii",
     "evolution_chain": {

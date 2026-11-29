@@ -15,7 +15,9 @@
     "category": "gameplay",
     "effect": null,
     "short_effect": null,
-    "flavor_text": {},
+    "flavor_text": {
+        "legends-arceus": "When used on Dialga, this large, glowing gem wells with power and allows the Pokémon to change form."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/adamant-crystal.png",
     "unverified_historical_fields": [
         "fling_power",

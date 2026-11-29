@@ -16,7 +16,9 @@
     "effect": "May be traded to Captain Stern for a Deep Sea Tooth or a Deep Sea Scale.",
     "short_effect": "Trade to Captain Stern for a DeepSeaTooth or DeepSeaScale.",
     "flavor_text": {
-        "sword-shield": "A device found inside Sea Mauville."
+        "sword-shield": "A device found inside Sea Mauville.",
+        "brilliant-diamond-shining-pearl": "A device found inside Sea Mauville.",
+        "legends-arceus": "A device found inside Sea Mauville."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/scanner.png",
     "unverified_historical_fields": [

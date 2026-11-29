@@ -18,7 +18,10 @@
     "category": "species-specific",
     "effect": "Held by Farfetch’d: Raises the holder’s critical hit counter by 2.",
     "short_effect": "Raises Farfetch’d’s critical hit ratio by two stages.",
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "An item to be held by Farfetch’d. This very long and stiff stalk of leek boosts the critical-hit ratio of Farfetch’d’s moves.",
+        "legends-za": "An item to be held by Farfetch’d or Sirfetch’d. This very long and stiff stalk of leek boosts the critical-hit ratio of their moves."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/stick.png",
     "unverified_historical_fields": []
 }

@@ -19,7 +19,10 @@
     "category": "held-items",
     "effect": "Held: Heals the holder by 1/8 of any damage it inflicts.",
     "short_effect": "Held: Holder receives 1/8 of the damage it deals when attacking.",
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "An item to be held by a Pokémon. The holder restores a little HP to itself every time it inflicts damage with an attack.",
+        "legends-za": "An item to be held by a Pokémon. The holder restores a little HP to itself every time it inflicts damage with an attack."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/shell-bell.png",
     "unverified_historical_fields": []
 }

@@ -537,7 +537,10 @@
     "egg_groups": [
         "dragon"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet": "It can’t see, so its first approach to examining things is to bite them. You will be covered in wounds until a Deino warms up to you.",
+        "violet": "It nests deep inside a cave. Food there is scarce, so Deino will sink its teeth into anything that moves and attempt to eat it."
+    },
     "genus": "Irate Pokémon",
     "generation": "generation-v",
     "evolution_chain": {

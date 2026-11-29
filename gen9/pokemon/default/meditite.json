@@ -835,7 +835,11 @@
     "egg_groups": [
         "humanshape"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet": "It never skips its daily yoga training. It heightens its inner strength through meditation.",
+        "violet": "It meditates to heighten its inner energy and to float in the air. It eats one berry a day.",
+        "legends-za": "It meditates in order to build up its mental energy. It eats just one berry a day."
+    },
     "genus": "Meditate Pokémon",
     "generation": "generation-iii",
     "evolution_chain": {

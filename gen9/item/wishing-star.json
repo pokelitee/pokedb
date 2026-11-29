@@ -16,7 +16,10 @@
     "category": "plot-advancement",
     "effect": null,
     "short_effect": null,
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "A stone found in the Galar region with a mysterious power. It’s said that your dreams come true if you find one.",
+        "legends-za": "A stone found in the Galar region with a mysterious power. It’s said that your dreams come true if you find one."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/wishing-star.png",
     "unverified_historical_fields": []
 }

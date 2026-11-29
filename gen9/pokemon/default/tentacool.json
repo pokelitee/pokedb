@@ -602,7 +602,10 @@
     "egg_groups": [
         "water3"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet": "When the tide goes out, dehydrated Tentacool can be found left behind on the shore.",
+        "violet": "Its eyes are as transparent as crystals. From them, it shoots mysterious beams of light."
+    },
     "genus": "Jellyfish Pokémon",
     "generation": "generation-i",
     "evolution_chain": {

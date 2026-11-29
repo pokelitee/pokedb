@@ -16,7 +16,9 @@
     "effect": "Held: Allows Abomasnow to Mega Evolve into Mega Abomasnow.",
     "short_effect": "Held: Allows Abomasnow to Mega Evolve into Mega Abomasnow.",
     "flavor_text": {
-        "sword-shield": "One of a variety of mysterious Mega Stones. Have Abomasnow hold it, and this stone will enable it to Mega Evolve during battle."
+        "sword-shield": "One of a variety of mysterious Mega Stones. Have Abomasnow hold it, and this stone will enable it to Mega Evolve during battle.",
+        "brilliant-diamond-shining-pearl": "One of a variety of mysterious Mega Stones. Have Abomasnow hold it, and this stone will enable it to Mega Evolve during battle.",
+        "legends-arceus": "One of a variety of mysterious Mega Stones. Have Abomasnow hold it, and this stone will enable it to Mega Evolve during battle."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/abomasite.png",
     "unverified_historical_fields": [

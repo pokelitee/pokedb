@@ -16,7 +16,10 @@
     "category": "data-cards",
     "effect": "Records the number of times the trainer’s Pokémon have defeated themselves in the Pokéathlon.",
     "short_effect": "Records the number of times the trainer’s Pokémon have defeated themselves in the Pokéathlon.",
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "It holds Pokéathlon records. It is a card that shows how many times your Pokémon impeded themselves.",
+        "legends-za": "It holds Pokéathlon records. It is a card that shows how many times your Pokémon impeded themselves."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/data-card.png",
     "unverified_historical_fields": []
 }

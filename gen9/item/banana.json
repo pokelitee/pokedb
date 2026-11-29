@@ -16,7 +16,10 @@
     "category": "sandwich-ingredients",
     "effect": null,
     "short_effect": null,
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "A very sweet ingredient. This go-to fruit is sweet and rich, and it’s beloved by many Pokémon.",
+        "legends-za": "A very sweet ingredient. This go-to fruit is sweet and rich, and it’s beloved by many Pokémon."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/banana.png",
     "unverified_historical_fields": []
 }

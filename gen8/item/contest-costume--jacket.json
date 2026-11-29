@@ -16,7 +16,9 @@
     "effect": "Worn during Pokémon Contests.",
     "short_effect": "Worn during Pokémon Contests.",
     "flavor_text": {
-        "sword-shield": "A very cool suit to be worn during the Contest Spectacular."
+        "sword-shield": "A very cool suit to be worn during the Contest Spectacular.",
+        "brilliant-diamond-shining-pearl": "A very cool suit to be worn during the Contest Spectacular.",
+        "legends-arceus": "A very cool suit to be worn during the Contest Spectacular."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/contest-costume--jacket.png",
     "unverified_historical_fields": [

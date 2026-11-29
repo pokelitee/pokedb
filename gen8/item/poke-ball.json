@@ -21,7 +21,9 @@
     "effect": "Used in battle : Attempts to catch a wild Pokémon, using a catch rate of 1×. If used in a trainer battle, nothing happens and the ball is lost.",
     "short_effect": "Tries to catch a wild Pokémon.",
     "flavor_text": {
-        "sword-shield": "A device for catching wild Pokémon. It’s thrown like a ball at a Pokémon, comfortably encapsulating its target."
+        "sword-shield": "A device for catching wild Pokémon. It’s thrown like a ball at a Pokémon, comfortably encapsulating its target.",
+        "brilliant-diamond-shining-pearl": "A device for catching wild Pokémon. It’s thrown like a ball at a Pokémon, comfortably encapsulating its target.",
+        "legends-arceus": "A device for catching wild Pokémon. It’s thrown like a ball at a Pokémon, comfortably encapsulating its target."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/poke-ball.png",
     "unverified_historical_fields": [

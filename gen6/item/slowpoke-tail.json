@@ -13,7 +13,8 @@
     "effect": "Does nothing.",
     "short_effect": "A tasty tail that sells for a high price.",
     "flavor_text": {
-        "x-y": "A very tasty tail of something. It can be sold at a high price to shops."
+        "x-y": "A very tasty tail of something. It can be sold at a high price to shops.",
+        "omega-ruby-alpha-sapphire": "A very tasty tail of something. It can be sold at a high price to shops."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/slowpoke-tail.png",
     "unverified_historical_fields": [

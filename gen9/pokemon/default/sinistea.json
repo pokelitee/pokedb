@@ -472,7 +472,10 @@
         "mineral",
         "indeterminate"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet": "The soul of someone who died alone possessed some leftover tea. This Pokémon appears in hotels and houses.",
+        "violet": "Sinistea gets into your body when you drink it, and then it steals your vitality from within. It also tastes awful."
+    },
     "genus": "Black Tea Pokémon",
     "generation": "generation-viii",
     "evolution_chain": {

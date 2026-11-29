@@ -189,7 +189,9 @@
     "egg_groups": [
         "bug"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "legends-za": "Often found in forests and grasslands. It has a sharp, toxic barb of around two inches on top of its head."
+    },
     "genus": "Hairy Bug Pokémon",
     "generation": "generation-i",
     "evolution_chain": {

@@ -16,7 +16,10 @@
     "category": "sandwich-ingredients",
     "effect": null,
     "short_effect": null,
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "An ingredient with a touch of sweetness. It’s unclear how well this cooked rice will serve as a sandwich filling.",
+        "legends-za": "An ingredient with a touch of sweetness. It’s unclear how well this cooked rice will serve as a sandwich filling."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/rice.png",
     "unverified_historical_fields": []
 }

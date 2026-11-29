@@ -13,7 +13,8 @@
     "effect": "Records the total time spent in the Pokéathlon.",
     "short_effect": "Records the total time spent in the Pokéathlon.",
     "flavor_text": {
-        "x-y": "It holds Pokéathlon records. It is a card that shows how much time you spent participating in the Pokéathlon."
+        "x-y": "It holds Pokéathlon records. It is a card that shows how much time you spent participating in the Pokéathlon.",
+        "omega-ruby-alpha-sapphire": "It holds Pokéathlon records. It is a card that shows how much time you spent participating in the Pokéathlon."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/data-card.png",
     "unverified_historical_fields": [

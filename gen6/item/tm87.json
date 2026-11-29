@@ -13,7 +13,8 @@
     "effect": "Teaches Swagger to a compatible Pokémon.",
     "short_effect": "Teaches Swagger to a compatible Pokémon.",
     "flavor_text": {
-        "x-y": "The user enrages and confuses the target. However, this also sharply raises the target’s Attack stat."
+        "x-y": "The user enrages and confuses the target. However, this also sharply raises the target’s Attack stat.",
+        "omega-ruby-alpha-sapphire": "The user enrages and confuses the target. However, this also sharply raises the target’s Attack stat."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/tm-normal.png",
     "unverified_historical_fields": [

@@ -959,7 +959,10 @@
     "egg_groups": [
         "ground"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet": "It can perform odd dance steps to influence foes. Its style of dancing became hugely popular overseas.",
+        "violet": "It uses black pearls to amplify its psychic power. It does a strange dance to control foes’ minds."
+    },
     "genus": "Manipulate Pokémon",
     "generation": "generation-iii",
     "evolution_chain": {

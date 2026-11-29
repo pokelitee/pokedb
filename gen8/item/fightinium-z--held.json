@@ -16,7 +16,9 @@
     "effect": "Held: Allows a Pokémon to use the Z-move equivalents of its Fighting moves.",
     "short_effect": "Held: Allows a Pokémon to use the Z-move equivalents of its Fighting moves.",
     "flavor_text": {
-        "sword-shield": "This is a crystallized form of Z-Power. It upgrades Fighting-type moves to Z-Moves."
+        "sword-shield": "This is a crystallized form of Z-Power. It upgrades Fighting-type moves to Z-Moves.",
+        "brilliant-diamond-shining-pearl": "This is a crystallized form of Z-Power. It upgrades Fighting-type moves to Z-Moves.",
+        "legends-arceus": "This is a crystallized form of Z-Power. It upgrades Fighting-type moves to Z-Moves."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/fightinium-z--held.png",
     "unverified_historical_fields": [

@@ -16,7 +16,9 @@
     "effect": "Teaches Rest to a compatible Pokémon.",
     "short_effect": "Teaches Rest to a compatible Pokémon.",
     "flavor_text": {
-        "sword-shield": "If opposing Pokémon know any move also known by the user, they are prevented from using it."
+        "sword-shield": "If opposing Pokémon know any move also known by the user, they are prevented from using it.",
+        "brilliant-diamond-shining-pearl": "The user goes to sleep for two turns. This fully restores the user’s HP and heals any status conditions.",
+        "legends-arceus": "If opposing Pokémon know any move also known by the user, they are prevented from using it."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/tm-normal.png",
     "unverified_historical_fields": [

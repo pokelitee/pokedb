@@ -16,7 +16,10 @@
     "category": "sandwich-ingredients",
     "effect": null,
     "short_effect": null,
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "A very sweet condiment. People in Paldea seem to favor the sweet varieties over the unsweetened.",
+        "legends-za": "A very sweet condiment. People in Paldea seem to favor the sweet varieties over the unsweetened."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/peanut-butter.png",
     "unverified_historical_fields": []
 }

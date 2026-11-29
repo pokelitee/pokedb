@@ -16,7 +16,10 @@
     "category": "held-items",
     "effect": "Held: Prevents damage from powder moves and the damage from Hail and Sandstorm.",
     "short_effect": "Held: Prevents damage from powder moves and the damage from Hail and Sandstorm.",
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "An item to be held by a Pokémon. These goggles protect the holder from both sandstorm damage and the effects of powders and spores.",
+        "legends-za": "An item to be held by a Pokémon. These goggles protect the holder from both sandstorm damage and the effects of powders and spores."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/safety-goggles.png",
     "unverified_historical_fields": []
 }

@@ -16,7 +16,9 @@
     "effect": "Held: Changes Silvally to its Ground form. Changes Multi-Attack’s type to Ground.",
     "short_effect": "Held: Changes Silvally to its Ground form. Changes Multi-Attack’s type to Ground.",
     "flavor_text": {
-        "sword-shield": "A memory disc that contains Ground-type data. It changes the type of the holder if held by a certain species of Pokémon."
+        "sword-shield": "A memory disc that contains Ground-type data. It changes the type of the holder if held by a certain species of Pokémon.",
+        "brilliant-diamond-shining-pearl": "A memory disc that contains Ground-type data. It changes the type of the holder if held by a certain species of Pokémon.",
+        "legends-arceus": "A memory disc that contains Ground-type data. It changes the type of the holder if held by a certain species of Pokémon."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/ground-memory.png",
     "unverified_historical_fields": [

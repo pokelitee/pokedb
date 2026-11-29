@@ -13,7 +13,8 @@
     "effect": "Causes soil to dry out in 4 hours.",
     "short_effect": "Causes soil to dry out in 4 hours.",
     "flavor_text": {
-        "x-y": "Mulch to be used in a Berry field. It increases the Berry harvest that can be grown by diligent watering."
+        "x-y": "Mulch to be used in a Berry field. It increases the Berry harvest that can be grown by diligent watering.",
+        "omega-ruby-alpha-sapphire": "A fertilizer for growing Berries. However, it appears to be unsuitable for the soil in the Hoenn region and has no effect."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/boost-mulch.png",
     "unverified_historical_fields": [

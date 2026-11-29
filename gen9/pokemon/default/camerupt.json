@@ -1246,7 +1246,11 @@
     "egg_groups": [
         "ground"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet": "It lives in the crater of a volcano. It is well known that the humps on its back erupt every 10 years.",
+        "violet": "If angered, the humps on its back erupt in a shower of molten lava. It lives in the craters of volcanoes.",
+        "legends-za": "The volcanoes on its back have a major eruption every 10 years—or whenever it becomes really angry."
+    },
     "genus": "Eruption Pokémon",
     "generation": "generation-iii",
     "evolution_chain": {

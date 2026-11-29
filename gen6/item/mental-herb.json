@@ -16,7 +16,8 @@
     "effect": "Held in battle : When the holder is attracted, it consumes this item to cure the attraction.",
     "short_effect": "Held: Consumed to cure infatuation. Gen V: Also removes Taunt, Encore, Torment, Disable, and Cursed Body.",
     "flavor_text": {
-        "x-y": "An item to be held by a Pokémon. It snaps the holder out of infatuation. It can be used only once."
+        "x-y": "An item to be held by a Pokémon. It snaps the holder out of infatuation. It can be used only once.",
+        "omega-ruby-alpha-sapphire": "An item to be held by a Pokémon. The holder shakes off move-binding effects to move freely. It can be used only once."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/mental-herb.png",
     "unverified_historical_fields": [

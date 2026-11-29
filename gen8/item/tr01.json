@@ -16,7 +16,9 @@
     "effect": null,
     "short_effect": null,
     "flavor_text": {
-        "sword-shield": "The user drops onto the target with its full body weight. This may also leave the target with paralysis."
+        "sword-shield": "The user drops onto the target with its full body weight. This may also leave the target with paralysis.",
+        "brilliant-diamond-shining-pearl": "The user drops onto the target with its full body weight. This may also leave the target with paralysis.",
+        "legends-arceus": "The user drops onto the target with its full body weight. This may also leave the target with paralysis."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/tr01.png",
     "unverified_historical_fields": [

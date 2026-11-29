@@ -16,7 +16,10 @@
     "category": "all-machines",
     "effect": null,
     "short_effect": null,
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "Two turns after this move is used, a hunk of psychic energy attacks the target.",
+        "legends-za": "Two turns after this move is used, a hunk of psychic energy attacks the target."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/tr34.png",
     "unverified_historical_fields": []
 }

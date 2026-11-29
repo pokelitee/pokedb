@@ -828,7 +828,11 @@
     "egg_groups": [
         "ground"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet": "The females of a pride work together to bring down prey. It’s thanks to them that their pride doesn’t starve.",
+        "violet": "The mane of a male Pyroar heats up to over 3,600 degrees Fahrenheit during battle. Merely approaching it will cause severe burns.",
+        "legends-za": "The male with the largest mane of fire is the leader of the pride."
+    },
     "genus": "Royal Pokémon",
     "generation": "generation-vi",
     "evolution_chain": {

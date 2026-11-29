@@ -16,7 +16,9 @@
     "effect": "Contains four portable pots of soil suitable for growing berries.",
     "short_effect": "Allows portable berry growing.",
     "flavor_text": {
-        "sword-shield": "Handy containers for cultivating Berries wherever you go."
+        "sword-shield": "Handy containers for cultivating Berries wherever you go.",
+        "brilliant-diamond-shining-pearl": "Handy containers for cultivating Berries wherever you go.",
+        "legends-arceus": "Handy containers for cultivating Berries wherever you go."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/berry-pots.png",
     "unverified_historical_fields": [

@@ -16,7 +16,9 @@
     "effect": null,
     "short_effect": null,
     "flavor_text": {
-        "sword-shield": "Mushrooms that have the power of changing Dynamax forms. They boost all stats of a Pokémon during battle."
+        "sword-shield": "Mushrooms that have the power of changing Dynamax forms. They boost all stats of a Pokémon during battle.",
+        "brilliant-diamond-shining-pearl": "Mushrooms that have the power of changing Dynamax forms. They boost all stats of a Pokémon during battle.",
+        "legends-arceus": "Mushrooms that have the power of changing Dynamax forms. They boost all stats of a Pokémon during battle."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/max-mushrooms.png",
     "unverified_historical_fields": [

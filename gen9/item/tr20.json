@@ -16,7 +16,10 @@
     "category": "all-machines",
     "effect": null,
     "short_effect": null,
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "The user creates a substitute for itself using some of its own HP. The substitute serves as the user’s decoy.",
+        "legends-za": "The user creates a substitute for itself using some of its own HP. The substitute serves as the user’s decoy."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/tr20.png",
     "unverified_historical_fields": []
 }

@@ -13,7 +13,8 @@
     "effect": "Teaches Rock Slide to a compatible Pokémon.",
     "short_effect": "Teaches Rock Slide to a compatible Pokémon.",
     "flavor_text": {
-        "x-y": "Large boulders are hurled at the opposing Pokémon to inflict damage. This may also make the opposing Pokémon flinch."
+        "x-y": "Large boulders are hurled at the opposing Pokémon to inflict damage. This may also make the opposing Pokémon flinch.",
+        "omega-ruby-alpha-sapphire": "Large boulders are hurled at the opposing Pokémon to inflict damage. This may also make the opposing Pokémon flinch."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/tm-normal.png",
     "unverified_historical_fields": [

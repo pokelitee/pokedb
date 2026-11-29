@@ -13,7 +13,8 @@
     "effect": "Used on a patch of soil : Plant’s growth stages will each last 25% less time. Dries soil out more quickly.",
     "short_effect": "Growing time of berries is reduced, but the soil dries out faster.",
     "flavor_text": {
-        "x-y": "A fertilizer to be spread on soft soil in regions where Berries are grown."
+        "x-y": "A fertilizer to be spread on soft soil in regions where Berries are grown.",
+        "omega-ruby-alpha-sapphire": "A fertilizer for growing Berries. However, it appears to be unsuitable for the soil in the Hoenn region and has no effect."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/growth-mulch.png",
     "unverified_historical_fields": [

@@ -551,7 +551,10 @@
     "egg_groups": [
         "humanshape"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "brilliant-diamond": "It meditates in order to build up its mental energy. It’s said to eat just one Berry a day.",
+        "shining-pearl": "It never misses its daily yoga workouts, and it heightens its spiritual power through meditation."
+    },
     "genus": "Meditate Pokémon",
     "generation": "generation-iii",
     "evolution_chain": {

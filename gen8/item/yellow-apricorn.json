@@ -16,7 +16,9 @@
     "effect": "May be given to Kurt in Azalea Town to produce a Moon Ball.",
     "short_effect": "Used to make a Moon Ball.",
     "flavor_text": {
-        "sword-shield": "A yellow Apricorn. It has an invigorating scent."
+        "sword-shield": "A yellow Apricorn. It has an invigorating scent.",
+        "brilliant-diamond-shining-pearl": "A yellow Apricorn. It has an invigorating scent.",
+        "legends-arceus": "A yellow Apricorn. It has an invigorating scent."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/yellow-apricorn.png",
     "unverified_historical_fields": [

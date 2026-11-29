@@ -22,7 +22,10 @@
     "category": "status-cures",
     "effect": "Used on a party Pokémon : Cures sleep.",
     "short_effect": "Cures sleep.",
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "A spray-type medicine to wake the sleeping. It can be used to rouse a Pokémon from the clutches of sleep.",
+        "legends-za": "A spray-type medicine to wake the sleeping. It can be used to rouse a Pokémon that is feeling drowsy."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/awakening.png",
     "unverified_historical_fields": []
 }

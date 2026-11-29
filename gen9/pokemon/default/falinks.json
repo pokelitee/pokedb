@@ -1031,7 +1031,11 @@
         "fairy",
         "mineral"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet": "The brass, which is the one that stands at the front and issues orders, is the strongest and smartest of the six.",
+        "violet": "The leader, known as the brass, uses its extendible horn to issue orders to the others when it’s time to change formation.",
+        "legends-za": "Five of them are troopers, and one is the brass. The brass’s orders are absolute."
+    },
     "genus": "Formation Pokémon",
     "generation": "generation-viii",
     "evolution_chain": {

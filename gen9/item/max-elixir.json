@@ -22,7 +22,10 @@
     "category": "pp-recovery",
     "effect": "Used on a party Pokémon : Restores PP to full for each move.",
     "short_effect": "Restores PP to full for each move.",
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "A medicine that can be used to fully restore the max PP of all four moves that a Pokémon knows.",
+        "legends-za": "A medicine that can be used to fully restore the max PP of all four moves that a Pokémon knows."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/max-elixir.png",
     "unverified_historical_fields": []
 }

@@ -926,7 +926,11 @@
         "monster",
         "plant"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet": "Anyone who stands beside it becomes refreshed, just as if they were soaking in the soothing atmosphere of a forest.",
+        "violet": "Meganium’s breath holds within it the power to revive grasses and plants that have withered.",
+        "legends-za": "The aroma that rises from its petals contains a substance that calms aggressive feelings."
+    },
     "genus": "Herb Pokémon",
     "generation": "generation-ii",
     "evolution_chain": {

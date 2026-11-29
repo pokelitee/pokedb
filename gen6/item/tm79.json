@@ -13,7 +13,8 @@
     "effect": "Teaches Dark Pulse to a compatible Pokémon.",
     "short_effect": "Teaches Frost Breath to a compatible Pokémon. (Gen IV: Dark Pulse)",
     "flavor_text": {
-        "x-y": "The user blows its cold breath on the target. This attack always results in a critical hit."
+        "x-y": "The user blows its cold breath on the target. This attack always results in a critical hit.",
+        "omega-ruby-alpha-sapphire": "The user blows its cold breath on the target. This attack always results in a critical hit."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/tm-normal.png",
     "unverified_historical_fields": [

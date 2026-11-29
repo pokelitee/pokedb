@@ -16,7 +16,10 @@
     "category": "all-machines",
     "effect": null,
     "short_effect": null,
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "The user attacks by slamming its body into the target. The higher the user’s Defense, the more damage it can inflict on the target.",
+        "legends-za": "The user attacks by slamming its body into the target. The higher the user’s Defense, the more damage it can inflict on the target."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/tr99.png",
     "unverified_historical_fields": []
 }

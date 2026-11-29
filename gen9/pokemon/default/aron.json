@@ -432,7 +432,9 @@
     "egg_groups": [
         "monster"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "legends-za": "When it evolves, it sheds the steel carapace that covered its whole body and develops a new one."
+    },
     "genus": "Iron Armor Pokémon",
     "generation": "generation-iii",
     "evolution_chain": {

@@ -16,7 +16,10 @@
     "category": "all-machines",
     "effect": null,
     "short_effect": null,
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "The user absorbs a mystical power from space to raise its Defense and Sp. Def stats.",
+        "legends-za": "The user absorbs a mystical power from space to raise its Defense and Sp. Def stats."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/tr44.png",
     "unverified_historical_fields": []
 }

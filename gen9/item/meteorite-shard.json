@@ -16,7 +16,10 @@
     "category": "plot-advancement",
     "effect": "Causes the Meteorite to transform to its final form, allowing Rayquaza to Mega Evolve.",
     "short_effect": "Causes the Meteorite to transform to its final form, allowing Rayquaza to Mega Evolve.",
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "One of the fragments of a meteorite from Granite Cave. It’s faintly warm to the touch.",
+        "legends-za": "One of the fragments of a meteorite from Granite Cave. It’s faintly warm to the touch."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/meteorite-shard.png",
     "unverified_historical_fields": []
 }

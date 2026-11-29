@@ -500,7 +500,10 @@
     "egg_groups": [
         "ground"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "brilliant-diamond": "It conveys its feelings using different cries. It works in a pack to cleverly take down prey.",
+        "shining-pearl": "It conveys its feelings using different cries. It works in a pack to cleverly take down prey."
+    },
     "genus": "Dark Pokémon",
     "generation": "generation-ii",
     "evolution_chain": {

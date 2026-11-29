@@ -22,7 +22,9 @@
     "effect": "Used on a party Pokémon : Restores 50 HP.",
     "short_effect": "Restores 50 HP.",
     "flavor_text": {
-        "sword-shield": "A spray-type medicine for treating wounds. It can be used to restore 60 HP to a single Pokémon."
+        "sword-shield": "A spray-type medicine for treating wounds. It can be used to restore 60 HP to a single Pokémon.",
+        "brilliant-diamond-shining-pearl": "A spray-type medicine for treating wounds. It can be used to restore 60 HP to a single Pokémon.",
+        "legends-arceus": "A topical medicine meant to be applied to Pokémon. It can be used to restore 100 HP to a single Pokémon."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/super-potion.png",
     "unverified_historical_fields": [

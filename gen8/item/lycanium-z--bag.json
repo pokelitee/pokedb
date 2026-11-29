@@ -16,7 +16,9 @@
     "effect": "XXX new effect for lycanium-z--bag",
     "short_effect": "XXX new effect for lycanium-z--bag",
     "flavor_text": {
-        "sword-shield": "It converts Z-Power into crystals that upgrade Lycanroc’s Stone Edge to an exclusive Z-Move."
+        "sword-shield": "It converts Z-Power into crystals that upgrade Lycanroc’s Stone Edge to an exclusive Z-Move.",
+        "brilliant-diamond-shining-pearl": "It converts Z-Power into crystals that upgrade Lycanroc’s Stone Edge to an exclusive Z-Move.",
+        "legends-arceus": "It converts Z-Power into crystals that upgrade Lycanroc’s Stone Edge to an exclusive Z-Move."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/lycanium-z--bag.png",
     "unverified_historical_fields": [

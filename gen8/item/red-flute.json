@@ -21,7 +21,9 @@
     "effect": "Used on a party Pokémon in battle : Cures attraction.",
     "short_effect": "Cures attraction.",
     "flavor_text": {
-        "sword-shield": "A flute made from red glass. It snaps Pokémon out of infatuation."
+        "sword-shield": "A flute made from red glass. It snaps Pokémon out of infatuation.",
+        "brilliant-diamond-shining-pearl": "A flute made from red glass. It snaps Pokémon out of infatuation.",
+        "legends-arceus": "A flute made from red glass. It snaps Pokémon out of infatuation."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/red-flute.png",
     "unverified_historical_fields": [

@@ -16,7 +16,10 @@
     "category": "evolution",
     "effect": null,
     "short_effect": null,
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "A glassy black stone that produces a sharp cutting edge when split. It’s loved by a certain Pokémon.",
+        "legends-za": "A glassy black stone that produces a sharp cutting edge when split. It’s loved by a certain Pokémon."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/black-augurite.png",
     "unverified_historical_fields": []
 }

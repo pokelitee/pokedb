@@ -16,7 +16,10 @@
     "category": "loot",
     "effect": null,
     "short_effect": null,
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "A letter written on a leaf. Something is written using Pikachu’s footprints.",
+        "legends-za": "A letter written on a leaf. Something is written using Pikachu’s footprints."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/leaf-letter--pikachu.png",
     "unverified_historical_fields": []
 }

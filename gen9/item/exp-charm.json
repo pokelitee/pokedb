@@ -16,7 +16,10 @@
     "category": "gameplay",
     "effect": null,
     "short_effect": null,
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "Having one of these charms increases the Exp. Points your Pokémon get. It’s a strange, stretchy charm that encourages growth.",
+        "legends-za": "Having one of these charms increases the Exp. Points your Pokémon get. It’s a strange, stretchy charm that encourages growth."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/exp-charm.png",
     "unverified_historical_fields": []
 }

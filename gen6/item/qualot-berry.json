@@ -13,7 +13,8 @@
     "effect": "Used on a party Pokémon : Increases happiness by 10/5/2. Lowers Defense effort by 10.",
     "short_effect": "Drops Defense Effort Values by 10 and raises happiness.",
     "flavor_text": {
-        "x-y": "A Berry to be consumed by Pokémon. Using it on a Pokémon makes it more friendly but lowers its base Defense."
+        "x-y": "A Berry to be consumed by Pokémon. Using it on a Pokémon makes it more friendly but lowers its base Defense.",
+        "omega-ruby-alpha-sapphire": "A Berry to be consumed by Pokémon. Using it on a Pokémon makes it more friendly but lowers its base Defense."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/qualot-berry.png",
     "unverified_historical_fields": [

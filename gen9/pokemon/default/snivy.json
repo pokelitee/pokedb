@@ -534,7 +534,10 @@
         "ground",
         "plant"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet": "The leaf on Snivy’s tail generates energy when exposed to sunlight, making Snivy swifter and adding an edge to its moves.",
+        "violet": "It prefers to avoid groups. In its day-to-day life, it dexterously controls its vines to compensate for its short arms."
+    },
     "genus": "Grass Snake Pokémon",
     "generation": "generation-v",
     "evolution_chain": {

@@ -16,7 +16,10 @@
     "category": "tera-shard",
     "effect": null,
     "short_effect": null,
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "On rare occasions, these shards form when a Tera Pokémon falls in battle and its Tera Jewel shatters.",
+        "legends-za": "On rare occasions, these shards form when a Tera Pokémon falls in battle and its Tera Jewel shatters."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/fairy-tera-shard.png",
     "unverified_historical_fields": []
 }

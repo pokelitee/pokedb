@@ -19,7 +19,10 @@
     "category": "type-enhancement",
     "effect": "Held: Increases the power of the holder’s Water moves by 20%.",
     "short_effect": "Held: Water-Type moves from holder do 20% more damage. Breeding: Marill or Azumarill beget an Azurill Egg.",
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "An item to be held by a Pokémon. This incense has a curious aroma that boosts the power of the holder’s Water-type moves.",
+        "legends-za": "An item to be held by a Pokémon. This incense has a curious aroma that boosts the power of the holder’s Water-type moves."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/sea-incense.png",
     "unverified_historical_fields": []
 }

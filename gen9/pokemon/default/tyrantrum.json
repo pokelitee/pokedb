@@ -976,7 +976,9 @@
         "monster",
         "dragon"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "legends-za": "This Pokémon behaved like a king 100 million years ago. Nothing could stop it."
+    },
     "genus": "Despot Pokémon",
     "generation": "generation-vi",
     "evolution_chain": {

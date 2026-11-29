@@ -13,7 +13,8 @@
     "effect": "Wakes up sleeping Pokémon. Required to wake up sleeping Snorlax on the overworld.",
     "short_effect": "Use to awaken sleeping Pokémon, including Snorlax on roads.",
     "flavor_text": {
-        "x-y": "A flute which can play with such a beautiful tone that even sleeping Pokémon find themselves roused."
+        "x-y": "A flute which can play with such a beautiful tone that even sleeping Pokémon find themselves roused.",
+        "omega-ruby-alpha-sapphire": "A flute which can play with such a beautiful tone that even sleeping Pokémon find themselves roused."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/poke-flute.png",
     "unverified_historical_fields": [

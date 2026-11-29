@@ -490,7 +490,10 @@
     "egg_groups": [
         "humanshape"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "brilliant-diamond": "It loves to match power with big-bodied Pokémon. It can send a truck flying with its arm thrusts.",
+        "shining-pearl": "It loves to match power with big-bodied Pokémon. It can send a truck flying with its arm thrusts."
+    },
     "genus": "Arm Thrust Pokémon",
     "generation": "generation-iii",
     "evolution_chain": {

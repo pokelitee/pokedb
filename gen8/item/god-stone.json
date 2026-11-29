@@ -15,7 +15,10 @@
     "category": "unused",
     "effect": "Unknown. Currently unused.",
     "short_effect": "Unknown. Currently unused.",
-    "flavor_text": {},
+    "flavor_text": {
+        "brilliant-diamond-shining-pearl": "A rare stone.",
+        "legends-arceus": "A rare stone."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/god-stone.png",
     "unverified_historical_fields": [
         "fling_power",

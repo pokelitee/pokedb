@@ -13,7 +13,8 @@
     "effect": "Causes Heatran to appear at Reversal Mountain. Unused prior to Black and White 2.",
     "short_effect": "Magma is sealed inside.",
     "flavor_text": {
-        "x-y": "A stone formed by boulders melting in intensely hot magma, then hardening. Magma remains sealed inside it."
+        "x-y": "A stone formed by boulders melting in intensely hot magma, then hardening. Magma remains sealed inside it.",
+        "omega-ruby-alpha-sapphire": "A stone formed by boulders melting in intensely hot magma, then hardening. Magma remains sealed inside it."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/magma-stone.png",
     "unverified_historical_fields": [

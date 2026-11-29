@@ -16,7 +16,9 @@
     "effect": "Cures all major status ailments and confusion.",
     "short_effect": "Cures all major status ailments and confusion.",
     "flavor_text": {
-        "sword-shield": "A popular treat in Lumiose City. It can be used once to heal all the status conditions of a Pokémon."
+        "sword-shield": "A popular treat in Lumiose City. It can be used once to heal all the status conditions of a Pokémon.",
+        "brilliant-diamond-shining-pearl": "A popular treat in Lumiose City. It can be used once to heal all the status conditions of a Pokémon.",
+        "legends-arceus": "A popular treat in Lumiose City. It can be used once to heal all the status conditions of a Pokémon."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/lumiose-galette.png",
     "unverified_historical_fields": [

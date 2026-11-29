@@ -16,7 +16,9 @@
     "effect": "Teaches Facade to a compatible Pokémon.",
     "short_effect": "Teaches Facade to a compatible Pokémon. (Gen II & I: Dream Eater)",
     "flavor_text": {
-        "sword-shield": "This attack move’s power is doubled if the user has been hurt by the opponent in the same turn."
+        "sword-shield": "This attack move’s power is doubled if the user has been hurt by the opponent in the same turn.",
+        "brilliant-diamond-shining-pearl": "This attack move doubles its power if the user is poisoned, burned, or paralyzed.",
+        "legends-arceus": "This attack move’s power is doubled if the user has been hurt by the opponent in the same turn."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/tm-normal.png",
     "unverified_historical_fields": [

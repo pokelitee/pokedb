@@ -18,7 +18,10 @@
     "category": "collectibles",
     "effect": "No effect. In Diamond and Pearl, trade ten for a Rain Dance TM in the house midway along the southern section of Route 212. In Platinum, trade to move tutors on Route 212, in Snowpoint City, and in the Survival Area. Eight shards total are required per tutelage, but the particular combination of colors varies by move. In HeartGold and SoulSilver, trade one for a Chesto Berry, an Oran Berry, and a Wiki Berry with the Juggler near the Pokémon Center in Violet City. In HeartGold and SoulSilver, trade one for a Bluk Berry, a Cornn Berry, and a Kelpsy Berry with the Juggler near the Pal Park entrance in Fuchsia City.",
     "short_effect": "No effect. Can be traded for items or moves.",
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "A small blue shard. It appears to be a fragment of some sort of implement made long ago.",
+        "legends-za": "A small blue shard. It appears to be a fragment of some sort of implement made long ago."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/blue-shard.png",
     "unverified_historical_fields": []
 }

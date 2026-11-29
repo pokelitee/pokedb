@@ -16,7 +16,8 @@
     "effect": "Teaches Surf to a compatible Pokémon.",
     "short_effect": "Teaches Surf to a compatible Pokémon.",
     "flavor_text": {
-        "sword-shield": "- - -"
+        "sword-shield": "- - -",
+        "legends-arceus": "- - -"
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/hm-normal.png",
     "unverified_historical_fields": [

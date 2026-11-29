@@ -799,7 +799,9 @@
     "egg_groups": [
         "bug"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "legends-za": "They may appear in a swarm. Beedrill flies at violent speeds, all the while stabbing with the toxic stinger on its rear."
+    },
     "genus": "Poison Bee Pokémon",
     "generation": "generation-i",
     "evolution_chain": {

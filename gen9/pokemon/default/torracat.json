@@ -517,7 +517,10 @@
     "egg_groups": [
         "ground"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet": "At its throat, it bears a bell of fire. The bell rings brightly whenever fire spews out.",
+        "violet": "Torracat will let its Trainer coddle it once they’ve grown close, but it’s a powerful, sharp-clawed Pokémon, so its Trainer gets covered in scratches."
+    },
     "genus": "Fire Cat Pokémon",
     "generation": "generation-vii",
     "evolution_chain": {

@@ -894,7 +894,9 @@
     "egg_groups": [
         "humanshape"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "legends-za": "Its brain cells multiply continually until it dies. As a result, it remembers everything."
+    },
     "genus": "Psi Pokémon",
     "generation": "generation-i",
     "evolution_chain": {

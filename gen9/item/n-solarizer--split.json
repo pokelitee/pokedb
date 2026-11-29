@@ -16,7 +16,10 @@
     "category": "unused",
     "effect": "XXX new effect for n-solarizer--split",
     "short_effect": "XXX new effect for n-solarizer--split",
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "A machine to separate Necrozma, which needed light, from Solgaleo.",
+        "legends-za": "A machine to separate Necrozma, which needed light, from Solgaleo."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/n-solarizer--split.png",
     "unverified_historical_fields": []
 }

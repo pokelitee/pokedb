@@ -1015,7 +1015,11 @@
     "egg_groups": [
         "fairy"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet": "This Pokémon creates an impressive flower garden in its territory. It draws forth the power of the red flowers around its neck.",
+        "violet": "They say that flower gardens created by Florges are constantly showered with a power that can heal both body and spirit.",
+        "legends-za": "They say that flower gardens created by Florges constantly emit a power that can heal both body and spirit."
+    },
     "genus": "Garden Pokémon",
     "generation": "generation-vi",
     "evolution_chain": {

@@ -21,7 +21,9 @@
     "effect": "Used in battle : Ends a wild battle. Cannot be used in trainer battles.",
     "short_effect": "Ends a wild battle.",
     "flavor_text": {
-        "sword-shield": "A doll that attracts the attention of a Pokémon. It guarantees escape from any battle with wild Pokémon."
+        "sword-shield": "A doll that attracts the attention of a Pokémon. It guarantees escape from any battle with wild Pokémon.",
+        "brilliant-diamond-shining-pearl": "A doll that attracts the attention of a Pokémon. It guarantees escape from any battle with wild Pokémon.",
+        "legends-arceus": "A doll that attracts the attention of a Pokémon. It guarantees escape from any battle with wild Pokémon."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/poke-doll.png",
     "unverified_historical_fields": [

@@ -543,7 +543,10 @@
     "egg_groups": [
         "ground"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet": "This Pokémon is aggressive and has a volatile disposition. When agitated, it will illuminate its mane in yellow and fire off bolts of electricity.",
+        "violet": "Once the herd hears thunder, it chases after the storm clouds so that the Blitzle in the group can use the lightning to charge up."
+    },
     "genus": "Thunderbolt Pokémon",
     "generation": "generation-v",
     "evolution_chain": {

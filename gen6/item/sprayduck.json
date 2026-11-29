@@ -13,7 +13,8 @@
     "effect": "Waters Berry plants.",
     "short_effect": "Used to water berries.",
     "flavor_text": {
-        "x-y": "A watering can shaped like a Psyduck. It helps promote the healthy growth of any Berries planted in good, soft soil."
+        "x-y": "A watering can shaped like a Psyduck. It helps promote the healthy growth of any Berries planted in good, soft soil.",
+        "omega-ruby-alpha-sapphire": "A watering can shaped like a Psyduck. It helps promote the healthy growth of any Berries planted in good, soft soil."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/sprayduck.png",
     "unverified_historical_fields": [

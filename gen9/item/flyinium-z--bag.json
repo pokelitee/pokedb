@@ -16,7 +16,10 @@
     "category": "unused",
     "effect": "XXX new effect for flyinium-z--bag",
     "short_effect": "XXX new effect for flyinium-z--bag",
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "It converts Z-Power into crystals that upgrade Flying-type moves to Flying-type Z-Moves.",
+        "legends-za": "It converts Z-Power into crystals that upgrade Flying-type moves to Flying-type Z-Moves."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/flyinium-z--bag.png",
     "unverified_historical_fields": []
 }

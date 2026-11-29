@@ -13,7 +13,8 @@
     "effect": "Teaches Dream Eater to a compatible Pokémon.",
     "short_effect": "Teaches Dream Eater to a compatible Pokémon.",
     "flavor_text": {
-        "x-y": "The user eats the dreams of a sleeping target. It absorbs half the damage caused to heal its own HP."
+        "x-y": "The user eats the dreams of a sleeping target. It absorbs half the damage caused to heal its own HP.",
+        "omega-ruby-alpha-sapphire": "The user eats the dreams of a sleeping target. It absorbs half the damage caused to heal its own HP."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/tm-normal.png",
     "unverified_historical_fields": [

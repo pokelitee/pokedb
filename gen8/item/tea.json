@@ -16,7 +16,9 @@
     "effect": "Used to bribe the Saffron City guards for entry to the city.",
     "short_effect": "Grants access to Saffron City.",
     "flavor_text": {
-        "sword-shield": "Aromatic tea that has a slightly bitter taste. It soothes a dry throat."
+        "sword-shield": "Aromatic tea that has a slightly bitter taste. It soothes a dry throat.",
+        "brilliant-diamond-shining-pearl": "Aromatic tea that has a slightly bitter taste. It soothes a dry throat.",
+        "legends-arceus": "Aromatic tea that has a slightly bitter taste. It soothes a dry throat."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/tea.png",
     "unverified_historical_fields": [

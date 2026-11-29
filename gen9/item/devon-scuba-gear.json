@@ -16,7 +16,10 @@
     "category": "plot-advancement",
     "effect": "Worn by the player while underwater via Dive in Omega Ruby and Alpha Sapphire.",
     "short_effect": "Worn by the player while underwater.",
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "A device made by Devon Corporation that provides oxygen to users during the use of Dive.",
+        "legends-za": "A device made by Devon Corporation that provides oxygen to users during the use of Dive."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/devon-scuba-gear.png",
     "unverified_historical_fields": []
 }

@@ -16,7 +16,10 @@
     "category": "plot-advancement",
     "effect": null,
     "short_effect": null,
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "A letter of recommendation that you’ll need in order to participate in the Gym Challenge.",
+        "legends-za": "A letter of recommendation that you’ll need in order to participate in the Gym Challenge."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/endorsement.png",
     "unverified_historical_fields": []
 }

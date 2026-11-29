@@ -16,7 +16,9 @@
     "effect": "Used by trainer outside of battle : Searches for hidden items.",
     "short_effect": "Use to find hidden items on the field. AKA Itemfinder.",
     "flavor_text": {
-        "sword-shield": "A high-tech machine that shows the location of invisible items. It’s attached to the head when in use."
+        "sword-shield": "A high-tech machine that shows the location of invisible items. It’s attached to the head when in use.",
+        "brilliant-diamond-shining-pearl": "A high-tech machine that shows the location of invisible items. It’s attached to the head when in use.",
+        "legends-arceus": "A high-tech machine that shows the location of invisible items. It’s attached to the head when in use."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/dowsing-machine.png",
     "unverified_historical_fields": [

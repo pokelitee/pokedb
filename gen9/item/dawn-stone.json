@@ -16,7 +16,10 @@
     "category": "evolution",
     "effect": "Used on a party Pokémon : Evolves a male Kirlia into Gallade or a female Snorunt into Froslass.",
     "short_effect": "Evolves a male Kirlia into Gallade or a female Snorunt into Froslass.",
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "A peculiar stone that can make certain species of Pokémon evolve. It sparkles like a glittering eye.",
+        "legends-za": "A peculiar stone that can make certain species of Pokémon evolve. It sparkles like a glittering eye."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/dawn-stone.png",
     "unverified_historical_fields": []
 }

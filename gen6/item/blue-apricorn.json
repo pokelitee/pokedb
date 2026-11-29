@@ -13,7 +13,8 @@
     "effect": "May be given to Kurt in Azalea Town to produce a Lure Ball.",
     "short_effect": "Used to make a Lure Ball.",
     "flavor_text": {
-        "x-y": "A blue Apricorn. It smells a bit like grass."
+        "x-y": "A blue Apricorn. It smells a bit like grass.",
+        "omega-ruby-alpha-sapphire": "A blue Apricorn. It smells a bit like grass."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/blue-apricorn.png",
     "unverified_historical_fields": [

@@ -500,7 +500,10 @@
         "bug",
         "humanshape"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "brilliant-diamond": "With its sweet aroma, it guides Volbeat to draw signs with light in the night sky.",
+        "shining-pearl": "With its sweet aroma, it guides Volbeat to draw signs with light in the night sky."
+    },
     "genus": "Firefly Pokémon",
     "generation": "generation-iii",
     "evolution_chain": {

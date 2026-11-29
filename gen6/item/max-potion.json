@@ -19,7 +19,8 @@
     "effect": "Used on a party Pokémon : Restores HP to full.",
     "short_effect": "Restores HP to full.",
     "flavor_text": {
-        "x-y": "A spray-type medicine for treating wounds. It will completely restore the max HP of a single Pokémon."
+        "x-y": "A spray-type medicine for treating wounds. It will completely restore the max HP of a single Pokémon.",
+        "omega-ruby-alpha-sapphire": "A spray-type medicine for treating wounds. It will completely restore the max HP of a single Pokémon."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/max-potion.png",
     "unverified_historical_fields": [

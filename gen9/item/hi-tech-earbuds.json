@@ -16,7 +16,10 @@
     "category": "gameplay",
     "effect": null,
     "short_effect": null,
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "Strange earbuds that allow you to freely control the volume of various sounds.",
+        "legends-za": "Strange earbuds that allow you to freely control the volume of various sounds."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/hi-tech-earbuds.png",
     "unverified_historical_fields": []
 }

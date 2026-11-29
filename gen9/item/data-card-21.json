@@ -16,7 +16,10 @@
     "category": "data-cards",
     "effect": "Records the number of times the trainer has come in first across all Pokéathlon events.",
     "short_effect": "Records the number of times the trainer has come in first across all Pokéathlon events.",
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "It holds Pokéathlon records. It is a card that shows how many times you have won a Pokéathlon event.",
+        "legends-za": "It holds Pokéathlon records. It is a card that shows how many times you have won a Pokéathlon event."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/data-card.png",
     "unverified_historical_fields": []
 }

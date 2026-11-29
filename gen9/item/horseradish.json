@@ -16,7 +16,10 @@
     "category": "sandwich-ingredients",
     "effect": null,
     "short_effect": null,
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "A very spicy condiment. Its distinctive sharp sizzle in your sinuses makes it a good match for rich fillings.",
+        "legends-za": "A very spicy condiment. Its distinctive sharp sizzle in your sinuses makes it a good match for rich fillings."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/horseradish.png",
     "unverified_historical_fields": []
 }

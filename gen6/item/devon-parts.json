@@ -12,7 +12,9 @@
     "category": "plot-advancement",
     "effect": "Allows Captain Stern to set out on his expedition.",
     "short_effect": "Allows Captain Stern to set out on his expedition.",
-    "flavor_text": {},
+    "flavor_text": {
+        "omega-ruby-alpha-sapphire": "A case that contains mechanical parts of some sort made by the Devon Corporation."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/devon-parts.png",
     "unverified_historical_fields": [
         "fling_power",

@@ -427,7 +427,9 @@
     "egg_groups": [
         "water2"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "legends-za": "They live in massive rivers that course through jungles. Swarms of these Pokémon attack any prey that wanders into their territory."
+    },
     "genus": "Savage Pokémon",
     "generation": "generation-iii",
     "evolution_chain": {

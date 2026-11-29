@@ -12,7 +12,9 @@
     "category": "gameplay",
     "effect": "Waters Berry plants.",
     "short_effect": "Used to water berries.",
-    "flavor_text": {},
+    "flavor_text": {
+        "omega-ruby-alpha-sapphire": "This is a tool for watering Berries you planted to make them grow more quickly."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/wailmer-pail.png",
     "unverified_historical_fields": [
         "fling_power",

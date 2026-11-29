@@ -16,7 +16,9 @@
     "effect": "Unknown.",
     "short_effect": "Unknown.",
     "flavor_text": {
-        "sword-shield": "A perfectly normal stone that might appear to be valuable to some. It’s all in the eye of the beholder."
+        "sword-shield": "A perfectly normal stone that might appear to be valuable to some. It’s all in the eye of the beholder.",
+        "brilliant-diamond-shining-pearl": "A perfectly normal stone that might appear to be valuable to some. It’s all in the eye of the beholder.",
+        "legends-arceus": "A perfectly normal stone that might appear to be valuable to some. It’s all in the eye of the beholder."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/common-stone.png",
     "unverified_historical_fields": [

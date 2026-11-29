@@ -19,7 +19,9 @@
     "effect": "Held: Increases the accuracy of any move the holder uses by 10% (multiplied; i.e. 70% accuracy is increased to 77%).",
     "short_effect": "Held: Provides a 1/10 (10%) boost in accuracy to the holder.",
     "flavor_text": {
-        "sword-shield": "An item to be held by a Pokémon. It’s a magnifying lens that slightly boosts the accuracy of moves."
+        "sword-shield": "An item to be held by a Pokémon. It’s a magnifying lens that slightly boosts the accuracy of moves.",
+        "brilliant-diamond-shining-pearl": "An item to be held by a Pokémon. It’s a magnifying lens that slightly boosts the accuracy of moves.",
+        "legends-arceus": "An item to be held by a Pokémon. It’s a magnifying lens that slightly boosts the accuracy of moves."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/wide-lens.png",
     "unverified_historical_fields": [

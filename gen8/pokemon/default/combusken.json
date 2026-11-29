@@ -675,7 +675,10 @@
     "egg_groups": [
         "ground"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "brilliant-diamond": "Its kicking mastery lets it loose 10 kicks per second. It emits sharp cries to intimidate foes.",
+        "shining-pearl": "Its kicking mastery lets it loose 10 kicks per second. It emits sharp cries to intimidate foes."
+    },
     "genus": "Young Fowl Pokémon",
     "generation": "generation-iii",
     "evolution_chain": {

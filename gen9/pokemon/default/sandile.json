@@ -709,7 +709,11 @@
     "egg_groups": [
         "ground"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet": "It submerges itself in sand and moves as if swimming. This wise behavior keeps its enemies from finding it and maintains its temperature.",
+        "violet": "They live hidden under hot desert sands in order to keep their body temperature from dropping.",
+        "legends-za": "It moves below the sand’s surface, exposing only its nose and eyes. A black membrane shields its eyes from the sun."
+    },
     "genus": "Desert Croc Pokémon",
     "generation": "generation-v",
     "evolution_chain": {

@@ -16,7 +16,10 @@
     "category": "plot-advancement",
     "effect": null,
     "short_effect": null,
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "Professor Sonia’s published writings. Her new discoveries about the Galar region’s legends are recorded in this enjoyable read.",
+        "legends-za": "Professor Sonia’s published writings. Her new discoveries about the Galar region’s legends are recorded in this enjoyable read."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/sonias-book.png",
     "unverified_historical_fields": []
 }

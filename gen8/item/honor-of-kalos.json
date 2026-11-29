@@ -16,7 +16,9 @@
     "effect": "Does nothing, but signifies becoming Champion.",
     "short_effect": "Does nothing, but signifies becoming Champion.",
     "flavor_text": {
-        "sword-shield": "A precious symbol that is awarded only to an individual who has done great things for the Kalos region."
+        "sword-shield": "A precious symbol that is awarded only to an individual who has done great things for the Kalos region.",
+        "brilliant-diamond-shining-pearl": "A precious symbol that is awarded only to an individual who has done great things for the Kalos region.",
+        "legends-arceus": "A precious symbol that is awarded only to an individual who has done great things for the Kalos region."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/honor-of-kalos.png",
     "unverified_historical_fields": [

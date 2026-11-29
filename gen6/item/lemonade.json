@@ -19,7 +19,8 @@
     "effect": "Used on a party Pokémon : Restores 80 HP.",
     "short_effect": "Restores 80 HP.",
     "flavor_text": {
-        "x-y": "A very sweet and refreshing drink. When consumed, it restores 80 HP to an injured Pokémon."
+        "x-y": "A very sweet and refreshing drink. When consumed, it restores 80 HP to an injured Pokémon.",
+        "omega-ruby-alpha-sapphire": "A very sweet and refreshing drink. When consumed, it restores 80 HP to an injured Pokémon."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/lemonade.png",
     "unverified_historical_fields": [

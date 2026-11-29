@@ -16,7 +16,10 @@
     "category": "sandwich-ingredients",
     "effect": null,
     "short_effect": null,
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "One of the condiments spoken of as legends. Its mellow saltiness is said to be tremendously effective when it comes to promoting health.",
+        "legends-za": "One of the condiments spoken of as legends. Its mellow saltiness is said to be tremendously effective when it comes to promoting health."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/salty-herba-mystica.png",
     "unverified_historical_fields": []
 }

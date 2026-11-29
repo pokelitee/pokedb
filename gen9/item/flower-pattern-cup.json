@@ -16,7 +16,10 @@
     "category": "picnic",
     "effect": null,
     "short_effect": null,
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "A cup for kids to use at picnics. It’s made of light but strong material. It’s stackable, which makes it handy for carrying around.",
+        "legends-za": "A cup for kids to use at picnics. It’s made of light but strong material. It’s stackable, which makes it handy for carrying around."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/flower-pattern-cup.png",
     "unverified_historical_fields": []
 }

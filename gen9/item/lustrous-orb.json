@@ -18,7 +18,10 @@
     "category": "species-specific",
     "effect": "Held by Palkia : Holder’s Dragon- and Water-type moves have 1.2× their usual power.",
     "short_effect": "Boosts the damage from Palkia’s Dragon-type and Water-type moves by 20%.",
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "A beautifully shining gem to be held by Palkia. It boosts the power of Palkia’s Dragon- and Water-type moves.",
+        "legends-za": "A beautifully shining gem to be held by Palkia. It boosts the power of Palkia’s Dragon- and Water-type moves."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/lustrous-orb.png",
     "unverified_historical_fields": []
 }

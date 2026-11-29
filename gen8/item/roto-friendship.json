@@ -16,7 +16,9 @@
     "effect": "XXX new effect for roto-friendship",
     "short_effect": "XXX new effect for roto-friendship",
     "flavor_text": {
-        "sword-shield": "One of the Rotom Powers. It helps Pokémon in your party grow friendly faster."
+        "sword-shield": "One of the Rotom Powers. It helps Pokémon in your party grow friendly faster.",
+        "brilliant-diamond-shining-pearl": "One of the Rotom Powers. It helps Pokémon in your party grow friendly faster.",
+        "legends-arceus": "One of the Rotom Powers. It helps Pokémon in your party grow friendly faster."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/roto-friendship.png",
     "unverified_historical_fields": [

@@ -484,7 +484,9 @@
         "monster",
         "dragon"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "legends-za": "This Pokémon was restored from a fossil. If something happens that it doesn’t like, it throws a tantrum and runs wild."
+    },
     "genus": "Royal Heir Pokémon",
     "generation": "generation-vi",
     "evolution_chain": {

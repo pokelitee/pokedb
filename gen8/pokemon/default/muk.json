@@ -522,7 +522,10 @@
     "egg_groups": [
         "indeterminate"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "brilliant-diamond": "A toxic fluid seeps from its body. The fluid kills plants and trees immediately upon contact.",
+        "shining-pearl": "A toxic fluid seeps from its body. The fluid kills plants and trees immediately upon contact."
+    },
     "genus": "Sludge Pokémon",
     "generation": "generation-i",
     "evolution_chain": {

@@ -16,7 +16,10 @@
     "category": "sandwich-ingredients",
     "effect": null,
     "short_effect": null,
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "A very sweet and salty ingredient. It’s a nutritious processed food made with a concentrate derived from shed Klawf shells.",
+        "legends-za": "A very sweet and salty ingredient. It’s a nutritious processed food made with a concentrate derived from shed Klawf shells."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/klawf-stick.png",
     "unverified_historical_fields": []
 }

@@ -818,7 +818,11 @@
     "egg_groups": [
         "indeterminate"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet": "The spirits burned up in its ominous flame lose their way and wander this world forever.",
+        "violet": "It absorbs spirits, which it then burns. By waving the flames on its arms, it puts its foes into a hypnotic trance.",
+        "legends-za": "Being consumed in Chandelure’s flame burns up the spirit, leaving the body behind."
+    },
     "genus": "Luring Pokémon",
     "generation": "generation-v",
     "evolution_chain": {

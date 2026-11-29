@@ -569,7 +569,10 @@
     "egg_groups": [
         "flying"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet": "Silently it glides, streaking toward its targets to get close to them. Before they even notice it, it begins to pelt them with vicious kicks.",
+        "violet": "It feels relaxed in tight, dark places and has been known to nestle into its Trainer’s bag or the front of their jacket."
+    },
     "genus": "Grass Quill Pokémon",
     "generation": "generation-vii",
     "evolution_chain": {

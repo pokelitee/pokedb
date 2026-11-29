@@ -1228,7 +1228,10 @@
     "egg_groups": [
         "indeterminate"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet": "It uses the sucker on its head to hang from a tree or from eaves. It can produce seven different tones.",
+        "violet": "Its cries echo inside its hollow body to emerge as beautiful notes for startling and repelling foes."
+    },
     "genus": "Wind Chime Pokémon",
     "generation": "generation-iii",
     "evolution_chain": {

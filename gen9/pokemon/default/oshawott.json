@@ -582,7 +582,10 @@
     "egg_groups": [
         "ground"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet": "It wields the scalchop on its stomach like a knife, blocking the moves of its enemies before slashing back at them in swift retaliation.",
+        "violet": "It’s said that Oshawott learned to maintain its scalchop with riverbed stones by mimicking humans it saw using whetstones."
+    },
     "genus": "Sea Otter Pokémon",
     "generation": "generation-v",
     "evolution_chain": {

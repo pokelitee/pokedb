@@ -105,7 +105,10 @@
     "egg_groups": [
         "no-eggs"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "brilliant-diamond": "Mewtwo was created by recombining Mew’s genes. It’s said to have the most savage heart among Pokémon.",
+        "shining-pearl": "Mewtwo was created by recombining Mew’s genes. It’s said to have the most savage heart among Pokémon."
+    },
     "genus": "Genetic Pokémon",
     "generation": "generation-i",
     "evolution_chain": {

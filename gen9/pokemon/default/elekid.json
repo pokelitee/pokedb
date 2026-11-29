@@ -589,7 +589,10 @@
     "egg_groups": [
         "no-eggs"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet": "It loves violent thunder. The space between its horns flickers bluish white when it is charging energy.",
+        "violet": "It rotates its arms to generate electricity, but it tires easily, so it only charges up a little bit."
+    },
     "genus": "Electric Pokémon",
     "generation": "generation-ii",
     "evolution_chain": {

@@ -16,7 +16,10 @@
     "category": "gameplay",
     "effect": null,
     "short_effect": null,
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "A catalog of devices that Rotom like. Use the catalog to have Rotom hop in and out of the various devices listed within.",
+        "legends-za": "A catalog of devices that Rotom like. Use the catalog to have Rotom hop in and out of the various devices listed within."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/rotom-catalog.png",
     "unverified_historical_fields": []
 }

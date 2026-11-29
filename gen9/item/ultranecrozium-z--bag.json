@@ -16,7 +16,10 @@
     "category": "unused",
     "effect": "XXX new effect for ultranecrozium-z--bag",
     "short_effect": "XXX new effect for ultranecrozium-z--bag",
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "It’s a crystal that turns Necrozma fused with Solgaleo or Lunala into a new form.",
+        "legends-za": "It’s a crystal that turns Necrozma fused with Solgaleo or Lunala into a new form."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/ultranecrozium-z--bag.png",
     "unverified_historical_fields": []
 }

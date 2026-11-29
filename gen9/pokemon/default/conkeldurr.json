@@ -1028,7 +1028,10 @@
     "egg_groups": [
         "humanshape"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet": "It is thought that Conkeldurr taught humans how to make concrete more than 2,000 years ago.",
+        "violet": "Rather than rely on their strength, they master moves that make good use of centrifugal force to swing around concrete."
+    },
     "genus": "Muscular Pokémon",
     "generation": "generation-v",
     "evolution_chain": {

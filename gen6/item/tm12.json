@@ -13,7 +13,8 @@
     "effect": "Teaches Taunt to a compatible Pokémon.",
     "short_effect": "Teaches Taunt to a compatible Pokémon. (Gen II: Sweet Scent Gen I: Water Gun)",
     "flavor_text": {
-        "x-y": "The target is taunted into a rage that allows it to use only attack moves for three turns."
+        "x-y": "The target is taunted into a rage that allows it to use only attack moves for three turns.",
+        "omega-ruby-alpha-sapphire": "The target is taunted into a rage that allows it to use only attack moves for three turns."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/tm-normal.png",
     "unverified_historical_fields": [

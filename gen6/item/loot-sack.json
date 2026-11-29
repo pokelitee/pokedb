@@ -13,7 +13,8 @@
     "effect": "Unused.",
     "short_effect": "Carries coal mine loot.",
     "flavor_text": {
-        "x-y": "A sturdy, spacious bag that is used to carry any treasures or loot obtained in the coal mine."
+        "x-y": "A sturdy, spacious bag that is used to carry any treasures or loot obtained in the coal mine.",
+        "omega-ruby-alpha-sapphire": "A sturdy, spacious bag that is used to carry any treasures or loot obtained in the coal mine."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/loot-sack.png",
     "unverified_historical_fields": [

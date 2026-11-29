@@ -924,7 +924,9 @@
     "egg_groups": [
         "flying"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "legends-za": "It was regenerated from a pterosaur’s genetic matter that was found in amber. It flies with high- pitched cries."
+    },
     "genus": "Fossil Pokémon",
     "generation": "generation-i",
     "evolution_chain": {

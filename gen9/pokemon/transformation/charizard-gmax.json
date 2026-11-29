@@ -157,7 +157,11 @@
         "monster",
         "dragon"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet": "If Charizard becomes truly angered, the flame at the tip of its tail burns in a light blue shade.",
+        "violet": "It uses its wings to fly sky-high. The more experience it gains in battle, the greater the temperature at which its flames burn.",
+        "legends-za": "Its wings can carry this Pokémon close to an altitude of 4,600 feet. It blows out fire at very high temperatures."
+    },
     "genus": "Flame Pokémon",
     "generation": "generation-i",
     "evolution_chain": {

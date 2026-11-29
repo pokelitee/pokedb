@@ -1279,7 +1279,10 @@
     "egg_groups": [
         "dragon"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet": "Only the central head has a brain. It is very intelligent, but it thinks only of destruction.",
+        "violet": "It’s said that Hydreigon grew ferocious because people in times long past loathed it, considering it to be evil incarnate and attacking it relentlessly."
+    },
     "genus": "Brutal Pokémon",
     "generation": "generation-v",
     "evolution_chain": {

@@ -16,7 +16,9 @@
     "effect": "Records the number of times the trainer has come in first place overall in the Pokéathlon.",
     "short_effect": "Records the number of times the trainer has come in first place overall in the Pokéathlon.",
     "flavor_text": {
-        "sword-shield": "It holds Pokéathlon records. It is a card that shows how many victories you have had in the Pokéathlon."
+        "sword-shield": "It holds Pokéathlon records. It is a card that shows how many victories you have had in the Pokéathlon.",
+        "brilliant-diamond-shining-pearl": "It holds Pokéathlon records. It is a card that shows how many victories you have had in the Pokéathlon.",
+        "legends-arceus": "It holds Pokéathlon records. It is a card that shows how many victories you have had in the Pokéathlon."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/data-card.png",
     "unverified_historical_fields": [

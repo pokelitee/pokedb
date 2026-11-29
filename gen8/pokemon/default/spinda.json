@@ -542,7 +542,10 @@
         "ground",
         "humanshape"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "brilliant-diamond": "No two Spinda have the same pattern of spots. Their tottering steps hinder the aim of foes.",
+        "shining-pearl": "No two Spinda have the same pattern of spots. Their tottering steps hinder the aim of foes."
+    },
     "genus": "Spot Panda Pokémon",
     "generation": "generation-iii",
     "evolution_chain": {

@@ -16,7 +16,9 @@
     "effect": "Teaches Hail to a compatible Pokémon.",
     "short_effect": "Teaches Hail to a compatible Pokémon. (Gen II: Zap Cannon Gen I: Horn Drill)",
     "flavor_text": {
-        "sword-shield": "Sharp spikes are shot at the target in rapid succession. They hit two to five times in a row."
+        "sword-shield": "Sharp spikes are shot at the target in rapid succession. They hit two to five times in a row.",
+        "brilliant-diamond-shining-pearl": "The user summons a hailstorm lasting five turns. It damages all Pokémon except Ice types.",
+        "legends-arceus": "Sharp spikes are shot at the target in rapid succession. They hit two to five times in a row."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/tm-normal.png",
     "unverified_historical_fields": [

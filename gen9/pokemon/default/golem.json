@@ -586,7 +586,10 @@
     "egg_groups": [
         "mineral"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet": "It is enclosed in a hard shell that is as rugged as slabs of rock. It sheds skin once a year to grow larger.",
+        "violet": "It deliberately blows itself up, then uses this explosive force to jump from mountain to mountain."
+    },
     "genus": "Megaton Pokémon",
     "generation": "generation-i",
     "evolution_chain": {

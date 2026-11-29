@@ -16,7 +16,10 @@
     "category": "loot",
     "effect": null,
     "short_effect": null,
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "A round glass marble. You can see colored glass inside the transparent marble.",
+        "legends-za": "A round glass marble. You can see colored glass inside the transparent marble."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/marble.png",
     "unverified_historical_fields": []
 }

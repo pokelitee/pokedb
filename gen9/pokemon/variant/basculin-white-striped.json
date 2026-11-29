@@ -532,7 +532,10 @@
     "egg_groups": [
         "water2"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet": "Its temperament is vicious and aggressive. This Pokémon is also full of vitality and can multiply rapidly before anyone notices.",
+        "violet": "It’s so vicious that it’s called the Thug of the River. Yet Basculin is still targeted by predators, such as Dondozo and Bombirdier."
+    },
     "genus": "Hostile Pokémon",
     "generation": "generation-v",
     "evolution_chain": {

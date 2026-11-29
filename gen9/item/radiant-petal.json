@@ -16,7 +16,10 @@
     "category": "plot-advancement",
     "effect": null,
     "short_effect": null,
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "A single petal that the King of Bountiful Harvests gave you. It radiates faint light.",
+        "legends-za": "A single petal that the King of Bountiful Harvests gave you. It radiates faint light."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/radiant-petal.png",
     "unverified_historical_fields": []
 }

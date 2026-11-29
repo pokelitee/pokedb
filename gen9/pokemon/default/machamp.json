@@ -979,7 +979,9 @@
     "egg_groups": [
         "humanshape"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "legends-za": "It uses its four powerful arms to pin the limbs of its foe, then throws the victim over the horizon."
+    },
     "genus": "Superpower Pokémon",
     "generation": "generation-i",
     "evolution_chain": {

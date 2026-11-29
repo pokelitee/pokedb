@@ -574,7 +574,10 @@
     "egg_groups": [
         "no-eggs"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet": "In order to adjust the level of fluids in its body, it exudes water from its eyes. This makes it appear to be crying.",
+        "violet": "From its eyes, it can expel excess moisture from its body. This liquid is similar in composition to human sweat."
+    },
     "genus": "Bonsai Pokémon",
     "generation": "generation-iv",
     "evolution_chain": {

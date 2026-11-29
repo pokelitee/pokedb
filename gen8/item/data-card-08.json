@@ -16,7 +16,9 @@
     "effect": "Records the number of times the trainer has come in first in the Pokéathlon Block Smash.",
     "short_effect": "Records the number of times the trainer has come in first in the Pokéathlon Block Smash.",
     "flavor_text": {
-        "sword-shield": "It holds Pokéathlon records. It is a card that shows how many times you won the Pokéathlon’s Block Smash."
+        "sword-shield": "It holds Pokéathlon records. It is a card that shows how many times you won the Pokéathlon’s Block Smash.",
+        "brilliant-diamond-shining-pearl": "It holds Pokéathlon records. It is a card that shows how many times you won the Pokéathlon’s Block Smash.",
+        "legends-arceus": "It holds Pokéathlon records. It is a card that shows how many times you won the Pokéathlon’s Block Smash."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/data-card.png",
     "unverified_historical_fields": [

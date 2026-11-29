@@ -637,7 +637,11 @@
         "monster",
         "plant"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet": "For some time after its birth, it uses the nutrients that are packed into the seed on its back in order to grow.",
+        "violet": "It carries a seed on its back right from birth. As its body grows larger, the seed does too.",
+        "legends-za": "A strange seed was planted on its back at birth. The plant sprouts and grows with this Pokémon."
+    },
     "genus": "Seed Pokémon",
     "generation": "generation-i",
     "evolution_chain": {

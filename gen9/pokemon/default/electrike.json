@@ -431,7 +431,9 @@
     "egg_groups": [
         "ground"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "legends-za": "It stores static electricity in its fur for discharging. This Pokémon’s whole body gives off sparks if a storm approaches."
+    },
     "genus": "Lightning Pokémon",
     "generation": "generation-iii",
     "evolution_chain": {

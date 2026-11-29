@@ -1357,7 +1357,11 @@
     "egg_groups": [
         "indeterminate"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet": "They crawl out of the ocean using their arms. They will attack prey on shore and immediately drag it into the ocean.",
+        "violet": "It latches on to prey with its sucker mouth, sinking in its fangs and shocking the prey with powerful electricity.",
+        "legends-za": "With their sucker mouths, they latch on to prey. Then they use their fangs to shock the prey with electricity."
+    },
     "genus": "EleFish Pokémon",
     "generation": "generation-v",
     "evolution_chain": {

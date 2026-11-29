@@ -12,7 +12,9 @@
     "category": "unused",
     "effect": "Unused. This is Lisia’s Key Stone in Omega Ruby and Alpha Sapphire, but it cannot be obtained by the player.",
     "short_effect": "Unused NPC Key Stone.",
-    "flavor_text": {},
+    "flavor_text": {
+        "omega-ruby-alpha-sapphire": "This tiara contains an untold power that somehow enables Pokémon carrying a Mega Stone to Mega Evolve in battle."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/mega-tiara.png",
     "unverified_historical_fields": [
         "fling_power",

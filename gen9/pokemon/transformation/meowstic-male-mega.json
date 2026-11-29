@@ -924,7 +924,11 @@
     "egg_groups": [
         "ground"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet": "Though it has enough psychic power to blast away any opponent, Meowstic prefers to support its allies rather than attack.",
+        "violet": "If Meowstic continuously emits its powerful psychic energy, it will damage its own body.",
+        "legends-za": "When in danger, it raises its ears and releases enough psychic power to grind a 10-ton truck into dust."
+    },
     "genus": "Constraint Pokémon",
     "generation": "generation-vi",
     "evolution_chain": {

@@ -16,7 +16,10 @@
     "category": "plot-advancement",
     "effect": "Lost by Professor Kukui.",
     "short_effect": "Lost by Professor Kukui.",
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "The mask that belongs to The Masked Royal. This pro wrestler apparently sews his mask on a machine himself.",
+        "legends-za": "The mask that belongs to The Masked Royal. This pro wrestler apparently sews his mask on a machine himself."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/professors-mask.png",
     "unverified_historical_fields": []
 }

@@ -16,7 +16,10 @@
     "category": "unused",
     "effect": "XXX new effect for ilimas-normalium-z",
     "short_effect": "XXX new effect for ilimas-normalium-z",
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "The Normalium Z you were entrusted with by Ilima. You were asked to place it on the pedestal at the back of Verdant Cavern.",
+        "legends-za": "The Normalium Z you were entrusted with by Ilima. You were asked to place it on the pedestal at the back of Verdant Cavern."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/ilimas-normalium-z.png",
     "unverified_historical_fields": []
 }

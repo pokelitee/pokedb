@@ -550,7 +550,10 @@
     "egg_groups": [
         "water2"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet": "The line running down its side can store sunlight. It shines vividly at night.",
+        "violet": "It absorbs sunlight with the pink areas of its skin, which then shine. This appears to be a form of camouflage."
+    },
     "genus": "Wing Fish Pokémon",
     "generation": "generation-iv",
     "evolution_chain": {

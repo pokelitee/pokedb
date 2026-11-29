@@ -16,7 +16,10 @@
     "category": "apricorn-box",
     "effect": "May be given to Kurt in Azalea Town to produce a Fast Ball.",
     "short_effect": "Used to make a Fast Ball.",
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "A white Apricorn. It doesn’t have any aroma at all.",
+        "legends-za": "A white Apricorn. It doesn’t have any aroma at all."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/white-apricorn.png",
     "unverified_historical_fields": []
 }

@@ -13,7 +13,8 @@
     "effect": "Records the number of times the trainer has come in first in the Pokéathlon Goal Roll.",
     "short_effect": "Records the number of times the trainer has come in first in the Pokéathlon Goal Roll.",
     "flavor_text": {
-        "x-y": "It holds Pokéathlon records. It is a card that shows how many times you won the Pokéathlon’s Goal Roll."
+        "x-y": "It holds Pokéathlon records. It is a card that shows how many times you won the Pokéathlon’s Goal Roll.",
+        "omega-ruby-alpha-sapphire": "It holds Pokéathlon records. It is a card that shows how many times you won the Pokéathlon’s Goal Roll."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/data-card.png",
     "unverified_historical_fields": [

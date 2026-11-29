@@ -1005,7 +1005,10 @@
     "egg_groups": [
         "indeterminate"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet": "Its electricity-like body can enter some kinds of machines and take control in order to make mischief.",
+        "violet": "Research continues on this Pokémon, which could be the power source of a unique motor."
+    },
     "genus": "Plasma Pokémon",
     "generation": "generation-iv",
     "evolution_chain": {

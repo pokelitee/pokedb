@@ -13,7 +13,8 @@
     "effect": "Vendor trash.",
     "short_effect": "Sell for 3750 Pokédollars, or to Ore Collector for 7500 Pokédollars.",
     "flavor_text": {
-        "x-y": "A rather large pearl that has a very nice silvery sheen. It can be sold to shops for a high price."
+        "x-y": "A rather large pearl that has a very nice silvery sheen. It can be sold to shops for a high price.",
+        "omega-ruby-alpha-sapphire": "A rather large pearl that has a very nice silvery sheen. It can be sold to shops for a high price."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/big-pearl.png",
     "unverified_historical_fields": [

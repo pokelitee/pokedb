@@ -22,7 +22,9 @@
     "effect": "Used on a party Pokémon : Restores 10 PP for a selected move.",
     "short_effect": "Restores 10 PP for one move.",
     "flavor_text": {
-        "sword-shield": "This medicine can be used to restore 10 PP to a single selected move that has been learned by a Pokémon."
+        "sword-shield": "This medicine can be used to restore 10 PP to a single selected move that has been learned by a Pokémon.",
+        "brilliant-diamond-shining-pearl": "This medicine can be used to restore 10 PP to a single selected move that has been learned by a Pokémon.",
+        "legends-arceus": "This medicine can be used to restore 10 PP to a single selected move that has been learned by a Pokémon."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/ether.png",
     "unverified_historical_fields": [

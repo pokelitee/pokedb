@@ -554,7 +554,10 @@
     "egg_groups": [
         "indeterminate"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet": "In the dead of night, these Pokémon wander through towns in search of children, whose vital energy is a Duskull’s favorite food.",
+        "violet": "Duskull’s victims suffer an intense chill as the Pokémon siphons their life-force away, glaring at them with its bright red eye all the while."
+    },
     "genus": "Requiem Pokémon",
     "generation": "generation-iii",
     "evolution_chain": {

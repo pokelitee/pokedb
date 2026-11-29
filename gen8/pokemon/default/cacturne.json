@@ -498,7 +498,10 @@
         "plant",
         "humanshape"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "brilliant-diamond": "It becomes active at night, seeking prey that is exhausted from the day’s desert heat.",
+        "shining-pearl": "It becomes active at night, seeking prey that is exhausted from the day’s desert heat."
+    },
     "genus": "Scarecrow Pokémon",
     "generation": "generation-iii",
     "evolution_chain": {

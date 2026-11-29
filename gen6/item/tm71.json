@@ -13,7 +13,8 @@
     "effect": "Teaches Stone Edge to a compatible Pokémon.",
     "short_effect": "Teaches Stone Edge to a compatible Pokémon.",
     "flavor_text": {
-        "x-y": "The user stabs the target with sharpened stones from below. Critical hits land more easily."
+        "x-y": "The user stabs the target with sharpened stones from below. Critical hits land more easily.",
+        "omega-ruby-alpha-sapphire": "The user stabs the target with sharpened stones from below. Critical hits land more easily."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/tm-normal.png",
     "unverified_historical_fields": [

@@ -926,7 +926,10 @@
         "ground",
         "plant"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet": "It generates energy from sunlight, then amplifies that energy dozens of times within its long body.",
+        "violet": "An intimidating gaze and majestic appearance have caused this Pokémon to be known as the Lord of the Forest."
+    },
     "genus": "Regal Pokémon",
     "generation": "generation-v",
     "evolution_chain": {

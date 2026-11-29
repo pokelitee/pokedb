@@ -16,7 +16,9 @@
     "effect": "Teaches Shadow Ball to a compatible Pokémon.",
     "short_effect": "Teaches Shadow Ball to a compatible Pokémon. (Gen I: Teleport)",
     "flavor_text": {
-        "sword-shield": "The target is hit with wings of steel. This may also raise the user’s Defense stat."
+        "sword-shield": "The target is hit with wings of steel. This may also raise the user’s Defense stat.",
+        "brilliant-diamond-shining-pearl": "The user hurls a shadowy blob at the target. This may also lower the target’s Sp. Def stat.",
+        "legends-arceus": "The target is hit with wings of steel. This may also raise the user’s Defense stat."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/tm-normal.png",
     "unverified_historical_fields": [

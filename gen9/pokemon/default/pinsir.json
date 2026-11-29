@@ -804,7 +804,9 @@
     "egg_groups": [
         "bug"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "legends-za": "It swings its long pincers wildly to attack. During cold periods, it hides deep in forests."
+    },
     "genus": "Stag Beetle Pokémon",
     "generation": "generation-i",
     "evolution_chain": {

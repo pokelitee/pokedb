@@ -13,7 +13,8 @@
     "effect": "Sends the trainer to the Underground. Only usable outside.",
     "short_effect": "Allows visiting the Underground.",
     "flavor_text": {
-        "x-y": "A bag filled with convenient tools for exploring. It provides access to the Underground in the Sinnoh region."
+        "x-y": "A bag filled with convenient tools for exploring. It provides access to the Underground in the Sinnoh region.",
+        "omega-ruby-alpha-sapphire": "A bag filled with convenient tools for exploring. It provides access to the Underground in the Sinnoh region."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/explorer-kit.png",
     "unverified_historical_fields": [

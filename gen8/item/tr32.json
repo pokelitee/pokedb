@@ -16,7 +16,9 @@
     "effect": null,
     "short_effect": null,
     "flavor_text": {
-        "sword-shield": "The user crunches up the target with sharp fangs. This may also lower the target’s Defense stat."
+        "sword-shield": "The user crunches up the target with sharp fangs. This may also lower the target’s Defense stat.",
+        "brilliant-diamond-shining-pearl": "The user crunches up the target with sharp fangs. This may also lower the target’s Defense stat.",
+        "legends-arceus": "The user crunches up the target with sharp fangs. This may also lower the target’s Defense stat."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/tr32.png",
     "unverified_historical_fields": [

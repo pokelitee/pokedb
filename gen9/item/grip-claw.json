@@ -19,7 +19,10 @@
     "category": "held-items",
     "effect": "Held: Increases the duration of the holder’s multiturn (2-5 turn) moves by three turns.",
     "short_effect": "Held: Holder’s multi-turn trapping moves last 5 turns.",
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "An item to be held by a Pokémon. When the holder uses moves that deal damage over several turns, such as Bind or Wrap, their effects will last longer than usual.",
+        "legends-za": "An item to be held by a Pokémon. When the holder uses moves that deal damage over several turns, such as Bind or Wrap, their effects will last longer than usual."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/grip-claw.png",
     "unverified_historical_fields": []
 }

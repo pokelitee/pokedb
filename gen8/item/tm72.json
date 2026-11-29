@@ -16,7 +16,9 @@
     "effect": "Teaches Avalanche to a compatible Pokémon.",
     "short_effect": "Teaches Volt Switch to a compatible Pokémon. (Gen IV: Avalanche)",
     "flavor_text": {
-        "sword-shield": "The user creates a bizarre area in which Pokémon’s held items lose their effects for five turns."
+        "sword-shield": "The user creates a bizarre area in which Pokémon’s held items lose their effects for five turns.",
+        "brilliant-diamond-shining-pearl": "The power of this attack move is doubled if the user has been hurt by the target in the same turn.",
+        "legends-arceus": "The user creates a bizarre area in which Pokémon’s held items lose their effects for five turns."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/tm-normal.png",
     "unverified_historical_fields": [

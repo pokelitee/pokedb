@@ -16,7 +16,10 @@
     "category": "plot-advancement",
     "effect": "Allows the player and their mother to see the star show in the Mossdeep Space Center.",
     "short_effect": "Allows the player and their mother to see the star show in the Mossdeep Space Center.",
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "Tickets for two to the astronomical show being held at the Mossdeep Space Center.",
+        "legends-za": "Tickets for two to the astronomical show being held at the Mossdeep Space Center."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/pair-of-tickets.png",
     "unverified_historical_fields": []
 }

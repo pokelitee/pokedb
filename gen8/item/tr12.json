@@ -16,7 +16,9 @@
     "effect": null,
     "short_effect": null,
     "flavor_text": {
-        "sword-shield": "The user relaxes and lightens its body to move faster. This sharply raises the Speed stat."
+        "sword-shield": "The user relaxes and lightens its body to move faster. This sharply raises the Speed stat.",
+        "brilliant-diamond-shining-pearl": "The user relaxes and lightens its body to move faster. This sharply raises the Speed stat.",
+        "legends-arceus": "The user relaxes and lightens its body to move faster. This sharply raises the Speed stat."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/tr12.png",
     "unverified_historical_fields": [

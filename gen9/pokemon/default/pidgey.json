@@ -362,7 +362,9 @@
     "egg_groups": [
         "flying"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "legends-za": "It is docile and prefers to avoid conflict. If disturbed, however, it can ferociously strike back."
+    },
     "genus": "Tiny Bird Pokémon",
     "generation": "generation-i",
     "evolution_chain": {

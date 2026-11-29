@@ -16,7 +16,10 @@
     "category": "all-machines",
     "effect": null,
     "short_effect": null,
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "The user slams the target with its steel-hard head. This may also make the target flinch.",
+        "legends-za": "The user slams the target with its steel-hard head. This may also make the target flinch."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/tr74.png",
     "unverified_historical_fields": []
 }

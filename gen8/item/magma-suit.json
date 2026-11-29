@@ -16,7 +16,9 @@
     "effect": "Allows the player to ride Groudon in the Cave of Origin.",
     "short_effect": "Allows the player to ride Groudon in the Cave of Origin.",
     "flavor_text": {
-        "sword-shield": "A suit made with the collective technological know-how of Team Magma. It can withstand any impact."
+        "sword-shield": "A suit made with the collective technological know-how of Team Magma. It can withstand any impact.",
+        "brilliant-diamond-shining-pearl": "A suit made with the collective technological know-how of Team Magma. It can withstand any impact.",
+        "legends-arceus": "A suit made with the collective technological know-how of Team Magma. It can withstand any impact."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/magma-suit.png",
     "unverified_historical_fields": [

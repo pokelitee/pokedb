@@ -348,7 +348,9 @@
     "egg_groups": [
         "bug"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "legends-za": "Its bite injects a venom potent enough to paralyze even the large bird Pokémon that try to prey on it."
+    },
     "genus": "Centipede Pokémon",
     "generation": "generation-v",
     "evolution_chain": {

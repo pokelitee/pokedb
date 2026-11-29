@@ -16,7 +16,9 @@
     "effect": null,
     "short_effect": null,
     "flavor_text": {
-        "sword-shield": "Use it by the water to fish up various kinds of Pokémon."
+        "sword-shield": "Use it by the water to fish up various kinds of Pokémon.",
+        "brilliant-diamond-shining-pearl": "Use it by the water to fish up various kinds of Pokémon.",
+        "legends-arceus": "Use it by the water to fish up various kinds of Pokémon."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/fishing-rod--galar.png",
     "unverified_historical_fields": [

@@ -13,7 +13,8 @@
     "effect": "Held: Allows Gengar to Mega Evolve into Mega Gengar.",
     "short_effect": "Held: Allows Gengar to Mega Evolve into Mega Gengar.",
     "flavor_text": {
-        "x-y": "One variety of the mysterious Mega Stones. Have Gengar hold it, and this stone will enable it to Mega Evolve during battle."
+        "x-y": "One variety of the mysterious Mega Stones. Have Gengar hold it, and this stone will enable it to Mega Evolve during battle.",
+        "omega-ruby-alpha-sapphire": "One of a variety of mysterious Mega Stones. Have Gengar hold it, and this stone will enable it to Mega Evolve during battle."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/gengarite.png",
     "unverified_historical_fields": [

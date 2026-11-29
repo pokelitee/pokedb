@@ -16,7 +16,10 @@
     "category": "apricorn-box",
     "effect": "May be given to Kurt in Azalea Town to produce a Moon Ball.",
     "short_effect": "Used to make a Moon Ball.",
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "A yellow Apricorn. It has a light, refreshing scent.",
+        "legends-za": "A yellow Apricorn. It has a light, refreshing scent."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/yellow-apricorn.png",
     "unverified_historical_fields": []
 }

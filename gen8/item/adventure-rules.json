@@ -16,7 +16,9 @@
     "effect": "Contains basic gameplay information.",
     "short_effect": "Contains basic gameplay information.",
     "flavor_text": {
-        "sword-shield": "A compact device that automatically collects and records advice when a Trainer is out on an adventure."
+        "sword-shield": "A compact device that automatically collects and records advice when a Trainer is out on an adventure.",
+        "brilliant-diamond-shining-pearl": "A compact device that automatically collects and records advice when a Trainer is out on an adventure.",
+        "legends-arceus": "A compact device that automatically collects and records advice when a Trainer is out on an adventure."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/adventure-rules.png",
     "unverified_historical_fields": [

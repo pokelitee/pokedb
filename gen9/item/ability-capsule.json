@@ -16,7 +16,10 @@
     "category": "vitamins",
     "effect": "Switches a Pokémon between its two possible (non-Hidden) Abilities.",
     "short_effect": "Switches a Pokémon between its two possible (non-Hidden) Abilities.",
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "A capsule that allows a Pokémon to switch its current Ability to the other Ability its species can have.",
+        "legends-za": "A capsule that allows a Pokémon to switch its current Ability to the other Ability its species can have."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/ability-capsule.png",
     "unverified_historical_fields": []
 }

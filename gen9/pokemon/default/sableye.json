@@ -1626,7 +1626,11 @@
     "egg_groups": [
         "humanshape"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet": "It dwells in the darkness of caves. It uses its sharp claws to dig up gems to nourish itself.",
+        "violet": "Materials from gems it has eaten float to the surface of its body and can form an infinite number of patterns among individuals.",
+        "legends-za": "It hides in the darkness of caves. Its diet of gems has transformed its eyes into gemstones."
+    },
     "genus": "Darkness Pokémon",
     "generation": "generation-iii",
     "evolution_chain": {

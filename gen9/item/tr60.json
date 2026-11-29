@@ -16,7 +16,10 @@
     "category": "all-machines",
     "effect": null,
     "short_effect": null,
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "The user slashes at the target by crossing its scythes or claws as if they were a pair of scissors.",
+        "legends-za": "The user slashes at the target by crossing its scythes or claws as if they were a pair of scissors."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/tr60.png",
     "unverified_historical_fields": []
 }

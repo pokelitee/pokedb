@@ -16,7 +16,10 @@
     "category": "loot",
     "effect": null,
     "short_effect": null,
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "A small whitish stone picked up at the edge of the road.",
+        "legends-za": "A small whitish stone picked up at the edge of the road."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/chalky-stone.png",
     "unverified_historical_fields": []
 }

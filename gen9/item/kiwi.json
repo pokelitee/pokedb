@@ -16,7 +16,10 @@
     "category": "sandwich-ingredients",
     "effect": null,
     "short_effect": null,
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "A very tart ingredient that has a light touch of sweetness as well. It goes well with rich ingredients.",
+        "legends-za": "A very tart ingredient that has a light touch of sweetness as well. It goes well with rich ingredients."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/kiwi.png",
     "unverified_historical_fields": []
 }

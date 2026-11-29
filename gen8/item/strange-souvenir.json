@@ -16,7 +16,9 @@
     "effect": "Vendor trash.",
     "short_effect": "Vendor trash.",
     "flavor_text": {
-        "sword-shield": "An ornament depicting a mysterious Pokémon that has been venerated as a guardian deity for an extremely long time in the Alola region."
+        "sword-shield": "An ornament depicting a mysterious Pokémon that has been venerated as a guardian deity for an extremely long time in the Alola region.",
+        "brilliant-diamond-shining-pearl": "An ornament depicting a mysterious Pokémon that has been venerated as a guardian deity for an extremely long time in the Alola region.",
+        "legends-arceus": "An ornament depicting a mysterious Pokémon that has been venerated as a guardian deity for an extremely long time in the Alola region."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/strange-souvenir.png",
     "unverified_historical_fields": [

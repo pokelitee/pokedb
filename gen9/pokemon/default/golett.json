@@ -801,7 +801,10 @@
     "egg_groups": [
         "mineral"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet": "These Pokémon are thought to have been created by the science of an ancient and mysterious civilization.",
+        "violet": "Its movements are powered by a mysterious energy. It has continued to move since ancient times, so its power may soon run out."
+    },
     "genus": "Automaton Pokémon",
     "generation": "generation-v",
     "evolution_chain": {

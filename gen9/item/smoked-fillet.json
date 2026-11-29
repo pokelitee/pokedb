@@ -16,7 +16,10 @@
     "category": "sandwich-ingredients",
     "effect": null,
     "short_effect": null,
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "A very salty and bitter ingredient with that unmistakable smoky flavor. It pairs exceptionally well with veggies.",
+        "legends-za": "A very salty and bitter ingredient with that unmistakable smoky flavor. It pairs exceptionally well with veggies."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/smoked-fillet.png",
     "unverified_historical_fields": []
 }

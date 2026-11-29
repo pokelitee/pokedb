@@ -413,7 +413,9 @@
     "egg_groups": [
         "mineral"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "legends-za": "It usually lives underground. It searches for food while boring its way through the ground at 50 mph."
+    },
     "genus": "Rock Snake Pokémon",
     "generation": "generation-i",
     "evolution_chain": {

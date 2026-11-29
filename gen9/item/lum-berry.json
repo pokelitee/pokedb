@@ -18,7 +18,10 @@
     "category": "medicine",
     "effect": "Held in battle : When the holder is afflicted with a major status ailment, it consumes this item to cure the ailment. Used on a party Pokémon : Cures any major status ailment.",
     "short_effect": "Held: Consumed to cure any status condition or confusion.",
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "If a Pokémon holds one of these Berries, it will be able to cure itself of any status condition it may have.",
+        "legends-za": "If a Pokémon holds one of these Berries, it will be able to cure itself of any status condition it may have."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/lum-berry.png",
     "unverified_historical_fields": []
 }

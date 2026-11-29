@@ -432,7 +432,10 @@
         "monster",
         "ground"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "brilliant-diamond": "Its fluffy coat doubles in size when static electricity builds up. Touching it can be shocking.",
+        "shining-pearl": "Its fluffy coat doubles in size when static electricity builds up. Touching it can be shocking."
+    },
     "genus": "Wool Pokémon",
     "generation": "generation-ii",
     "evolution_chain": {

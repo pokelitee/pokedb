@@ -16,7 +16,9 @@
     "effect": null,
     "short_effect": null,
     "flavor_text": {
-        "sword-shield": "A pass to go to the Crown Tundra. Show it to the rail staff at Wedgehurst Station."
+        "sword-shield": "A pass to go to the Crown Tundra. Show it to the rail staff at Wedgehurst Station.",
+        "brilliant-diamond-shining-pearl": "A pass to go to the Crown Tundra. Show it to the rail staff at Wedgehurst Station.",
+        "legends-arceus": "A pass to go to the Crown Tundra. Show it to the rail staff at Wedgehurst Station."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/crown-pass.png",
     "unverified_historical_fields": [

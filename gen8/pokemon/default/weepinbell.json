@@ -374,7 +374,10 @@
     "egg_groups": [
         "plant"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "brilliant-diamond": "This Pokémon has the appearance of a plant. It captures unwary prey by dousing them with a toxic powder.",
+        "shining-pearl": "This Pokémon has the appearance of a plant. It captures unwary prey by dousing them with a toxic powder."
+    },
     "genus": "Flycatcher Pokémon",
     "generation": "generation-i",
     "evolution_chain": {

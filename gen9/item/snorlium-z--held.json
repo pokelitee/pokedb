@@ -16,7 +16,10 @@
     "category": "z-crystals",
     "effect": "Held: Allows Snorlax to upgrade Giga Impact into Pulverizing Pancake.",
     "short_effect": "Held: Allows Snorlax to upgrade Giga Impact into Pulverizing Pancake.",
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "This is a crystallized form of Z-Power. It upgrades Snorlax’s Giga Impact to a Z-Move.",
+        "legends-za": "This is a crystallized form of Z-Power. It upgrades Snorlax’s Giga Impact to a Z-Move."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/snorlium-z--held.png",
     "unverified_historical_fields": []
 }

@@ -1236,7 +1236,11 @@
     "egg_groups": [
         "dragon"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet": "It loves the rain. This mellow Pokémon can be seen walking around on the plains and in the mountains on rainy days.",
+        "violet": "This Pokémon is uncontrollable when enraged. It rampages on and on, lashing its tail with enough power to send a dump truck flying.",
+        "legends-za": "This very friendly dragon Pokémon will hug its beloved Trainer, leaving that Trainer covered in sticky slime."
+    },
     "genus": "Dragon Pokémon",
     "generation": "generation-vi",
     "evolution_chain": {

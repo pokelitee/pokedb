@@ -409,7 +409,10 @@
     "egg_groups": [
         "flying"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "brilliant-diamond": "The brains in its two heads appear to communicate emotions to each other with a telepathic power.",
+        "shining-pearl": "The brains in its two heads appear to communicate emotions to each other with a telepathic power."
+    },
     "genus": "Twin Bird Pokémon",
     "generation": "generation-i",
     "evolution_chain": {

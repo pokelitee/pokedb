@@ -735,7 +735,11 @@
     "egg_groups": [
         "ground"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet": "It’s protected by a sturdy shell. The shell is also very heavy, which naturally strengthens Quilladin’s lower body.",
+        "violet": "It can send a trailer flying with a tackle. It’s numb to pain, so even violent collisions don’t faze it.",
+        "legends-za": "They strengthen their lower bodies by running into one another. They are very kind and won’t start fights."
+    },
     "genus": "Spiny Armor Pokémon",
     "generation": "generation-vi",
     "evolution_chain": {

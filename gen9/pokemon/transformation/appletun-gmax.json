@@ -163,7 +163,10 @@
         "plant",
         "dragon"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet": "It feeds mainly on sweet apples. It will also eat small bug Pokémon that are attracted by its sweet nectar.",
+        "violet": "When some Lechonk come along to lick the sweet nectar on Appletun’s back, Appletun will spew sticky nectar at them to drive them away."
+    },
     "genus": "Apple Nectar Pokémon",
     "generation": "generation-viii",
     "evolution_chain": {

@@ -16,7 +16,10 @@
     "category": "plot-advancement",
     "effect": "Causes Lugia to appear in the Whirl Islands.",
     "short_effect": "Summons Lugia to the Whirl Islands.",
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "A strange feather that gleams with a silvery color.",
+        "legends-za": "A strange feather that gleams with a silvery color."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/silver-wing.png",
     "unverified_historical_fields": []
 }

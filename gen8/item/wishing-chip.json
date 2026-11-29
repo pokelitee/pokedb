@@ -16,7 +16,9 @@
     "effect": null,
     "short_effect": null,
     "flavor_text": {
-        "sword-shield": "Toss a number of them into a Pokémon Den for the chance to attract a wild Dynamax Pokémon."
+        "sword-shield": "Toss a number of them into a Pokémon Den for the chance to attract a wild Dynamax Pokémon.",
+        "brilliant-diamond-shining-pearl": "Toss a number of them into a Pokémon Den for the chance to attract a wild Dynamax Pokémon.",
+        "legends-arceus": "Toss a number of them into a Pokémon Den for the chance to attract a wild Dynamax Pokémon."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/wishing-chip.png",
     "unverified_historical_fields": [

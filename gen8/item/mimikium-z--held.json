@@ -16,7 +16,9 @@
     "effect": "XXX new effect for mimikium-z--held",
     "short_effect": "XXX new effect for mimikium-z--held",
     "flavor_text": {
-        "sword-shield": "This is a crystallized form of Z-Power. It upgrades Mimikyu’s Play Rough to a Z-Move."
+        "sword-shield": "This is a crystallized form of Z-Power. It upgrades Mimikyu’s Play Rough to a Z-Move.",
+        "brilliant-diamond-shining-pearl": "This is a crystallized form of Z-Power. It upgrades Mimikyu’s Play Rough to a Z-Move.",
+        "legends-arceus": "This is a crystallized form of Z-Power. It upgrades Mimikyu’s Play Rough to a Z-Move."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/mimikium-z--held.png",
     "unverified_historical_fields": [

@@ -16,7 +16,9 @@
     "effect": "Allows the player’s Pokémon to Mega Evolve.",
     "short_effect": "Allows the player’s Pokémon to Mega Evolve.",
     "flavor_text": {
-        "sword-shield": "This ring contains an untold power that somehow enables Pokémon carrying Mega Stones to Mega Evolve in battle."
+        "sword-shield": "This ring contains an untold power that somehow enables Pokémon carrying Mega Stones to Mega Evolve in battle.",
+        "brilliant-diamond-shining-pearl": "This ring contains an untold power that somehow enables Pokémon carrying Mega Stones to Mega Evolve in battle.",
+        "legends-arceus": "This ring contains an untold power that somehow enables Pokémon carrying Mega Stones to Mega Evolve in battle."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/mega-ring.png",
     "unverified_historical_fields": [

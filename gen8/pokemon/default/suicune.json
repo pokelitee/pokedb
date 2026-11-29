@@ -646,7 +646,10 @@
     "egg_groups": [
         "no-eggs"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "brilliant-diamond": "It races around the world to purify fouled water. It dashes away with the north wind.",
+        "shining-pearl": "It races around the world to purify fouled water. It dashes away with the north wind."
+    },
     "genus": "Aurora Pokémon",
     "generation": "generation-ii",
     "evolution_chain": {

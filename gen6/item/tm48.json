@@ -13,7 +13,8 @@
     "effect": "Teaches Skill Swap to a compatible Pokémon.",
     "short_effect": "Teaches Round to a compatible Pokémon. (Gen IV & III: Skill Swap Gen II: Fire Punch Gen I: Rock Slide)",
     "flavor_text": {
-        "x-y": "The user attacks the target with a song. Others can join in the Round and make the attack do greater damage."
+        "x-y": "The user attacks the target with a song. Others can join in the Round and make the attack do greater damage.",
+        "omega-ruby-alpha-sapphire": "The user attacks the target with a song. Others can join in the Round and make the attack do greater damage."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/tm-normal.png",
     "unverified_historical_fields": [

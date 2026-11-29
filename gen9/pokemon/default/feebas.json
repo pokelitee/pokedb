@@ -448,7 +448,10 @@
         "water1",
         "dragon"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet": "This tough Pokémon is perfectly fine even in dirty water. However, due to its ragged, shabby appearance, it isn’t popular.",
+        "violet": "It is the shabbiest Pokémon of all. It forms schools and lives at the bottom of rivers that teem with plant life."
+    },
     "genus": "Fish Pokémon",
     "generation": "generation-iii",
     "evolution_chain": {

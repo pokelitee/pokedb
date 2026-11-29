@@ -579,7 +579,10 @@
     "egg_groups": [
         "water3"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet": "On the rare occasions that large outbreaks of Tentacruel occur, all fish Pokémon disappear from the surrounding sea.",
+        "violet": "In battle, it extends all 80 of its tentacles to entrap its opponent inside a poisonous net."
+    },
     "genus": "Jellyfish Pokémon",
     "generation": "generation-i",
     "evolution_chain": {

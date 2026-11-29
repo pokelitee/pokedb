@@ -16,7 +16,10 @@
     "category": "unused",
     "effect": "XXX new effect for icium-z--bag",
     "short_effect": "XXX new effect for icium-z--bag",
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "It converts Z-Power into crystals that upgrade Ice-type moves to Ice-type Z-Moves.",
+        "legends-za": "It converts Z-Power into crystals that upgrade Ice-type moves to Ice-type Z-Moves."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/icium-z--bag.png",
     "unverified_historical_fields": []
 }

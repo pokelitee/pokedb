@@ -16,7 +16,9 @@
     "effect": null,
     "short_effect": null,
     "flavor_text": {
-        "sword-shield": "A mysterious and unique charm that increases the chance of finding a Pokémon with a mark."
+        "sword-shield": "A mysterious and unique charm that increases the chance of finding a Pokémon with a mark.",
+        "brilliant-diamond-shining-pearl": "A mysterious and unique charm that increases the chance of finding a Pokémon with a mark.",
+        "legends-arceus": "A mysterious and unique charm that increases the chance of finding a Pokémon with a mark."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/mark-charm.png",
     "unverified_historical_fields": [

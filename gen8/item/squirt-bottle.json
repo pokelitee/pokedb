@@ -16,7 +16,9 @@
     "effect": "Required to water berries within the Berry Pots. Required to battle the Sudowoodo on Route 36. This item cannot be directly used from the bag.",
     "short_effect": "Use on Sudowoodo blocking the path on Route 36. Also waters berries.",
     "flavor_text": {
-        "sword-shield": "A bottle used for watering plants in the Berry Pots."
+        "sword-shield": "A bottle used for watering plants in the Berry Pots.",
+        "brilliant-diamond-shining-pearl": "A bottle used for watering plants in the Berry Pots.",
+        "legends-arceus": "A bottle used for watering plants in the Berry Pots."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/squirt-bottle.png",
     "unverified_historical_fields": [

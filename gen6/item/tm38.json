@@ -13,7 +13,8 @@
     "effect": "Teaches Fire Blast to a compatible Pokémon.",
     "short_effect": "Teaches Fire Blast to a compatible Pokémon.",
     "flavor_text": {
-        "x-y": "The target is attacked with an intense blast of all-consuming fire. This may also leave the target with a burn."
+        "x-y": "The target is attacked with an intense blast of all-consuming fire. This may also leave the target with a burn.",
+        "omega-ruby-alpha-sapphire": "The target is attacked with an intense blast of all-consuming fire. This may also leave the target with a burn."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/tm-normal.png",
     "unverified_historical_fields": [

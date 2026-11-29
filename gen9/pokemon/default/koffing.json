@@ -552,7 +552,10 @@
     "egg_groups": [
         "indeterminate"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet": "Toxic gas is held within its thin, balloon-shaped body, so it can cause massive explosions.",
+        "violet": "The poisonous gases it contains are a little bit lighter than air. That’s why it’s always slightly airborne."
+    },
     "genus": "Poison Gas Pokémon",
     "generation": "generation-i",
     "evolution_chain": {

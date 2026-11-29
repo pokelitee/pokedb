@@ -16,7 +16,9 @@
     "effect": "Teaches Hyper Beam to a compatible Pokémon.",
     "short_effect": "Teaches Hyper Beam to a compatible Pokémon.",
     "flavor_text": {
-        "sword-shield": "The user burrows into the ground, then attacks on the next turn."
+        "sword-shield": "The user burrows into the ground, then attacks on the next turn.",
+        "brilliant-diamond-shining-pearl": "The target is attacked with a powerful beam. The user can’t move on the next turn.",
+        "legends-arceus": "The user burrows into the ground, then attacks on the next turn."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/tm-normal.png",
     "unverified_historical_fields": [

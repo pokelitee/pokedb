@@ -31,7 +31,10 @@
     "category": "special-balls",
     "effect": "Used in battle : Attempts to catch a wild Pokémon, using a catch rate of 1×. If used in a trainer battle, nothing happens and the ball is lost.",
     "short_effect": "Tries to catch a wild Pokémon.",
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "A somewhat rare Poké Ball made to commemorate a special occasion of some sort.",
+        "legends-za": "A somewhat rare Poké Ball made to commemorate a special occasion of some sort."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/premier-ball.png",
     "unverified_historical_fields": []
 }

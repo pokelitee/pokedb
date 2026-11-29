@@ -16,7 +16,9 @@
     "effect": null,
     "short_effect": null,
     "flavor_text": {
-        "sword-shield": "Raises Sp. Atk when a Pokémon uses a sound-based move."
+        "sword-shield": "Raises Sp. Atk when a Pokémon uses a sound-based move.",
+        "brilliant-diamond-shining-pearl": "Raises Sp. Atk when a Pokémon uses a sound-based move.",
+        "legends-arceus": "Raises Sp. Atk when a Pokémon uses a sound-based move."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/throat-spray.png",
     "unverified_historical_fields": [

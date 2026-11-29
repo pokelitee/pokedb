@@ -13,7 +13,8 @@
     "effect": "Increases the chance of Berry mutation.",
     "short_effect": "Increases the chance of Berry mutation.",
     "flavor_text": {
-        "x-y": "Mulch to be used in a Berry field. It causes strange, sudden mutations based on the combination of Berries."
+        "x-y": "Mulch to be used in a Berry field. It causes strange, sudden mutations based on the combination of Berries.",
+        "omega-ruby-alpha-sapphire": "A fertilizer for growing Berries. However, it appears to be unsuitable for the soil in the Hoenn region and has no effect."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/surprise-mulch.png",
     "unverified_historical_fields": [

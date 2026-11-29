@@ -16,7 +16,9 @@
     "effect": "Teaches Rock Polish to a compatible Pokémon.",
     "short_effect": "Teaches Rock Polish to a compatible Pokémon.",
     "flavor_text": {
-        "sword-shield": "The user tears at the target with blades formed by psychic power. Critical hits land more easily."
+        "sword-shield": "The user tears at the target with blades formed by psychic power. Critical hits land more easily.",
+        "brilliant-diamond-shining-pearl": "The user polishes its body to reduce drag. This sharply raises the Speed stat.",
+        "legends-arceus": "The user tears at the target with blades formed by psychic power. Critical hits land more easily."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/tm-normal.png",
     "unverified_historical_fields": [

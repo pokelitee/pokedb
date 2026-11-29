@@ -20,7 +20,10 @@
     "category": "held-items",
     "effect": "Held: The holder’s Rain Dance will create rain lasting for eight turns rather than five. As this item affects the move rather than the weather itself, the effect is not lost if the holder leaves battle or drops this item.",
     "short_effect": "Held: Rain Dance by the holder lasts 8 rounds instead of 5.",
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "An item to be held by a Pokémon. When the holder changes the weather to rain, the rain will persist for longer than usual.",
+        "legends-za": "An item to be held by a Pokémon. When the holder changes the weather to rain, the rain will persist for longer than usual."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/damp-rock.png",
     "unverified_historical_fields": []
 }

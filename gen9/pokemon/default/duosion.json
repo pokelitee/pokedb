@@ -571,7 +571,10 @@
     "egg_groups": [
         "indeterminate"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet": "Since they have two divided brains, at times they suddenly try to take two different actions at once.",
+        "violet": "When their brains, now divided in two, are thinking the same thoughts, these Pokémon exhibit their maximum power."
+    },
     "genus": "Mitosis Pokémon",
     "generation": "generation-v",
     "evolution_chain": {

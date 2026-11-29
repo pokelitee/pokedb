@@ -16,7 +16,10 @@
     "category": "loot",
     "effect": null,
     "short_effect": null,
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "A thin small spring. It’s totally stretched out, and what it’s used for is unknown.",
+        "legends-za": "A thin small spring. It’s totally stretched out, and what it’s used for is unknown."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/stretchy-spring.png",
     "unverified_historical_fields": []
 }

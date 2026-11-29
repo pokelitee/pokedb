@@ -16,7 +16,10 @@
     "category": "gameplay",
     "effect": null,
     "short_effect": null,
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "Having one of these mysterious glimmering charms increases the number of Tera Shards you receive from Tera Raid Battles.",
+        "legends-za": "Having one of these mysterious glimmering charms increases the number of Tera Shards you receive from Tera Raid Battles."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/glimmering-charm.png",
     "unverified_historical_fields": []
 }

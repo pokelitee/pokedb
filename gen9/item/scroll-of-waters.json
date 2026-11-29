@@ -16,7 +16,10 @@
     "category": "gameplay",
     "effect": null,
     "short_effect": null,
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "A peculiar scroll that can make a certain species of Pokémon evolve. Written upon it are the true secrets of the path of water.",
+        "legends-za": "A peculiar scroll that can make a certain species of Pokémon evolve. Written upon it are the true secrets of the path of water."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/scroll-of-waters.png",
     "unverified_historical_fields": []
 }

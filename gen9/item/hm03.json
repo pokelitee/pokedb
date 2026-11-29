@@ -16,7 +16,10 @@
     "category": "all-machines",
     "effect": "Teaches Surf to a compatible Pokémon.",
     "short_effect": "Teaches Surf to a compatible Pokémon.",
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "- - -",
+        "legends-za": "- - -"
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/hm-normal.png",
     "unverified_historical_fields": []
 }

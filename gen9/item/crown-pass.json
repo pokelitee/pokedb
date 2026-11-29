@@ -16,7 +16,10 @@
     "category": "plot-advancement",
     "effect": null,
     "short_effect": null,
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "A pass to go to the Crown Tundra. Show it to the rail staff at Wedgehurst Station.",
+        "legends-za": "A pass to go to the Crown Tundra. Show it to the rail staff at Wedgehurst Station."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/crown-pass.png",
     "unverified_historical_fields": []
 }

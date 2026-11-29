@@ -16,7 +16,10 @@
     "category": "picnic",
     "effect": null,
     "short_effect": null,
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "A go-to bottle widely used for drinks at picnics. Its simple design and portability make it popular among all sorts of people.",
+        "legends-za": "A go-to bottle widely used for drinks at picnics. Its simple design and portability make it popular among all sorts of people."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/blue-bottle.png",
     "unverified_historical_fields": []
 }

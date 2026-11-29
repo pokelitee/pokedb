@@ -16,7 +16,9 @@
     "effect": "Teaches Substitute to a compatible Pokémon.",
     "short_effect": "Teaches Substitute to a compatible Pokémon.",
     "flavor_text": {
-        "sword-shield": "The user electrifies the ground for five turns, powering up Electric-type moves. Pokémon on the ground no longer fall asleep."
+        "sword-shield": "The user electrifies the ground for five turns, powering up Electric-type moves. Pokémon on the ground no longer fall asleep.",
+        "brilliant-diamond-shining-pearl": "The user creates a substitute for itself using some of its HP. The substitute serves as the user’s decoy.",
+        "legends-arceus": "The user electrifies the ground for five turns, powering up Electric-type moves. Pokémon on the ground no longer fall asleep."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/tm-normal.png",
     "unverified_historical_fields": [

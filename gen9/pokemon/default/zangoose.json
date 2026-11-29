@@ -938,7 +938,10 @@
     "egg_groups": [
         "ground"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet": "It’s Seviper’s archrival. To threaten those it encounters, it fans out the claws on its front paws.",
+        "violet": "If it comes across a Seviper, its fur bristles and it assumes its battle pose. Its sharp claws are its best weapon."
+    },
     "genus": "Cat Ferret Pokémon",
     "generation": "generation-iii",
     "evolution_chain": {

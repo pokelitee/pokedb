@@ -22,7 +22,10 @@
     "category": "pp-recovery",
     "effect": "Used on a party Pokémon : Restores 10 PP for a selected move.",
     "short_effect": "Restores 10 PP for one move.",
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "A medicine that can be used to restore 10 PP to a single move that a Pokémon knows.",
+        "legends-za": "A medicine that can be used to restore 10 PP to a single move that a Pokémon knows."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/ether.png",
     "unverified_historical_fields": []
 }

@@ -16,7 +16,10 @@
     "category": "z-crystals",
     "effect": "Held: Allows Pikachu to upgrade Volt Tackle into Catastropika.",
     "short_effect": "Held: Allows Pikachu to upgrade Volt Tackle into Catastropika.",
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "This is a crystallized form of Z-Power. It upgrades Pikachu’s Volt Tackle to a Z-Move.",
+        "legends-za": "This is a crystallized form of Z-Power. It upgrades Pikachu’s Volt Tackle to a Z-Move."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/pikanium-z--held.png",
     "unverified_historical_fields": []
 }

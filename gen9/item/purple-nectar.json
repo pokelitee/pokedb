@@ -16,7 +16,10 @@
     "category": "species-specific",
     "effect": "Changes Oricorio to Sensu Style. Single-use and cannot be used in battle.",
     "short_effect": "Changes Oricorio to Sensu Style.",
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "Flower nectar obtained from a purple flower. It changes the form of a certain species of Pokémon.",
+        "legends-za": "Flower nectar obtained from a purple flower. It changes the form of a certain species of Pokémon."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/purple-nectar.png",
     "unverified_historical_fields": []
 }

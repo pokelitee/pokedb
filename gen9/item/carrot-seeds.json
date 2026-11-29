@@ -16,7 +16,10 @@
     "category": "plot-advancement",
     "effect": null,
     "short_effect": null,
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "Seeds to plant in a field. The kind of carrot you’ll get is determined by which field you plant the seeds in.",
+        "legends-za": "Seeds to plant in a field. The kind of carrot you’ll get is determined by which field you plant the seeds in."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/carrot-seeds.png",
     "unverified_historical_fields": []
 }

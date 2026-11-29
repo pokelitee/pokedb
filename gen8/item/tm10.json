@@ -16,7 +16,9 @@
     "effect": "Teaches Hidden Power to a compatible Pokémon.",
     "short_effect": "Teaches Hidden Power to a compatible Pokémon. (Gen I: Double-Edge)",
     "flavor_text": {
-        "sword-shield": "The user scatters curious leaves that chase the target. This attack never misses."
+        "sword-shield": "The user scatters curious leaves that chase the target. This attack never misses.",
+        "brilliant-diamond-shining-pearl": "The user is roused, and its Attack and Sp. Atk stats increase.",
+        "legends-arceus": "The user scatters curious leaves that chase the target. This attack never misses."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/tm-normal.png",
     "unverified_historical_fields": [

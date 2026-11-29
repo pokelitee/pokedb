@@ -609,7 +609,10 @@
     "egg_groups": [
         "bug"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet": "This gentle Pokémon has strong protective instincts. The leaves on its arms are sharp enough to slice a thick tree in half with one stroke.",
+        "violet": "It fashions clothing from woven leaves. Though gentle in disposition, it will show no mercy to foes who target young Pokémon."
+    },
     "genus": "Nurturing Pokémon",
     "generation": "generation-v",
     "evolution_chain": {

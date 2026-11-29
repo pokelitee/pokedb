@@ -22,7 +22,9 @@
     "effect": "Used on a party Pokémon : Restores HP to full.",
     "short_effect": "Restores HP to full.",
     "flavor_text": {
-        "sword-shield": "A spray-type medicine for treating wounds. It can be used to completely restore the max HP of a single Pokémon."
+        "sword-shield": "A spray-type medicine for treating wounds. It can be used to completely restore the max HP of a single Pokémon.",
+        "brilliant-diamond-shining-pearl": "A spray-type medicine for treating wounds. It can be used to completely restore the max HP of a single Pokémon.",
+        "legends-arceus": "A topical medicine meant to be applied to Pokémon. It can be used to completely restore the max HP of a single Pokémon."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/max-potion.png",
     "unverified_historical_fields": [

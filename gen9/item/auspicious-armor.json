@@ -16,7 +16,10 @@
     "category": "picnic",
     "effect": null,
     "short_effect": null,
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "A peculiar set of armor that can make a certain species of Pokémon evolve. Auspicious wishes live within it.",
+        "legends-za": "A peculiar set of armor that can make a certain species of Pokémon evolve. Auspicious wishes live within it."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/auspicious-armor.png",
     "unverified_historical_fields": []
 }

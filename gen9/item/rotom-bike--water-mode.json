@@ -16,7 +16,10 @@
     "category": "unused",
     "effect": null,
     "short_effect": null,
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "This bike can be combined with the Pokémon Rotom to not only do a turbo boost but also run on the water.",
+        "legends-za": "This bike can be combined with the Pokémon Rotom to not only do a turbo boost but also run on the water."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/rotom-bike--water-mode.png",
     "unverified_historical_fields": []
 }

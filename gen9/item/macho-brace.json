@@ -19,7 +19,10 @@
     "category": "effort-training",
     "effect": "Held : When the holder would gain effort due to battle, it gains double that effort instead. Held in battle : Holder has half its Speed.",
     "short_effect": "Held: Holder gains double effort values from battles, but has halved Speed in battle.",
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "An item to be held by a Pokémon. Holding this stiff, heavy brace reduces a Pokémon’s Speed in battle but allows its stats to grow more quickly.",
+        "legends-za": "An item to be held by a Pokémon. Holding this stiff, heavy brace reduces a Pokémon’s Speed in battle but allows its stats to grow more quickly."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/macho-brace.png",
     "unverified_historical_fields": []
 }

@@ -16,7 +16,9 @@
     "effect": "XXX new effect for n-solarizer--split",
     "short_effect": "XXX new effect for n-solarizer--split",
     "flavor_text": {
-        "sword-shield": "A machine to separate Necrozma, which needed light, from Solgaleo."
+        "sword-shield": "A machine to separate Necrozma, which needed light, from Solgaleo.",
+        "brilliant-diamond-shining-pearl": "A machine to separate Necrozma, which needed light, from Solgaleo.",
+        "legends-arceus": "A machine to separate Necrozma, which needed light, from Solgaleo."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/n-solarizer--split.png",
     "unverified_historical_fields": [

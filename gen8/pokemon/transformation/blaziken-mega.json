@@ -105,7 +105,10 @@
     "egg_groups": [
         "ground"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "brilliant-diamond": "Flames spout from its wrists, enveloping its knuckles. Its punches scorch its foes.",
+        "shining-pearl": "Flames spout from its wrists, enveloping its knuckles. Its punches scorch its foes."
+    },
     "genus": "Blaze Pokémon",
     "generation": "generation-iii",
     "evolution_chain": {

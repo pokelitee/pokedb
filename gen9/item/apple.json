@@ -16,7 +16,10 @@
     "category": "sandwich-ingredients",
     "effect": null,
     "short_effect": null,
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "This very sweet ingredient is sliced thin to make it easy to add into a sandwich.",
+        "legends-za": "This very sweet ingredient is sliced thin to make it easy to add into a sandwich."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/apple.png",
     "unverified_historical_fields": []
 }

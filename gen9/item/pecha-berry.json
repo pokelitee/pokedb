@@ -18,7 +18,10 @@
     "category": "medicine",
     "effect": "Held in battle : When the holder is poisoned, it consumes this item to cure the poison. Used on a party Pokémon : Cures poison.",
     "short_effect": "Held: Consumed when poisoned to cure poison.",
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "If a Pokémon holds one of these Berries, it will be able to lift the effects of being poisoned from itself.",
+        "legends-za": "If a Pokémon holds one of these Berries, it will be able to lift the effects of being poisoned from itself."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/pecha-berry.png",
     "unverified_historical_fields": []
 }

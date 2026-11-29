@@ -16,7 +16,10 @@
     "category": "unused",
     "effect": "XXX new effect for poisonium-z--bag",
     "short_effect": "XXX new effect for poisonium-z--bag",
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "It converts Z-Power into crystals that upgrade Poison-type moves to Poison-type Z-Moves.",
+        "legends-za": "It converts Z-Power into crystals that upgrade Poison-type moves to Poison-type Z-Moves."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/poisonium-z--bag.png",
     "unverified_historical_fields": []
 }

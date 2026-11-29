@@ -16,7 +16,10 @@
     "category": "unused",
     "effect": "XXX new effect for pikashunium-z--bag",
     "short_effect": "XXX new effect for pikashunium-z--bag",
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "It converts Z-Power into crystals that upgrade Thunderbolt to a Z-Move when used by a Pikachu wearing a cap.",
+        "legends-za": "It converts Z-Power into crystals that upgrade Thunderbolt to a Z-Move when used by a Pikachu wearing a cap."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/pikashunium-z--bag.png",
     "unverified_historical_fields": []
 }

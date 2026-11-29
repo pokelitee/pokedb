@@ -16,7 +16,9 @@
     "effect": "Lists which Unown forms the trainer has caught.",
     "short_effect": "Keeps track of Unown types caught.",
     "flavor_text": {
-        "sword-shield": "A report of all the discovered kinds of Unown."
+        "sword-shield": "A report of all the discovered kinds of Unown.",
+        "brilliant-diamond-shining-pearl": "A report detailing all of the discovered kinds of Unown.",
+        "legends-arceus": "A report of all the discovered kinds of Unown."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/unown-report.png",
     "unverified_historical_fields": [

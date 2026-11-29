@@ -655,7 +655,11 @@
     "egg_groups": [
         "ground"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet": "It can dig through the ground at a speed of 30 mph. It could give a car running aboveground a good race.",
+        "violet": "It makes its way swiftly through the soil by putting both claws together and rotating at high speed.",
+        "legends-za": "By spinning its body, it can dig straight through the ground at a speed of 30 mph."
+    },
     "genus": "Mole Pokémon",
     "generation": "generation-v",
     "evolution_chain": {

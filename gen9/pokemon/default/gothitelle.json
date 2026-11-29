@@ -614,7 +614,10 @@
     "egg_groups": [
         "humanshape"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet": "Gothitelle unleashes psychic energy and shows opponents dreams of the universe’s end. These dreams are apparently ethereal and beautiful.",
+        "violet": "It gazes at the stars to predict the future. It acts somewhat detached because it has seen the end of all existence."
+    },
     "genus": "Astral Body Pokémon",
     "generation": "generation-v",
     "evolution_chain": {

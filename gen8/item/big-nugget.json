@@ -16,7 +16,9 @@
     "effect": "Cult vendor trash.",
     "short_effect": "Sell to Ore Collector for 30000 Pokédollars.",
     "flavor_text": {
-        "sword-shield": "A big nugget of pure gold that gives off a lustrous gleam. It can be sold at a high price to shops."
+        "sword-shield": "A big nugget of pure gold that gives off a lustrous gleam. It can be sold at a high price to shops.",
+        "brilliant-diamond-shining-pearl": "A big nugget of pure gold that gives off a lustrous gleam. It can be sold at a high price to shops.",
+        "legends-arceus": "A big nugget of pure gold that gives off a lustrous gleam. It can be sold at a high price to shops."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/big-nugget.png",
     "unverified_historical_fields": [

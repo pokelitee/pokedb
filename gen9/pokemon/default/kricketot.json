@@ -235,7 +235,10 @@
     "egg_groups": [
         "bug"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet": "Its legs are short. Whenever it stumbles, its stiff antennae clack with a xylophone-like sound.",
+        "violet": "When its antennae hit each other, it sounds like the music of a xylophone."
+    },
     "genus": "Cricket Pokémon",
     "generation": "generation-iv",
     "evolution_chain": {

@@ -438,7 +438,10 @@
     "egg_groups": [
         "no-eggs"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet": "It carries a round, white rock in its belly pouch. If it gets along well with someone, it will sometimes give that person the rock.",
+        "violet": "It carefully carries a round, white rock that it thinks is an egg. It’s bothered by how curly its hair looks."
+    },
     "genus": "Playhouse Pokémon",
     "generation": "generation-iv",
     "evolution_chain": {

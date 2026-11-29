@@ -23,7 +23,8 @@
     "effect": "Used by a trainer in battle : Attempts to catch a wild Pokémon. The wild Pokémon’s catch rate is 1.5× normal.",
     "short_effect": "Tries to catch a Pokémon in the Bug-Catching contest in National Park. (Gen II: Park Ball)",
     "flavor_text": {
-        "x-y": "A special Poké Ball that is used during the Bug-Catching Contest."
+        "x-y": "A special Poké Ball that is used during the Bug-Catching Contest.",
+        "omega-ruby-alpha-sapphire": "A special Poké Ball that is used during the Bug-Catching Contest."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/sport-ball.png",
     "unverified_historical_fields": [

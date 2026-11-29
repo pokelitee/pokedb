@@ -449,7 +449,9 @@
     "egg_groups": [
         "no-eggs"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "legends-za": "When the horns on its head shine in seven colors, it is said to be sharing everlasting life."
+    },
     "genus": "Life Pokémon",
     "generation": "generation-vi",
     "evolution_chain": {

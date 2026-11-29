@@ -15,7 +15,10 @@
     "category": "unused",
     "effect": "XXX new effect for xtranceiver--red",
     "short_effect": "XXX new effect for xtranceiver--red",
-    "flavor_text": {},
+    "flavor_text": {
+        "brilliant-diamond-shining-pearl": "A high-tech transceiver with a camera function. It allows up to four-way calls.",
+        "legends-arceus": "A high-tech transceiver with a camera function. It allows up to four-way calls."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/xtransceiver--red.png",
     "unverified_historical_fields": [
         "fling_power",

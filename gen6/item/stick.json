@@ -15,7 +15,8 @@
     "effect": "Held by Farfetch’d: Raises the holder’s critical hit counter by 2.",
     "short_effect": "Raises Farfetch’d’s critical hit ratio by two stages.",
     "flavor_text": {
-        "x-y": "An item to be held by Farfetch’d. This very long and stiff stalk of leek boosts its critical-hit ratio."
+        "x-y": "An item to be held by Farfetch’d. This very long and stiff stalk of leek boosts its critical-hit ratio.",
+        "omega-ruby-alpha-sapphire": "An item to be held by Farfetch’d. This very long and stiff stalk of leek boosts its critical-hit ratio."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/stick.png",
     "unverified_historical_fields": [

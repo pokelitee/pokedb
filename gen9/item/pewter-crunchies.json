@@ -16,7 +16,10 @@
     "category": "status-cures",
     "effect": null,
     "short_effect": null,
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "Pewter City’s famous crunchy snack. They can be used to cure any status condition a Pokémon may have.",
+        "legends-za": "Pewter City’s famous crunchy snack. They can be used to cure any status condition a Pokémon may have."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/pewter-crunchies.png",
     "unverified_historical_fields": []
 }

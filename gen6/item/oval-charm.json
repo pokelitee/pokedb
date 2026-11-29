@@ -13,7 +13,8 @@
     "effect": null,
     "short_effect": "Doubles the chance of two Pokémon producing an egg at the daycare every 255 steps.",
     "flavor_text": {
-        "x-y": "An oval charm said to increase the chance of Pokémon Eggs being found at the Day Care."
+        "x-y": "An oval charm said to increase the chance of Pokémon Eggs being found at the Day Care.",
+        "omega-ruby-alpha-sapphire": "An oval charm said to increase the chance of Pokémon Eggs being found at the Day Care."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/oval-charm.png",
     "unverified_historical_fields": [

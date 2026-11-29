@@ -16,7 +16,9 @@
     "effect": "Causes Ho-Oh to appear at the top of Bell Tower.",
     "short_effect": "Summons Ho-Oh at the top of the Bell Tower.",
     "flavor_text": {
-        "sword-shield": "A mystical rainbow feather that sparkles."
+        "sword-shield": "A mystical rainbow feather that sparkles.",
+        "brilliant-diamond-shining-pearl": "A mystical rainbow feather that sparkles.",
+        "legends-arceus": "A mystical rainbow feather that sparkles."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/rainbow-wing.png",
     "unverified_historical_fields": [

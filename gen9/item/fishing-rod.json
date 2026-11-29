@@ -16,7 +16,10 @@
     "category": "gameplay",
     "effect": "Allows the player to fish for Pokémon.",
     "short_effect": "Allows the player to fish for Pokémon.",
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "A fishing rod made by Captain Lana. Cast a line over piles of underwater rocks to fish for wild aquatic Pokémon.",
+        "legends-za": "A fishing rod made by Captain Lana. Cast a line over piles of underwater rocks to fish for wild aquatic Pokémon."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/fishing-rod.png",
     "unverified_historical_fields": []
 }

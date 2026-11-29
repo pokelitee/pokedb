@@ -16,7 +16,9 @@
     "effect": "XXX new effect for contest-costume--dress",
     "short_effect": "XXX new effect for contest-costume--dress",
     "flavor_text": {
-        "sword-shield": "A very cute dress to be worn during the Contest Spectacular."
+        "sword-shield": "A very cute dress to be worn during the Contest Spectacular.",
+        "brilliant-diamond-shining-pearl": "A very cute dress to be worn during the Contest Spectacular.",
+        "legends-arceus": "A very cute dress to be worn during the Contest Spectacular."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/contest-costume--dress.png",
     "unverified_historical_fields": [

@@ -566,7 +566,10 @@
     "egg_groups": [
         "humanshape"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet": "Always carrying squared logs, they help out with construction. As they grow, they carry bigger logs.",
+        "violet": "It fights by swinging a piece of lumber around. It is close to evolving when it can handle heavy lumber without difficulty."
+    },
     "genus": "Muscular Pokémon",
     "generation": "generation-v",
     "evolution_chain": {

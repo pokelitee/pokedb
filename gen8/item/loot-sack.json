@@ -16,7 +16,9 @@
     "effect": "Unused.",
     "short_effect": "Carries coal mine loot.",
     "flavor_text": {
-        "sword-shield": "A sturdy, spacious bag that is used to carry any treasures or loot obtained in the coal mine."
+        "sword-shield": "A sturdy, spacious bag that is used to carry any treasures or loot obtained in the coal mine.",
+        "brilliant-diamond-shining-pearl": "A sturdy, spacious bag that is used to carry any treasures or loot obtained in the coal mine.",
+        "legends-arceus": "A sturdy, spacious bag that is used to carry any treasures or loot obtained in the coal mine."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/loot-sack.png",
     "unverified_historical_fields": [

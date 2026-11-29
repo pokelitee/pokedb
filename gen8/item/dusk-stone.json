@@ -16,7 +16,9 @@
     "effect": "Used on a party Pokémon : Evolves a Lampent into Chandelure, a Misdreavus into Mismagius, or a Murkrow into Honchkrow.",
     "short_effect": "Evolves a Lampent into Chandelure, a Misdreavus into Mismagius, or a Murkrow into Honchkrow.",
     "flavor_text": {
-        "sword-shield": "A peculiar stone that can make certain species of Pokémon evolve. It holds shadows as dark as can be."
+        "sword-shield": "A peculiar stone that can make certain species of Pokémon evolve. It holds shadows as dark as can be.",
+        "brilliant-diamond-shining-pearl": "A peculiar stone that can make certain species of Pokémon evolve. It holds shadows as dark as can be.",
+        "legends-arceus": "A peculiar stone that can make certain species of Pokémon evolve. It holds shadows as dark as can be."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/dusk-stone.png",
     "unverified_historical_fields": [

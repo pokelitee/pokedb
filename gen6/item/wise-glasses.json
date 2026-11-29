@@ -16,7 +16,8 @@
     "effect": "Held: Increases the power of the holder’s special moves by 10%.",
     "short_effect": "Held: Boosts the damage of special moves used by the holder by 1/10 (10%).",
     "flavor_text": {
-        "x-y": "An item to be held by a Pokémon. This thick pair of glasses slightly boosts the power of special moves."
+        "x-y": "An item to be held by a Pokémon. This thick pair of glasses slightly boosts the power of special moves.",
+        "omega-ruby-alpha-sapphire": "An item to be held by a Pokémon. This thick pair of glasses slightly boosts the power of special moves."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/wise-glasses.png",
     "unverified_historical_fields": [

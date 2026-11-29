@@ -16,7 +16,9 @@
     "effect": "Teaches a Pokémon TM98.",
     "short_effect": "Teaches a Pokémon TM98.",
     "flavor_text": {
-        "sword-shield": "Driven by frustration, the user attacks the target. If the user’s previous move has failed, the power of this move doubles."
+        "sword-shield": "Driven by frustration, the user attacks the target. If the user’s previous move has failed, the power of this move doubles.",
+        "brilliant-diamond-shining-pearl": "Driven by frustration, the user attacks the target. If the user’s previous move has failed, the power of this move doubles.",
+        "legends-arceus": "Driven by frustration, the user attacks the target. If the user’s previous move has failed, the power of this move doubles."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/tm-normal.png",
     "unverified_historical_fields": [

@@ -13,7 +13,8 @@
     "effect": "May be given to Kurt in Azalea Town to produce a Fast Ball.",
     "short_effect": "Used to make a Fast Ball.",
     "flavor_text": {
-        "x-y": "A white Apricorn. It doesn’t smell like anything."
+        "x-y": "A white Apricorn. It doesn’t smell like anything.",
+        "omega-ruby-alpha-sapphire": "A white Apricorn. It doesn’t smell like anything."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/white-apricorn.png",
     "unverified_historical_fields": [

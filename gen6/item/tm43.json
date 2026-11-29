@@ -13,7 +13,8 @@
     "effect": "Teaches Secret Power to a compatible Pokémon.",
     "short_effect": "Teaches Flame Charge to a compatible Pokémon. (Gen IV & III: Secret Power Gen II: Detect Gen I: Sky Attack)",
     "flavor_text": {
-        "x-y": "Cloaking itself in flame, the user attacks. Then, building up more power, the user raises its Speed stat."
+        "x-y": "Cloaking itself in flame, the user attacks. Then, building up more power, the user raises its Speed stat.",
+        "omega-ruby-alpha-sapphire": "Cloaking itself in flame, the user attacks. Then, building up more power, the user raises its Speed stat."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/tm-normal.png",
     "unverified_historical_fields": [

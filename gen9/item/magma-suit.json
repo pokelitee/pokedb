@@ -16,7 +16,10 @@
     "category": "plot-advancement",
     "effect": "Allows the player to ride Groudon in the Cave of Origin.",
     "short_effect": "Allows the player to ride Groudon in the Cave of Origin.",
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "A suit made with the collective technological know-how of Team Magma. It can withstand any impact.",
+        "legends-za": "A suit made with the collective technological know-how of Team Magma. It can withstand any impact."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/magma-suit.png",
     "unverified_historical_fields": []
 }

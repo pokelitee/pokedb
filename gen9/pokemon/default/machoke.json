@@ -480,7 +480,9 @@
     "egg_groups": [
         "humanshape"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "legends-za": "It can lift a dump truck with one hand. Using that kind of strength, it helps people do heavy jobs."
+    },
     "genus": "Superpower Pokémon",
     "generation": "generation-i",
     "evolution_chain": {

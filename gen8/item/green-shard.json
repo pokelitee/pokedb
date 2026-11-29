@@ -18,7 +18,9 @@
     "effect": "No effect. In Diamond and Pearl, trade ten for a Hail TM in the house midway along the southern section of Route 212. In Platinum, trade to move tutors on Route 212, in Snowpoint City, and in the Survival Area. Eight shards total are required per tutelage, but the particular combination of colors varies by move. In HeartGold and SoulSilver, trade one for an Aguav Berry, a Lum Berry, and a Rawst Berry with the Juggler near the Pokémon Center in Violet City. In HeartGold and SoulSilver, trade one for a Durin Berry, a Hondew Berry, and a Wepear Berry with the Juggler near the Pal Park entrance in Fuchsia City.",
     "short_effect": "No effect. Can be traded for items or moves.",
     "flavor_text": {
-        "sword-shield": "A small green shard. It appears to be a fragment of some sort of implement made long ago."
+        "sword-shield": "A small green shard. It appears to be a fragment of some sort of implement made long ago.",
+        "brilliant-diamond-shining-pearl": "A small green shard. It appears to be a fragment of some sort of implement made long ago.",
+        "legends-arceus": "A small green shard. It appears to be a fragment of some sort of implement made long ago."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/green-shard.png",
     "unverified_historical_fields": [

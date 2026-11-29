@@ -19,7 +19,10 @@
     "category": "type-enhancement",
     "effect": "Held: Increases the power of the holder’s Steel moves by 20%. Held by Onix or Scyther: Evolves the holder into Steelix or Scizor when traded, respectively.",
     "short_effect": "Held: Steel-Type moves from holder do 20% more damage.",
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "An item to be held by a Pokémon. It’s a special metallic coating that boosts the power of the holder’s Steel-type moves.",
+        "legends-za": "An item to be held by a Pokémon. It’s a special metallic coating that boosts the power of the holder’s Steel-type moves."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/metal-coat.png",
     "unverified_historical_fields": []
 }

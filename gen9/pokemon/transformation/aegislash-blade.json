@@ -766,7 +766,9 @@
     "egg_groups": [
         "mineral"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "legends-za": "Apparently, it can detect the innate qualities of leadership. According to legend, whoever it recognizes is destined to rule."
+    },
     "genus": "Royal Sword Pokémon",
     "generation": "generation-vi",
     "evolution_chain": {

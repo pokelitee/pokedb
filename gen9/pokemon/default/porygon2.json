@@ -666,7 +666,10 @@
     "egg_groups": [
         "mineral"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet": "This artificial Pokémon evolved thanks to cutting- edge science. It sometimes displays behavior that is not in its programming.",
+        "violet": "Porygon was upgraded to become capable of planetary development. However, this upgraded version cannot even fly yet."
+    },
     "genus": "Virtual Pokémon",
     "generation": "generation-ii",
     "evolution_chain": {

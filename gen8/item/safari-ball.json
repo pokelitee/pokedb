@@ -21,7 +21,9 @@
     "effect": "Used in battle : Attempts to catch a wild Pokémon, using a catch rate of 1.5×. This item can only be used in the Great Marsh or Safari Zone.",
     "short_effect": "Tries to catch a wild Pokémon in the Great Marsh or Safari Zone. Success rate is 1.5×.",
     "flavor_text": {
-        "sword-shield": "A special Poké Ball that was used in the Safari Zone in the Kanto region and in the Great Marsh in the Sinnoh region."
+        "sword-shield": "A special Poké Ball that was used in the Safari Zone in the Kanto region and in the Great Marsh in the Sinnoh region.",
+        "brilliant-diamond-shining-pearl": "A special Poké Ball that is used only in the Great Marsh. It is recognizable by the camouflage pattern decorating it.",
+        "legends-arceus": "A special Poké Ball that is used only in the Great Marsh. It is recognizable by the camouflage pattern decorating it."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/safari-ball.png",
     "unverified_historical_fields": [

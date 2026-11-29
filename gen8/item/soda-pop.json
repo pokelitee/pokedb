@@ -22,7 +22,9 @@
     "effect": "Used on a party Pokémon : Restores 60 HP.",
     "short_effect": "Restores 60 HP.",
     "flavor_text": {
-        "sword-shield": "A highly carbonated soda drink. It can be used to restore 50 HP to a single Pokémon."
+        "sword-shield": "A highly carbonated soda drink. It can be used to restore 50 HP to a single Pokémon.",
+        "brilliant-diamond-shining-pearl": "A highly carbonated soda drink. It can be used to restore 50 HP to a single Pokémon.",
+        "legends-arceus": "A highly carbonated soda drink. It can be used to restore 50 HP to a single Pokémon."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/soda-pop.png",
     "unverified_historical_fields": [

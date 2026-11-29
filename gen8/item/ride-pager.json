@@ -16,7 +16,9 @@
     "effect": "Allows the player to summon a Ride Pokémon. Unused, as this can be done simply by pressing Y.",
     "short_effect": "Allows the player to summon a Ride Pokémon.",
     "flavor_text": {
-        "sword-shield": "By entering certain numbers on this pager, you can summon Ride Pokémon in an instant."
+        "sword-shield": "By entering certain numbers on this pager, you can summon Ride Pokémon in an instant.",
+        "brilliant-diamond-shining-pearl": "By entering certain numbers on this pager, you can summon Ride Pokémon in an instant.",
+        "legends-arceus": "By entering certain numbers on this pager, you can summon Ride Pokémon in an instant."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/ride-pager.png",
     "unverified_historical_fields": [

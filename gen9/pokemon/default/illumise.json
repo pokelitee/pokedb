@@ -683,7 +683,10 @@
         "bug",
         "humanshape"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet": "Illumise uses its sweet scent to guide Volbeat, having them form over 200 patterns in the night sky.",
+        "violet": "It guides Volbeat to draw signs in the night sky. There are scholars who research the meaning of these signs."
+    },
     "genus": "Firefly Pokémon",
     "generation": "generation-iii",
     "evolution_chain": {

@@ -469,7 +469,10 @@
         "monster",
         "water1"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "brilliant-diamond": "Once it bites down, it won’t let go until it loses its fangs. New fangs quickly grow into place.",
+        "shining-pearl": "Once it bites down, it won’t let go until it loses its fangs. New fangs quickly grow into place."
+    },
     "genus": "Big Jaw Pokémon",
     "generation": "generation-ii",
     "evolution_chain": {

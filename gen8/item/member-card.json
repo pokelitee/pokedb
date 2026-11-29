@@ -16,7 +16,9 @@
     "effect": "Provides access to Newmoon Island and Darkrai.",
     "short_effect": "Allows access to Newmoon Island and Darkrai.",
     "flavor_text": {
-        "sword-shield": "A card needed for entering the inn in Canalave City. Oddly, the last date marked on it was 50 years ago."
+        "sword-shield": "A card needed for entering the inn in Canalave City. Oddly, the last date marked on it was 50 years ago.",
+        "brilliant-diamond-shining-pearl": "A card needed for entering the inn in Canalave City. Oddly, the last date marked on it was 50 years ago.",
+        "legends-arceus": "A card needed for entering the inn in Canalave City. Oddly, the last date marked on it was 50 years ago."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/member-card.png",
     "unverified_historical_fields": [

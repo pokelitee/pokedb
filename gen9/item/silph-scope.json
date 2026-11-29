@@ -16,7 +16,10 @@
     "category": "plot-advancement",
     "effect": "Identifies ghosts in Pokémon Tower.",
     "short_effect": "Used to identify the true forms of ghosts in Pokémon Tower.",
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "A scope that lets you see what cannot usually be seen. It is made by Silph Co.",
+        "legends-za": "A scope that lets you see what cannot usually be seen. It is made by Silph Co."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/silph-scope.png",
     "unverified_historical_fields": []
 }

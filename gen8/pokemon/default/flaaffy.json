@@ -416,7 +416,10 @@
         "monster",
         "ground"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "brilliant-diamond": "If its coat becomes fully charged with electricity, its tail lights up. Flaaffy can fire hair that zaps on impact.",
+        "shining-pearl": "If its coat becomes fully charged with electricity, its tail lights up. Flaaffy can fire hair that zaps on impact."
+    },
     "genus": "Wool Pokémon",
     "generation": "generation-ii",
     "evolution_chain": {

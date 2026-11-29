@@ -105,7 +105,10 @@
     "egg_groups": [
         "humanshape"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "brilliant-diamond": "Through yoga training, it has honed its sixth sense. Its movements are elegant.",
+        "shining-pearl": "Through daily meditation, it hones its spiritual power. It can sense what others are thinking."
+    },
     "genus": "Meditate Pokémon",
     "generation": "generation-iii",
     "evolution_chain": {

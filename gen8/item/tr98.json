@@ -16,7 +16,9 @@
     "effect": null,
     "short_effect": null,
     "flavor_text": {
-        "sword-shield": "The user slams into the target using a full-force blast of water. This may also lower the target’s Defense stat."
+        "sword-shield": "The user slams into the target using a full-force blast of water. This may also lower the target’s Defense stat.",
+        "brilliant-diamond-shining-pearl": "The user slams into the target using a full-force blast of water. This may also lower the target’s Defense stat.",
+        "legends-arceus": "The user slams into the target using a full-force blast of water. This may also lower the target’s Defense stat."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/tr98.png",
     "unverified_historical_fields": [

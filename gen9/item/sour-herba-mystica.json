@@ -16,7 +16,10 @@
     "category": "sandwich-ingredients",
     "effect": null,
     "short_effect": null,
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "This surpassingly sour condiment is said to be super effective in helping the eater recover from exhaustion. Only a scant few people know it exists.",
+        "legends-za": "This surpassingly sour condiment is said to be super effective in helping the eater recover from exhaustion. Only a scant few people know it exists."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/sour-herba-mystica.png",
     "unverified_historical_fields": []
 }

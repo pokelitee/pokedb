@@ -16,7 +16,9 @@
     "effect": null,
     "short_effect": null,
     "flavor_text": {
-        "sword-shield": "A very light trunk that can carry clothing for you and your Pokémon."
+        "sword-shield": "A very light trunk that can carry clothing for you and your Pokémon.",
+        "brilliant-diamond-shining-pearl": "A very light trunk that can carry clothing for you and your Pokémon.",
+        "legends-arceus": "A very light trunk that can carry clothing for you and your Pokémon."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/clothing-trunk.png",
     "unverified_historical_fields": [

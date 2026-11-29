@@ -170,7 +170,10 @@
     "egg_groups": [
         "ground"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet": "Once a Smeargle reaches adulthood, it will have other members of its species leave paw prints on its back.",
+        "violet": "The color of the mysterious fluid secreted from the tip of the tail is predetermined for each Smeargle."
+    },
     "genus": "Painter Pokémon",
     "generation": "generation-ii",
     "evolution_chain": {

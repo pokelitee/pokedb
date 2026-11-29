@@ -500,7 +500,10 @@
         "water1",
         "bug"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet": "Dewpider uses sticky threads to create the water bubble that covers its head, so the bubble very rarely bursts.",
+        "violet": "It supports the water bubble that envelops its head with three of its legs. Sometimes it secretly swaps which legs are holding up the bubble."
+    },
     "genus": "Water Bubble Pokémon",
     "generation": "generation-vii",
     "evolution_chain": {

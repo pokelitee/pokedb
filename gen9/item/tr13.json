@@ -16,7 +16,10 @@
     "category": "all-machines",
     "effect": null,
     "short_effect": null,
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "The user takes a deep breath and focuses so that critical hits land more easily.",
+        "legends-za": "The user takes a deep breath and focuses so that critical hits land more easily."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/tr13.png",
     "unverified_historical_fields": []
 }

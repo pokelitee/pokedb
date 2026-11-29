@@ -16,7 +16,9 @@
     "effect": null,
     "short_effect": null,
     "flavor_text": {
-        "sword-shield": "The user attacks in an uproar for three turns. During that time, no Pokémon can fall asleep."
+        "sword-shield": "The user attacks in an uproar for three turns. During that time, no Pokémon can fall asleep.",
+        "brilliant-diamond-shining-pearl": "The user attacks in an uproar for three turns. During that time, no Pokémon can fall asleep.",
+        "legends-arceus": "The user attacks in an uproar for three turns. During that time, no Pokémon can fall asleep."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/tr35.png",
     "unverified_historical_fields": [

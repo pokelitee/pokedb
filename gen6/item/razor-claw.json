@@ -16,7 +16,8 @@
     "effect": "Held: Raises the holder’s critical hit counter by 1. Held by Sneasel: Evolves the holder into Weavile when it levels up during the night.",
     "short_effect": "Held: Raises the holder’s critical hit ratio by one stage. Held by a Sneasel while levelling up at night: Holder evolves into Weavile.",
     "flavor_text": {
-        "x-y": "An item to be held by a Pokémon. This sharply hooked claw increases the holder’s critical-hit ratio."
+        "x-y": "An item to be held by a Pokémon. This sharply hooked claw increases the holder’s critical-hit ratio.",
+        "omega-ruby-alpha-sapphire": "An item to be held by a Pokémon. This sharply hooked claw increases the holder’s critical-hit ratio."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/razor-claw.png",
     "unverified_historical_fields": [

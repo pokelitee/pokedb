@@ -576,7 +576,10 @@
     "egg_groups": [
         "plant"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet": "Be wary of the poisonous spores it releases. Mushrooms resembling Amoonguss’s caps will grow out of anywhere the spores touch.",
+        "violet": "Amoonguss mimics Poké Balls. It is not yet clear whether this mimicry is effective against other Pokémon."
+    },
     "genus": "Mushroom Pokémon",
     "generation": "generation-v",
     "evolution_chain": {

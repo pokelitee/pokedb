@@ -16,7 +16,10 @@
     "category": "unused",
     "effect": "XXX new effect for xtranceiver--red",
     "short_effect": "XXX new effect for xtranceiver--red",
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "A high-tech transceiver with a camera function. It allows up to four-way calls.",
+        "legends-za": "A high-tech transceiver with a camera function. It allows up to four-way calls."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/xtransceiver--red.png",
     "unverified_historical_fields": []
 }

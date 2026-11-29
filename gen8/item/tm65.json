@@ -16,7 +16,9 @@
     "effect": "Teaches Shadow Claw to a compatible Pokémon.",
     "short_effect": "Teaches Shadow Claw to a compatible Pokémon.",
     "flavor_text": {
-        "sword-shield": "The user slashes with a sharp claw made from shadows. Critical hits land more easily."
+        "sword-shield": "The user slashes with a sharp claw made from shadows. Critical hits land more easily.",
+        "brilliant-diamond-shining-pearl": "The user slashes with a sharp claw made from shadows. Critical hits land more easily.",
+        "legends-arceus": "The user slashes with a sharp claw made from shadows. Critical hits land more easily."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/tm-normal.png",
     "unverified_historical_fields": [

@@ -16,7 +16,9 @@
     "effect": "Used outside of battle : Immediately triggers a wild Pokémon battle, as long as the trainer is somewhere with wild Pokémon—i.e., in tall grass, in a cave, or surfing. Can be smeared on sweet-smelling trees to attract tree-dwelling Pokémon after six hours.",
     "short_effect": null,
     "flavor_text": {
-        "sword-shield": "A sweet honey collected by Pokémon. It has a lush aroma and can be sold at a low price to shops."
+        "sword-shield": "A sweet honey collected by Pokémon. It has a lush aroma and can be sold at a low price to shops.",
+        "brilliant-diamond-shining-pearl": "A sweet honey with a lush aroma that attracts wild Pokémon when it is used in tall grass, in caves, or on special trees.",
+        "legends-arceus": "A sweet honey collected by Pokémon. It has a lush aroma and can be sold at a low price to shops."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/honey.png",
     "unverified_historical_fields": [

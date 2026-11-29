@@ -16,7 +16,9 @@
     "effect": "Allows the player to change their lipstick color.",
     "short_effect": "Allows the player to change their lipstick color.",
     "flavor_text": {
-        "sword-shield": "A rather chic-looking case for carrying lipsticks."
+        "sword-shield": "A rather chic-looking case for carrying lipsticks.",
+        "brilliant-diamond-shining-pearl": "A rather chic-looking case for carrying lipsticks.",
+        "legends-arceus": "A rather chic-looking case for carrying lipsticks."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/makeup-bag.png",
     "unverified_historical_fields": [

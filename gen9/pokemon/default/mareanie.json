@@ -512,7 +512,10 @@
     "egg_groups": [
         "water1"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet": "This Pokémon wanders the seaside looking for food. It often gets electric shocks from broken Pincurchin spines that it tries to eat.",
+        "violet": "It has excellent regenerative capabilities. Legs that a Mareanie has lost have a very bitter, astringent flavor—they’re not suitable as food."
+    },
     "genus": "Brutal Star Pokémon",
     "generation": "generation-vii",
     "evolution_chain": {

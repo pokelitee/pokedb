@@ -16,7 +16,10 @@
     "category": "gameplay",
     "effect": null,
     "short_effect": "Raises the chance of finding a shiny Pokémon.",
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "Having one of these mysterious shining charms makes it more likely you’ll encounter Shiny Pokémon in the wild.",
+        "legends-za": "Having one of these mysterious shining charms makes it more likely you’ll encounter Shiny Pokémon in the wild."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/shiny-charm.png",
     "unverified_historical_fields": []
 }

@@ -649,7 +649,10 @@
     "egg_groups": [
         "flying"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet": "Feared and loathed by many, it is believed to bring misfortune to all those who see it at night.",
+        "violet": "If spotted, it will lure an unwary person into chasing it, then lose the pursuer on mountain trails."
+    },
     "genus": "Darkness Pokémon",
     "generation": "generation-ii",
     "evolution_chain": {

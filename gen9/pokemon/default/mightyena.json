@@ -592,7 +592,10 @@
     "egg_groups": [
         "ground"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet": "They faithfully follow the orders of their leader. Prey targeted by Mightyena is never allowed to escape the outstanding teamwork of its pursuers.",
+        "violet": "Once it’s caught the scent of faraway prey, the leader gives a signal, and the whole pack moves out."
+    },
     "genus": "Bite Pokémon",
     "generation": "generation-iii",
     "evolution_chain": {

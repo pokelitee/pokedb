@@ -468,7 +468,10 @@
     "egg_groups": [
         "ground"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "brilliant-diamond": "It attacks by curling up and rolling into its foe. It can blow apart a house in one hit.",
+        "shining-pearl": "It attacks by curling up and rolling into its foe. It can blow apart a house in one hit."
+    },
     "genus": "Armor Pokémon",
     "generation": "generation-ii",
     "evolution_chain": {

@@ -31,7 +31,9 @@
     "effect": "Used in battle : Attempts to catch a wild Pokémon, using a catch rate of 4× on the first turn of a battle, but 1× any other time. If used in a trainer battle, nothing happens and the ball is lost.",
     "short_effect": "Tries to catch a wild Pokémon. Success rate is 4× (Gen V: 5×), but only on the first turn.",
     "flavor_text": {
-        "sword-shield": "A somewhat different Poké Ball that has a more successful catch rate if used at the start of a wild encounter."
+        "sword-shield": "A somewhat different Poké Ball that has a more successful catch rate if used at the start of a wild encounter.",
+        "brilliant-diamond-shining-pearl": "A somewhat different Poké Ball that has a more successful catch rate if used at the start of a wild encounter.",
+        "legends-arceus": "A somewhat different Poké Ball that has a more successful catch rate if used at the start of a wild encounter."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/quick-ball.png",
     "unverified_historical_fields": [

@@ -647,7 +647,11 @@
         "flying",
         "dragon"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet": "It constantly grooms its cotton-like wings. It takes a shower to clean itself if it becomes dirty.",
+        "violet": "It can’t relax if it or its surroundings are not clean. It wipes off dirt with its wings.",
+        "legends-za": "For some reason, it likes to land on people’s heads softly and act like it’s a hat."
+    },
     "genus": "Cotton Bird Pokémon",
     "generation": "generation-iii",
     "evolution_chain": {

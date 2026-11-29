@@ -490,7 +490,10 @@
         "water1",
         "dragon"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet": "If attacked—even by a large enemy—Horsea effortlessly swims to safety by utilizing its well-developed dorsal fin.",
+        "violet": "It maintains balance using its tail, which is wound up like a coil. It may spray ink from its mouth."
+    },
     "genus": "Dragon Pokémon",
     "generation": "generation-i",
     "evolution_chain": {

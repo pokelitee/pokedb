@@ -613,7 +613,10 @@
     "egg_groups": [
         "humanshape"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet": "At the exact moment it lands a kick on its target, Hitmonlee hardens the muscles on the sole of its foot, maximizing the power of the kick.",
+        "violet": "It has complete control over the ligaments in its legs, expanding and contracting them to double the reach of its kicks."
+    },
     "genus": "Kicking Pokémon",
     "generation": "generation-i",
     "evolution_chain": {

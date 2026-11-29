@@ -13,7 +13,8 @@
     "effect": "Held : When one of the user’s types would render it immune to damage, that type is ignored for damage calculation.",
     "short_effect": "Held: Negates the holder’s type immunities. Ability immunities are not removed.",
     "flavor_text": {
-        "x-y": "An item to be held by a Pokémon. Moves that normally have no effect will land on a Pokémon holding it."
+        "x-y": "An item to be held by a Pokémon. Moves that normally have no effect will land on a Pokémon holding it.",
+        "omega-ruby-alpha-sapphire": "An item to be held by a Pokémon. Moves that normally have no effect will land on a Pokémon holding it."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/ring-target.png",
     "unverified_historical_fields": [

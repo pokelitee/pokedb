@@ -16,7 +16,10 @@
     "category": "all-machines",
     "effect": null,
     "short_effect": null,
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "The user endures any attack with at least 1 HP. Its chance of failing rises if it is used in succession.",
+        "legends-za": "The user endures any attack with at least 1 HP. Its chance of failing rises if it is used in succession."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/tr26.png",
     "unverified_historical_fields": []
 }

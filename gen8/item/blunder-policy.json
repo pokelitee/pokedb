@@ -16,7 +16,9 @@
     "effect": null,
     "short_effect": null,
     "flavor_text": {
-        "sword-shield": "Raises Speed sharply when a Pokémon misses with a move because of accuracy."
+        "sword-shield": "Raises Speed sharply when a Pokémon misses with a move because of accuracy.",
+        "brilliant-diamond-shining-pearl": "Raises Speed sharply when a Pokémon misses with a move because of accuracy.",
+        "legends-arceus": "Raises Speed sharply when a Pokémon misses with a move because of accuracy."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/blunder-policy.png",
     "unverified_historical_fields": [

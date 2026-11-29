@@ -20,7 +20,9 @@
     "effect": "Held: Increases the power of the holder’s Electric moves by 20%. Held by a Multitype Pokémon: Holder’s type becomes Electric.",
     "short_effect": "Held: Electric-Type moves from holder do 20% more damage. Changes Arceus’s and Judgment’s type to Electric.",
     "flavor_text": {
-        "sword-shield": "An item to be held by a Pokémon. It’s a stone tablet that boosts the power of Electric-type moves."
+        "sword-shield": "An item to be held by a Pokémon. It’s a stone tablet that boosts the power of Electric-type moves.",
+        "brilliant-diamond-shining-pearl": "An item to be held by a Pokémon. It’s a stone tablet that boosts the power of Electric-type moves.",
+        "legends-arceus": "A stone tablet imbued with the essence of electricity. When used on a certain Pokémon, it allows that Pokémon to gain the power of the Electric type."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/zap-plate.png",
     "unverified_historical_fields": [

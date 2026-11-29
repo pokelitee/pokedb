@@ -106,7 +106,10 @@
         "monster",
         "ground"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "brilliant-diamond": "The tip of its tail shines brightly. In the olden days, people sent signals using the light from this Pokémon’s tail.",
+        "shining-pearl": "The tip of its tail shines brightly. In the olden days, people sent signals using the light from this Pokémon’s tail."
+    },
     "genus": "Light Pokémon",
     "generation": "generation-ii",
     "evolution_chain": {

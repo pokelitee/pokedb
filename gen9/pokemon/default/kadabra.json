@@ -449,7 +449,9 @@
     "egg_groups": [
         "humanshape"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "legends-za": "If it uses its abilities, it emits special alpha waves that cause machines to malfunction."
+    },
     "genus": "Psi Pokémon",
     "generation": "generation-i",
     "evolution_chain": {

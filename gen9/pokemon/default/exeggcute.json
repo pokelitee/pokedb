@@ -555,7 +555,10 @@
     "egg_groups": [
         "plant"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet": "If you touch one of Exeggcute’s heads, mistaking it for an egg, the other heads will quickly gather and attack you in a swarm.",
+        "violet": "Using telepathy only fellow Exeggcute can pick up on, they always form a cluster of six."
+    },
     "genus": "Egg Pokémon",
     "generation": "generation-i",
     "evolution_chain": {

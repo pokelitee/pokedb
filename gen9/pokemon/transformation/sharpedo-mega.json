@@ -900,7 +900,9 @@
     "egg_groups": [
         "water2"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "legends-za": "It can swim at speeds of 75 mph by jetting seawater through its body. It is the bandit of the sea."
+    },
     "genus": "Brutal Pokémon",
     "generation": "generation-iii",
     "evolution_chain": {

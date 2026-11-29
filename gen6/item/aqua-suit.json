@@ -12,7 +12,9 @@
     "category": "plot-advancement",
     "effect": "Allows the player to ride Kyogre in the Cave of Origin.",
     "short_effect": "Allows the player to ride Kyogre in the Cave of Origin.",
-    "flavor_text": {},
+    "flavor_text": {
+        "omega-ruby-alpha-sapphire": "A suit made with the collective technological know-how of Team Aqua. It can withstand any impact."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/aqua-suit.png",
     "unverified_historical_fields": [
         "fling_power",

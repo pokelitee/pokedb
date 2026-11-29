@@ -16,7 +16,9 @@
     "effect": "Teaches Reflect to a compatible Pokémon.",
     "short_effect": "Teaches Reflect to a compatible Pokémon. (Gen II: Ice Punch)",
     "flavor_text": {
-        "sword-shield": "The user summons a heavy rain that falls for five turns, powering up Water-type moves. It lowers the power of Fire-type moves."
+        "sword-shield": "The user summons a heavy rain that falls for five turns, powering up Water-type moves. It lowers the power of Fire-type moves.",
+        "brilliant-diamond-shining-pearl": "A wondrous wall of light is put up to reduce damage from physical attacks for five turns.",
+        "legends-arceus": "The user summons a heavy rain that falls for five turns, powering up Water-type moves. It lowers the power of Fire-type moves."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/tm-normal.png",
     "unverified_historical_fields": [

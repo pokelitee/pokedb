@@ -13,7 +13,8 @@
     "effect": "Unused.",
     "short_effect": "Holds ten Seals for Poké Balls.",
     "flavor_text": {
-        "x-y": "A tiny bag that can hold 10 Seals for decorating Poké Balls."
+        "x-y": "A tiny bag that can hold 10 Seals for decorating Poké Balls.",
+        "omega-ruby-alpha-sapphire": "A tiny bag that can hold 10 Seals for decorating Poké Balls."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/seal-bag.png",
     "unverified_historical_fields": [

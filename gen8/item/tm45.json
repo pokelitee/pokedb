@@ -16,7 +16,9 @@
     "effect": "Teaches Attract to a compatible Pokémon.",
     "short_effect": "Teaches Attract to a compatible Pokémon. (Gen I: Thunder Wave)",
     "flavor_text": {
-        "sword-shield": "Diving on the first turn, the user floats up and attacks on the next turn."
+        "sword-shield": "Diving on the first turn, the user floats up and attacks on the next turn.",
+        "brilliant-diamond-shining-pearl": "If it is the opposite gender of the user, the target becomes infatuated and less likely to attack.",
+        "legends-arceus": "Diving on the first turn, the user floats up and attacks on the next turn."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/tm-normal.png",
     "unverified_historical_fields": [

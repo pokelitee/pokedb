@@ -830,7 +830,11 @@
     "egg_groups": [
         "ground"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet": "When Pignite enters battle, its body temperature rapidly soars until Pignite itself is engulfed by a scorching fireball.",
+        "violet": "When defending its friends, Pignite will stand up to any opponent, no matter how strong. But it’s powerless when faced with an empty stomach.",
+        "legends-za": "The more it eats, the more fuel it has to make the fire in its stomach stronger. This fills it with even more power."
+    },
     "genus": "Fire Pig Pokémon",
     "generation": "generation-v",
     "evolution_chain": {

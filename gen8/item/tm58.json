@@ -16,7 +16,9 @@
     "effect": "Teaches Endure to a compatible Pokémon.",
     "short_effect": "Teaches Sky Drop to a compatible Pokémon. (Gen IV: Endure)",
     "flavor_text": {
-        "sword-shield": "If the target has already taken some damage in the same turn, this attack’s power is doubled."
+        "sword-shield": "If the target has already taken some damage in the same turn, this attack’s power is doubled.",
+        "brilliant-diamond-shining-pearl": "The user endures any attack with at least 1 HP. Its chance of failing rises if it is used in succession.",
+        "legends-arceus": "If the target has already taken some damage in the same turn, this attack’s power is doubled."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/tm-normal.png",
     "unverified_historical_fields": [

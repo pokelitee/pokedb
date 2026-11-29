@@ -518,7 +518,10 @@
     "egg_groups": [
         "ground"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "brilliant-diamond": "The mother puts its offspring to sleep by curling up around them. It corners foes with speed.",
+        "shining-pearl": "The mother puts its offspring to sleep by curling up around them. It corners foes with speed."
+    },
     "genus": "Long Body Pokémon",
     "generation": "generation-ii",
     "evolution_chain": {

@@ -959,7 +959,9 @@
         "monster",
         "dragon"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "legends-za": "They flare their frills and generate energy. A single Heliolisk can generate sufficient electricity to power a skyscraper."
+    },
     "genus": "Generator Pokémon",
     "generation": "generation-vi",
     "evolution_chain": {

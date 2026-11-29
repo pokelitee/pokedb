@@ -22,7 +22,10 @@
     "category": "revival",
     "effect": "Used : Revives all fainted Pokémon in the party and restores their HP to full.",
     "short_effect": "Revives all fainted Pokémon with full HP.",
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "Ash that can be used to revive all party Pokémon that have fainted. It also fully restores the Pokémon’s max HP.",
+        "legends-za": "Ash that can be used to revive all party Pokémon that have fainted. It also fully restores the Pokémon’s max HP."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/sacred-ash.png",
     "unverified_historical_fields": []
 }

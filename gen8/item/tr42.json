@@ -16,7 +16,9 @@
     "effect": null,
     "short_effect": null,
     "flavor_text": {
-        "sword-shield": "The user lets loose a horribly echoing shout with the power to inflict damage."
+        "sword-shield": "The user lets loose a horribly echoing shout with the power to inflict damage.",
+        "brilliant-diamond-shining-pearl": "The user lets loose a horribly echoing shout with the power to inflict damage.",
+        "legends-arceus": "The user lets loose a horribly echoing shout with the power to inflict damage."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/tr42.png",
     "unverified_historical_fields": [

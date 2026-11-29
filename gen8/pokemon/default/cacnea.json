@@ -523,7 +523,10 @@
         "plant",
         "humanshape"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "brilliant-diamond": "By storing water in its body, this desert dweller can survive for 30 days without water.",
+        "shining-pearl": "By storing water in its body, this desert dweller can survive for 30 days without water."
+    },
     "genus": "Cactus Pokémon",
     "generation": "generation-iii",
     "evolution_chain": {

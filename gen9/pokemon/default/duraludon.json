@@ -596,7 +596,10 @@
         "mineral",
         "dragon"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet": "Duraludon’s body is comprised of a special metal that’s lightweight and scratch resistant. It’s also smooth, as though it was given a mirror finish.",
+        "violet": "Its metal body is durable but prone to retaining heat. It vents this heat from the slits in its tail."
+    },
     "genus": "Alloy Pokémon",
     "generation": "generation-viii",
     "evolution_chain": {

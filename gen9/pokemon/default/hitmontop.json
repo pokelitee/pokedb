@@ -578,7 +578,10 @@
     "egg_groups": [
         "humanshape"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet": "This Pokémon is adept at dance-like kicks. The horn atop its head is made from the same substance that generally forms fur and claws.",
+        "violet": "It spins on its horn while dealing out elegant kicks. Its horn grows continuously through its lifetime."
+    },
     "genus": "Handstand Pokémon",
     "generation": "generation-ii",
     "evolution_chain": {

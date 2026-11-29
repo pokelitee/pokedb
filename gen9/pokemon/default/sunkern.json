@@ -497,7 +497,10 @@
     "egg_groups": [
         "plant"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet": "It suddenly falls out of the sky in the morning. Knowing it’s weak, it simply feeds until it evolves.",
+        "violet": "It is very weak. Its only means of defense is to shake its leaves desperately at its attacker."
+    },
     "genus": "Seed Pokémon",
     "generation": "generation-ii",
     "evolution_chain": {

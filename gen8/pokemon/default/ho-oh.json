@@ -708,7 +708,10 @@
     "egg_groups": [
         "no-eggs"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "brilliant-diamond": "Its feathers are in seven colors. It is said that anyone seeing it is promised eternal happiness.",
+        "shining-pearl": "Its feathers are in seven colors. It is said that anyone seeing it is promised eternal happiness."
+    },
     "genus": "Rainbow Pokémon",
     "generation": "generation-ii",
     "evolution_chain": {

@@ -452,7 +452,9 @@
     "egg_groups": [
         "water3"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "legends-za": "Even if its body is torn, it can regenerate as long as the glowing central core remains intact."
+    },
     "genus": "Star Shape Pokémon",
     "generation": "generation-i",
     "evolution_chain": {

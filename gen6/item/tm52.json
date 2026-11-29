@@ -13,7 +13,8 @@
     "effect": "Teaches Focus Blast to a compatible Pokémon.",
     "short_effect": "Teaches Focus Blast to a compatible Pokémon.",
     "flavor_text": {
-        "x-y": "The user heightens its mental focus and unleashes its power. This may also lower the target’s Sp. Def."
+        "x-y": "The user heightens its mental focus and unleashes its power. This may also lower the target’s Sp. Def.",
+        "omega-ruby-alpha-sapphire": "The user heightens its mental focus and unleashes its power. This may also lower the target’s Sp. Def."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/tm-normal.png",
     "unverified_historical_fields": [

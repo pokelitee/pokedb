@@ -16,7 +16,9 @@
     "effect": "Held: When the holder is hit by a physical move, increases its Defense by one stage.",
     "short_effect": "Held: When the holder is hit by a physical move, increases its Defense by one stage.",
     "flavor_text": {
-        "sword-shield": "If held by a Pokémon, this Berry will increase the holder’s Defense if it’s hit with a physical move."
+        "sword-shield": "If held by a Pokémon, this Berry will increase the holder’s Defense if it’s hit with a physical move.",
+        "brilliant-diamond-shining-pearl": "If held by a Pokémon, this Berry will increase the holder’s Defense if it’s hit with a physical move.",
+        "legends-arceus": "If held by a Pokémon, this Berry will increase the holder’s Defense if it’s hit with a physical move."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/kee-berry.png",
     "unverified_historical_fields": [

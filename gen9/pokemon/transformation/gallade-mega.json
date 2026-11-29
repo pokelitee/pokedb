@@ -1443,7 +1443,11 @@
         "humanshape",
         "indeterminate"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet": "When trying to protect someone, it extends its elbows as if they were swords and fights savagely.",
+        "violet": "Because it can sense what its foe is thinking, its attacks burst out first, fast, and fierce.",
+        "legends-za": "A master of courtesy and swordsmanship, it fights using the extending swords on its elbows."
+    },
     "genus": "Blade Pokémon",
     "generation": "generation-iv",
     "evolution_chain": {

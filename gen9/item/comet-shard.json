@@ -16,7 +16,10 @@
     "category": "loot",
     "effect": "Cult vendor trash.",
     "short_effect": "Sell to Ore Collector for 60000 Pokédollars.",
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "A shard that fell to the ground when a comet passed nearby. It can be sold at a high price to shops.",
+        "legends-za": "A shard that fell to the ground when a comet passed nearby. It can be sold at a high price to shops."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/comet-shard.png",
     "unverified_historical_fields": []
 }

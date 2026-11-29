@@ -22,7 +22,10 @@
     "category": "status-cures",
     "effect": "Used on a party Pokémon : Cures paralysis.",
     "short_effect": "Cures paralysis.",
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "A spray-type medicine for treating paralysis. It can be used to free a Pokémon that has been paralyzed.",
+        "legends-za": "A spray-type medicine for treating paralysis. It can be used to free a Pokémon that has been paralyzed."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/paralyze-heal.png",
     "unverified_historical_fields": []
 }

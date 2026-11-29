@@ -862,7 +862,9 @@
     "egg_groups": [
         "ground"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "legends-za": "It prefers places with clean water. When the stores of water on its head run low, it replenishes its supply by siphoning up more with its tail."
+    },
     "genus": "Geyser Pokémon",
     "generation": "generation-v",
     "evolution_chain": {

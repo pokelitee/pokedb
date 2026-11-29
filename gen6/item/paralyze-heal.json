@@ -19,7 +19,8 @@
     "effect": "Used on a party Pokémon : Cures paralysis.",
     "short_effect": "Cures paralysis.",
     "flavor_text": {
-        "x-y": "A spray-type medicine for paralysis. It can be used once to free a Pokémon that has been paralyzed."
+        "x-y": "A spray-type medicine for paralysis. It can be used once to free a Pokémon that has been paralyzed.",
+        "omega-ruby-alpha-sapphire": "A spray-type medicine for paralysis. It can be used once to free a Pokémon that has been paralyzed."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/paralyze-heal.png",
     "unverified_historical_fields": [

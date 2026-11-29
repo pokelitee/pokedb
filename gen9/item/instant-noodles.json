@@ -16,7 +16,10 @@
     "category": "curry-ingredients",
     "effect": null,
     "short_effect": null,
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "One of the many ingredients that can be used for cooking at your camp. It has a junk-food sort of taste, but it goes well with curry.",
+        "legends-za": "One of the many ingredients that can be used for cooking at your camp. It has a junk-food sort of taste, but it goes well with curry."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/instant-noodles.png",
     "unverified_historical_fields": []
 }

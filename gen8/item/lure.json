@@ -16,7 +16,9 @@
     "effect": null,
     "short_effect": null,
     "flavor_text": {
-        "sword-shield": "A glass bottle of perfume that makes rare Pokémon more likely to appear."
+        "sword-shield": "A glass bottle of perfume that makes rare Pokémon more likely to appear.",
+        "brilliant-diamond-shining-pearl": "A glass bottle of perfume that makes rare Pokémon more likely to appear.",
+        "legends-arceus": "A glass bottle of perfume that makes rare Pokémon more likely to appear."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/lure.png",
     "unverified_historical_fields": [

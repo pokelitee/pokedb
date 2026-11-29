@@ -484,7 +484,10 @@
         "ground",
         "dragon"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet": "Silicobra’s neck pouch, which can inflate and deflate like a balloon, gets more elastic each time Silicobra sheds its skin.",
+        "violet": "Silicobra’s large nostrils are specialized for spraying sand, so this Pokémon is not very good at telling apart different smells."
+    },
     "genus": "Sand Snake Pokémon",
     "generation": "generation-viii",
     "evolution_chain": {

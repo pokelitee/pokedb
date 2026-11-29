@@ -357,7 +357,9 @@
     "egg_groups": [
         "bug"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "legends-za": "Protected by a hard shell, it spins its body like a wheel and crashes furiously into its enemies."
+    },
     "genus": "Curlipede Pokémon",
     "generation": "generation-v",
     "evolution_chain": {

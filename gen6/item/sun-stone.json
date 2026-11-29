@@ -15,7 +15,8 @@
     "effect": "Used on a party Pokémon : Evolves a Cottonee into Whimsicott, a Gloom into Bellossom, a Petilil into Lilligant, or a Sunkern into Sunflora.",
     "short_effect": "Evolves a Cottonee into Whimsicott, a Gloom into Bellossom, a Petilil into Lilligant, or a Sunkern into Sunflora.",
     "flavor_text": {
-        "x-y": "A peculiar stone that can make certain species of Pokémon evolve. It burns as red as the evening sun."
+        "x-y": "A peculiar stone that can make certain species of Pokémon evolve. It burns as red as the evening sun.",
+        "omega-ruby-alpha-sapphire": "A peculiar stone that can make certain species of Pokémon evolve. It burns as red as the evening sun."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/sun-stone.png",
     "unverified_historical_fields": [

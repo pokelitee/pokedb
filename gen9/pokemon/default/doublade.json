@@ -403,7 +403,9 @@
     "egg_groups": [
         "mineral"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "legends-za": "When Honedge evolves, it divides into two swords that cooperate via telepathy to coordinate attacks and slash their enemies to ribbons."
+    },
     "genus": "Sword Pokémon",
     "generation": "generation-vi",
     "evolution_chain": {

@@ -16,7 +16,8 @@
     "effect": "Held: Increases the power of the holder’s physical moves by 10%.",
     "short_effect": "Held: Boosts the damage of physical moves used by the holder by 10%.",
     "flavor_text": {
-        "x-y": "An item to be held by a Pokémon. This headband exudes strength, slightly boosting the power of physical moves."
+        "x-y": "An item to be held by a Pokémon. This headband exudes strength, slightly boosting the power of physical moves.",
+        "omega-ruby-alpha-sapphire": "An item to be held by a Pokémon. This headband exudes strength, slightly boosting the power of physical moves."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/muscle-band.png",
     "unverified_historical_fields": [

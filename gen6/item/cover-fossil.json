@@ -13,7 +13,8 @@
     "effect": "Give to a scientist in a museum to receive a Tirtouga.",
     "short_effect": "Can be revived into a Tirtouga.",
     "flavor_text": {
-        "x-y": "A fossil from a prehistoric Pokémon that once lived in the sea. It appears as though it could be part of its back."
+        "x-y": "A fossil from a prehistoric Pokémon that once lived in the sea. It appears as though it could be part of its back.",
+        "omega-ruby-alpha-sapphire": "A fossil from a prehistoric Pokémon that once lived in the sea. It appears as though it could be part of its back."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/cover-fossil.png",
     "unverified_historical_fields": [

@@ -13,7 +13,8 @@
     "effect": "Teaches Embargo to a compatible Pokémon.",
     "short_effect": "Teaches Embargo to a compatible Pokémon.",
     "flavor_text": {
-        "x-y": "This move prevents the target from using its held item. Its Trainer is also prevented from using items on it."
+        "x-y": "This move prevents the target from using its held item. Its Trainer is also prevented from using items on it.",
+        "omega-ruby-alpha-sapphire": "This move prevents the target from using its held item. Its Trainer is also prevented from using items on it."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/tm-normal.png",
     "unverified_historical_fields": [

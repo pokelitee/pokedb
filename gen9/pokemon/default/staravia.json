@@ -583,7 +583,10 @@
     "egg_groups": [
         "flying"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet": "Recognizing their own weakness, they always live in a group. When alone, a Staravia cries noisily.",
+        "violet": "They maintain huge flocks, although fierce scuffles break out between various flocks."
+    },
     "genus": "Starling Pokémon",
     "generation": "generation-iv",
     "evolution_chain": {

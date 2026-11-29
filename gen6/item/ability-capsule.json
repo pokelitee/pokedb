@@ -13,7 +13,8 @@
     "effect": "Switches a Pokémon between its two possible (non-Hidden) Abilities.",
     "short_effect": "Switches a Pokémon between its two possible (non-Hidden) Abilities.",
     "flavor_text": {
-        "x-y": "A capsule that allows a Pokémon with two Abilities to switch between these Abilities when it is used."
+        "x-y": "A capsule that allows a Pokémon with two Abilities to switch between these Abilities when it is used.",
+        "omega-ruby-alpha-sapphire": "A capsule that allows a Pokémon with two Abilities to switch between these Abilities when it is used."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/ability-capsule.png",
     "unverified_historical_fields": [

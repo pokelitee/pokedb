@@ -979,7 +979,11 @@
         "flying",
         "dragon"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet": "If it bonds with a person, it will gently envelop the friend with its soft wings, then hum.",
+        "violet": "On sunny days, it flies freely through the sky and blends into the clouds. It sings in a beautiful soprano.",
+        "legends-za": "It flies gracefully through the sky. Its melodic humming makes you feel like you’re in a dream."
+    },
     "genus": "Humming Pokémon",
     "generation": "generation-iii",
     "evolution_chain": {

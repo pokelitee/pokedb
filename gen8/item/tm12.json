@@ -16,7 +16,9 @@
     "effect": "Teaches Taunt to a compatible Pokémon.",
     "short_effect": "Teaches Taunt to a compatible Pokémon. (Gen II: Sweet Scent Gen I: Water Gun)",
     "flavor_text": {
-        "sword-shield": "In this two-turn attack, the user gathers light and fills a blade with the light’s energy, attacking the target on the next turn."
+        "sword-shield": "In this two-turn attack, the user gathers light and fills a blade with the light’s energy, attacking the target on the next turn.",
+        "brilliant-diamond-shining-pearl": "The target is taunted into a rage that allows it to use only attack moves for three turns.",
+        "legends-arceus": "In this two-turn attack, the user gathers light and fills a blade with the light’s energy, attacking the target on the next turn."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/tm-normal.png",
     "unverified_historical_fields": [

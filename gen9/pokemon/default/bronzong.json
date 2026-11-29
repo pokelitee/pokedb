@@ -710,7 +710,10 @@
     "egg_groups": [
         "mineral"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet": "In ages past, this Pokémon was revered as a bringer of rain. It was found buried in the ground.",
+        "violet": "It brought rains by opening portals to another world. It was revered as a bringer of plentiful harvests."
+    },
     "genus": "Bronze Bell Pokémon",
     "generation": "generation-iv",
     "evolution_chain": {

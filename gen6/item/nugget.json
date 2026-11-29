@@ -13,7 +13,8 @@
     "effect": "Vendor trash.",
     "short_effect": "Sell for 5000 Pokédollars, or to Ore Collector for 10000 Pokédollars.",
     "flavor_text": {
-        "x-y": "A nugget of the purest gold that gives off a lustrous gleam in direct light. It can be sold at a high price to shops."
+        "x-y": "A nugget of the purest gold that gives off a lustrous gleam in direct light. It can be sold at a high price to shops.",
+        "omega-ruby-alpha-sapphire": "A nugget of the purest gold that gives off a lustrous gleam in direct light. It can be sold at a high price to shops."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/nugget.png",
     "unverified_historical_fields": [

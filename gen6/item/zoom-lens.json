@@ -16,7 +16,8 @@
     "effect": "Held: Raises the holder’s Accuracy by 20% when it goes last. Ingame description is incorrect.",
     "short_effect": "Held: Provides a 1/5 (20%) boost in accuracy if the holder moves after the target.",
     "flavor_text": {
-        "x-y": "An item to be held by a Pokémon. If the holder moves after its target moves, its accuracy will be boosted."
+        "x-y": "An item to be held by a Pokémon. If the holder moves after its target moves, its accuracy will be boosted.",
+        "omega-ruby-alpha-sapphire": "An item to be held by a Pokémon. If the holder moves after its target moves, its accuracy will be boosted."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/zoom-lens.png",
     "unverified_historical_fields": [

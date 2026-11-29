@@ -16,7 +16,10 @@
     "category": "all-machines",
     "effect": null,
     "short_effect": null,
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "The user shoots filthy garbage at the target to attack. This may also poison the target.",
+        "legends-za": "The user shoots filthy garbage at the target to attack. This may also poison the target."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/tr73.png",
     "unverified_historical_fields": []
 }

@@ -672,7 +672,11 @@
     "egg_groups": [
         "indeterminate"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet": "Lampent appears at the moment of death and promptly absorbs the spirit as it leaves the body.",
+        "violet": "The spirits it absorbs fuel its baleful fire. It hangs around hospitals waiting for people to pass on.",
+        "legends-za": "Lampent appears at the moment of death and promptly absorbs the spirit as it leaves the body."
+    },
     "genus": "Lamp Pokémon",
     "generation": "generation-v",
     "evolution_chain": {

@@ -674,7 +674,10 @@
     "egg_groups": [
         "mineral"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet": "Although it always pretends to be a tree, its composition appears more similar to rock than to vegetation.",
+        "violet": "To avoid being attacked, it does nothing but mimic a tree. It hates water and flees from rain."
+    },
     "genus": "Imitation Pokémon",
     "generation": "generation-ii",
     "evolution_chain": {

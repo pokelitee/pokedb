@@ -16,7 +16,10 @@
     "category": "status-cures",
     "effect": "Used on a party Pokémon : Cures any status ailment and confusion.",
     "short_effect": "Cures any status ailment and confusion.",
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "Castelia City’s specialty: soft-serve ice cream. It can be used to cure any status condition a Pokémon may have.",
+        "legends-za": "Castelia City’s specialty: soft-serve ice cream. It can be used to cure any status condition a Pokémon may have."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/casteliacone.png",
     "unverified_historical_fields": []
 }

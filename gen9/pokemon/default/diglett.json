@@ -574,7 +574,10 @@
     "egg_groups": [
         "ground"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet": "It lives about one yard underground, where it feeds on plant roots. It sometimes appears aboveground.",
+        "violet": "Its skin is very thin. If it is exposed to light, its blood heats up, causing it to grow weak."
+    },
     "genus": "Mole Pokémon",
     "generation": "generation-i",
     "evolution_chain": {

@@ -16,7 +16,10 @@
     "category": "apricorn-box",
     "effect": "May be given to Kurt in Azalea Town to produce a Friend Ball.",
     "short_effect": "Used to make a Friend Ball.",
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "A green Apricorn. It has a mysterious and aromatic scent.",
+        "legends-za": "A green Apricorn. It has a mysterious and aromatic scent."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/green-apricorn.png",
     "unverified_historical_fields": []
 }

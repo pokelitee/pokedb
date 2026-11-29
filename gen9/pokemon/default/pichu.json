@@ -636,7 +636,11 @@
     "egg_groups": [
         "no-eggs"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet": "It is unskilled at storing electric power. Any kind of shock causes it to discharge energy spontaneously.",
+        "violet": "Despite this Pokémon’s cute appearance, those who want to live with one should prepare to be on the receiving end of its electric jolts.",
+        "legends-za": "It is not yet skilled at storing electricity. It may send out a jolt if amused or startled."
+    },
     "genus": "Tiny Mouse Pokémon",
     "generation": "generation-ii",
     "evolution_chain": {

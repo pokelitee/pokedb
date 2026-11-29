@@ -16,7 +16,10 @@
     "category": "loot",
     "effect": "Vendor trash.",
     "short_effect": "Sell for 5000 Pokédollars, or to Ore Collector for 10000 Pokédollars.",
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "A nugget of pure gold that gives off a lustrous gleam. It can be sold at a high price to shops.",
+        "legends-za": "A nugget of pure gold that gives off a lustrous gleam. It can be sold at a high price to shops."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/nugget.png",
     "unverified_historical_fields": []
 }

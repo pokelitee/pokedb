@@ -16,7 +16,8 @@
     "effect": "Held: Increases the power of the holder’s Rock moves by 20%.",
     "short_effect": "Held: Rock-Type moves from holder do 20% more damage. Breeding: Sudowoodo begets a Bonsly Egg.",
     "flavor_text": {
-        "x-y": "An item to be held by a Pokémon. This exotic-smelling incense boosts the power of Rock-type moves."
+        "x-y": "An item to be held by a Pokémon. This exotic-smelling incense boosts the power of Rock-type moves.",
+        "omega-ruby-alpha-sapphire": "An item to be held by a Pokémon. This exotic-smelling incense boosts the power of Rock-type moves."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/rock-incense.png",
     "unverified_historical_fields": [

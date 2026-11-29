@@ -16,7 +16,10 @@
     "category": "gameplay",
     "effect": "Lists which Unown forms the trainer has caught.",
     "short_effect": "Keeps track of Unown types caught.",
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "A report of all the discovered kinds of Unown.",
+        "legends-za": "A report of all the discovered kinds of Unown."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/unown-report.png",
     "unverified_historical_fields": []
 }

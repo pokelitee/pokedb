@@ -16,7 +16,10 @@
     "category": "picnic",
     "effect": null,
     "short_effect": null,
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "A sturdy tablecloth made of thick fabric. The gentle blue plaid gives a table a crisp look.",
+        "legends-za": "A sturdy tablecloth made of thick fabric. The gentle blue plaid gives a table a crisp look."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/plaid-tablecloth-b.png",
     "unverified_historical_fields": []
 }

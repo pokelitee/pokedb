@@ -16,7 +16,10 @@
     "category": "status-cures",
     "effect": "Cures major status ailments and confusion.",
     "short_effect": "Cures major status ailments and confusion.",
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "The Alola region’s famous fried confection. It can be used to cure any status condition a Pokémon may have.",
+        "legends-za": "The Alola region’s famous fried confection. It can be used to cure any status condition a Pokémon may have."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/big-malasada.png",
     "unverified_historical_fields": []
 }

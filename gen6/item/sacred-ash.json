@@ -19,7 +19,8 @@
     "effect": "Used : Revives all fainted Pokémon in the party and restores their HP to full.",
     "short_effect": "Revives all fainted Pokémon with full HP.",
     "flavor_text": {
-        "x-y": "This rare ash can revive all fainted Pokémon in a party. In doing so, it also fully restores their maximum HP."
+        "x-y": "This rare ash can revive all fainted Pokémon in a party. In doing so, it also fully restores their maximum HP.",
+        "omega-ruby-alpha-sapphire": "This rare ash can revive all fainted Pokémon in a party. In doing so, it also fully restores their maximum HP."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/sacred-ash.png",
     "unverified_historical_fields": [

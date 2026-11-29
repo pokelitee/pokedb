@@ -13,7 +13,8 @@
     "effect": "Teaches Hail to a compatible Pokémon.",
     "short_effect": "Teaches Hail to a compatible Pokémon. (Gen II: Zap Cannon Gen I: Horn Drill)",
     "flavor_text": {
-        "x-y": "The user summons a hailstorm lasting five turns. It damages all Pokémon except the Ice type."
+        "x-y": "The user summons a hailstorm lasting five turns. It damages all Pokémon except the Ice type.",
+        "omega-ruby-alpha-sapphire": "The user summons a hailstorm lasting five turns. It damages all Pokémon except the Ice type."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/tm-normal.png",
     "unverified_historical_fields": [

@@ -13,7 +13,8 @@
     "effect": "Waters Berry plants.",
     "short_effect": "Waters Berry plants.",
     "flavor_text": {
-        "x-y": "A watering can shaped like a Lotad. It helps promote the healthy growth of any Berries planted in good, soft soil."
+        "x-y": "A watering can shaped like a Lotad. It helps promote the healthy growth of any Berries planted in good, soft soil.",
+        "omega-ruby-alpha-sapphire": "A watering can shaped like a Lotad. It helps promote the healthy growth of any Berries planted in good, soft soil."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/sprinklotad.png",
     "unverified_historical_fields": [

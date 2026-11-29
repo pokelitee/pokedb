@@ -1055,7 +1055,9 @@
         "ground",
         "fairy"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "legends-za": "Attached to its head is a huge set of jaws formed by horns. It can chew through iron beams."
+    },
     "genus": "Deceiver Pokémon",
     "generation": "generation-iii",
     "evolution_chain": {

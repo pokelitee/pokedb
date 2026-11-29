@@ -13,7 +13,8 @@
     "effect": "Records the number of times the trainer has come in first across all Pokéathlon events.",
     "short_effect": "Records the number of times the trainer has come in first across all Pokéathlon events.",
     "flavor_text": {
-        "x-y": "It holds Pokéathlon records. It is a card that shows how many times you have won a Pokéathlon event."
+        "x-y": "It holds Pokéathlon records. It is a card that shows how many times you have won a Pokéathlon event.",
+        "omega-ruby-alpha-sapphire": "It holds Pokéathlon records. It is a card that shows how many times you have won a Pokéathlon event."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/data-card.png",
     "unverified_historical_fields": [

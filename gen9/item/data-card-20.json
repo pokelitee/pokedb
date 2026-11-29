@@ -16,7 +16,10 @@
     "category": "data-cards",
     "effect": "Records the number of times the trainer has come in last place overall in the Pokéathlon over wireless.",
     "short_effect": "Records the number of times the trainer has come in last place overall in the Pokéathlon over wireless.",
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "It holds Pokéathlon records. It is a card that shows how many Link Pokéathlon losses you have had.",
+        "legends-za": "It holds Pokéathlon records. It is a card that shows how many Link Pokéathlon losses you have had."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/data-card.png",
     "unverified_historical_fields": []
 }

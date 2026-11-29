@@ -28,7 +28,8 @@
     "effect": "Used in battle : Attempts to catch a wild Pokémon. If the wild Pokémon was encountered by surfing or fishing, this ball has a catch rate of 3.5×. Otherwise, it has a catch rate of 1×. If used in a trainer battle, nothing happens and the ball is lost.",
     "short_effect": "Tries to catch a wild Pokémon. Success rate is 3.5× when underwater, fishing, or surfing.",
     "flavor_text": {
-        "x-y": "A somewhat different Poké Ball that works especially well when catching Pokémon that live underwater."
+        "x-y": "A somewhat different Poké Ball that works especially well when catching Pokémon that live underwater.",
+        "omega-ruby-alpha-sapphire": "A somewhat different Poké Ball that works especially well when catching Pokémon that live underwater."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/dive-ball.png",
     "unverified_historical_fields": [

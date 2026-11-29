@@ -16,7 +16,10 @@
     "category": "all-machines",
     "effect": "Teaches Giga Impact to a compatible Pokémon.",
     "short_effect": "Teaches Giga Impact to a compatible Pokémon.",
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "N/A",
+        "legends-za": "N/A"
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/tm-normal.png",
     "unverified_historical_fields": []
 }

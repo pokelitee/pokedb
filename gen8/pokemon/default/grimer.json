@@ -534,7 +534,10 @@
     "egg_groups": [
         "indeterminate"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "brilliant-diamond": "It was born when sludge in a dirty stream was exposed to the moon’s X-rays. It appears among filth.",
+        "shining-pearl": "It was born when sludge in a dirty stream was exposed to the moon’s X-rays. It appears among filth."
+    },
     "genus": "Sludge Pokémon",
     "generation": "generation-i",
     "evolution_chain": {

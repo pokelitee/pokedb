@@ -16,7 +16,10 @@
     "category": "sandwich-ingredients",
     "effect": null,
     "short_effect": null,
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "A condiment with a very spicy kick. It’s thanks to Scovillain that this sauce gets its signature mouth- tingling burn.",
+        "legends-za": "A condiment with a very spicy kick. It’s thanks to Scovillain that this sauce gets its signature mouth- tingling burn."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/chili-sauce.png",
     "unverified_historical_fields": []
 }

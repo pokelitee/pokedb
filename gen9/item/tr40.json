@@ -16,7 +16,10 @@
     "category": "all-machines",
     "effect": null,
     "short_effect": null,
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "The user employs its psychic power to exchange Abilities with the target.",
+        "legends-za": "The user employs its psychic power to exchange Abilities with the target."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/tr40.png",
     "unverified_historical_fields": []
 }

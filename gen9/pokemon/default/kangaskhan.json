@@ -1032,7 +1032,9 @@
     "egg_groups": [
         "monster"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "legends-za": "It raises its offspring in its belly pouch. It lets its baby out to play only when it feels safe to do so."
+    },
     "genus": "Parent Pokémon",
     "generation": "generation-i",
     "evolution_chain": {

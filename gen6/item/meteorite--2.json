@@ -12,7 +12,9 @@
     "category": "unused",
     "effect": "XXX new effect for meteorite--2",
     "short_effect": "XXX new effect for meteorite--2",
-    "flavor_text": {},
+    "flavor_text": {
+        "omega-ruby-alpha-sapphire": "A Meteorite that you got at Mt. Chimney. It gives off a faint glow."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/meteorite--2.png",
     "unverified_historical_fields": [
         "fling_power",

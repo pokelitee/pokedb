@@ -16,7 +16,9 @@
     "effect": null,
     "short_effect": null,
     "flavor_text": {
-        "sword-shield": "A frenetic dance to uplift the fighting spirit. This sharply raises the user’s Attack stat."
+        "sword-shield": "A frenetic dance to uplift the fighting spirit. This sharply raises the user’s Attack stat.",
+        "brilliant-diamond-shining-pearl": "A frenetic dance to uplift the fighting spirit. This sharply raises the user’s Attack stat.",
+        "legends-arceus": "A frenetic dance to uplift the fighting spirit. This sharply raises the user’s Attack stat."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/tr00.png",
     "unverified_historical_fields": [

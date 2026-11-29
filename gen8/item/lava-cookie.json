@@ -22,7 +22,9 @@
     "effect": "Used on a party Pokémon : Cures any status ailment and confusion.",
     "short_effect": "Cures any status ailment and confusion.",
     "flavor_text": {
-        "sword-shield": "Lavaridge Town’s local specialty. It can be used once to heal all the status conditions of a Pokémon."
+        "sword-shield": "Lavaridge Town’s local specialty. It can be used once to heal all the status conditions of a Pokémon.",
+        "brilliant-diamond-shining-pearl": "Lavaridge Town’s local specialty. It can be used once to heal all the status conditions of a Pokémon.",
+        "legends-arceus": "Lavaridge Town’s local specialty. It can be used once to heal all the status conditions of a Pokémon."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/lava-cookie.png",
     "unverified_historical_fields": [

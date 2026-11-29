@@ -16,7 +16,9 @@
     "effect": null,
     "short_effect": null,
     "flavor_text": {
-        "sword-shield": "A clue about the legend of giants. It’s written by Peony and has unique drawings."
+        "sword-shield": "A clue about the legend of giants. It’s written by Peony and has unique drawings.",
+        "brilliant-diamond-shining-pearl": "A clue about the legend of giants. It’s written by Peony and has unique drawings.",
+        "legends-arceus": "A clue about the legend of giants. It’s written by Peony and has unique drawings."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/legendary-clue-2.png",
     "unverified_historical_fields": [

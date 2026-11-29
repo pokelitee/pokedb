@@ -19,7 +19,9 @@
     "effect": "Held: Increases the power of the holder’s Dragon moves by 20%.",
     "short_effect": "Held: Dragon-Type moves from holder do 20% more damage.",
     "flavor_text": {
-        "sword-shield": "An item to be held by a Pokémon. This hard and sharp fang boosts the power of Dragon-type moves."
+        "sword-shield": "An item to be held by a Pokémon. This hard and sharp fang boosts the power of Dragon-type moves.",
+        "brilliant-diamond-shining-pearl": "An item to be held by a Pokémon. This hard and sharp fang boosts the power of Dragon-type moves.",
+        "legends-arceus": "An item to be held by a Pokémon. This hard and sharp fang boosts the power of Dragon-type moves."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/dragon-fang.png",
     "unverified_historical_fields": [

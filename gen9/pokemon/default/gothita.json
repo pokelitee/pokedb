@@ -602,7 +602,10 @@
     "egg_groups": [
         "humanshape"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet": "This Pokémon is normally very innocent. When it is staring at something invisible, it is unblinking and utterly silent.",
+        "violet": "Beware of touching the ribbon-shaped feelers that control its psychic power. Gothita will begin bawling if you do."
+    },
     "genus": "Fixation Pokémon",
     "generation": "generation-v",
     "evolution_chain": {

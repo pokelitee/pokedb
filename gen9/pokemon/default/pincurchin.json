@@ -542,7 +542,10 @@
         "water1",
         "indeterminate"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet": "This Pokémon generates electricity when it digests food. It uses its five hard teeth to scrape seaweed off surfaces and eat it.",
+        "violet": "This Pokémon is so timid that even brushing against seaweed will make it discharge electricity in surprise. Its lips do not conduct electricity."
+    },
     "genus": "Sea Urchin Pokémon",
     "generation": "generation-viii",
     "evolution_chain": {

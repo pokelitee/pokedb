@@ -554,7 +554,10 @@
     "egg_groups": [
         "no-eggs"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet": "Each and every time it inhales and exhales, sparks leak from its mouth and nostrils.",
+        "violet": "Magma-like blood circulates throughout this Pokémon’s body, raising its body temperature as high as 1,100 degrees Fahrenheit."
+    },
     "genus": "Live Coal Pokémon",
     "generation": "generation-ii",
     "evolution_chain": {

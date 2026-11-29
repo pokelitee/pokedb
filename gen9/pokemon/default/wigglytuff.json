@@ -1077,7 +1077,10 @@
     "egg_groups": [
         "fairy"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet": "It has a very fine fur. Take care not to make it angry, or it may inflate steadily and hit with a body slam.",
+        "violet": "The rich, fluffy fur that covers its body feels so good that anyone who feels it can’t stop touching it."
+    },
     "genus": "Balloon Pokémon",
     "generation": "generation-i",
     "evolution_chain": {

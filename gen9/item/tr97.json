@@ -16,7 +16,10 @@
     "category": "all-machines",
     "effect": null,
     "short_effect": null,
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "The user bites the target with its psychic capabilities. This can also destroy Light Screen and Reflect.",
+        "legends-za": "The user bites the target with its psychic capabilities. This can also destroy Light Screen and Reflect."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/tr97.png",
     "unverified_historical_fields": []
 }

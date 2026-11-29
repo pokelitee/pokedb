@@ -13,7 +13,8 @@
     "effect": "Teaches Shadow Claw to a compatible Pokémon.",
     "short_effect": "Teaches Shadow Claw to a compatible Pokémon.",
     "flavor_text": {
-        "x-y": "The user slashes with a sharp claw made from shadows. Critical hits land more easily."
+        "x-y": "The user slashes with a sharp claw made from shadows. Critical hits land more easily.",
+        "omega-ruby-alpha-sapphire": "The user slashes with a sharp claw made from shadows. Critical hits land more easily."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/tm-normal.png",
     "unverified_historical_fields": [

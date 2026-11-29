@@ -554,7 +554,10 @@
         "water1",
         "plant"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet": "The leaf on its head is naturally dirt repellent and will stay clean even after transporting Pokémon that are covered in mud.",
+        "violet": "Lotad will gather in lakes that have good water quality. The surfaces of these lakes sometimes become covered in Lotad leaves."
+    },
     "genus": "Water Weed Pokémon",
     "generation": "generation-iii",
     "evolution_chain": {

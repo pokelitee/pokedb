@@ -608,7 +608,10 @@
     "egg_groups": [
         "ground"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet": "Their white fur is coated in a special oil that makes it easy for them to deflect attacks.",
+        "violet": "The oil that seeps from its body is really smooth. For people troubled by bad skin, this oil is an effective treatment."
+    },
     "genus": "Scarf Pokémon",
     "generation": "generation-v",
     "evolution_chain": {

@@ -13,7 +13,8 @@
     "effect": "Teaches Giga Drain to a compatible Pokémon.",
     "short_effect": "Teaches Telekinesis to a compatible Pokémon. (Gen IV & III & II: Giga Drain Gen I: Seismic Toss)",
     "flavor_text": {
-        "x-y": "The user lands and rests its body. It restores the user’s HP by up to half of its max HP."
+        "x-y": "The user lands and rests its body. It restores the user’s HP by up to half of its max HP.",
+        "omega-ruby-alpha-sapphire": "The user lands and rests its body. It restores the user’s HP by up to half of its max HP."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/tm-normal.png",
     "unverified_historical_fields": [

@@ -16,7 +16,9 @@
     "effect": "Teaches Return to a compatible Pokémon.",
     "short_effect": "Teaches Return to a compatible Pokémon. (Gen I: Fissure)",
     "flavor_text": {
-        "sword-shield": "The user attacks with a gust of chilled air. This also lowers opposing Pokémon’s Speed stats."
+        "sword-shield": "The user attacks with a gust of chilled air. This also lowers opposing Pokémon’s Speed stats.",
+        "brilliant-diamond-shining-pearl": "The user makes a swift attack on the target’s legs, which lowers the target’s Speed stat.",
+        "legends-arceus": "The user attacks with a gust of chilled air. This also lowers opposing Pokémon’s Speed stats."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/tm-normal.png",
     "unverified_historical_fields": [

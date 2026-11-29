@@ -16,7 +16,9 @@
     "effect": "No effect; only useful for planting and cooking.",
     "short_effect": "Used for creating PokéBlocks and Poffins.",
     "flavor_text": {
-        "sword-shield": "Used to make Pokéblocks that will enhance your Cuteness, this Berry is rare in other regions."
+        "sword-shield": "Used to make Pokéblocks that will enhance your Cuteness, this Berry is rare in other regions.",
+        "brilliant-diamond-shining-pearl": "A Poffin ingredient. Bury it in soft soil to grow a Spelon Berry plant.",
+        "legends-arceus": "Used to make Pokéblocks that will enhance your Cuteness, this Berry is rare in other regions."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/spelon-berry.png",
     "unverified_historical_fields": [

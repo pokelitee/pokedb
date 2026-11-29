@@ -16,7 +16,10 @@
     "category": "all-machines",
     "effect": null,
     "short_effect": null,
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "The user focuses its willpower to its head and attacks the target. This may also make the target flinch.",
+        "legends-za": "The user focuses its willpower to its head and attacks the target. This may also make the target flinch."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/tr69.png",
     "unverified_historical_fields": []
 }

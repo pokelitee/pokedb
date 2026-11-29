@@ -16,7 +16,9 @@
     "effect": "Teaches Bullet Seed to a compatible Pokémon.",
     "short_effect": "Teaches Venoshock to a compatible Pokémon. (Gen IV & III: Bullet Seed Gen II: Psych Up Gen I: Take Down)",
     "flavor_text": {
-        "sword-shield": "The user charges at the target using every bit of its power. The user can’t move on the next turn."
+        "sword-shield": "The user charges at the target using every bit of its power. The user can’t move on the next turn.",
+        "brilliant-diamond-shining-pearl": "The user forcefully shoots seeds at the target two to five times in a row.",
+        "legends-arceus": "The user charges at the target using every bit of its power. The user can’t move on the next turn."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/tm-normal.png",
     "unverified_historical_fields": [

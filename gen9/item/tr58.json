@@ -16,7 +16,10 @@
     "category": "all-machines",
     "effect": null,
     "short_effect": null,
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "The user releases a horrible aura imbued with dark thoughts. This may also make the target flinch.",
+        "legends-za": "The user releases a horrible aura imbued with dark thoughts. This may also make the target flinch."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/tr58.png",
     "unverified_historical_fields": []
 }

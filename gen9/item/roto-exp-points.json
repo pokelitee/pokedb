@@ -16,7 +16,10 @@
     "category": "unused",
     "effect": "XXX new effect for roto-exp-points",
     "short_effect": "XXX new effect for roto-exp-points",
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "One of the Rotom Powers. When used, it slightly increases the Exp. Points your Pokémon receive after battle.",
+        "legends-za": "One of the Rotom Powers. When used, it slightly increases the Exp. Points your Pokémon receive after battle."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/roto-exp-points.png",
     "unverified_historical_fields": []
 }

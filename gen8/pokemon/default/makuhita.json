@@ -499,7 +499,10 @@
     "egg_groups": [
         "humanshape"
     ],
-    "flavor_text": {},
+    "flavor_text": {
+        "brilliant-diamond": "It toughens its body by slamming into thick trees. Many snapped trees can be found near its nest.",
+        "shining-pearl": "It toughens its body by slamming into thick trees. Many snapped trees can be found near its nest."
+    },
     "genus": "Guts Pokémon",
     "generation": "generation-iii",
     "evolution_chain": {

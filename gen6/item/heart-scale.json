@@ -15,7 +15,8 @@
     "effect": "Trade one to the Move Relearner near the shore in Pastoria City or with the Move Deleter in Blackthorn City to teach one party Pokémon a prior level-up move.",
     "short_effect": "No effect. Can be traded for prior Level-up moves.",
     "flavor_text": {
-        "x-y": "A pretty, heart-shaped scale that is extremely rare. It glows faintly with all of the colors of the rainbow."
+        "x-y": "A pretty, heart-shaped scale that is extremely rare. It glows faintly with all of the colors of the rainbow.",
+        "omega-ruby-alpha-sapphire": "A pretty, heart-shaped scale that is extremely rare. It glows faintly with all of the colors of the rainbow."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/heart-scale.png",
     "unverified_historical_fields": [

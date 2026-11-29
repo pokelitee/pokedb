@@ -16,7 +16,10 @@
     "category": "tm-materials",
     "effect": null,
     "short_effect": null,
-    "flavor_text": {},
+    "flavor_text": {
+        "scarlet-violet": "Material accidentally dropped by a Pokémon. It seems that Gimmighoul treasure and hoard these.",
+        "legends-za": "Material accidentally dropped by a Pokémon. It seems that Gimmighoul treasure and hoard these."
+    },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/gimmighoul-coin.png",
     "unverified_historical_fields": []
 }

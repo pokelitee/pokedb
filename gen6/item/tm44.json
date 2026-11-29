@@ -13,7 +13,8 @@
     "effect": "Teaches Rest to a compatible Pokémon.",
     "short_effect": "Teaches Rest to a compatible Pokémon.",
     "flavor_text": {
-        "x-y": "The user goes to sleep for two turns. This fully restores the user’s HP and heals any status conditions."
+        "x-y": "The user goes to sleep for two turns. This fully restores the user’s HP and heals any status conditions.",
+        "omega-ruby-alpha-sapphire": "The user goes to sleep for two turns. This fully restores the user’s HP and heals any status conditions."
     },
     "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/tm-normal.png",
     "unverified_historical_fields": [
