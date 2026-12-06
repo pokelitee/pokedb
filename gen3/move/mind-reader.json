@@ -3,11 +3,11 @@
     "name": "mind-reader",
     "source_url": "https://pokeapi.co/api/v2/move/170/",
     "accuracy": {
-        "ruby-sapphire": null,
-        "emerald": null,
-        "firered-leafgreen": null,
-        "colosseum": null,
-        "xd": null
+        "ruby-sapphire": 100,
+        "emerald": 100,
+        "firered-leafgreen": 100,
+        "colosseum": 100,
+        "xd": 100
     },
     "power": {
         "ruby-sapphire": null,
@@ -17,11 +17,11 @@
         "xd": null
     },
     "pp": {
-        "ruby-sapphire": 40,
-        "emerald": 40,
-        "firered-leafgreen": 40,
-        "colosseum": 40,
-        "xd": 40
+        "ruby-sapphire": 5,
+        "emerald": 5,
+        "firered-leafgreen": 5,
+        "colosseum": 5,
+        "xd": 5
     },
     "priority": 0,
     "damage_class": "status",

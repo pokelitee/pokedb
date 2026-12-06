@@ -3,16 +3,16 @@
     "name": "mind-reader",
     "source_url": "https://pokeapi.co/api/v2/move/170/",
     "accuracy": {
-        "gold-silver": null,
-        "crystal": null
+        "gold-silver": 100,
+        "crystal": 100
     },
     "power": {
         "gold-silver": null,
         "crystal": null
     },
     "pp": {
-        "gold-silver": 40,
-        "crystal": 40
+        "gold-silver": 5,
+        "crystal": 5
     },
     "priority": 0,
     "damage_class": "status",

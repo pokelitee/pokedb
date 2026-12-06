@@ -11,23 +11,7 @@
             "variant"
         ],
         "resource_provenance": {
-            "variant": {
-                "version": "2.0.0",
-                "commit": "209329c4fab81432104d2c293442d5fd7a819a06",
-                "dependencies": {
-                    "requests": "2.34.2",
-                    "tqdm": "4.70.1"
-                }
-            },
-            "ability": {
-                "version": "2.0.0",
-                "commit": "209329c4fab81432104d2c293442d5fd7a819a06",
-                "dependencies": {
-                    "requests": "2.34.2",
-                    "tqdm": "4.70.1"
-                }
-            },
-            "pokemon": {
+            "transformation": {
                 "version": "2.0.0",
                 "commit": "209329c4fab81432104d2c293442d5fd7a819a06",
                 "dependencies": {
@@ -43,7 +27,7 @@
                     "tqdm": "4.70.1"
                 }
             },
-            "transformation": {
+            "cosmetic": {
                 "version": "2.0.0",
                 "commit": "209329c4fab81432104d2c293442d5fd7a819a06",
                 "dependencies": {
@@ -51,7 +35,7 @@
                     "tqdm": "4.70.1"
                 }
             },
-            "cosmetic": {
+            "pokemon": {
                 "version": "2.0.0",
                 "commit": "209329c4fab81432104d2c293442d5fd7a819a06",
                 "dependencies": {
@@ -66,9 +50,25 @@
                     "requests": "2.34.2",
                     "tqdm": "4.70.1"
                 }
+            },
+            "variant": {
+                "version": "2.0.0",
+                "commit": "209329c4fab81432104d2c293442d5fd7a819a06",
+                "dependencies": {
+                    "requests": "2.34.2",
+                    "tqdm": "4.70.1"
+                }
+            },
+            "ability": {
+                "version": "2.0.0",
+                "commit": "209329c4fab81432104d2c293442d5fd7a819a06",
+                "dependencies": {
+                    "requests": "2.34.2",
+                    "tqdm": "4.70.1"
+                }
             }
         },
-        "content_sha256": "840f9a2b85412a694d172ddaf971572eb9b5b056c533523a66d9e7704a570011",
+        "content_sha256": "3cfb47b44e051f7b814bf99260d1d6313e3a6239a56bf3731d9cde632369b33a",
         "source": "pokeapi",
         "api_base_url": "https://pokeapi.co/api/v2/",
         "is_historical": true,
@@ -83,7 +83,7 @@
             "x",
             "y"
         ],
-        "created_at": "2026-11-29T06:57:05.626043+00:00",
+        "created_at": "2026-12-06T07:01:13.191776+00:00",
         "counts": {
             "ability": 251,
             "move": 639,

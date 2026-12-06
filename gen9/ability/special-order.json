@@ -1,0 +1,26 @@
+{
+    "id": 315,
+    "name": "special-order",
+    "source_url": "https://pokeapi.co/api/v2/ability/315/",
+    "is_main_series": true,
+    "generation": "generation-ix",
+    "effect": {
+        "scarlet-violet": "When the Pokémon enters a battle, its Sp. Atk stat is boosted by 1 stage.",
+        "the-teal-mask": "When the Pokémon enters a battle, its Sp. Atk stat is boosted by 1 stage.",
+        "the-indigo-disk": "When the Pokémon enters a battle, its Sp. Atk stat is boosted by 1 stage.",
+        "legends-za": "When the Pokémon enters a battle, its Sp. Atk stat is boosted by 1 stage.",
+        "mega-dimension": "When the Pokémon enters a battle, its Sp. Atk stat is boosted by 1 stage.",
+        "champions": "When the Pokémon enters a battle, its Sp. Atk stat is boosted by 1 stage."
+    },
+    "short_effect": {
+        "scarlet-violet": "When the Pokémon enters a battle, its Sp. Atk stat is boosted by 1 stage.",
+        "the-teal-mask": "When the Pokémon enters a battle, its Sp. Atk stat is boosted by 1 stage.",
+        "the-indigo-disk": "When the Pokémon enters a battle, its Sp. Atk stat is boosted by 1 stage.",
+        "legends-za": "When the Pokémon enters a battle, its Sp. Atk stat is boosted by 1 stage.",
+        "mega-dimension": "When the Pokémon enters a battle, its Sp. Atk stat is boosted by 1 stage.",
+        "champions": "When the Pokémon enters a battle, its Sp. Atk stat is boosted by 1 stage."
+    },
+    "flavor_text": {
+        "champions": "When the Pokémon enters a battle, its Sp. Atk stat is boosted by 1 stage."
+    }
+}
